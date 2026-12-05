@@ -2,10 +2,53 @@
 
 A catalog of AI, LLM and agent failure modes, organized by Adam McFall's Master Domain Index.
 
+## How much to trust a row
+
+Most of this catalog is a **taxonomy**: named failure modes that have not yet been checked against evidence. A smaller set of rows is **evidence-backed**, meaning it cites real incidents, papers or benchmarks with source links. Use the `status`, `epistemic` and `source` columns to tell them apart, and don't treat an unreviewed row as a documented fact.
+
+As of this commit there are 1,162 rows. 190 of them cite at least one source URL.
+
+### `status`
+| Value | Rows | Meaning |
+|---|---|---|
+| `unreviewed` | 963 | A taxonomy entry with an id, section, title and description only. It was imported from the author's working lists. No evidence has been checked, and the description is a hypothesis about how a system *could* fail, not a claim that it has. |
+| `proposed` | 149 | Added during research passes, with an example, an evidence class and source URLs that were opened and read. It hasn't yet been reviewed by the author. |
+| `range-judged` | 32 | Reviewed by the author as part of a range of related entries. |
+| `judged` | 18 | Individually reviewed by the author. |
+
+### `epistemic`
+It names the evidence class first, followed by caveats such as a single source, a secondary account, vendor interest or no replication. Rows marked `WEAK:` have thin evidence.
+- `real-world`: a documented incident in a deployed system (news reports, official investigations, recalls, vendor postmortems, court records).
+- `paper-reported` / `research evidence`: a behaviour observed in a published study or paper, sometimes in a controlled or simulated setting rather than a real deployment.
+- `benchmark-measured`: measured on a published benchmark.
+- `company-disclosed`: reported by the company that built the system.
+- `observed-in-record`: taken from an existing record or log.
+- `derived-from-design`: inferred from how a system is built, not observed.
+
+Some rows describe non-AI automation (for example the 2010 Flash Crash, Boeing's MCAS system, or spacecraft guidance software). They're included because they show the same structural failure, and their `epistemic` field says they aren't AI. Lawsuit-based rows are labelled as allegations, not findings of fact.
+
+### `kind`
+- `failure`: a failure mode.
+- `meta-failure`: a failure in how failures are recognised or handled.
+- `chain-step`: one step in a causal chain. `related` links the previous and next steps.
+- `countermeasure`: a mitigation.
+- `procedure-step`: one step in a procedure.
+- `principle`: a design principle.
+- `open-question`, `absence-consequence`: one-off entry types.
+- Blank: this field wasn't set when the row was imported.
+
+### Other columns
+- `example`, `source`: the cited incident and its URLs, separated by ` ; `. For `unreviewed` rows, `source` points to the author's original list, not to outside evidence.
+- `generator`, `locus`, `testable`, `target`, `probe`, `result`, `date`, `acceptance_test`: fields from the author's own experiments on a toy model ("Oto"). They are blank on most rows.
+- `structural_cause`, `correction_type`, `correction_mechanism`: an analysis of why the failure happens and what kind of fix addresses it.
+
+## Ids and domains
+Ids follow the Master Domain Index (`master_domain_index.md`). Domain I is 0001–0080, and so on through Domain XXII, which is 1201–1500. Rows from 1501 on are incident-derived additions, or overflow rows for domains whose range is full; `intended_domains.json` records which domain each overflow row belongs to. Ids 2000 and up are entries imported from the author's earlier conceptual list (`2000 + item number`). `domain_index.csv` maps every id to its domain and section.
+
 ## Files
-- `catalog.csv`: the catalog (1,162 rows, 23 columns). Rows marked `proposed` with an `example` and `source` are documented real-world incidents or research findings. The `epistemic` field says what kind of evidence each one is.
+- `catalog.csv`: the catalog (23 columns, UTF-8, CRLF line endings).
 - `master_domain_index.md`: the 22 domains and their id ranges.
 - `domain_index.csv`: each catalog id mapped to its domain and section.
-- `intended_domains.json`: overflow rows (1588+) and the domain each one belongs to.
+- `intended_domains.json`: overflow rows and the domain each one belongs to.
 - `CHANGELOG.md`: what changed in each update, and why.
 - `NOTES.md`: conventions used when editing the catalog.
