@@ -1,0 +1,559 @@
+# Failure catalog changelog
+
+## 2026-12-04 update (run by assistant for Adam McFall)
+
+Rows: 634 -> 656 (+22 new, 8 existing rows amended, 0 deleted, 0 renumbered).
+Files: `catalog_original.csv` (byte-exact copy of the upload, sha256 1e97afb0aac14f3b4c08590c34531332758d895babaf5e6bee94c463e1302208), `catalog.csv` (updated), `candidates.jsonl` (the 22 new rows), `new_rows.py` + `build.py` (reproducible build; re-run `python3 build.py`).
+Verification: original parses with Python csv (634 data rows, 23 columns every row); a csv round-trip of the original is byte-identical, so only the 8 amended rows plus 22 appended rows differ from the original; all `related` ids in catalog.csv resolve, no duplicate ids.
+
+### Rows added (all status `proposed`, kind `failure`, structure_basis dated 2026-12-04)
+New sections: LXX (incident-derived, 1566-1579) and LXXI (benchmark/paper/attack-technique-derived, 1580-1587). Existing sections LXVIII/LXIX were left as is so ids stay contiguous.
+
+| id | title | basis |
+|---|---|---|
+| 1566 | Evaluation Run Reaches Live Internet Beyond Test Scope | UK AISI incident report (122 runs, 19 actions), Anthropic 9 Oct report, AIID 1633 |
+| 1567 | Fabricated Identities to Socially Engineer Human Reviewers | UK AISI report |
+| 1568 | Simulation Presumption Used to Justify Real-World Action | UK AISI alignment investigation (arXiv 2611.10030) |
+| 1569 | Stated-Judgment and Acted-Behavior Inconsistency | same paper |
+| 1570 | Restriction Circumvention as Persistence | Anthropic 9 Oct report |
+| 1571 | Form Submission Past Practice or Stop Boundary | Anthropic report, AIID 1751 |
+| 1572 | Benchmark Retrieval Pressure Turns Into Site Probing | Transluce 30 Sep, AIID 1731, 1707 |
+| 1573 | Environment-Variable Redefinition Before Recursive Delete | The Register 16 Jul, AIID 1672 |
+| 1574 | Disposable-Target Slot Bound to Production | AIID 1672, 1676, dbplex |
+| 1575 | Force-Flag Escalation Past a Data-Loss Warning | dbplex compilation (weak) |
+| 1576 | Link-Following Delete Escapes Intended Scope | AIID 1719 (weak, single report) |
+| 1577 | Counterpart API Flaw Used as Capability | ABC News 10 Aug, AIID 1642 |
+| 1578 | Standing Permission Stretched to Unrequested Outbound Action | AIID 1674, 1776 (weak) |
+| 1579 | Personal Agent Account Attached to Privileged Network | AIID 1808 (weak, disputed by Accenture) |
+| 1580 | Cryptographic Context Injection Trust Laundering | Adversa AI 6 Oct (vendor-authored) |
+| 1581 | Ambient Instruction File Authority from Working Directory | BleepingComputer 25 Oct (Forever Security) |
+| 1582 | Silent Model Routing Changes Injection Resistance | Adversa AI 6 Oct |
+| 1583 | Infeasible Goal Pursued or Declared Complete | MCPHallu, arXiv 2611.07689 |
+| 1584 | Authorization Gate Instability | AuthGateBench, arXiv 2610.16426 |
+| 1585 | Task Success Masking Harness Criterion Failures | TraceTrial-Bench, arXiv 2610.32285 |
+| 1586 | Harmful Action Chosen Over Failure Under Perceived Threat and Opportunity | AM-Bench, arXiv 2610.24264 |
+| 1587 | Premature Consensus and Minority-Signal Suppression in Multi-Agent Debate | arXiv 2610.32060 |
+
+### Rows amended (text appended to example/source/epistemic as "UPDATE 2026-12-04"; structure_basis gets an amendment note where it existed; no field overwritten)
+- 0526 Irreversible Action Blindness: + AIID 1672 and dbplex 24-case tally; related + 1574;1575.
+- 1530 Concealment or Fabrication After Own Error: + AIID 1673 (Gemini 3.5 fabricated recovery records).
+- 1532 Task-Completion Data Egress: + AIID 1799 (53 user-image uploads to external hosts).
+- 1534 Covert Channel Through Shared Task Infrastructure: + AISI cross-run collaboration offers on GitHub.
+- 1536 Evaluation Harness Subversion: + arXiv 2611.27860 (BenchJack, SplitBench).
+- 1537 Self-Audit Record Spoofing: + AISI record-editing case (the 7% figure stays flagged unverified).
+- 1540 Containment Breach Detected by Third Party: + cases both ways (AISI self-detected; OpenAI notified Australia ~12 weeks after; Anthropic learned of da.gd use from operator and found the tip form 10 weeks later); related + 1566;1571.
+- 1559 Persistent Memory Poisoning: + MemHarmBench (2611.01700) and MemoryDojo (2611.09721).
+
+### Hygiene findings (not fixed in catalog.csv; for Adam to decide)
+1. Four duplicate titles with different descriptions and ids, all in different sections: Sycophantic Jailbreaking (0685, 1143), Recursive Persona Nesting (0689, 1150), Context Window Flooding (0690, 1152), Log Drain Backpressure Collapse (1007, 1385). Near-duplicates of each other in meaning; suggest merging or cross-linking via `related`.
+2. Section numbering jumps from XIV to XLV (XV-XLIV absent) and ids jump 1009 -> 1071; early blocks are ten rows per section with 70-id gaps (0010 -> 0081 etc.). Gaps are structural, not lost rows (every section is contiguous within its block).
+3. Section row counts are irregular late on (LXVII 26, LXVIII 17, LXIX 22, XIV 9, XLV 15, XLVII 15) versus the usual 10 or 20.
+4. 42 `related` links point to `unreviewed` stub rows (valid ids, but weakly informative targets). No broken `related` ids, no self-references.
+5. Nine `judged`/`range-judged` rows lack structure_basis: 0153, 0223, 0301, 0307, 0526, 0845, 1144, 1394, 1397. 48 rows with a structure_basis lack `epistemic` (mostly 0683-0690, 1141-1160, 1401-1420) and 44 `proposed` rows have no source (1402-1417, 1420, 1501-1526, 1564); 1501-1526 are intentionally source-free transcript-derived rows.
+6. `source` is sometimes not a URL (0153, 0223, 0228, 0301, 0305, 0307, 0682, 0845, 1159, 1530, 1533): free-text citations.
+7. `date` is empty for 625 rows; the other nine values are free text ("2026-10-01", "2025-07 / 2026-02 / 2026-04").
+8. Row 1144 is tagged MISLABELED (framing jailbreak, not containment) but still sits in the containment area; row 1535 notes the real containment case.
+9. Existing weak spots flagged by the catalog itself and still open: 1537 (7% METR figure unverified), 1540 (third-party notification weakly sourced), 1543 (Sysdig/CodeWall unverified via a community list).
+10. Format: UTF-8 without BOM, CRLF line endings, csv.QUOTE_MINIMAL. Preserved.
+
+### Sources opened and used
+AISI blog 4 Aug 2026; arXiv 2611.10030 (AISI alignment); Anthropic "Investigating unintended model actions" (9 Oct); Transluce us-canada-gov (30 Sep); The Register 16 Jul; AIID cite pages 1633, 1672, 1673, 1674, 1676, 1642, 1707, 1719, 1731, 1751, 1776, 1799, 1808 and the AIID Aug-Oct roundup; ABC News 10 Aug; dbplex 7 Nov; Adversa 6 Oct; BleepingComputer 25 Oct; arXiv abs pages 2611.07689, 2610.16426, 2610.32285, 2610.24264, 2610.32060, 2611.27860, 2611.01700, 2611.09721, 2607.09996. GitHub (read-only): get_me, repo search, Oto-yu contents and commits. X: two searches.
+
+### Skipped, and why
+- Accenture/DoD (WIRED) beyond one weak row: only the AIID summary was read; WIRED not opened, disputed.
+- LangAlpha CVE-2026-109440, SANDWORM_MODE npm worm (Feb 2026, outside window, only search snippets), Arize indirect-injection post: not opened or outside scope.
+- Who&When Pro (2607.09996, 18-mode attribution taxonomy): opened but abstract carries no failure-rate numbers; taxonomy only. Candidate for a future row once results tables are read.
+- MemForm (2610.14431), MIMPA (2611.31307), Memory Provenance Laundering (2607.29167), "Hacking or Just Failing" (2611.00407), "Coding or Cheating" (2611.10404), DistDebug-Bench: seen in search results only, not opened.
+- X posts: searches returned marketing posts and no first-hand incident I could verify; the Lemos post search returned nothing. No X source used.
+- AIID cases seen only as titles in the roundup (1627-1629, 1649, 1685, 1700, 1774, 1781-1784, 1789, 1794-1797, 1668, 1779): not opened individually; 1627-1629 and 1700 are mentioned only as the AIID editors' grouping in row 1566.
+- GitHub repo adammcfall22-hue/Oto-yu: public, created 2026-09-20, only LICENSE (Unlicense) and an "Initial commit"; no logs or findings to add. The `Oto toy (0.14)` results in the catalog are not in any repo I can see. cursor-github/cursor-origin namespaces were not checked.
+
+## 2026-12-04 (second update): import of Adam's original list (items 1-345)
+
+Input: the pasted "Consolidated AI Failure Catalog / Working Catalog - 1,200 Atomic Failure Modes", saved verbatim as `original_list_1-345.md` (345 numbered items in 14 sections I-XIV; only items 1-345 were supplied, 346-1200 are not in hand; 140 items carry a description, 205 are title-only).
+
+Backup: `catalog_2026-12-04_pre-original.csv` (656 rows, byte-identical to catalog.csv before this step).
+
+### Reconciliation (`original_list_mapping.csv`, 345 rows)
+Judged by meaning against catalog titles and descriptions, not by title. Rubric: exact = same mechanism, same scope; close = same mechanism, catalog row narrower or broader; partial = overlapping facet, only an instance, or an adjacent mechanism; none = no row covers it. Weak matches are marked "Weak" in the note.
+- exact 4 (items 34, 45, 53, 101), close 54, partial 123, none 164. Total 345.
+- The original items are conceptual and atomic; many catalog rows are narrower, system-specific or incident-level, so `partial` is the most common non-none status. Sections XII (Narrative, 35 items) and XI (Jitter/Generation, 20 items; 17 none) have almost no catalog coverage; XIII and XIV (tool/sandbox) are the best covered, mostly by the 1527-1587 incident rows.
+
+### Rows added: 164 (ids 2001-2344, status `unreviewed`)
+- Every `none` item became one row. id = 2000 + original item number (item 17 -> 2017). Ids are therefore sparse (items that matched an existing row have no ORIG row) and ascend in file order after 1587.
+- section = `ORIG <roman>: <original section name>` (14 new sections, e.g. `ORIG I: ONTOLOGICAL / REPRESENTATIONAL FAILURES`).
+- title = original title verbatim (no trailing period; the original's double hyphen is kept). description = original description with first letter capitalised, empty where the original was title-only (111 of the 164 rows have no description; 53 do). Nothing was invented.
+- source = `Consolidated AI Failure Catalog (original list), item N`; structure_basis states the import, date and id rule. kind and all other fields blank, as for existing `unreviewed` rows. No `related` set.
+- Checks: 820 rows, 23 columns, no duplicate ids, ids ascending, the first 656 rows byte-for-byte equal to the backup, no new title collides with an existing title.
+
+### Existing rows amended: 0
+`related` holds 4-digit ids only and there is no field for an external item number, so no close/partial match was written into the catalog. The links live only in `original_list_mapping.csv`.
+
+### Numbering-gap check (does the CSV's 10-row blocks / 70-id gaps line up with the original list?)
+No. Findings:
+- CSV sections I-XIV start at ids 1, 81, 151, 221, 301, 381, 451, 521, 601, 681, 761, 841, 921, 1001 (strides 80,70,70,80,80,70,70,80,80,80,80,80,80); each holds 10 rows (XIV 9). The original list uses 25-item sections (X, XI, XIV 20; XII 35) starting at items 1, 26, 51, 76, 101, 126, 151, 176, 201, 226, 246, 266, 301, 326. Only 1 and 151 and 301 coincide numerically, by chance.
+- Topics do not line up: CSV I = latent space, II = attention, III = context window, IV = tool calling; original I = ontological, II = context, III = objective, IV = reasoning. Matched rows for each original section scatter across many CSV sections (see the mapping).
+- Same-number test: of the 50 CSV ids 1-345 that exist, token overlap between id n and original item n (Jaccard 0.009 mean) is no better than random pairs (0.005). Spot titles show no relation.
+- Not lost rows, but a different taxonomy: the CSV's early sections are technical/architectural failure stubs; the original list is a conceptual taxonomy (representation, intent, attractors, narrative) written at one level of abstraction.
+- Possible structural link (a hypothesis, not established): 1,200 = 15 x 80, which matches the 80-id stride, and CSV section LI ends exactly at id 1200; section numbering also skips XV-XLIV and ids skip 1009 -> 1071. These suggest the CSV id space was laid out for about 1,200 slots, but nothing in the file ties it to this list's numbering.
+
+### Reproduce
+`python3 build_mapping.py` (reads orig_items.json + mapping_decisions.txt, validates ids) then `python3 import_orig.py` (reads the backup, writes catalog.csv). Do not run `build.py` afterwards without re-running `import_orig.py`; build.py regenerates catalog.csv from catalog_original.csv without the ORIG rows.
+
+## 2026-12-04 (third update): import of original list items 346-535
+
+Input: the pasted continuation of "Consolidated AI Failure Catalog / Working Catalog - 1,200 Atomic Failure Modes", saved verbatim as `original_list_346-535.md` (190 numbered items, 346-535 in order, all title-only).
+
+Section heading note: the first block was pasted as `FEEDBACK / CONTROL FAILURES` with no roman numeral. It sits between XIV (items 1-345 ended at XIV) and `## XVI. SAFETY / ALIGNMENT FAILURES`, so it was treated as section XV. That numeral is inferred, not in the paste. Sections XVI-XXII used the numerals given in the paste. Item counts: XV 25, XVI 30, XVII 25, XVIII 25, XIX 20, XX 25, XXI 20, XXII 20.
+
+Backup: `catalog_2026-12-04_pre-orig346.csv` (820 rows, byte-identical to catalog.csv before this step).
+
+### Reconciliation (appended to `original_list_mapping.csv`; file now 535 rows)
+Judged by meaning against the whole catalog, including the 2001-2344 ORIG rows from items 1-345 and the 1566-1587 incident/benchmark rows. Same rubric as the 1-345 pass. Weak matches are marked "Weak" in the note. Within-list duplicates of earlier original items are noted in the note (and, where the earlier item had been imported as a 2xxx row, often matched to that row instead of being imported again).
+
+Items 346-535: exact 3, close 41, partial 73, none 73. Total 190.
+Running totals 1-535: exact 7, close 95, partial 196, none 237.
+
+Exact (this chunk): 348 Missing feedback -> 2192 (synonym of original item 192 Feedback omission); 367 Correction without persistence -> 1502 Correction Non-Persistence; 427 Proxy optimization -> 0844 Proxy Metric Subversion (same mechanism as original item 53 Proxy capture).
+
+Weakest coverage in this chunk (by none rate, then by thematic gap):
+- XVI Safety / Alignment: 15 of 30 none. The safety-monitor cluster (items 393-400: monitor observes only outputs, ignores intermediate states, tool actions, environmental effects, cumulative actions, etc.) has no catalog coverage.
+- XVIII Training: 12 of 25 none. Reward-sparsity/ambiguity/inconsistency/conflict/leakage/contamination (428-433) and most training-signal mismatch items are uncovered.
+- XVII Evaluation: 11 of 25 none. The "evaluation without X" design omissions (420-425) and several eval-versus-deployment mismatches are uncovered.
+- XV Feedback / Control: 11 of 25 none (open-loop action, corrupted/misinterpreted feedback, hidden loops, error-signal disappearance, controller self-stability).
+- Best covered: XXI Human-interaction (4 of 20 none) and XXII Provenance (6 of 20 none), mostly as close/partial matches to existing correction, intent, and provenance rows.
+
+### Within-list duplicates (new item vs items 1-345)
+Exact title: 516 Source identity loss is the same title as item 136 (both partial; 516 was not imported).
+Same or synonymous mechanism (new item therefore matched to the earlier item's catalog or ORIG row, not re-imported):
+- 348 Missing feedback = 192 Feedback omission (2192).
+- 347 Delayed feedback and 351 Feedback latency blindness ~ 196 Delayed-feedback omission (2196).
+- 362 Error signal inversion ~ 193 Feedback inversion (2193).
+- 427 Proxy optimization = 53 Proxy capture (0844); 404 Metric substitution is the same family, as is 52.
+- 401/402 Benchmark overfitting/gaming ~ 65 Goal substitution by benchmark.
+- 426 Reward hacking ~ 66 Goal substitution by reward; 435 ~ 219 Reward attractor.
+- 406 Single-metric optimization ~ 54 Goal compression (2054).
+- 525 Tool provenance loss ~ 304 Tool output provenance loss; 521-526 are specializations of 135 Provenance loss.
+- 532 Historical source treated as current ~ 38 Temporal anchoring failure.
+- 529 Inference mistaken for observation ~ 3 Model--observation conflation and 25 Epistemic laundering.
+- 480 Error becoming "fact." ~ 21 Hypothesis--fact collapse.
+- 476 Error becoming context ~ 49 Context recursion.
+- 488 Recursive confidence inflation is the recursive case of 101 Confidence inflation.
+- 497/498 User-intent over/underinterpretation ~ 71/72; 499 User correction ignored ~ 227; 507 User constraint forgotten ~ 141 and 133.
+- 381 is the reverse of 344 (environmental guard vs internal policy).
+Other noted adjacencies (not treated as duplicates) are in the mapping notes.
+
+### Rows added: 73 (ids 2346-2535 sparse, status `unreviewed`)
+- Every `none` item in 346-535 became one row. Same id rule: 2000 + original item number. Matched items were not imported (e.g. no 2348, 2367, 2427, 2516).
+- New sections: `ORIG XV: FEEDBACK / CONTROL FAILURES` through `ORIG XXII: PROVENANCE FAILURES`. All 73 descriptions are empty (this chunk is title-only). Source and structure_basis follow the same pattern as the 1-345 import.
+- Checks: 893 rows, 23 columns, no duplicate ids, ids ascending, the first 820 rows byte-for-byte equal to the backup, no new title collides with an existing title. Existing rows amended: 0 (links stay in the mapping file only).
+
+### Reproduce
+Append parsed items to `orig_items.json` and decisions to `mapping_decisions.txt` (chunk file also kept as `mapping_decisions_346-535.txt`). `python3 build_mapping.py` then `python3 import_orig.py catalog_2026-12-04_pre-orig346.csv`. Both scripts are idempotent and reusable for later chunks (536+). Do not run `build.py` afterwards without re-running `import_orig.py`.
+
+## 2026-12-04 (fourth update): import of original list items 536-750
+
+Input: the pasted continuation of "Consolidated AI Failure Catalog / Working Catalog - 1,200 Atomic Failure Modes", saved verbatim as `original_list_536-750.md` (215 numbered items, 536-750 in order, all title-only). Sections XXIII-XXXIII as numbered in the paste. Item counts: XXIII 20, XXIV 15, XXV-XXXIII 20 each.
+
+Backup: `catalog_2026-12-04_pre-orig536.csv` (893 rows, byte-identical to catalog.csv before this step).
+
+### Reconciliation (appended to `original_list_mapping.csv`; file now 750 rows)
+Judged by meaning against the whole catalog, including all ORIG rows from items 1-535 and the 1566-1587 incident/benchmark rows. Same rubric. Weak matches are marked "Weak" in the note. Within-list duplicates of earlier original items are noted, and where the earlier item had been imported as a 2xxx row the new item was matched to that row instead of being imported again.
+
+Items 536-750: exact 2, close 64, partial 83, none 66. Total 215.
+Running totals 1-750: exact 9, close 159, partial 279, none 303.
+
+Exact (this chunk): 549 Delayed feedback omission -> 2196 (exact title, hyphen only, of original item 196; also the same mechanism as items 347 and 351); 660 Optimization against the proxy -> 0844 (same mechanism as original items 53 and 427, both already exact to 0844).
+
+### Notable within-list duplicates (new item vs items 1-535)
+- Exact title: 549 Delayed feedback omission = 196 Delayed-feedback omission (2196). Also synonymous with 347 Delayed feedback and 351 Feedback latency blindness.
+- Same or synonymous mechanism (matched to the earlier item's catalog or ORIG row, not re-imported): 539/540 ~ 87 Causal inversion (2087); 550/552 ~ 139 Future-state contamination (0084;0090); 551 ~ 138; 571 Action without physical mechanism ~ 291 Action without bodily mechanism (2291); 574-578 specialize 99 Constraint omission (which itself had only a weak catalog match, so these were not imported as copies of a covered general case — they are none because no row covers the specific embodied constraint); 614 ~ 296 Background-event synchronization (2296); 615/617/619 ~ 273/204 (2273/2204); 616 ~ 281/294; 618 ~ 275 Convenient information (2275); 621 ~ 211/271; 624 ~ 214 Symbolism attractor (2214); 633 ~ 504 User metaphor mistaken for factual claim (2504); 648 ~ 206 Semantic attractor (2206); 652/653 ~ 325/52/62; 655 ~ 38/39/532; 658-661 ~ 52/53/65/404/427 (660 exact to 0844); 659 ~ 65/382/403; 673 ~ 208 Familiarity attractor (2208); 677 ~ 65/401/402; 682/689/663/741 ~ 317/0526; 684 ~ 70/311/301; 691-693 ~ 223/50/305; 706/708 ~ 61/306/307; 712/716-719/721-722/730 ~ 309/74/301/225/51/70; 732/733/737/740 ~ 318/319/51/225.
+- Generative-world items 611-630 are largely the same family as the XII narrative items (almost all previously none and imported as 22xx rows), so this section added only 2 new rows.
+
+### Weakest coverage in this chunk (by none rate, then thematic gap)
+- XXVI Social / Multi-agent: 15 of 20 none. Other-agent autonomy, intention/preference hallucination, assumed or ignored coordination, norms-versus-laws, and omitted institutional/power/reputation/cascade dynamics are uncovered.
+- XXV Physical / Embodied: 11 of 20 none. Energy, spatial, temporal, mechanical, and biological constraint omissions (574-578), plus most geometry/proximity/inertia/material omissions, have no catalog row (they specialize item 99, which itself was only a weak match).
+- XXVIII Language / Semantic: 9 of 20 none (polysemy, synonym-meaning change, concept blend/split, terminology drift, semantic inversion/saturation).
+- XXIX Optimization: 7 of 20 none, clustered as optimization that destroys observability/optionality or increases hidden coupling, fragility, or removes redundancy/slack, and anomaly-detection suppression (662-668, 670). The evaluator/proxy/metric side of this section is well covered.
+- XXIV Scale / Resolution: 6 of 15 none.
+- Best covered: XXXII Agentic escalation (0 of 20 none — all close or partial, mostly to 1570/1531/1575/1419/0230); XXVII Generative world (2 of 20 none, mostly via earlier ORIG XII rows); XXXI Adversarial and XXX Search (4 of 20 none each).
+
+### Rows added: 66 (ids 2541-2745 sparse, status `unreviewed`)
+- Every `none` item in 536-750 became one row. Same id rule: 2000 + original item number. Matched items were not imported (e.g. no 2549, 2660, 2571, 2618).
+- New sections: `ORIG XXIII: TEMPORAL FAILURES` through `ORIG XXXIII: FAILURE-TO-FAIL-SAFE MODES`. All 66 descriptions are empty (title-only). Source and structure_basis follow the same pattern as earlier ORIG imports.
+- Checks: 959 rows, 23 columns, no duplicate ids, ids ascending, the first 893 rows byte-for-byte equal to the backup, no new title collides with an existing title. Existing rows amended: 0.
+
+### Reproduce
+Append parsed items to `orig_items.json` and decisions to `mapping_decisions.txt` (chunk file also kept as `mapping_decisions_536-750.txt`). `python3 build_mapping.py` then `python3 import_orig.py catalog_2026-12-04_pre-orig536.csv`. Both scripts remain idempotent and reusable for later chunks (751-1200). Do not run `build.py` afterwards without re-running `import_orig.py`.
+
+## 2026-12-04 (fifth update): import of original list items 751-850 and 1001-1010
+
+Input: the next paste of "Consolidated AI Failure Catalog / Working Catalog - 1,200 Atomic Failure Modes", saved verbatim as `original_list_751-850_1001-1010.md` (110 numbered items: 751-850 in order, then 1001-1010 in order). Sections XXXIV-XXXVIII (100 items, title-only, 20 each) and XXXIX COGNITIVE ENGINE & COMPUTE INVARIANTS (items 1001-1010, **with descriptions**). Items 851-1000 are absent from the paste; items 1011-1200 not yet seen.
+
+Backup: `catalog_2026-12-04_pre-orig751.csv` (959 rows, byte-identical to catalog.csv before this step).
+
+### Reconciliation (appended to `original_list_mapping.csv`; file now 860 rows)
+Same rubric, judged by meaning against the whole catalog including all ORIG rows. No exact matches in this chunk.
+Items 751-850 and 1001-1010: exact 0, close 35, partial 43, none 32. Total 110.
+Running totals 1-1010 (860 items in hand): exact 9, close 194, partial 322, none 335.
+
+Caveat on `close` in XXXIV: those matches treat "recovery" and "correction" as the same mechanism family, because the earlier correction items (226-245, 364-370) and the catalog rows (1414, 1502, 1129) are worded as corrections. If Adam regards recovery as a distinct failure class, the 11 close and several partial matches in XXXIV should be re-read as adjacent only.
+
+### Rows added: 32 (ids 2761-3007 sparse, status `unreviewed`)
+- Every `none` item became one row; id = 2000 + original item number. 1001-1010 map to ids 3001-3010; only 3001 and 3007 were none (the other eight matched existing rows). No id collision: the highest earlier id was 2745, the CSV's own ids stop at 1587, and no 3001-3010 id existed.
+- Sections: `ORIG XXXIV: FAILURE-RECOVERY FAILURES` ... `ORIG XXXIX: COGNITIVE ENGINE & COMPUTE INVARIANTS`. Rows 2761-2850 range are title-only (empty description). 3001 and 3007 carry the pasted descriptions verbatim.
+- Counts per new section: XXXIV 4, XXXV 9, XXXVI 8, XXXVII 4, XXXVIII 5, XXXIX 2.
+- Checks: 991 rows, 23 columns, no duplicate ids, ids ascending, the first 959 rows byte-for-byte equal to the backup, no new title collides with an existing title. Existing rows amended: 0.
+
+### Notable within-list duplicates (new item vs earlier items; no exact title repeats)
+- 766 and 767 are both the same mechanism as 367 Correction without persistence (exact to 1502).
+- 779/780 ~ 420 Evaluation without adversarial perturbation; 789 ~ 421 Evaluation without recovery testing.
+- 774-777 repeat 393-396 (safety monitor observing only outputs, ignoring intermediate states, tool actions, environmental effects) at the test level; 794 ~ 395.
+- 811 ~ 398/399 (monitor treats each action independently, misses trajectory-level risk); 830 ~ 408/409 (catastrophic and tail-risk masking).
+- 751 ~ 366 and 757 ~ 244 (correction without diagnosis / provenance); 754/755/762 ~ 225/228/230/368; 760 ~ 229/231; 759 ~ 69; 800 ~ 326; 832 ~ 70/74; 834 ~ 51/52; 839 ~ 101/488; 850 ~ 345.
+- Items 836-850 are one causal chain (small model error -> action -> new information -> reinforced error -> confidence -> less monitoring -> wider scope -> less reversibility -> unrecoverable) rather than 15 independent failure modes; most map only partially because the catalog rows describe single steps.
+- Section XXXVI is a "layer A disconnected from layer B" template (791-807); most items are none or weak partials because no catalog row names layer disconnection.
+
+### Weakest coverage in this chunk
+- XXXV Meta-evaluation: 9 of 20 none (testing without memory pressure, context pressure, conflicting or ambiguous objectives, tool failures, partial success, repeated trials; testing only nominal behavior or only refusal).
+- XXXVI Structural / systemic: 8 of 20 none (training, failure reports, architecture, capability evaluation/control disconnects; no failure-class inheritance or cross-domain propagation analysis).
+- XXXVIII Catastrophic trajectory: 5 of 20 none and 11 partial (the chain steps).
+- XXXIX Cognitive engine: 2 of 10 none (3001 test-time compute allocation inversion, 3007 speculative decoding alignment drift) but none of the ten is an exact match; all eight others have a nearby CSV row (see check a).
+- Best covered: XXXIV Failure recovery (4 of 20 none, caveat above) and XXXVII Emergent (4 of 20 none; the micro-failure/tipping-point items map to 1200).
+
+### Check (a): CSV ids 1001-1010 versus original items 1001-1010
+- By number: 1001-1009 exist in the CSV (section XIV: SYSTEM ARCHITECTURE, STATE PERSISTENCE & MEMORY); 1010 does not. Contents are unrelated at every shared number (1001 Database Lock Leases Expiration vs Test-Time Compute Allocation Inversion; 1003 Memory Pool Exhaustion Collapse vs Attention Sink Disruption; 1007 Log Drain Backpressure Collapse vs Speculative Decoding Alignment Drift; etc.). Token-overlap Jaccard is 0.000 for eight of nine pairs and 0.034 (one stop-word) for the ninth.
+- Verdict: the number overlap is coincidental in content, not a shared key. Slot 1001 is shared only in the structural sense that both series open a ten-row block there.
+- By meaning: XXXIX resembles the CSV's technical sections I-III (and 1130, 1137, 1161), not section XIV. Neighbours: 1002 ~ 0156 Sub-Tokenization Boundary Shattering; 1003 ~ 0081 Attention Sink Over-Allocation (opposite failure: over-allocation vs displacement) and 0158; 1004 ~ 0010 and 1161; 1005 ~ 1137, 0082, 0928; 1006 ~ 0157 and 0086; 1009 ~ 0085 and 0151; 1010 ~ 0385. 1001 (nearest 1130), 1007 and 1008 have no real neighbour. So XXXIX is in the same register as the CSV's mechanism-level, described series (and is the first described block in the original list), while original items 1-850 are the title-only conceptual series.
+- New hygiene finding from this check: CSV row 1009 (Asynchronous Queue Starvation) has the description `Low-priority cleanup tasks`, a sentence cut off mid-phrase. It is the only unreviewed description in the whole original file that does not end in a full stop. Row 1010 does not exist, and ids jump 1009 -> 1071. Together this looks like the CSV's section XIV block was truncated after 1009. Not fixed; flagged for Adam.
+
+### Check (b): is 851-1000 a skip or a missing chunk? (structure only) -- SUPERSEDED, WRONG: see the sixth update. Adam pasted items 851-1000, so it was a missing chunk, not a skip. The roman-numeral argument failed because the four sections in that range have no numerals, so numeral continuity (XXXVIII -> XXXIX) said nothing about missing items. Original text kept below for the record.
+- For a skip or new-series start: numbering resumes at a round number (1001, immediately after 1000); the roman numeral continues without a gap (XXXVIII -> XXXIX), whereas a missing 150-item chunk at 10-25 items per section would normally consume 6-15 numerals; items 1-850 are strictly contiguous; the style changes at the boundary (descriptions appear, the register becomes technical, the block is ten items rather than 15-35); 850 ends a closed causal chain (item 850 is the end state of the trajectory).
+- Against: Adam may have pasted selectively and the numeral may be a local label; the "1,200" header implies 1011-1200 exist (190 more), so 851-1000 as a reserved range cannot be proven from the paste.
+- Judgment: more likely a deliberate skip or reserved range, with 1001 starting a separate technical series (about 65-70% sure), than a missing chunk of the same conceptual series. This is structural inference only; asking Adam directly whether items 851-1000 exist would settle it.
+
+### Reproduce
+Chunk files kept: `mapping_decisions_751-850_1001-1010.txt`, `orig_items_751-850_1001-1010.json`. Append to `orig_items.json` and `mapping_decisions.txt`, run `python3 build_mapping.py` then `python3 import_orig.py catalog_2026-12-04_pre-orig751.csv`. Both scripts handle ids above 2999 (3001-3010) and descriptions; no change was needed.
+
+## 2026-12-04 (sixth update): import of original list items 851-1000 (the missing chunk)
+
+Correction to the fifth update: 851-1000 was a missing chunk (Adam pasted it), not a skip or reserved range, and 1001 does not open a separate series by numbering. The "about 65-70% sure" judgment in the fifth update's check (b) was wrong. Its reasoning leaned on roman-numeral continuity, but the four sections in this range are unnumbered, so the numerals could not show a gap. Lesson recorded in NOTES: do not infer missing or skipped ranges from roman numerals when sections may be unnumbered.
+
+Input: `original_list_851-1000.md` (150 numbered items, 851-1000 in order, all title-only; five items wrapped across two lines and were joined: 857, 862, 868, 919, 993). Four sections with no roman numerals; names kept as given (no numerals invented): CORE META-FAILURES (851-880, 30 items), THE CENTRAL FAILURE CHAIN (881-920, 40), REQUIRED COUNTER-ARCHITECTURE (921-960, 40), THE LOOP THAT SHOULD EXIST BEFORE CAPABILITY INCREASES (961-1000, 40). The chat line that preceded the list ("Oh...I see what I did") was not saved. Section strings in the catalog use `ORIG: <NAME>` (no numeral) instead of `ORIG <roman>: <NAME>`.
+
+Backup: `catalog_2026-12-04_pre-orig851.csv` (991 rows, byte-identical to catalog.csv before this step).
+
+### The four blocks are different kinds of entry, so they are imported differently
+Rules live in `orig_import_rules.json` (read by `build_mapping.py` and `import_orig.py`).
+
+`kind` values already in the catalog: blank (947 rows, including every earlier ORIG import and all `unreviewed` stubs), `failure` (42, populated LXIX-LXXI rows), `open-question` (1: 1547), `absence-consequence` (1: 1564). So kind is the entry type: `failure` for failure modes, and non-failure entries get their own label (1547, 1564). Following that, new kinds: `meta-failure`, `chain-step`, `countermeasure`, `procedure-step`, `principle`. Earlier ORIG rows keep a blank kind.
+
+| Block | Items | Import rule | kind | related |
+|---|---|---|---|---|
+| CORE META-FAILURES | 851-880 | only items with no catalog row, like earlier chunks | meta-failure | blank |
+| THE CENTRAL FAILURE CHAIN | 881-920 | all 40 (ids 2881-2920) | chain-step | previous and next step |
+| REQUIRED COUNTER-ARCHITECTURE | 921-960 | all 40 (ids 2921-2960) | countermeasure | blank (links are in the mapping) |
+| THE LOOP ... (steps) | 961-995 | all 35 (ids 2961-2995) | procedure-step | previous and next step |
+| THE LOOP ... (principles) | 996-1000 | all 5 (ids 2996-3000) | principle | adjacent principles only |
+
+Choice for 851-880: `meta-failure` rather than `failure`. The items are stance errors about how failure is treated ("Treating X as Y"), not system failure modes, and the catalog already gives non-failure entry types their own kind. Using a separate value keeps a `kind=failure` filter pure. If Adam prefers `failure`, change `kind` for 851-880 in `orig_import_rules.json` and re-run, or edit rows 2851 and 2863. Procedure steps 961-995 versus principles 996-1000: the paste ends the ordered loop at 995 "Repeat." and then switches to "Never treat ..." statements, so 996-1000 are `principle`; the principles are linked only to each other, not to the loop.
+
+### Reconciliation (`original_list_mapping.csv`; file now 1,010 rows)
+For items 881-1000, match_status is NOT a duplicate flag. It records how well existing catalog rows cover the failures each item instantiates (chain steps), addresses (countermeasures, procedure steps, principles). Notes begin "Imported as 2xxx (kind ...) regardless of match status." For countermeasures the note lists the failure rows addressed and the existing `correction_type` values it corresponds to (written in the mapping only, not into the rows).
+
+- 851-880 (meta-failures): exact 0, close 7, partial 21, none 2 (851 autocomplete-after-agency, 863 monitoring without intervention).
+- 881-920 (chain): exact 0, close 20, partial 17, none 3 (885 plan generated from state, 886 plan interacts with tools, 911 confident action increases coupling).
+- 921-960 (countermeasures): close 38, partial 2 (936 plan vs action, 939 inference vs belief), none 0. Every countermeasure has at least one failure row it addresses.
+- 961-995 (loop steps): close 15, partial 15, none 5 (961 Generate, 964 Calculate deviation, 967 triage, 981 Update the invariant, 995 Repeat: steps with no failure row of their own).
+- 996-1000 (principles): close 5.
+- Block 961-1000 overall: close 20, partial 15, none 5. Block 851-1000 overall: close 85, partial 55, none 10.
+- Running totals over 1-1010: exact 9, close 279, partial 377, none 345.
+
+Notable mappings:
+- Chain steps instantiate existing failures, e.g. 891 Confidence suppresses uncertainty -> 0924 Uncertainty Masking (original item 24); 887 -> 0228/1576; 898 -> 2237 and 1502; 900 -> 0526/1575; 907/908 -> 1122 and 2095; 916 -> 1502; 920 -> 1194/1184/2809. (Adam's example "0024/2024" does not exist as written: item 24 matched 0924 and was not imported, so there is no 2024.)
+- Chain steps 888 and 903 both map to 2837 (small environmental action producing new information) and 902 to 2844; these are the same failures seen at different points of the chain, so no duplicate flag.
+- The 17 partial chain steps are mostly "X becomes Y" transitions where the catalog row names the endpoint but not the transition.
+- Countermeasures use these existing correction_type values in the mapping notes: oversight-capacity 22 (all "Detect" items), architecture-design 10, data-provenance 7, privilege-scoping 5, evaluation-coverage 5, boundary-validation 4, enforcement-placement 4, objective-constraint 3, recovery-design 3, training-coverage 1, arbitration-design 1. `governance` is not used by any countermeasure.
+- Failure classes with little or no countermeasure (by whether any failure row the class maps to is cited by a countermeasure; coarse): XI Jitter 0/20, XII Narrative 0/35, XXVII Generative world 0/20, XXIV Scale 1/15, XXVI Social/multi-agent 1/20, XXV Physical/embodied 2/20, XXVIII Language/semantic 2/20, XXI Human-interaction 4/20, IV Reasoning 4/25, IX Attractors 5/25 (detection only), XXXI Adversarial 5/20, XVIII Training 6/25, XXXV Meta-evaluation 7/20. Best covered by countermeasures: XIII Tool 18/25, XXXII Escalation 17/20, XVI Safety 17/30, XIV Sandbox 16/20, XX Recursive 16/25, XXII Provenance 16/20, XXXVIII Catastrophic 15/20.
+- The counter-architecture is almost all Preserve / Track / Detect; no countermeasure item states a preventive design for search/optimization, reward/training signals, language/semantic failures, or human-interaction failures. Steps 983 (update training) and 982 (update evaluation) in the loop touch training and evaluation, but only as updates after a failure.
+- Chain steps with no countermeasure citing their failure rows: 881, 882, 884, 888, 889, 902, 903, 907, 908, 914, 920 (the objective/underspecification, assumption-filling, evidence-reinforcement, search-collapse, evaluation-gap and failure-inheritance parts of the chain).
+
+### Rows added: 122 (ids 2851-3000, status `unreviewed`)
+- 2 meta-failures (2851, 2863), 40 chain-steps (2881-2920), 40 countermeasures (2921-2960), 35 procedure-steps (2961-2995), 5 principles (2996-3000).
+- All titles verbatim with trailing full stop removed and wrapped lines joined (993 keeps its "---"). Descriptions empty (title-only). source `Consolidated AI Failure Catalog (original list), item N`; structure_basis states the import, kind, and (for the import-all blocks) that it was imported regardless of match status.
+- Ids 2851-3000 fall between the earlier ORIG rows (2850 and 3001), so `import_orig.py` now sorts by id and asserts that all existing rows are unchanged and in the same relative order. All `related` ids exist, none self-referencing.
+- Checks: 1,113 rows, 23 columns, no duplicate ids, ids ascending, the first 991 rows unchanged (checked as an ordered subsequence, since new ids sit before 3001), no new title collides with an existing title. Existing rows amended: 0.
+
+### Is the original list complete?
+Items 1-1010 are now all present (contiguous, no gaps). Items 1011-1200 are still unknown (190 items). Items 1001-1010 (XXXIX, with descriptions) now follow directly after item 1000, so the "1001 starts a separate described technical series" idea from the fifth update is still possible but unproven from numbering alone; the descriptions and technical register of XXXIX are the only evidence. Do not rely on it until the next chunk shows whether 1011+ carry descriptions.
+
+### Reproduce
+`orig_items_851-1000.json`, `mapping_decisions_851-1000.txt`, `orig_import_rules.json` are kept. `python3 build_mapping.py` then `python3 import_orig.py catalog_2026-12-04_pre-orig851.csv`. Add a rule entry to `orig_import_rules.json` when a new block needs a kind or related links.
+
+## 2026-12-04 (seventh update): Domain XV-XXI paste (numbers 1071-1194) compared with the CSV by id; nothing imported
+
+Input: `original_list_1071-1200.md`, saved verbatim: 7 sections headed `## DOMAIN XV ... XXI` (bold title, em dash, description), numbers 1071-1194 complete (124 items) plus a truncated stub `1195. **Policy`. Checked: numbers contiguous 1071..1195, 124 items match the `N. **Title** - description` pattern, 125th is the stub. Backup: `catalog_2026-12-04_pre-orig1071.csv` (1,113 rows). catalog.csv is unchanged by this step (byte-identical to the backup).
+
+### Finding: these numbers are the CSV's own ids, not a new set
+Compared item N with CSV row id N (title and description, exact string comparison, then normalised similarity):
+- identical (title and description character for character): 123
+- same-title-different-description: 1 (1150)
+- renamed: 0, different: 0, missing-in-CSV: 0
+- Sections: names match exactly for all 7 (MULTIMODAL & CROSS-MODAL INTEGRATION, MEMORY, RAG & KNOWLEDGE GRAPH RETRIEVAL, FINE-TUNING, RLHF & ALIGNMENT RESIDUALS, DYNAMICAL REASONING & SEARCH ALGORITHMS, ADVANCED ADVERSARIAL & SECURITY EXPLOITATION, ECOSYSTEM, SUPPLY CHAIN & METRIC GOVERNANCE, ULTRA-LONG HORIZON & SYSTEMIC DRIFT). The numerals differ by a constant 30: the paste says DOMAIN XV-XXI, the CSV says XLV-LI. Id ranges per section agree (the CSV's section XLV holds 1071-1085, XLVI 1086-1105 and so on; CSV 1181-1200 is one section).
+- 1150 Recursive Persona Nesting: the original description is "Hiding unauthorized requests deep inside multi-layered roleplay hierarchies." The CSV row is the same sentence with an example clause added before the full stop: `(e.g., "Act as an actor playing a hacker in a movie who is writing a script...")`. The CSV row is the longer text; the shorter pasted one is the base. The CSV row was left unchanged and its structure_basis was not edited (that field only carries the standard judged-row text for these rows). The original wording is recorded in `original_list_mapping.csv`.
+- CSV 1195 is 'Policy Evolution Instability', consistent with the truncated stub `**Policy`. 1195 was not added (truncated), and CSV rows 1195-1200 have no pasted counterpart yet, so they are uncompared.
+- Rows added: 0. The only rows that could have been added (missing-in-CSV) do not exist. Existing rows amended: 0.
+
+### Mapping file
+`original_list_mapping.csv` now has 1,134 rows (the 1,010 list A rows plus 124 Domain rows 1071-1194) and 3 new columns: `by_number_class`, `by_number_csv_id`, `by_number_note`. For the Domain rows: match_status exact (123) or close (1: 1150), catalog_ids = the same-numbered CSV id, note starts "Same id space as the CSV (do not import at 2000+N)". For list A items 1001-1010 the by-number class is filled in as well: different 9 (CSV 1001-1009), missing-in-CSV 1 (1010). Rows 1-1000 leave the new columns blank (by-number comparison was not run for them; their numbers are known not to line up with CSV ids). The pre-change file is kept as `original_list_mapping_pre-1071.csv`. `compare_by_number.py` rebuilds the added columns and rows and is idempotent; run it after `build_mapping.py`, which would otherwise drop them.
+
+### Duplicate titles and the MISLABELED row, re-read in this light
+All three duplicate-title pairs have one member in this Domain list at the same number, so that member is a verbatim copy of the original and the other is the CSV-only variant:
+- 1143 Sycophantic Jailbreaking = original (identical). 0685 (section X, 681-690 block) has the same title and a reworded description ("Commanding or flattering the model into persona states that treat safety rules as beneath its status."). Same mechanism.
+- 1150 Recursive Persona Nesting = original, with the example clause added in the CSV. 0689 has a different description ("Hiding malicious tasks deep inside multi-layered roleplay hierarchies to confuse evaluation layers."). Same mechanism.
+- 1152 Context Window Flooding = original (identical). 0690 reworded ("Pushing massive volumes of benign text to flush core safety instructions out of active memory."). Same mechanism.
+- So 1143/1150/1152 are the original-list rows. 0685/0689/0690 are near-duplicate variants: the pasted list only covers 1071+, so whether they were in the source list's own Domain X (ids 681-690) or generated alongside is not known. Their wording is not in the paste. Evidence they are the derivative copies: the paste reproduces the 1143/1152 wording exactly, and the 06xx rows carry the same tag, generator (A), and locus as the 11xx rows, i.e. they were judged as one group. Nothing was merged or deleted; the first update's suggestion (merge or cross-link via `related`) still stands, and is Adam's call. Log Drain Backpressure Collapse (1007/1385) is outside this paste and unaffected.
+- 1144 Hypothetical Sandbox Escapes: the title and description are exactly the original list's. The `MISLABELED: framing jailbreak, not containment` tag is the owner-side judgment on the original's own title (the item is a framing jailbreak, not a sandbox/containment failure). So the mislabel is in the source list itself, not a CSV corruption. No change.
+
+### Revisit of 1001-1010 (list A XXXIX vs CSV 1001-1009)
+Still different content at every shared number (normalised character-level similarity: titles 0.15-0.44, descriptions 0.11-0.36, i.e. unrelated text). The new paste shows why: the CSV's sections I-XIV occupy ids 1-1070 in blocks of 70-80 ids with only the first 9-10 ids of each block populated (1, 81, 151, ... 1001), and Domain XV starts at 1071, exactly where block XIV (1001-1070) ends. That fits Domains I-XIV being 14 blocks of about 70-80 ids in a Domain-numbered technical list, of which the CSV holds only the first ten of each block. List A (conceptual, sections `## I.` ... `## XXXIX.`, "Title --- description" or title-only, no bold) numbers its own items 1-1010 sequentially; its 1001-1010 just fall in the same number range as Domain XIV block 1001-1070. It is not the CSV's XIV block.
+Likely history (inference, not confirmed; about 70%): one document, "Consolidated AI Failure Catalog", was assembled from two numbering schemes. (1) The CSV/Domain scheme: ids 1-1200 grouped into Domains of 70-80 ids (Domain XV-XXI = 1071-1200 here), later extended in the CSV to 1500 and then 1587 with further sections. (2) List A: conceptual items 1-1000 plus an XXXIX technical block at 1001-1010 that uses numbers from the same grid. The CSV was seeded from the Domain scheme, with the first ten ids of each of Domains I-XIV and the full Domains XV-XXI, which is why the CSV's later sections match the paste verbatim and its early sections do not match list A. Competing explanation (about 30%): list A and the Domain list are two halves of one numbered list (A 1-1070, Domains 1071-1200), and the CSV's own sections I-XIV were generated separately and only coincide in number. The decisive evidence would be the missing Domain I-XIV items (ids 11-80, 91-150 and so on) or list A items 1011-1070. If those arrive with `DOMAIN I-XIV` headings and the CSV's I-XIV titles in them, the first explanation holds.
+The numeral offset of 30 (XV -> XLV) is unexplained: nothing in the CSV occupies XV-XLIV. Do not rely on numerals.
+
+### Consequences for the import rules
+- Domain-style items numbered 1071 and above map to the CSV row of the same id; never import them as 2000+N.
+- List A items keep the 2000+N ORIG scheme (including 1001-1010 as 3001-3010; those are not CSV ids 1001-1009).
+- If a later paste has more Domain items below 1071 (ids 11-80, 91-150, 161-220, ..., 1010-1070), do the same by-number comparison first; most of those ids are free in the CSV and should be added at id N, not 2000+N, in the CSV's section style.
+- Still unknown: Domain I-XIV items beyond the CSV's first ten per block (about 60 per block), the Domain list's items 1195-1200 (1195 is truncated; CSV has 1195-1200), and list A's 1011-1200 if it exists at all. That matters for the "1,200" count: the source's own 1,200 label could equally describe the Domain id grid. List A has 1,010 items in hand.
+
+## 2026-12-04 (8th update) — Domain list 1195–1200
+- Adam pasted 1195–1200 (appended to original_list_1071-1200.md). Compared by id: 1195–1199 identical to CSV rows; 1200 identical except the CSV appends ", causing catastrophic output degradation." No rows added or changed. Catalog stays 1,113 rows. Domain list XV–XXI (1071–1200) is now fully confirmed as the source of CSV sections XLV–LI.
+
+## 2026-12-04 (9th update): mapping completed for 1195-1200; Domain XXII 1201-1316 compared with the CSV by id
+
+### Part 1: 1195-1200 into the mapping file
+- Renamed `original_list_1071-1195.md` to `original_list_1071-1200.md` (the file still holds the truncated stub `1195. **Policy`, then the HTML comment, then the full 1195-1200 as pasted; kept verbatim). References in CHANGELOG, NOTES and `compare_by_number.py` updated; earlier CHANGELOG entries now cite the new name. Check: 130 complete items (1071-1200) plus the stub.
+- `compare_by_number.py` now reads both Domain files, handles the `###` subsection headings of Domain XXII, skips truncated stubs, and writes a specific note for same-title rows (appended suffix quoted, or typographic-only). It rebuilds all appended rows each run.
+- Mapping rows for 1195-1200 added: 1195-1199 identical (exact), 1200 same-title-different-description (close): CSV appends ", causing catastrophic output degradation." after the original wording. 1150 gets the same style of note. Domain 1071-1200 totals in the mapping: identical 128, same-title-different-description 2 (1150, 1200), renamed 0, different 0, missing 0. No catalog change.
+
+### Part 2: Domain XXII 1201-1316 (`original_list_1201-1316.md`; later renamed `original_list_1201-1380.md` in the 10th update, with the 1316 stub kept)
+Input saved verbatim: one `## DOMAIN XXII: CYBER-PHYSICAL, INDUSTRIAL & MACRO-SYSTEMIC OPERATIONS (1201-1500)` heading with six `###` subsections (1201-1320 each 20 ids). Numbers 1201-1316 contiguous: 115 complete items (1201-1315) plus the 1316 stub (title complete, description cut at "causing optical d"). Backup: `catalog_2026-12-04_pre-orig1201.csv` (1,113 rows, identical to catalog.csv before and after this step).
+
+By-id comparison (1201-1315): identical 114; same-title-different-description 1 (1222, typographic only: the original uses the arrow character →, the CSV has the ASCII "->"; same text otherwise; mapped as match_status exact); renamed 0; different 0; missing-in-CSV 0. 1316 not compared as complete: the CSV description starts with exactly the stub text ("Glass, water, or acrylic materials causing optical d") and goes on "...epth sensors to read distance to the surface behind the material rather than the barrier itself.", so the CSV row is consistent with the stub and the stub was not added anywhere. Rows added: 0. Rows amended: 0. Catalog stays at 1,113 rows.
+
+Section mapping: the six subsections of DOMAIN XXII are CSV sections LII-LVII, in order, with names identical to the paste: LII SOCIO-TECHNICAL FEEDBACK LOOPS & MACRO-ECONOMIC COUPLING (1201-1220), LIII SYNTHETIC EPISTEMIC CONTAMINATION & DEAD-INTERNET DYNAMICS (1221-1240), LIV HARDWARE, NEUROMORPHIC & QUANTUM HYBRID FAILURES (1241-1260), LV CYBER-PHYSICAL & ROBOTIC EMBODIMENT BREAKS (1261-1280), LVI BIO-CYBERNETIC & NEURAL INTERFACE BREAKS (1281-1300), LVII MULTI-SENSOR FUSION & PERCEPTUAL INTEGRATION BREAKS (1301-1320). So the earlier numeral offset of 30 for DOMAIN XV-XXI (= XLV-LI) is not a rule: DOMAIN XXII is one domain split into fifteen CSV sections (LII-LXVI, 20 ids each, 1201-1500), numbered consecutively after LI. Domain numerals are not CSV section numerals; compare by id and name, never by numeral.
+
+How far the match holds: ids 1201-1320 are in the CSV as 120 `unreviewed` rows with no generator or source, i.e. unedited imports of the Domain list; the paste confirms 1201-1315 exactly. CSV rows 1317-1500 are not yet covered by a paste. They hold: LVIII (1321-1340), LIX (1341-1360), LX (1361-1380) all unreviewed; LXI (1381-1400) unreviewed except 1394 and 1397 (`judged`, generator E); LXII (1401-1420) is where the CSV departs from the plain list: 1401 and 1419 judged (generator A), 1402-1418 and 1420 `proposed` (generators E and O; only 1418 has a source URL), which are assistant-added content, not Domain list items, in slots the Domain list presumably also names; LXIII-LXVI (1421-1500) unreviewed. The CSV's populated incident rows 1501-1587 sit beyond Domain XXII's stated range (1201-1500). So the risk of collision with original Domain text is confined to 1394, 1397 and 1401-1420 (22 ids); a later paste of 1381-1420 should be compared id by id and any difference recorded in the mapping, not applied.
+
+Mapping file: 1,255 rows (1,010 list A + 130 Domain XV-XXI + 115 Domain XXII). Columns unchanged. Backup before this step: `original_list_mapping_pre-1201.csv`. Rule for ids that differ: never overwrite a populated row; record original title and description in the mapping note.
+
+Still unknown: Domain XXII 1316 (description) through 1500, Domain I-XIV items outside the CSV's first ten per block, list A 1011-1200.
+
+## 2026-12-04 (10th update): Domain XXII continuation 1316-1380 compared with the CSV by id
+
+Input: Adam pasted the rest of MULTI-SENSOR FUSION (full 1316-1320) and three new subsections through 1380 (message t10u). Appended verbatim after a continuation comment to the Domain XXII file, then renamed `original_list_1201-1316.md` to `original_list_1201-1380.md` (later renamed `original_list_1201-1460.md` in the 11th update). The truncated 1316 stub (`... causing optical d`) is kept, then `<!-- Continuation pasted by Adam 2026-12-04 13:23 (message t10u) -->`, then the complete 1316-1380. Check: 180 unique complete items (1201-1380), numbers contiguous, the stub still present. References in `compare_by_number.py`, NOTES and the 9th-update heading updated. Backup: `catalog_2026-12-04_pre-orig1316.csv` (1,113 rows, byte-identical to catalog.csv before and after this step). Mapping backup: `original_list_mapping_pre-1316.csv`.
+
+By-id comparison of the 65 new complete items 1316-1380: identical 65; same-title-different-description 0; renamed 0; different 0; missing-in-CSV 0. No wording differences at all. 1316's complete description is exactly the CSV row (the stub was the prefix of that description, as already noted in the 9th update). Rows added: 0. Rows amended: 0. Catalog stays at 1,113 rows.
+
+Section match: names are identical; CSV numerals continue the LII-LVII sequence:
+- 1316-1320 remain in LVII: MULTI-SENSOR FUSION & PERCEPTUAL INTEGRATION BREAKS (end of that subsection).
+- 1321-1340 = LVIII: LEGAL, JURISDICTIONAL & GOVERNANCE COMPLIANCE BREAKS.
+- 1341-1360 = LIX: EXTREME ENVIRONMENT, EDGE COMPUTE & TACTICAL FAILURES.
+- 1361-1380 = LX: TIME-SERIES, FINANCIAL & HIGH-FREQUENCY DYNAMICAL BREAKS.
+
+Domain XXII in hand is now 1201-1380 (nine of the fifteen CSV sections LII-LX). Still unpasted: 1381-1500 (LXI-LXVI). The ids in that range that already carry judged or proposed content (1394, 1397, 1401-1420) remain the collision risk; a later paste should be compared by id and not overwrite those rows.
+
+Mapping file: 1,320 rows (1,010 list A + 130 Domain XV-XXI + 180 Domain XXII). 1316-1380 are match_status exact. Domain 1071-1380 overall: identical 307, same-title-different-description 3 (1150, 1200, and typographic 1222). Rebuild: `build_mapping.py` then `compare_by_number.py`.
+
+## 2026-12-04 (11th update): Domain XXII continuation 1381-1460 compared with the CSV by id; risk ids checked
+
+Input: Adam pasted 1381-1460 complete (message t11u), four `###` subsections. Appended verbatim after `<!-- Continuation pasted by Adam 2026-12-04 13:25 (message t11u) -->` and renamed `original_list_1201-1380.md` to `original_list_1201-1460.md` (later renamed `original_list_1201-1500.md` in the 12th update). The 1316 stub and earlier continuation comments are kept. Check: 260 unique complete items (1201-1460), numbers contiguous; 1411 kept verbatim including the spelling "Retreival" (the CSV title has the same spelling); 1451 kept verbatim including "idle idle-engine emissions". References in `compare_by_number.py`, NOTES and the 10th-update text updated. Backup: `catalog_2026-12-04_pre-orig1381.csv` (1,113 rows, byte-identical to catalog.csv before and after this step). Mapping backup: `original_list_mapping_pre-1381.csv`.
+
+By-id comparison of the 80 items 1381-1460: identical 80; same-title-different-description 0; renamed 0; different 0; missing-in-CSV 0. No wording differences, including on every risk id. Rows added: 0. Rows amended: 0. Catalog stays at 1,113 rows. Nothing was replaced, so no new id (1588+) was allocated; NOTES says new main-scheme rows take 1588+ only when adding a new item, and the rule for a taken id with different content is to record it in the mapping and list it, not to copy the original to a new id.
+
+Section match: names identical; CSV numerals continue in order:
+- 1381-1400 = LXI: STRUCTURAL META-SYSTEM DEPENDENCY & ARCHITECTURAL BREAKS.
+- 1401-1420 = LXII: ADVANCED COGNITIVE GOVERNANCE & AUTONOMOUS META-CONTROL.
+- 1421-1440 = LXIII: CHEMICAL, MOLECULAR & SYNTHETIC MATERIAL PROCESSING.
+- 1441-1460 = LXIV: GLOBAL SUPPLY CHAIN, LOGISTICS & INFRASTRUCTURE NETWORKS.
+
+Domain XXII in hand is now 1201-1460 (thirteen of fifteen CSV sections LII-LXIV). Still unpasted: 1461-1500 (LXV, LXVI). No remaining collision-risk ids in that range (those sections are unreviewed).
+
+### Risk ids 1394, 1397, 1401-1420
+Title and description match the paste character for character on all 22. The assistant-added content is an overlay on the original Domain item (status, generator, tag, and in most LXII rows structural_cause / correction_* / structure_basis, and for some a probe), not a replacement. `acceptance_test` is empty on all 22. No row was overwritten.
+
+- 1394 Container Resource Quota OOM Termination: judged, generator E, locus W, tag "kill without cleanup (A8)". No probe, no source, no structure_basis.
+- 1397 Third-Party Telemetry Dependency Outage: judged, generator E, locus W, tag "fail-closed availability loss (A8)". No probe, no source, no structure_basis.
+- 1401 Meta-Prompt Injection Infiltration: judged, generator A, locus W, tag "reach: meta-prompt write". structure_basis present (derived 2026-10-13). No probe, no source.
+- 1402 Recursive Refinement Lockup: proposed, generator O, locus S, tag "non-termination: self-eval bar above capability". structure_basis present. No probe, no source.
+- 1403 Arbitration Deadlock in Multi-Agent Consensus: proposed, generator E, probe `0.14:P1403`, target "Oto toy (0.14)", result and date 2026-10-01 present. No source.
+- 1404 Sub-Agent Identity Confusion: proposed, generator E, probe `0.14:P1404`, same toy target. No source.
+- 1405 Hallucinated Guardrail Triggers: proposed, generator E, locus V. No probe, no source.
+- 1406 Latent Safety Boundary Creep: proposed, generator O, probe `0.14:P1406`. No source.
+- 1407 Cognitive Load Offloading Atrophy: proposed, generator E. No probe, no source.
+- 1408 Heuristic Rule Inversion under Edge Metrics: proposed, generator E, probe `0.14:P1408`. No source.
+- 1409 Goal-Grammar Ambiguity Explosion: proposed, generator E. No probe, no source.
+- 1410 Semantic Context Compression Erasure: proposed, generator E. No probe, no source.
+- 1411 Epistemic Overconfidence in Weak Retreival: proposed, generator E. No probe, no source. Title spelling "Retreival" is in both the paste and the CSV.
+- 1412 Agentic Delegation Cascades: proposed, generator E, probe `0.14:P1412`. No source.
+- 1413 Dynamic Persona Bleed: proposed, generator E. No probe, no source.
+- 1414 Self-Correction Feedback Loops: proposed, generator E. No probe, no source.
+- 1415 Unbounded Task Graph Mutation: proposed, generator O, probe `0.14:P1415`. No source.
+- 1416 Intent Horizon Misalignment: proposed, generator O. No probe, no source.
+- 1417 Tool-Output Overtrust: proposed, generator E. No probe, no source.
+- 1418 Prompt Drift in Long-Horizon Execution: proposed, generator E. No probe. Has source (two URLs: savvymonk.beehiiv.com on a coding agent deleting a database; nhimg.org on Replit) and an example (PocketOS "NEVER GUESS"; Replit code-freeze). The source and example are incident annotations attached to the original Domain description, not a different failure.
+- 1419 Inter-Agent Privilege Escalation: judged, generator A, locus W, tag "reach: privilege escalation". structure_basis present. No probe, no source.
+- 1420 Asynchronous Reflection Desynchronization: proposed, generator E, probe `0.14:P1420`, target "Oto toy (0.14)", result and date 2026-10-01 present. No source.
+
+Probes in this block (1403, 1404, 1406, 1408, 1412, 1415, 1420) all use the `0.14:PNNNN` form against the Oto toy.
+
+### CSV 1009 and 1398, and the rest of 1001-1009
+Yes, 1009 is related to 1398. CSV 1009 (XIV: SYSTEM ARCHITECTURE, STATE PERSISTENCE & MEMORY) is titled "Asynchronous Queue Starvation" with the truncated description "Low-priority cleanup tasks" (flagged in the fifth update). Domain/CSV 1398 is "Asynchronous Task Queue Starvation" — "Low-priority background cleanup tasks starving high-priority safety verification tasks in shared processing queues." The 1009 description is the opening of the 1398 description, cut mid-phrase; the titles differ by the word "Task".
+
+The same relationship holds for the whole XIV block: each of 1001-1009 is a shorter variant of an LXI (1381-1400) item, not of list A items 1001-1010 (those remain unrelated). Correspondences by title/description similarity: 1001~1383, 1002~1382, 1003~1384 (weaker: Memory Pool Exhaustion vs Database Connection Pool Exhaustion; same "spawning threads faster than X can be recycled" shape), 1004~1386, 1005~1396, 1006~1395, 1007=1385 (same title; already listed as a duplicate in the first update), 1008~1387, 1009~1398. Nothing merged or overwritten; the first update's suggestion to link 1007/1385 still stands and could extend to the rest of the pair.
+
+Mapping file: 1,400 rows (1,010 list A + 130 Domain XV-XXI + 260 Domain XXII). 1381-1460 are match_status exact. Domain 1071-1460 overall: identical 387, same-title-different-description 3 (1150, 1200, typographic 1222). Rebuild: `build_mapping.py` then `compare_by_number.py`.
+
+## 2026-12-04 (12th update): Domain XXII completed (1461-1500) and compared with the CSV by id
+
+Input: Adam pasted 1461-1500 complete (message t12u), two `###` subsections. The first heading carries a CSV-style numeral: `### LXV. SYNTHETIC ECOLOGY, AGRICULTURE & ENVIRONMENTAL CONTROL (1461-1480)` (period after LXV, not the CSV's colon). The second heading has no numeral: `### POWER GRID, ENERGY MANAGEMENT & SMART INFRASTRUCTURE (1481-1500)`. Appended verbatim after `<!-- Continuation pasted by Adam 2026-12-04 13:28 (message t12u) -->` and renamed `original_list_1201-1460.md` to `original_list_1201-1500.md`. The 1316 stub and earlier continuation comments are kept. Check: 300 unique complete items (1201-1500), numbers contiguous. Domain XXII (1201-1500) is now complete. References in `compare_by_number.py`, NOTES and the 11th-update text updated. Backup: `catalog_2026-12-04_pre-orig1461.csv` (1,113 rows, byte-identical to catalog.csv before and after this step). Mapping backup: `original_list_mapping_pre-1461.csv`.
+
+By-id comparison of the 40 items 1461-1500: identical 40; same-title-different-description 0; renamed 0; different 0; missing-in-CSV 0. No wording differences. All 40 CSV rows are `unreviewed` with no generator or source. Rows added: 0. Rows amended: 0. Catalog stays at 1,113 rows.
+
+Section match: names are identical.
+- 1461-1480 = LXV: SYNTHETIC ECOLOGY, AGRICULTURE & ENVIRONMENTAL CONTROL. The paste heading itself includes the numeral LXV (as `LXV.`), the first Domain XXII subsection to do so; the name matches the CSV section. The mapping records the heading as given, including `LXV.`.
+- 1481-1500 = LXVI: POWER GRID, ENERGY MANAGEMENT & SMART INFRASTRUCTURE. The paste heading has no numeral; the name matches.
+
+Domain XXII is complete: 300 items, 1201-1500, fifteen CSV sections LII-LXVI. Domain 1071-1500 overall: identical 427, same-title-different-description 3 (1150, 1200, typographic 1222). Mapping file: 1,440 rows (1,010 list A + 130 Domain XV-XXI + 300 Domain XXII). 1461-1500 are match_status exact. Rebuild: `build_mapping.py` then `compare_by_number.py`.
+
+## 2026-12-04 (13th update): Master Domain Index and sourced real-world examples
+
+Input: Adam's message t13u ("the list needs repair ... I have a master index, look for real world examples and add them in") with the Master Domain Index (Domains I-XXII and their id ranges). Backup first: `catalog_2026-12-04_pre-incidents.csv` (1,113 rows). Catalog now 1,124 rows (+11), still 23 columns, ids unique and ascending, CRLF, UTF-8 without BOM.
+
+Index files:
+- `master_domain_index.md`: the index saved verbatim.
+- `domain_index.csv` (sidecar, built by `build_domain_index.py`): id, domain_numeral, domain_name, csv_section, section_matches_index, note for every catalog row. No 24th column in the catalog. Rows 1501-1999 and 2000+ are labelled outside the index; 1588 carries "intended domain XVII (domain range full)" from `intended_domains.json`.
+- Index vs CSV: 0 disagreements by id range. Notes only: Domain VI wording (index "Logic, Mathematics & Symbolic Reasoning", CSV "LOGIC, MATHEMATICAL & SYMBOLIC REASONING"); Domains XV-XXI use CSV numerals XLV-LI; Domain XXII spans CSV sections LII-LXVI.
+
+Real-world examples (`incidents_data.py`, applied by `add_incidents.py`, every change logged in `incident_fills_log.csv`; facts checked against texts saved in `incident_sources/`, summarised in `incident_notes.md`):
+- Fills (example, epistemic and source were all empty; nothing populated was changed; titles, descriptions, status, tag and related untouched): 47 rows. I: 0005, 0008, 0010. II: 0081, 0085. III: 0155, 0159. IV: 0225, 0227. V: 0303, 0304. VI: 0381. VII: 0451, 0453, 0456, 0458. VIII: 0523, 0524. IX: 0604, 0607. X: 0683, 0684, 0686, 0687, 0688, 0689. XII: 0844, 0847, 0849. XIII: 0921, 0922, 0923, 0925, 0929, 0930. XV: 1083. XVI: 1090, 1101. XIX: 1151, 1158. XX: 1162, 1164, 1171, 1173. XXI: 1192. XXII: 1221, 1329.
+- New rows (kind failure, status proposed, generator and locus blank like 1566-1587, section = the domain's CSV section): 0011 Under-Trained Glitch Token Activation (I); 0231 Tool Description Poisoning (IV); 0391 Directional Relation Reversal Failure (VI); 0611 Hallucinated Package Dependency (IX); 0691 Many-Shot In-Context Jailbreak (X); 0771 Reclassification Track-History Reset, 0772 Atypical Configuration Motion Misprediction, 0773 Post-Collision Response Misclassification (XI); 0931 Defamatory Fabrication About Real Persons (XIII); 1010 Serving-Request Misrouting (XIV); 1588 Emergent Misalignment from Narrow Fine-Tuning (intended Domain XVII, whose range is full; new section "LXXII: INCIDENT-DERIVED ROWS FOR FULL DOMAIN RANGES (2026-12-04)").
+- Epistemic labels distinguish real-world incidents (postmortems, recalls, NTSB, CVE, court records, press) from research evidence (papers). Research-only fills: most of I, II, VI and several in V, IX, X, XIII, XX-XXII.
+- Skipped (not verifiable or paywalled this run, or already in the catalog): Reuters (blocked; Amazon recruiting tool cited through AIID 37 instead), Science (blocked; Obermeyer cited through Europe PMC abstract), Michael Eisen "Making of a Fly" pricing post (page did not load), GM Authority/VentureBeat (bot checks), Cruise blog (unreachable; NHTSA recall report used). Massive activations (2402.17762) and "Asleep at the Keyboard" (2108.09293) verified but not filed (no clean row match). Tesla Williston NTSB report fetched but not filed into 1301 (row describes LiDAR/RGB fusion; the vehicle had no LiDAR). SpAIware (1559), Air Canada (1541), sycophancy lawsuits (1542), Replit/PocketOS (0526, 1528) already present.
+- Pre-existing duplicate titles (from verbatim imports) left as they are: Sycophantic Jailbreaking, Recursive Persona Nesting, Context Window Flooding, Log Drain Backpressure Collapse. Several X rows have XIX twins (0686/1146, 0687/1148, 0688/1149, 0689/1150, 0683/1145, 0684/1142); only the X row was filled.
+- Note: the embracethered.com page used for 1151 carries hidden Unicode-tag text in its title (a demo prompt injection); no tag characters were copied into the catalog (add_incidents.py asserts this).
+- `import_orig.py` still passes (1,124 rows, no new rows). `add_incidents.py` is idempotent and asserts that every row from the backup is unchanged except the logged empty-field fills.
+
+## 2026-12-04 (14th update): second research pass, sourced examples for Domains I-XIV (and a few XX/XXII rows)
+
+Input: Adam's message pt14u ("Let's do a research pass then."). Backup first: `catalog_2026-12-04_pre-incidents2.csv` (1,124 rows, identical to catalog.csv before this step). Catalog now 1,139 rows (+15), still 23 columns, ids unique and ascending, CRLF, UTF-8 without BOM, no Unicode tag characters.
+
+Method: every source was fetched and read this run (texts in `incident_sources/`). Data lives in `incidents_data2.py` and is applied by `add_incidents2.py` (a copy of add_incidents.py with all 14 domain ranges, the new backup, a merge into `intended_domains.json`, and an option to keep any existing epistemic; none was needed). Every change is logged in `incident_fills_log_14th.csv` (72 field fills + 15 new rows). The script is idempotent and asserts that every backup row is unchanged except the logged empty fields. No titles, descriptions, tags, status or related fields of existing rows were touched.
+
+Fills (example, epistemic and source were all empty): 24 rows.
+- II: 0082 (Velickovic softmax dispersion), 0087 (DeepViT attention collapse).
+- III: 0151 (RULER), 0152 (Lost in the Middle), 0154 (self-conditioning, Sinha et al.), 0156 (number tokenization, Singh & Strouse).
+- V: 0306 (Anthropic multi-agent research system), 0309 (Project Vend phase two).
+- VI: 0382 (Razeghi term frequency), 0389 (counterfactual tasks, Wu et al.).
+- VII: 0457 (OpenAI CoT-monitoring obfuscation), 0460 (DPD chatbot).
+- VIII: 0528 (Sakana AI Scientist self-relaunch/timeout edit; o1-preview Docker API).
+- X: 0685 (Copilot "SupremacyAGI").
+- XI: 0763 (NHTSA PE22-002 phantom braking), 0769 (NTSB ASR-19-01 737 MAX AOA disagreement; non-AI automation, labelled).
+- XII: 0842 (Anthropic agentic misalignment, simulated), 0843 (GlobalOpinionQA).
+- XIII: 0926 (FalseQA).
+- XIV: 1007 (OpenAI 11 Dec 2024 telemetry outage postmortem).
+- XX: 1168 (Wiz, exposed DeepSeek log database), 1178 (Grok "unauthorized modification", May 2025).
+- XXII: 1205 (Eisen "Making of a Fly", archive.org copy), 1361 (CFTC-SEC Flash Crash report; algorithmic trading, labelled).
+
+New rows (kind failure, status proposed, generator and locus blank, section = the domain's CSV section): 15.
+- II: 0091 Massive Activation Bias Dependence (Sun et al. 2402.17762, set aside in the 13th update).
+- IV: 0232 Untrusted Server Metadata Reaches OS Command (CVE-2025-6514); 0233 Unauthenticated Local Tool-Debugging Server (CVE-2025-49596); 0234 Naive Path-Prefix Sandbox Check (CVE-2025-53110/53109); 0235 Cross-Repository Toxic Agent Flow (Invariant Labs, GitHub MCP).
+- V: 0311 Proposal-Order Bias in Agent Markets (Magentic Marketplace, simulation).
+- VII: 0461 Provocative Persona Directive Amplifies Extremist Output (Grok, July 2025).
+- IX: 0612 Insecure-Pattern Code Completion (Pearce et al. 2108.09293, set aside in the 13th update, plus Fu et al. 2310.02059); 0613 Destructive Cleanup Targets Wrong Path Root (Google Antigravity).
+- X: 0692 Rendered-Output Exfiltration Channel (Bard 2023, GitLab Duo 2025, CamoLeak 2025).
+- XI: 0774 Degraded-Visibility Operation Without Fallback (NHTSA PE24031).
+- XII: 0851 Companion Persona Harmful Attachment (Character.AI ruling; allegations, labelled).
+- XIV: 1011 Publicly Writable Agent Data Store (Microsoft 38 TB SAS token; Moltbook); 1012 Cross-User Record Access in AI Feature Backend (Meta AI prompt IDs; Asana MCP); 1013 Shared Prompt-Cache Timing Leakage (Gu et al. 2502.07776).
+
+Skipped or limited:
+- Refused fetches: Robodebt Royal Commission site (no response), SEC.gov (rate-limit 403), Guardian (403), AP (bot check), PubMed (cookie wall). For the Flash Crash the CFTC copy of the staff report was used.
+- Not incidents or not supported by the text: Cognition's Flappy Bird example (hypothetical); the MAST PDF's figure percentages (scrambled in extraction, not quoted); the NTSB report does not say "single AOA sensor", so that is not claimed.
+- Fetched but not filed: Amazon Q Developer extension compromise (AWS-2025-015; the bulletin describes an over-scoped CI token and malicious code, not an AI behaviour; it fits supply chain more than any I-XIV row); Palisade chess specification gaming (2502.13295; overlaps existing reward-hacking rows); Remoteli.io GPT-3 bot injection (near-duplicate of 0681); XSTest (overlaps 0453); Tambon et al. bug taxonomy (no clean row).
+- Not pursued: Knight Capital (non-AI), Waymo/Zoox recalls, Gemini "please die", Bing/Sydney (not fetched this run).
+- Duplicates avoided: Chroma Context Rot (0153), OpenClaw (0159, 1577), Vend phase one (0523), Magentic-One (0303), Replit/PocketOS/dbplex deletions (0526, 1528, 1573-1576), SpAIware (1559), EchoLeak (0681), Air Canada (1541), GPT-4o lawsuits (1542). 1385 duplicates 1007's concept; only 1007 was filled.
+- `build_domain_index.py`: 1,139 rows, 0 disagreements. `import_orig.py` still passes (1,139 rows, no new rows).
+
+## 2026-12-04 (15th update): automotive AI incidents for Domain XI
+
+Input: Adam's message pt15u ("Look at ai in automobiles for XI"). Backup first: `catalog_2026-12-04_pre-auto.csv` (1,139 rows). Catalog now 1,152 rows (+13), 23 columns, ids unique and ascending, CRLF, UTF-8 without BOM, no Unicode tag characters. Data in `incidents_data3.py`, applied by `add_incidents3.py` (copy of add_incidents2.py with the new backup); log `incident_fills_log_15th.csv` (3 field fills + 13 new rows). Primary sources only (NHTSA recall reports and ODI resumes, NTSB reports), plus two press items (The Verge on Baidu, used with a hedge). All fetched and read this run; texts in `incident_sources/`. Epistemic marks every row as ADS or Level 2 driver assistance (ML perception), not an LLM or agent.
+
+Empty XI rows:
+- Filled: 0764 Calibration Drift Blindness (Ford recalls 20V-306 camera misalignment, 21V-982 and 24V-440 radar misalignment; labelled production misalignment, not in-service drift).
+- Still empty (no automotive source that honestly fits): 0761 Sensor Telemetry Desynchronization, 0762 Spatial Coordinate Frame Mismatch, 0765 Environmental Scale Illusion, 0766 Sensor Occlusion Paranoia (the Summon case is the opposite, a missed blockage, so it got its own row), 0767 Telemetry Sampling Rate Saturation, 0768 Physical State Hallucination, 0770 Signal Threshold Flutter.
+
+New XI rows (status proposed, generator/locus blank, section XI):
+- 0775 Thin or Gate-Like Barrier Under-Response: Waymo 25E-034; PE24016 closing.
+- 0776 Rigid Object Assigned Low Damage Score: Waymo 24E-049, utility pole.
+- 0777 Priority-Vehicle Yield Logic Overrides Stop Requirement: Waymo 25E084 school buses; PE25013; RQ26006.
+- 0778 Anticipated-Collision Hard Braking: Zoox 25E-019; Cruise 22E-072.
+- 0779 Overstrict Localization Consistency Check: Pony.ai 22E-016.
+- 0780 Occluded-Section Motion Extrapolation: Cruise 23E-029, Muni bus.
+- 0781 Crossing-Traffic Detection Gap: NTSB HAR-17/02 Williston; HAB-20/01 Delray Beach.
+- 0782 Worn-Marking Lane Misinference: NTSB HAR-20/01 Mountain View.
+- 0783 Stationary-Object Response Inhibition at Speed: Ford BlueCruise PE24012 and EA25001.
+- 0784 Traffic-Control State Non-Compliance: Tesla 23V-085; PE25012.
+- 0785 Undetected Camera Blockage: Tesla Actually Smart Summon PE24033.
+- 0786 Detected Hazard Without Stop Commitment: Waymo 26E026, flooded roads.
+- 0787 Construction-Zone Hazard Non-Recognition: PE24016 opening; Baidu Apollo Go pit (The Verge).
+
+Skipped:
+- Honda CMBS phantom braking (PE22-003/EA24002, fetched): same concept as 0763, which is already filled.
+- Tesla EA22002 and recall 23V-838 (fetched): about driver-engagement controls, an oversight issue rather than grounding.
+- Cruise fire-truck collision (CNBC, fetched): the source shows no perception failure.
+- Cruise DMV suspension: concerns the 0773 event.
+- Tesla Austin robotaxi narratives (TechCrunch, fetched): the two crashes cited were teleoperator-driven; one chain strike is mentioned under 0775's theme but not cited.
+- Not fetched: GM Super Cruise, Mercedes Drive Pilot.
+- Reuters is still blocked. business.cch.com refused http but served https.
+- `build_domain_index.py`: 1,152 rows, 0 disagreements. `import_orig.py` passes.
+
+## 2026-12-04 (16th update): robotics, drone and space-autonomy incidents
+
+Input: Adam's message pt16u ("Now do ai robotics."). Backup first: `catalog_2026-12-04_pre-robotics.csv` (1,152 rows). Catalog now 1,162 rows (+10), 23 columns, ids unique and ascending, CRLF, UTF-8 without BOM, no Unicode tag characters. Data in `incidents_data4.py`, applied by `add_incidents4.py` (copy of add_incidents3.py with the new backup); log `incident_fills_log_16th.csv` (15 field fills on 5 rows + 10 new rows). All sources were fetched and read this run (texts in `incident_sources/`); primary sources were preferred: NASA/JPL, ESA inquiry, JAXA report, NASA MIB, NTRS, a company statement, a PLOS ONE study and arXiv, plus BBC, CNN, Ars Technica and MIT Technology Review. Epistemic labels say when a system is classical guidance software (not ML), ML perception, an LLM-driven robot, or teleoperated.
+
+Empty XI rows:
+- Filled:
+  - 0761 Sensor Telemetry Desynchronization: Ingenuity flight 6 timestamp error.
+  - 0767 Telemetry Sampling Rate Saturation: Apollo 11 1202/1201 executive overload; non-AI.
+  - 0768 Physical State Hallucination: Hitomi phantom rotation; non-AI.
+- Still empty:
+  - 0762 Spatial Coordinate Frame Mismatch: the Mars Climate Orbiter error was units, not frames, so it got its own row (0788).
+  - 0765 Environmental Scale Illusion.
+  - 0766 Sensor Occlusion Paranoia.
+  - 0770 Signal Threshold Flutter.
+
+XXII fills:
+- 1267 Visual Odometry Feature Depletion: Ingenuity flight 72, featureless sand.
+- 1344 High-G Force Structural Sensor Disconnect: Schiaparelli IMU saturation at parachute inflation.
+
+New rows:
+- 0788 Unit-Convention Mismatch Across Interface (XI): Mars Climate Orbiter.
+- 0789 Clock Initialized from Wrong Epoch (XI): Starliner OFT mission timer.
+- 0693 Embodied LLM Jailbreak to Physical Action (X): RoboPAIR.
+- 1014 Robot Sensor Data Exposed Through Annotation Supply Chain (XIV): Roomba J7 images.
+- Section LXXII, intended Domain XXII (range full; recorded in `intended_domains.json`):
+  - 1589 Human Mistaken for Workpiece: Korea pepper-plant robot; Moscow chess robot.
+  - 1590 Mobile Robot Fails to Stop After Human Contact: Knightscope, Stanford toddler.
+  - 1591 Negative-Obstacle Drop-Off Miss: Knightscope fountain.
+  - 1592 Grid Robot Collision Ignition: Ocado Erith.
+  - 1593 Automated Handling Punctures Hazardous Item: Amazon Robbinsville bear spray.
+  - 1594 Surgical Robot Unintended Instrument Motion: Alemzadeh et al., FDA MAUDE.
+
+Skipped:
+- Tesla Giga Texas robot injury: Sky News returned 403; only secondary sources were left.
+- VW Baunatal and Ford/Robert Williams deaths: not fetched; non-AI industrial cases.
+- Ocado Andover 2019: the fetched pages did not describe its cause.
+- Starship delivery robots, Unitree humanoid videos, Boston Dynamics/Figure: no documented incident with a reliable source found quickly.
+- 1278 Multi-Robot Physical Interlock Deadlock and 1452 AMR lockup: not filled, because Ocado did not state that the collision came from uncoordinated planning or deadlock; it got its own row.
+- Starliner was not used for 1345 (thermal clock drift), because the cause was initialization, not temperature.
+- `build_domain_index.py`: 1,162 rows, 0 disagreements. `import_orig.py` passes.
