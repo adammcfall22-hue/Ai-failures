@@ -6,13 +6,13 @@ A catalog of AI, LLM and agent failure modes, organized by Adam McFall's Master 
 
 Most of this catalog is a **taxonomy**: named failure modes that have not yet been checked against evidence. A smaller set of rows is **evidence-backed**, meaning it cites real incidents, papers or benchmarks with source links. Use the `status`, `epistemic` and `source` columns to tell them apart, and don't treat an unreviewed row as a documented fact.
 
-As of this commit there are 1,162 rows. 190 of them cite at least one source URL.
+As of this commit there are 1,178 rows. 206 of them cite at least one source URL.
 
 ### `status`
 | Value | Rows | Meaning |
 |---|---|---|
 | `unreviewed` | 963 | A taxonomy entry with an id, section, title and description only. It was imported from the author's working lists. No evidence has been checked, and the description is a hypothesis about how a system *could* fail, not a claim that it has. |
-| `proposed` | 149 | Added during research passes, with an example, an evidence class and source URLs that were opened and read. It hasn't yet been reviewed by the author. |
+| `proposed` | 165 | Added during research passes, with an example, an evidence class and source URLs that were opened and read. It hasn't yet been reviewed by the author. |
 | `range-judged` | 32 | Reviewed by the author as part of a range of related entries. |
 | `judged` | 18 | Individually reviewed by the author. |
 

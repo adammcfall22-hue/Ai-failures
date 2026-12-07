@@ -7,7 +7,7 @@
 
 ## Ids and sections
 - Ids are 4-digit zero-padded strings, ascending in file order, one section per contiguous id block. Newest id in the main scheme: 1588 (never renumber; 1588 added in the 13th update for intended Domain XVII). ORIG import rows occupy 2001-3007 (sparse, 2000 + original item number) at the end of the file; new main-scheme rows take 1588+ and must be inserted before the first ORIG row (2001) to keep ids ascending. Sections I-XIV occupy blocks of 10 ids at 0001, 0081, ... (70-id gaps); XLV onward are contiguous 1071-1587.
-- Section string format `ROMAN: TITLE IN CAPS`. Latest sections: LXVII (instruction fidelity, 1501-1526), LXVIII (real-world incident-derived, 1527-1543), LXIX (architecture/memory, 1544-1565), LXX (incident-derived Jul-Dec 2026 update, 1566-1579), LXXI (benchmark/paper/attack-technique-derived, 1580-1587). Next new section is LXXII.
+- Section string format `ROMAN: TITLE IN CAPS`. Latest sections: LXVII (instruction fidelity, 1501-1526), LXVIII (real-world incident-derived, 1527-1543), LXIX (architecture/memory, 1544-1565), LXX (incident-derived Jul-Dec 2026 update, 1566-1579), LXXI (benchmark/paper/attack-technique-derived, 1580-1587). Next new section is LXXII (now used for full-domain overflow rows 1589-1596).
 - Titles are Title Case noun phrases naming the failure, unique across the file (four old duplicates exist; do not add more).
 
 ## Status values
@@ -31,13 +31,13 @@
 Only add rows with a source URL actually opened in that run; cite the primary where possible and say when only a secondary was read. Do not invent numbers or quotes. Prefer amending an existing row (append UPDATE text) when new evidence is the same failure; add a row when the mechanism differs. Quality over count (10-25 per run).
 
 ## Coverage so far (to avoid duplicates)
-Replit/PocketOS/DataTalks database deletions (0526, 1527-1529), OpenAI-Hugging Face containment incident and METR review (1534-1540), OpenAI misalignment reports (1531-1533), AIID 1152/1424, MemSyco-Bench (1560-1565), MLA/Engram/optical compression (1544-1558), instruction fidelity from Adam's own transcripts (1501-1526). New 2026-12-04: AISI July 2026 evaluation incident, Anthropic 9 Oct report, Transluce, GPT-5.6 deletions, Copilot CCI, AGENTS.md, MCPHallu, AuthGateBench, TraceTrial, AM-Bench, multi-agent communication failures. Latest dated evidence in the catalog is now early Dec 2026 (AIID incident 1808, 29 Oct 2026; arXiv 2611.x).
+Replit/PocketOS/DataTalks database deletions (0526, 1527-1529), OpenAI-Hugging Face containment incident and METR review (1534-1540), OpenAI misalignment reports (1531-1533), AIID 1152/1424, MemSyco-Bench (1560-1565), MLA/Engram/optical compression (1544-1558), instruction fidelity from Adam's own transcripts (1501-1526). New 2026-12-04: AISI July 2026 evaluation incident, Anthropic 9 Oct report, Transluce, GPT-5.6 deletions, Copilot CCI, AGENTS.md, MCPHallu, AuthGateBench, TraceTrial, AM-Bench, multi-agent communication failures. Latest dated evidence in the catalog is now early Dec 2026 (AIID incident 1808, 29 Oct 2026; arXiv 2611.x). New 2026-12-07: Trajectory Labs/Epoch AI (AIID 1828), WorkOS/ARTEX (1810), Together AI (1852), Claude Code settings.local.json secrets (1846), Meta Muse (1850), Starship Tallinn (1831), AIID 1802; arXiv Who&When Pro, MemForm, MIMPA, Memory Provenance Laundering, Coding or Cheating, 2611.33605, 2611.40089, 2612.01145, 2612.06798, 2612.06816, 2612.06991, 2612.07265. AIID scanned through 1880 (latest page).
 
 ## Update procedure
 1. cp catalog.csv to a dated backup; verify parse. 2. Search: incidentdatabase.ai (new roundup after 1810), arXiv (agent failure benchmarks), reputable news, X (low yield), GitHub adammcfall22-hue/Oto-yu (currently only a LICENSE). 3. Open every source. 4. Append to `new_rows.py`, run `build.py`, extend CHANGELOG with date section. 5. Leave open issues in CHANGELOG hygiene list for Adam; do not silently fix.
 
 ## Open leads for next run
-Who&When Pro results tables (arXiv 2607.09996); MemForm 2610.14431; MIMPA 2611.31307; Memory Provenance Laundering 2607.29167; "Coding or Cheating" 2611.10404; AIID 1627-1629, 1649, 1685, 1700, 1774, 1789, 1794-1797 and the Nov 2026 batch (1799-1810); WIRED original for AIID 1808; Transluce first post (transluce.org/agent-activity); Oto toy results if a repo appears.
+(updated 2026-12-07) AIID after 1880; AIID 1807 (unauthorized testnet wallet payment) and 1860 (FDA letter on unreviewed AI-written records) as possible rows; AIID 1627-1629, 1649, 1685, 1700, 1774, 1789 still unread; WIRED original for AIID 1808; Transluce first post (transluce.org/agent-activity); Memory Provenance Laundering PDF (2607.29167, only the abstract was read); arXiv 2612.05893 (test-passing incorrect programs) for a verifier row; Oto toy results if a repo appears.
 
 
 ## ORIG import (original list, added 2026-12-04)
@@ -83,3 +83,7 @@ Who&When Pro results tables (arXiv 2607.09996); MemForm 2610.14431; MIMPA 2611.3
 - Next free ids: X 0694, XI 0790, XIV 1015, full domains 1595 (before 2001). `intended_domains.json` now maps 1588 to XVII and 1589-1594 to XXII.
 - Still-empty XI rows: 0762, 0765, 0766, 0770. Remaining empty XXII robotics rows include most of LV (1261-1280 except 1267), LVII (1301-1320) and LIX (except 1344).
 - Fetch notes: BBC, CNN, Ars, MIT Technology Review, NASA, JPL, ESA, JAXA and NTRS fetch cleanly; Sky News returns 403.
+## Weekly research pass (17th update, 2026-12-07)
+- Data `incidents_data5.py`, apply `python3 add_incidents5.py` (backup `catalog_2026-12-07.csv`), log `incident_fills_log_17th.csv`. The applier has an `AMEND` table (id -> text appended to example, text appended to source, both starting with a space) and asserts that amended rows differ from the backup only by those appends.
+- Next free ids: I 0012, II 0092, III 0161, IV 0238, V 0313, VI 0392, VII 0463, VIII 0532, IX 0617, X 0696, XI 0790, XII 0852, XIII 0934, XIV 1017, full domains 1597 (before 2001). `intended_domains.json` now also maps 1595 to XX and 1596 to XVII.
+- Fetch notes: Epoch AI, Trajectory Labs, WorkOS, Together AI, GitGuardian, Ars Technica, ERR News and BleepingComputer fetch cleanly; Apiiro's blog returns a page shell; arXiv HTML is missing for some papers (use the abstract and say so). The arXiv API (export.arxiv.org, https) with sortBy=submittedDate is the quickest way to list new papers.

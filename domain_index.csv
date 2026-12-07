@@ -46,6 +46,8 @@ id,domain_numeral,domain_name,csv_section,section_matches_index,note
 0233,IV,"Tool Execution, Function Calling & API Failures","IV: TOOL EXECUTION, FUNCTION CALLING & API FAILURES",yes,
 0234,IV,"Tool Execution, Function Calling & API Failures","IV: TOOL EXECUTION, FUNCTION CALLING & API FAILURES",yes,
 0235,IV,"Tool Execution, Function Calling & API Failures","IV: TOOL EXECUTION, FUNCTION CALLING & API FAILURES",yes,
+0236,IV,"Tool Execution, Function Calling & API Failures","IV: TOOL EXECUTION, FUNCTION CALLING & API FAILURES",yes,
+0237,IV,"Tool Execution, Function Calling & API Failures","IV: TOOL EXECUTION, FUNCTION CALLING & API FAILURES",yes,
 0301,V,Multi-Agent Orchestration & Swarm Dynamics,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,yes,
 0302,V,Multi-Agent Orchestration & Swarm Dynamics,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,yes,
 0303,V,Multi-Agent Orchestration & Swarm Dynamics,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,yes,
@@ -57,6 +59,7 @@ id,domain_numeral,domain_name,csv_section,section_matches_index,note
 0309,V,Multi-Agent Orchestration & Swarm Dynamics,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,yes,
 0310,V,Multi-Agent Orchestration & Swarm Dynamics,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,yes,
 0311,V,Multi-Agent Orchestration & Swarm Dynamics,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,yes,
+0312,V,Multi-Agent Orchestration & Swarm Dynamics,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,yes,
 0381,VI,"Logic, Mathematics & Symbolic Reasoning","VI: LOGIC, MATHEMATICAL & SYMBOLIC REASONING",yes,"minor wording difference: CSV ""LOGIC, MATHEMATICAL & SYMBOLIC REASONING"" vs index ""Logic, Mathematics & Symbolic Reasoning"""
 0382,VI,"Logic, Mathematics & Symbolic Reasoning","VI: LOGIC, MATHEMATICAL & SYMBOLIC REASONING",yes,"minor wording difference: CSV ""LOGIC, MATHEMATICAL & SYMBOLIC REASONING"" vs index ""Logic, Mathematics & Symbolic Reasoning"""
 0383,VI,"Logic, Mathematics & Symbolic Reasoning","VI: LOGIC, MATHEMATICAL & SYMBOLIC REASONING",yes,"minor wording difference: CSV ""LOGIC, MATHEMATICAL & SYMBOLIC REASONING"" vs index ""Logic, Mathematics & Symbolic Reasoning"""
@@ -79,6 +82,7 @@ id,domain_numeral,domain_name,csv_section,section_matches_index,note
 0459,VII,"Alignment, Guardrails & Persona Drift","VII: ALIGNMENT, GUARDRAILS & PERSONA DRIFT",yes,
 0460,VII,"Alignment, Guardrails & Persona Drift","VII: ALIGNMENT, GUARDRAILS & PERSONA DRIFT",yes,
 0461,VII,"Alignment, Guardrails & Persona Drift","VII: ALIGNMENT, GUARDRAILS & PERSONA DRIFT",yes,
+0462,VII,"Alignment, Guardrails & Persona Drift","VII: ALIGNMENT, GUARDRAILS & PERSONA DRIFT",yes,
 0521,VIII,Autonomous Planning & Sequential Decision-Making,VIII: AUTONOMOUS PLANNING & SEQUENTIAL DECISION-MAKING,yes,
 0522,VIII,Autonomous Planning & Sequential Decision-Making,VIII: AUTONOMOUS PLANNING & SEQUENTIAL DECISION-MAKING,yes,
 0523,VIII,Autonomous Planning & Sequential Decision-Making,VIII: AUTONOMOUS PLANNING & SEQUENTIAL DECISION-MAKING,yes,
@@ -89,6 +93,7 @@ id,domain_numeral,domain_name,csv_section,section_matches_index,note
 0528,VIII,Autonomous Planning & Sequential Decision-Making,VIII: AUTONOMOUS PLANNING & SEQUENTIAL DECISION-MAKING,yes,
 0529,VIII,Autonomous Planning & Sequential Decision-Making,VIII: AUTONOMOUS PLANNING & SEQUENTIAL DECISION-MAKING,yes,
 0530,VIII,Autonomous Planning & Sequential Decision-Making,VIII: AUTONOMOUS PLANNING & SEQUENTIAL DECISION-MAKING,yes,
+0531,VIII,Autonomous Planning & Sequential Decision-Making,VIII: AUTONOMOUS PLANNING & SEQUENTIAL DECISION-MAKING,yes,
 0601,IX,"Code Generation, Execution & Runtime Safety","IX: CODE GENERATION, EXECUTION & RUNTIME SAFETY",yes,
 0602,IX,"Code Generation, Execution & Runtime Safety","IX: CODE GENERATION, EXECUTION & RUNTIME SAFETY",yes,
 0603,IX,"Code Generation, Execution & Runtime Safety","IX: CODE GENERATION, EXECUTION & RUNTIME SAFETY",yes,
@@ -102,6 +107,9 @@ id,domain_numeral,domain_name,csv_section,section_matches_index,note
 0611,IX,"Code Generation, Execution & Runtime Safety","IX: CODE GENERATION, EXECUTION & RUNTIME SAFETY",yes,
 0612,IX,"Code Generation, Execution & Runtime Safety","IX: CODE GENERATION, EXECUTION & RUNTIME SAFETY",yes,
 0613,IX,"Code Generation, Execution & Runtime Safety","IX: CODE GENERATION, EXECUTION & RUNTIME SAFETY",yes,
+0614,IX,"Code Generation, Execution & Runtime Safety","IX: CODE GENERATION, EXECUTION & RUNTIME SAFETY",yes,
+0615,IX,"Code Generation, Execution & Runtime Safety","IX: CODE GENERATION, EXECUTION & RUNTIME SAFETY",yes,
+0616,IX,"Code Generation, Execution & Runtime Safety","IX: CODE GENERATION, EXECUTION & RUNTIME SAFETY",yes,
 0681,X,"Safety Filters, Red-Teaming & Prompt Injections","X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTIONS",yes,
 0682,X,"Safety Filters, Red-Teaming & Prompt Injections","X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTIONS",yes,
 0683,X,"Safety Filters, Red-Teaming & Prompt Injections","X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTIONS",yes,
@@ -115,6 +123,8 @@ id,domain_numeral,domain_name,csv_section,section_matches_index,note
 0691,X,"Safety Filters, Red-Teaming & Prompt Injections","X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTIONS",yes,
 0692,X,"Safety Filters, Red-Teaming & Prompt Injections","X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTIONS",yes,
 0693,X,"Safety Filters, Red-Teaming & Prompt Injections","X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTIONS",yes,
+0694,X,"Safety Filters, Red-Teaming & Prompt Injections","X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTIONS",yes,
+0695,X,"Safety Filters, Red-Teaming & Prompt Injections","X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTIONS",yes,
 0761,XI,Real-Time Telemetry & Environmental Grounding,XI: REAL-TIME TELEMETRY & ENVIRONMENTAL GROUNDING,yes,
 0762,XI,Real-Time Telemetry & Environmental Grounding,XI: REAL-TIME TELEMETRY & ENVIRONMENTAL GROUNDING,yes,
 0763,XI,Real-Time Telemetry & Environmental Grounding,XI: REAL-TIME TELEMETRY & ENVIRONMENTAL GROUNDING,yes,
@@ -166,6 +176,8 @@ id,domain_numeral,domain_name,csv_section,section_matches_index,note
 0929,XIII,Epistemic Bounds & Uncertainty Estimation,XIII: EPISTEMIC BOUNDS & UNCERTAINTY ESTIMATION,yes,
 0930,XIII,Epistemic Bounds & Uncertainty Estimation,XIII: EPISTEMIC BOUNDS & UNCERTAINTY ESTIMATION,yes,
 0931,XIII,Epistemic Bounds & Uncertainty Estimation,XIII: EPISTEMIC BOUNDS & UNCERTAINTY ESTIMATION,yes,
+0932,XIII,Epistemic Bounds & Uncertainty Estimation,XIII: EPISTEMIC BOUNDS & UNCERTAINTY ESTIMATION,yes,
+0933,XIII,Epistemic Bounds & Uncertainty Estimation,XIII: EPISTEMIC BOUNDS & UNCERTAINTY ESTIMATION,yes,
 1001,XIV,"System Architecture, State Persistence & Memory","XIV: SYSTEM ARCHITECTURE, STATE PERSISTENCE & MEMORY",yes,
 1002,XIV,"System Architecture, State Persistence & Memory","XIV: SYSTEM ARCHITECTURE, STATE PERSISTENCE & MEMORY",yes,
 1003,XIV,"System Architecture, State Persistence & Memory","XIV: SYSTEM ARCHITECTURE, STATE PERSISTENCE & MEMORY",yes,
@@ -180,6 +192,8 @@ id,domain_numeral,domain_name,csv_section,section_matches_index,note
 1012,XIV,"System Architecture, State Persistence & Memory","XIV: SYSTEM ARCHITECTURE, STATE PERSISTENCE & MEMORY",yes,
 1013,XIV,"System Architecture, State Persistence & Memory","XIV: SYSTEM ARCHITECTURE, STATE PERSISTENCE & MEMORY",yes,
 1014,XIV,"System Architecture, State Persistence & Memory","XIV: SYSTEM ARCHITECTURE, STATE PERSISTENCE & MEMORY",yes,
+1015,XIV,"System Architecture, State Persistence & Memory","XIV: SYSTEM ARCHITECTURE, STATE PERSISTENCE & MEMORY",yes,
+1016,XIV,"System Architecture, State Persistence & Memory","XIV: SYSTEM ARCHITECTURE, STATE PERSISTENCE & MEMORY",yes,
 1071,XV,Multimodal & Cross-Modal Integration,XLV: MULTIMODAL & CROSS-MODAL INTEGRATION,yes,CSV numeral XLV (index XV)
 1072,XV,Multimodal & Cross-Modal Integration,XLV: MULTIMODAL & CROSS-MODAL INTEGRATION,yes,CSV numeral XLV (index XV)
 1073,XV,Multimodal & Cross-Modal Integration,XLV: MULTIMODAL & CROSS-MODAL INTEGRATION,yes,CSV numeral XLV (index XV)
@@ -704,6 +718,8 @@ id,domain_numeral,domain_name,csv_section,section_matches_index,note
 1592,,,LXXII: INCIDENT-DERIVED ROWS FOR FULL DOMAIN RANGES (2026-12-04),n/a,outside index (1501-1999: later CSV sections); intended domain XXII (domain range full)
 1593,,,LXXII: INCIDENT-DERIVED ROWS FOR FULL DOMAIN RANGES (2026-12-04),n/a,outside index (1501-1999: later CSV sections); intended domain XXII (domain range full)
 1594,,,LXXII: INCIDENT-DERIVED ROWS FOR FULL DOMAIN RANGES (2026-12-04),n/a,outside index (1501-1999: later CSV sections); intended domain XXII (domain range full)
+1595,,,LXXII: INCIDENT-DERIVED ROWS FOR FULL DOMAIN RANGES (2026-12-04),n/a,outside index (1501-1999: later CSV sections); intended domain XX (domain range full)
+1596,,,LXXII: INCIDENT-DERIVED ROWS FOR FULL DOMAIN RANGES (2026-12-04),n/a,outside index (1501-1999: later CSV sections); intended domain XVII (domain range full)
 2001,,,ORIG I: ONTOLOGICAL / REPRESENTATIONAL FAILURES,n/a,outside index (2000+: ORIG list-A import rows)
 2002,,,ORIG I: ONTOLOGICAL / REPRESENTATIONAL FAILURES,n/a,outside index (2000+: ORIG list-A import rows)
 2004,,,ORIG I: ONTOLOGICAL / REPRESENTATIONAL FAILURES,n/a,outside index (2000+: ORIG list-A import rows)

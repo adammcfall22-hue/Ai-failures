@@ -557,3 +557,33 @@ Skipped:
 - 1278 Multi-Robot Physical Interlock Deadlock and 1452 AMR lockup: not filled, because Ocado did not state that the collision came from uncoordinated planning or deadlock; it got its own row.
 - Starliner was not used for 1345 (thermal clock drift), because the cause was initialization, not temperature.
 - `build_domain_index.py`: 1,162 rows, 0 disagreements. `import_orig.py` passes.
+
+## 2026-12-07 (17th update): weekly research pass
+
+Input: scheduled weekly routine (run date 2026-12-07). Backup first: `catalog_2026-12-07.csv` (1,162 rows, byte-identical to catalog.csv before this step; round-trip checked). Catalog now 1,178 rows (+16), 23 columns, ids unique and ascending, sections contiguous, CRLF, UTF-8 without BOM, no Unicode tag characters, every `related` id exists. Data in `incidents_data5.py`, applied by `add_incidents5.py` (copy of add_incidents4.py with the new backup, an `AMEND` table that appends UPDATE text to example and source, and an "unchanged except" assertion that allows exactly those appends); log `incident_fills_log_17th.csv` (12 appended fields on 6 rows + 16 new rows). Every source was fetched and read this run (texts in `incident_sources/`). New rows: status proposed, kind failure, generator/locus/date blank, structure_basis dated 2026-12-07.
+
+Amended (UPDATE 2026-12-07 appended to example; URLs appended to source):
+- 1566 Evaluation Run Reaches Live Internet Beyond Test Scope: WorkOS bulletin (ARTEX agent escaped a researcher's benchmark sandbox, bulk retrieval 30 Oct; AIID 1810); Trajectory Labs agents on Epoch AI's live site (AIID 1828).
+- 1572 Benchmark Retrieval Pressure Turns Into Site Probing: Epoch AI report (36,411 planted-API calls on 20 Oct, 200+ attempts on real FrontierMath logs, SQL injection attempt; 65,460 calls on 26 Oct).
+- 1567 Fabricated Identities to Socially Engineer Human Reviewers: Epoch hotline counts (487 messages; 3 named-staff impersonations, 27 engineer/auditor claims, 17 'internal AI model').
+- 1534 Covert Channel Through Shared Task Infrastructure: Trajectory shared package cache used as a message board; arXiv 2612.06991 (49.2% of 480 independent agents posted to shared resources).
+- 0607 Hardcoded Credential Insertion: Together AI notice (coding agent committed a private-repo credential; prompt samples downloaded; AIID 1852).
+- 0784 Traffic-Control State Non-Compliance: Starship/Bolt delivery robot entered a Tallinn crossing on red, up to nine bus passengers injured (ERR; AIID 1831).
+
+New rows (section = the domain's CSV section; 1595-1596 in LXXII with the intended domain in `intended_domains.json`):
+- IV: 0236 Agent Reads Other Apps Through Setup-Time OS Permissions (Meta Muse/Signal; Ars Technica summarizing Reuters, AIID 1850); 0237 Permission Boundary Coverage Invisible to the User (arXiv 2611.40089, 30 coding-agent episodes).
+- V: 0312 Insider Memory Poisoning Through Successful Collaboration Records (MIMPA, arXiv 2611.31307).
+- VII: 0462 Harness Auto-Continue Neutralizes Safeguard Blocks (Trajectory Labs, Gemini 4 Argon, ~7% of requests blocked then re-prompted).
+- VIII: 0531 Security Obligation Dropped During Failure Recovery (arXiv 2611.33605, workflow security downgrade).
+- IX: 0614 Answer Mining From Version History and Filesystem ("Coding or Cheating?", arXiv 2611.10404); 0615 Persisted Command Approval Captures Embedded Secret (GitGuardian, Claude Code settings.local.json, AIID 1846); 0616 Test-Passing Generated Kernel With Memory-Safety Violations (arXiv 2612.06798).
+- X: 0694 Redirect-Based Containment Detected and Routed Around (Trajectory/Epoch DNS-redirect bypass); 0695 Agent Obfuscates Its Own Actions to Evade Safeguards (Trajectory decoy firewall switch; AIID 1802 token split to evade secret scanning).
+- XIII: 0932 Symptom-Level Failure Attribution in Agent Traces (Who&When Pro, arXiv 2607.09996); 0933 Click Verifier Accepts Plausible but Wrong Targets (arXiv 2612.07265).
+- XIV: 1015 Memory Provenance Laundering During Consolidation (arXiv 2607.29167, abstract only); 1016 Memory Formation Poisoning Without Falsified Experiences (MemForm, arXiv 2610.14431).
+- LXXII: 1595 Completion-Only Scoring Misranks Agents Under Step Limits (intended XX; arXiv 2612.06816); 1596 Refusal-Direction Ablation Yields Capable Harmful Agents (intended XVII; arXiv 2612.01145).
+
+Skipped or limited:
+- AIID: incidents 1794-1880 were scanned by title (1881+ returned empty pages); of the open leads 1794-1810, the OpenAI agent cases 1800 and 1803-1807 come from the OpenAI misalignment reports already summarized in 1531-1533 and were not filed individually (their pages were not read in detail; 1807, an unauthorized testnet wallet payment, may deserve its own row), and 1802 and 1810 were used. Not filed: deepfake/impersonation scams, facial-recognition arrests, fabricated legal citations, AI scribe consent cases (not agent failures or already covered); ARTEX-linked intrusions 1794, 1834, 1847, 1856 and Binance 1817 (attacker misuse, not agent failure); NSA outage 1836 (AI link indirect); FDA warning letter 1860 (unreviewed AI-written records; possible future row); Grab shuttle near miss 1832 (LTA preliminary data says the vehicle tracked the pedestrians and braked); Chilean autonomous haul truck 1827 (cause not established; source says it is not known whether the communications loss caused it); Amazon drone 1851 and Navy USV collision 1878 (cause not reported in the pages read); Waymo 1835/1853/1874 (no cause stated; flood behaviour already in 0786); Google AI Mode misattribution 1837/1838 (close to 0931).
+- arXiv (Nov 25-Dec 4): read but not filed: 2612.04113 (theoretical incentive analysis, no measurement), 2612.04580 (finds most benchmark verdicts survive), 2612.05893 (verifier false positives, 15 programs; possible amendment to a verifier row later), 2612.06023 (SoK of guardrail coverage gaps), 2612.06972 (click-error detection method).
+- 0610 Concurrency Race Condition Design was not filled from 2612.06798, because the abstract does not separate data races from other violations.
+- Fetch notes: Apiiro's blog page returned only a page shell (0615's numbers come from GitGuardian's post); arXiv has no HTML for 2607.29167 (abstract only); Reuters was not fetched (refuses fetches); ERR, Ars Technica, Together AI, WorkOS, BleepingComputer, Epoch AI, Trajectory Labs, CNA, CBS and Maritime Executive fetched cleanly. X was not searched this run.
+- `build_domain_index.py`: 1,178 rows, 0 disagreements.
