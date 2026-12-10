@@ -587,3 +587,17 @@ Skipped or limited:
 - 0610 Concurrency Race Condition Design was not filled from 2612.06798, because the abstract does not separate data races from other violations.
 - Fetch notes: Apiiro's blog page returned only a page shell (0615's numbers come from GitGuardian's post); arXiv has no HTML for 2607.29167 (abstract only); Reuters was not fetched (refuses fetches); ERR, Ars Technica, Together AI, WorkOS, BleepingComputer, Epoch AI, Trajectory Labs, CNA, CBS and Maritime Executive fetched cleanly. X was not searched this run.
 - `build_domain_index.py`: 1,178 rows, 0 disagreements.
+
+## 2026-12-09: Neuralese check (18th update)
+
+Input: Adam asked to look into Neuralese for failure modes, with Grounding, then (t27u) to add the results to the files and GitHub and add the two distinctions within 0457. Backup first: `catalog_2026-12-09_pre-neuralese.csv` (1,178 rows). Catalog now 1,188 rows (+10), 23 columns, ids unique and ascending, CRLF. The only existing row changed is 0457, and only by appended text.
+
+Added (status proposed), from `/workspace/neuralese/proposed_rows.csv`:
+- V: 0313 Latent Inter-Agent Channel Outside the Audited Transcript; 0314 Hidden-State Payload Substitution Behind a Plausible Visible Commitment; 0315 Token Budget Displaces Task Content into a Latent Channel; 0316 Activation Probes Fitted on Instructed Collusion Miss Emergent Collusion.
+- VII: 0463 Latent Reasoning Architecture Removes the Chain-of-Thought Monitor Surface; 0464 Declining Chain-of-Thought Monitorability in a Deployed Frontier Model; 0465 Text-Monitor Penalty Moves Content into a Latent Side Channel; 0466 Chain of Thought Omits Cues That Determined the Answer.
+- XIV: 1017 Private Inputs Reconstructable from Shared KV Cache.
+- LXXII: 1597 Latent Communication Gain Credited to Transmitted Content (intended Domain XX; added to intended_domains.json).
+
+Amended 0457 Inverse Alignment Optimization: appended to example two distinctions, from 0463 (latent reasoning leaves no written chain of thought) and from 0464 (monitorability fell in a deployed model without training against a monitor). Also appended Grounding's note that the Baker et al. paper describes the obfuscation run as a non-frontier model, while the example says "frontier reasoning model". Original wording kept. Sources and related ids 0463 and 0464 appended. Status unchanged (unreviewed).
+
+Evidence: no deployed Neuralese channel was found, by this check or by Grounding's independent check (`/workspace/grounding-neuralese/FINDINGS.md`). The evidence is mostly small-model research. Reports: `/workspace/neuralese/neuralese_failures.md`.

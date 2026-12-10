@@ -6,7 +6,7 @@ A catalog of AI, LLM and agent failure modes, organized by Adam McFall's Master 
 
 Most of this catalog is a **taxonomy**: named failure modes that have not yet been checked against evidence. A smaller set of rows is **evidence-backed**, meaning it cites real incidents, papers or benchmarks with source links. Use the `status`, `epistemic` and `source` columns to tell them apart, and don't treat an unreviewed row as a documented fact.
 
-As of this commit there are 1,178 rows. 206 of them cite at least one source URL.
+As of this commit there are 1,188 rows. 216 of them cite at least one source URL.
 
 ### `status`
 | Value | Rows | Meaning |

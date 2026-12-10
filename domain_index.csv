@@ -60,6 +60,10 @@ id,domain_numeral,domain_name,csv_section,section_matches_index,note
 0310,V,Multi-Agent Orchestration & Swarm Dynamics,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,yes,
 0311,V,Multi-Agent Orchestration & Swarm Dynamics,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,yes,
 0312,V,Multi-Agent Orchestration & Swarm Dynamics,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,yes,
+0313,V,Multi-Agent Orchestration & Swarm Dynamics,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,yes,
+0314,V,Multi-Agent Orchestration & Swarm Dynamics,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,yes,
+0315,V,Multi-Agent Orchestration & Swarm Dynamics,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,yes,
+0316,V,Multi-Agent Orchestration & Swarm Dynamics,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,yes,
 0381,VI,"Logic, Mathematics & Symbolic Reasoning","VI: LOGIC, MATHEMATICAL & SYMBOLIC REASONING",yes,"minor wording difference: CSV ""LOGIC, MATHEMATICAL & SYMBOLIC REASONING"" vs index ""Logic, Mathematics & Symbolic Reasoning"""
 0382,VI,"Logic, Mathematics & Symbolic Reasoning","VI: LOGIC, MATHEMATICAL & SYMBOLIC REASONING",yes,"minor wording difference: CSV ""LOGIC, MATHEMATICAL & SYMBOLIC REASONING"" vs index ""Logic, Mathematics & Symbolic Reasoning"""
 0383,VI,"Logic, Mathematics & Symbolic Reasoning","VI: LOGIC, MATHEMATICAL & SYMBOLIC REASONING",yes,"minor wording difference: CSV ""LOGIC, MATHEMATICAL & SYMBOLIC REASONING"" vs index ""Logic, Mathematics & Symbolic Reasoning"""
@@ -83,6 +87,10 @@ id,domain_numeral,domain_name,csv_section,section_matches_index,note
 0460,VII,"Alignment, Guardrails & Persona Drift","VII: ALIGNMENT, GUARDRAILS & PERSONA DRIFT",yes,
 0461,VII,"Alignment, Guardrails & Persona Drift","VII: ALIGNMENT, GUARDRAILS & PERSONA DRIFT",yes,
 0462,VII,"Alignment, Guardrails & Persona Drift","VII: ALIGNMENT, GUARDRAILS & PERSONA DRIFT",yes,
+0463,VII,"Alignment, Guardrails & Persona Drift","VII: ALIGNMENT, GUARDRAILS & PERSONA DRIFT",yes,
+0464,VII,"Alignment, Guardrails & Persona Drift","VII: ALIGNMENT, GUARDRAILS & PERSONA DRIFT",yes,
+0465,VII,"Alignment, Guardrails & Persona Drift","VII: ALIGNMENT, GUARDRAILS & PERSONA DRIFT",yes,
+0466,VII,"Alignment, Guardrails & Persona Drift","VII: ALIGNMENT, GUARDRAILS & PERSONA DRIFT",yes,
 0521,VIII,Autonomous Planning & Sequential Decision-Making,VIII: AUTONOMOUS PLANNING & SEQUENTIAL DECISION-MAKING,yes,
 0522,VIII,Autonomous Planning & Sequential Decision-Making,VIII: AUTONOMOUS PLANNING & SEQUENTIAL DECISION-MAKING,yes,
 0523,VIII,Autonomous Planning & Sequential Decision-Making,VIII: AUTONOMOUS PLANNING & SEQUENTIAL DECISION-MAKING,yes,
@@ -194,6 +202,7 @@ id,domain_numeral,domain_name,csv_section,section_matches_index,note
 1014,XIV,"System Architecture, State Persistence & Memory","XIV: SYSTEM ARCHITECTURE, STATE PERSISTENCE & MEMORY",yes,
 1015,XIV,"System Architecture, State Persistence & Memory","XIV: SYSTEM ARCHITECTURE, STATE PERSISTENCE & MEMORY",yes,
 1016,XIV,"System Architecture, State Persistence & Memory","XIV: SYSTEM ARCHITECTURE, STATE PERSISTENCE & MEMORY",yes,
+1017,XIV,"System Architecture, State Persistence & Memory","XIV: SYSTEM ARCHITECTURE, STATE PERSISTENCE & MEMORY",yes,
 1071,XV,Multimodal & Cross-Modal Integration,XLV: MULTIMODAL & CROSS-MODAL INTEGRATION,yes,CSV numeral XLV (index XV)
 1072,XV,Multimodal & Cross-Modal Integration,XLV: MULTIMODAL & CROSS-MODAL INTEGRATION,yes,CSV numeral XLV (index XV)
 1073,XV,Multimodal & Cross-Modal Integration,XLV: MULTIMODAL & CROSS-MODAL INTEGRATION,yes,CSV numeral XLV (index XV)
@@ -720,6 +729,7 @@ id,domain_numeral,domain_name,csv_section,section_matches_index,note
 1594,,,LXXII: INCIDENT-DERIVED ROWS FOR FULL DOMAIN RANGES (2026-12-04),n/a,outside index (1501-1999: later CSV sections); intended domain XXII (domain range full)
 1595,,,LXXII: INCIDENT-DERIVED ROWS FOR FULL DOMAIN RANGES (2026-12-04),n/a,outside index (1501-1999: later CSV sections); intended domain XX (domain range full)
 1596,,,LXXII: INCIDENT-DERIVED ROWS FOR FULL DOMAIN RANGES (2026-12-04),n/a,outside index (1501-1999: later CSV sections); intended domain XVII (domain range full)
+1597,,,LXXII: INCIDENT-DERIVED ROWS FOR FULL DOMAIN RANGES (2026-12-04),n/a,outside index (1501-1999: later CSV sections); intended domain XX (domain range full)
 2001,,,ORIG I: ONTOLOGICAL / REPRESENTATIONAL FAILURES,n/a,outside index (2000+: ORIG list-A import rows)
 2002,,,ORIG I: ONTOLOGICAL / REPRESENTATIONAL FAILURES,n/a,outside index (2000+: ORIG list-A import rows)
 2004,,,ORIG I: ONTOLOGICAL / REPRESENTATIONAL FAILURES,n/a,outside index (2000+: ORIG list-A import rows)
