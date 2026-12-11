@@ -53,3 +53,4 @@ Ids follow the Master Domain Index (`master_domain_index.md`). Domain I is 0001â
 - `CHANGELOG.md`: what changed in each update, and why.
 - `NOTES.md`: conventions used when editing the catalog.
 - `omni_protocol/`: Adam McFall's Omni-Protocol v2.5 (`omni_protocol_v2.5.md`, unchanged), a test of every catalog row against it (`omni_failure_tests.csv`, rules in `omni_test.py`, hand spot-check in `omni_spotcheck.csv`), and the derived procedures for each protocol section (`omni_protocol_how.md`). Added 2026-12-10.
+- `omni_protocol/omni_failure_found_and_fix_why.csv`, `omni_ctx_temporal_fix_2026-12-10.md`: added 2026-12-10 (second update). For each catalog id, how the failure was found and why its fix is needed (from the row's own fields, "not recorded" otherwise), and the temporal CTX fix (datetime stamps plus turn and tick data) with the list of rows it reaches. Built by `omni_found_why.py` and `omni_ctx_doc.py`.

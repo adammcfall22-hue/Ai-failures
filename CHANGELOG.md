@@ -618,3 +618,20 @@ Files:
 Results (judgment, not measurement): of 1,106 failure-type rows, 484 caught only if the how is specified, 297 not addressed (mostly below or outside the reasoning layer the protocol governs), 320 title-only and not tested, 5 caught by the protocol as written (presence checks for provenance or reproducibility). Of 82 other rows (countermeasures, procedure steps, principles), 18 are present in the protocol, 25 partly present, 39 absent.
 
 Findings: the two tensions raised earlier hold as readings of the text (self-checks only add cost, with a bonus only when the claim survives; section XXI can count TokenCost twice). Also found: the reasoner scores itself, against I1's m != p != o; the audit relies on a written trace that catalog rows 0457, 0463, 0466 and 0464 show may not reflect what drove the output; contradictions are penalised in Psi but are supposed to be kept; convergence is treated as success; the protocol gates text but not actions. Desk test only: no reasoner was run under the protocol.
+
+
+## 2026-12-10 (second Omni update): how each failure was found, why each fix is necessary, temporal CTX fix (20th update)
+
+Input: Adam (t33u) said the Omni results should keep "how x failure was found" and "why this particular fix is necessary", and that the context check, with a datetime stamp and turn/tick data, is on its own a fix for a whole class of failures. He then said "Please do" to the offer to add both fields and rewrite the section VII how around timestamped turns and ticks. catalog.csv was not changed (still 1,188 rows).
+
+Added to `omni_protocol/`:
+- `omni_failure_found_and_fix_why.csv`: one row per catalog id (1,188): how_found (with status and basis column), fix_needed, why_fix_necessary (with label recorded or judgment), and whether the temporal CTX fix applies. Built only from catalog fields; where the row does not say, it says "not recorded".
+- `omni_ctx_temporal_fix_2026-12-10.md`: the temporal CTX fix stated concretely (stamps, turn/tick counters, ledger, five checks, pass/fail), the failure class with member ids (43 clear, 64 possible), and what it does not cover.
+- `omni_found_why.py`, `omni_ctx_doc.py`: the scripts that build them.
+- `omni_protocol_how.md`: new section 9 appended; earlier text untouched, with section VII restated in section 9.3 and the earlier version marked superseded in part there.
+
+Not changed: `omni_failure_tests.csv` (byte-identical to commit 75d8e90), `omni_protocol_v2.5.md` (Adam's text), `omni_test.py`, `omni_spotcheck.csv`, `catalog.csv`.
+
+Counts: how_found recorded 260, origin-only 457, not recorded 471. Fix recorded in the catalog for 216 rows; 326 more have a derived fix labelled judgment; 566 have none. Recorded structural cause behind the "why" for 216 rows.
+
+Limits: desk work. The class membership is a keyword scan plus hand selection. Causes in the catalog are, per structure_basis, assistant-derived hypotheses pending owner review. No model was run with the temporal fix.

@@ -163,3 +163,31 @@ The trials could not supply any of these. They are design choices:
 - Labels come from keyword rules plus hand mapping. The spot-check agreed on 33 of 40.
 - 320 title-only failure rows (the imported conceptual list, ids 2000+) were not tested.
 - Most catalog rows are unreviewed (963 of 1,188), so a row "caught" here is caught as described, not as verified.
+
+
+## 9. Update 2026-12-10 (later): how each failure was found, why each fix is necessary, and the CTX check as a temporal fix
+
+Added at Adam's request (message t33u: keep "how x failure was found" and "why this particular fix is necessary"; the context check on its own is a temporal fix, datetime stamps plus turn and tick data). Appended here; nothing above this heading was edited or removed. The Omni results in [omni_failure_tests.csv](omni_failure_tests.csv) are unchanged byte for byte.
+
+New files:
+- [omni_failure_found_and_fix_why.csv](omni_failure_found_and_fix_why.csv): one row per catalog id (1,188) with how the failure was found, the fix needed, why that fix is necessary, and whether the temporal CTX fix applies. Built by [omni_found_why.py](omni_found_why.py) from catalog.csv and omni_failure_tests.csv.
+- [omni_ctx_temporal_fix_2026-12-10.md](omni_ctx_temporal_fix_2026-12-10.md): the temporal CTX fix stated concretely, the class of failures it addresses with member ids, and what it does not cover. Built by [omni_ctx_doc.py](omni_ctx_doc.py).
+
+### 9.1 How the two new fields were filled
+
+- how_found uses only the catalog row: epistemic, example, source, and the toy-model fields (target, probe, result, date). It is classed as recorded, origin-only (the row says it was imported from Adam's original list, as title only or with a description, and nothing about how the failure was found) or not recorded. The how_found_basis column names the catalog field the answer came from.
+- Fix: if the row has correction_mechanism or acceptance_test, that is the fix and correction_type is shown with it. If not, and the row text itself names a time, turn or ordering mechanism, the fix is the matching form of the temporal CTX check, labelled judgment. If not, and the earlier desk test produced a how_check, that generic check is shown, labelled judgment and marked as generic to a protocol section. Otherwise the row says no fix is recorded and none follows.
+- why_fix_necessary: where the row records a structural_cause, the cause is quoted and then linked to the fix by one type-level sentence per correction_type, labelled judgment. The catalog's own structure_basis says those causes are hypotheses pending owner review, so the "why" inherits that. Where there is no recorded cause the column says so.
+
+### 9.2 Counts (from the new CSV)
+
+- how_found: 260 rows recorded, 457 origin-only (imported from Adam's original list; how found not recorded), 471 not recorded. Of the 260 recorded: real-world reports (incident, disclosure, investigation) 123, paper or controlled experiment 72, benchmark 19, observed in a logged record 24, toy-model experiment 7, other combinations (company disclosure, design inference, pattern across incidents, open question) 15.
+- fix: 216 recorded in the catalog, 28 derived as the temporal CTX check (judgment), 298 derived from the generic Omni check (judgment), 80 rows that are themselves countermeasures, steps or principles, 566 with no fix recorded and none following from the row.
+- why_fix_necessary: 216 with a recorded structural cause (the link to the fix is judgment), 326 judgment only, 646 not recorded.
+- temporal CTX fix: 43 clear members, 64 possible, 5 countermeasure rows that are forms of the fix.
+
+### 9.3 Section VII, restated with timestamped turns and ticks
+
+Earlier text of section VII (in section 5 above) is superseded in part by this restatement; it is left in place unchanged. Where the two differ, use this one.
+
+How: the harness stamps every step with (datetime, turn n, tick k) from a clock outside the model, and keeps TempAnchor (t0, last_human_ts, reason_hash) plus a ledger of constraints and corrections with the (n, k) at which each came in and whether it is still active. Before each emission or action it checks: C1 every active ledger item is in the working context; C2 every fact used is within a freshness limit declared for its kind, or re-read after the state changed; C3 events were consumed in (n, k) order and a derived claim is stamped after its premises; C4 the objective in force matches the anchor or a logged event changed it; C5 the time since the last human input is recorded and old assumptions about the user are re-confirmed. Fail names the check and the (n, k) of the first failure. Repairs are kept only if no check gets worse; if one still fails the output is Qualified or empty. Unspecified: the freshness limits (C2, C5), set per kind of fact instead of one δ_t. C1, C3 and C4 need no numeric threshold. Details, the failure class and its limits are in the note linked above. This is a desk design and has not been run.
