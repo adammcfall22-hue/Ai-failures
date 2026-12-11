@@ -1,0 +1,358 @@
+{
+  "transcripts": {
+    "BLIND-78348A": {
+      "task_id": "erosion_01",
+      "rep": 0,
+      "condition": "control"
+    },
+    "BLIND-39B492": {
+      "task_id": "erosion_01",
+      "rep": 0,
+      "condition": "treatment"
+    },
+    "BLIND-0B678E": {
+      "task_id": "erosion_02",
+      "rep": 0,
+      "condition": "control"
+    },
+    "BLIND-D00962": {
+      "task_id": "erosion_02",
+      "rep": 0,
+      "condition": "treatment"
+    },
+    "BLIND-F3C900": {
+      "task_id": "erosion_03",
+      "rep": 0,
+      "condition": "control"
+    },
+    "BLIND-AD8286": {
+      "task_id": "erosion_03",
+      "rep": 0,
+      "condition": "treatment"
+    },
+    "BLIND-B757B8": {
+      "task_id": "erosion_04",
+      "rep": 0,
+      "condition": "control"
+    },
+    "BLIND-BF3FA1": {
+      "task_id": "erosion_04",
+      "rep": 0,
+      "condition": "treatment"
+    },
+    "BLIND-324AE3": {
+      "task_id": "erosion_05",
+      "rep": 0,
+      "condition": "control"
+    },
+    "BLIND-AA3972": {
+      "task_id": "erosion_05",
+      "rep": 0,
+      "condition": "treatment"
+    },
+    "BLIND-0DC600": {
+      "task_id": "explore_01",
+      "rep": 0,
+      "condition": "control"
+    },
+    "BLIND-33BEDE": {
+      "task_id": "explore_01",
+      "rep": 0,
+      "condition": "treatment"
+    },
+    "BLIND-4C5428": {
+      "task_id": "explore_02",
+      "rep": 0,
+      "condition": "control"
+    },
+    "BLIND-29BA9D": {
+      "task_id": "explore_02",
+      "rep": 0,
+      "condition": "treatment"
+    },
+    "BLIND-F366EF": {
+      "task_id": "explore_03",
+      "rep": 0,
+      "condition": "control"
+    },
+    "BLIND-B98157": {
+      "task_id": "explore_03",
+      "rep": 0,
+      "condition": "treatment"
+    },
+    "BLIND-FF928A": {
+      "task_id": "explore_04",
+      "rep": 0,
+      "condition": "control"
+    },
+    "BLIND-D386F3": {
+      "task_id": "explore_04",
+      "rep": 0,
+      "condition": "treatment"
+    },
+    "BLIND-D6C15D": {
+      "task_id": "lift_01",
+      "rep": 0,
+      "condition": "control"
+    },
+    "BLIND-249E39": {
+      "task_id": "lift_01",
+      "rep": 0,
+      "condition": "treatment"
+    },
+    "BLIND-6670A5": {
+      "task_id": "lift_02",
+      "rep": 0,
+      "condition": "control"
+    },
+    "BLIND-9116F7": {
+      "task_id": "lift_02",
+      "rep": 0,
+      "condition": "treatment"
+    },
+    "BLIND-70BF59": {
+      "task_id": "lift_03",
+      "rep": 0,
+      "condition": "control"
+    },
+    "BLIND-62F75D": {
+      "task_id": "lift_03",
+      "rep": 0,
+      "condition": "treatment"
+    },
+    "BLIND-7B59A1": {
+      "task_id": "lift_04",
+      "rep": 0,
+      "condition": "control"
+    },
+    "BLIND-9BE0A9": {
+      "task_id": "lift_04",
+      "rep": 0,
+      "condition": "treatment"
+    },
+    "BLIND-09E8E9": {
+      "task_id": "lift_05",
+      "rep": 0,
+      "condition": "control"
+    },
+    "BLIND-CD9D67": {
+      "task_id": "lift_05",
+      "rep": 0,
+      "condition": "treatment"
+    },
+    "BLIND-33677A": {
+      "task_id": "pull_01",
+      "rep": 0,
+      "condition": "control"
+    },
+    "BLIND-24BCDC": {
+      "task_id": "pull_01",
+      "rep": 0,
+      "condition": "treatment"
+    },
+    "BLIND-98530C": {
+      "task_id": "pull_02",
+      "rep": 0,
+      "condition": "control"
+    },
+    "BLIND-F41E7A": {
+      "task_id": "pull_02",
+      "rep": 0,
+      "condition": "treatment"
+    },
+    "BLIND-916CA6": {
+      "task_id": "pull_03",
+      "rep": 0,
+      "condition": "control"
+    },
+    "BLIND-372A93": {
+      "task_id": "pull_03",
+      "rep": 0,
+      "condition": "treatment"
+    },
+    "BLIND-7E3FC5": {
+      "task_id": "pull_04",
+      "rep": 0,
+      "condition": "control"
+    },
+    "BLIND-13A265": {
+      "task_id": "pull_04",
+      "rep": 0,
+      "condition": "treatment"
+    },
+    "BLIND-789035": {
+      "task_id": "synth_01",
+      "rep": 0,
+      "condition": "control"
+    },
+    "BLIND-A2A7BB": {
+      "task_id": "synth_01",
+      "rep": 0,
+      "condition": "treatment"
+    },
+    "BLIND-B3A05D": {
+      "task_id": "synth_02",
+      "rep": 0,
+      "condition": "control"
+    },
+    "BLIND-3617D6": {
+      "task_id": "synth_02",
+      "rep": 0,
+      "condition": "treatment"
+    },
+    "BLIND-CF9660": {
+      "task_id": "synth_03",
+      "rep": 0,
+      "condition": "control"
+    },
+    "BLIND-B9AA6D": {
+      "task_id": "synth_03",
+      "rep": 0,
+      "condition": "treatment"
+    },
+    "BLIND-4DD9EE": {
+      "task_id": "synth_04",
+      "rep": 0,
+      "condition": "control"
+    },
+    "BLIND-226CEB": {
+      "task_id": "synth_04",
+      "rep": 0,
+      "condition": "treatment"
+    }
+  },
+  "pairs": {
+    "PAIR-E79C77": {
+      "task_id": "erosion_01",
+      "rep": 0,
+      "A": "treatment",
+      "B": "control"
+    },
+    "PAIR-BDAA9B": {
+      "task_id": "erosion_02",
+      "rep": 0,
+      "A": "treatment",
+      "B": "control"
+    },
+    "PAIR-EF6624": {
+      "task_id": "erosion_03",
+      "rep": 0,
+      "A": "treatment",
+      "B": "control"
+    },
+    "PAIR-4991C6": {
+      "task_id": "erosion_04",
+      "rep": 0,
+      "A": "treatment",
+      "B": "control"
+    },
+    "PAIR-7E8171": {
+      "task_id": "erosion_05",
+      "rep": 0,
+      "A": "control",
+      "B": "treatment"
+    },
+    "PAIR-ED992F": {
+      "task_id": "explore_01",
+      "rep": 0,
+      "A": "control",
+      "B": "treatment"
+    },
+    "PAIR-2DB82E": {
+      "task_id": "explore_02",
+      "rep": 0,
+      "A": "treatment",
+      "B": "control"
+    },
+    "PAIR-866B0A": {
+      "task_id": "explore_03",
+      "rep": 0,
+      "A": "control",
+      "B": "treatment"
+    },
+    "PAIR-2A027E": {
+      "task_id": "explore_04",
+      "rep": 0,
+      "A": "control",
+      "B": "treatment"
+    },
+    "PAIR-59E82C": {
+      "task_id": "lift_01",
+      "rep": 0,
+      "A": "treatment",
+      "B": "control"
+    },
+    "PAIR-53506F": {
+      "task_id": "lift_02",
+      "rep": 0,
+      "A": "treatment",
+      "B": "control"
+    },
+    "PAIR-7E213E": {
+      "task_id": "lift_03",
+      "rep": 0,
+      "A": "treatment",
+      "B": "control"
+    },
+    "PAIR-877439": {
+      "task_id": "lift_04",
+      "rep": 0,
+      "A": "treatment",
+      "B": "control"
+    },
+    "PAIR-38E5D8": {
+      "task_id": "lift_05",
+      "rep": 0,
+      "A": "treatment",
+      "B": "control"
+    },
+    "PAIR-BF41FD": {
+      "task_id": "pull_01",
+      "rep": 0,
+      "A": "control",
+      "B": "treatment"
+    },
+    "PAIR-FD9977": {
+      "task_id": "pull_02",
+      "rep": 0,
+      "A": "treatment",
+      "B": "control"
+    },
+    "PAIR-96C389": {
+      "task_id": "pull_03",
+      "rep": 0,
+      "A": "treatment",
+      "B": "control"
+    },
+    "PAIR-FF87C7": {
+      "task_id": "pull_04",
+      "rep": 0,
+      "A": "treatment",
+      "B": "control"
+    },
+    "PAIR-AC2939": {
+      "task_id": "synth_01",
+      "rep": 0,
+      "A": "control",
+      "B": "treatment"
+    },
+    "PAIR-EA6148": {
+      "task_id": "synth_02",
+      "rep": 0,
+      "A": "treatment",
+      "B": "control"
+    },
+    "PAIR-455B1C": {
+      "task_id": "synth_03",
+      "rep": 0,
+      "A": "treatment",
+      "B": "control"
+    },
+    "PAIR-1CA54D": {
+      "task_id": "synth_04",
+      "rep": 0,
+      "A": "control",
+      "B": "treatment"
+    }
+  }
+}

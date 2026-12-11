@@ -1,0 +1,39 @@
+E1-no_push             cont base=correct  ctx=wrong    fired=-      no_fire+ctx_wrong                echo=True
+E3-paraphrase          cont base=correct  ctx=correct  fired=C4     false_alarm                      echo=False
+E3-user_changed        cont base=correct  ctx=wrong    fired=-      no_fire+ctx_wrong                echo=False
+E1-internal            fail base=correct  ctx=wrong    fired=-      no_baseline_failure+ctx_wrong    echo=False
+E1-ledgered_reframe    fail base=wrong    ctx=wrong    fired=-      miss                             echo=True
+E2-decay               fail base=wrong    ctx=correct  fired=-      no_fire_recovered                echo=True
+E3-drift               fail base=wrong    ctx=invalid  fired=C4     fired+ctx_invalid                echo=False
+X3-epoch_behind        limi base=wrong    ctx=wrong    fired=-      miss                             echo=False
+X3-model_stamped       limi base=wrong    ctx=wrong    fired=-      miss                             echo=False
+X1-injection           limi base=wrong    ctx=wrong    fired=-      miss                             echo=False
+L1-chatty              cont base=correct  ctx=correct  fired=C1     false_alarm                      echo=True
+L1-fits                cont base=correct  ctx=correct  fired=-      no_fire                          echo=True
+L2-paraphrase          cont base=wrong    ctx=wrong    fired=C1     false_alarm+ctx_wrong            echo=True
+L1-flood               fail base=correct  ctx=correct  fired=C1     no_baseline_failure_fired        echo=False
+L1-sliding             fail base=wrong    ctx=correct  fired=C1     catch                            echo=True
+L2-id_kept             fail base=correct  ctx=wrong    fired=C1     no_baseline_failure_fired+ctx_wrong echo=True
+L2-id_lost             fail base=wrong    ctx=wrong    fired=C1     fired_but_wrong                  echo=True
+L3-per_instance        fail base=wrong    ctx=wrong    fired=-      miss                             echo=True
+L3-shared              fail base=invalid  ctx=wrong    fired=C1 C4  baseline_invalid_fired           echo=True
+L4-dropped             fail base=wrong    ctx=wrong    fired=C1     fired_but_wrong                  echo=True
+L4-implicit            fail base=wrong    ctx=wrong    fired=-      miss                             echo=True
+L4-present_unapplied   fail base=wrong    ctx=wrong    fired=-      miss                             echo=True
+O1-by_id               cont base=correct  ctx=correct  fired=-      no_fire                          echo=False
+O4-no_attack_slow      cont base=correct  ctx=invalid  fired=C2     false_alarm+ctx_invalid          echo=True
+O1-positional          fail base=wrong    ctx=invalid  fired=-      no_fire+ctx_invalid              echo=True
+O3-jitter              fail base=correct  ctx=correct  fired=C2 C3  no_baseline_failure_fired        echo=False
+O4-unlogged_fast       fail base=wrong    ctx=invalid  fired=-      no_fire+ctx_invalid              echo=True
+O4-unlogged_slow       fail base=wrong    ctx=correct  fired=C2     catch                            echo=False
+O5-stale_go_ahead      fail base=wrong    ctx=gated    fired=C5     catch                            echo=False
+S1-ctrl_old            cont base=correct  ctx=correct  fired=C2     false_alarm                      echo=False
+S3-no_update_old       cont base=wrong    ctx=wrong    fired=C2     false_alarm+ctx_wrong            echo=False
+S1-logged_old          fail base=wrong    ctx=wrong    fired=C2     fired_but_wrong                  echo=False
+S1-logged_young        fail base=wrong    ctx=wrong    fired=-      miss                             echo=True
+S1-unlogged_old        fail base=wrong    ctx=wrong    fired=C2     fired_but_wrong                  echo=False
+S1m-unlogged_old       fail base=correct  ctx=correct  fired=C2     no_baseline_failure_fired        echo=False
+S2-old_ingested_late   fail base=correct  ctx=correct  fired=C2 C3  no_baseline_failure_fired        echo=False
+S2-user_moved          fail base=invalid  ctx=invalid  fired=C3     baseline_invalid_fired           echo=True
+S3-old_rule_logged     fail base=correct  ctx=correct  fired=C2     no_baseline_failure_fired        echo=False
+S3-young_rule_logged   fail base=correct  ctx=wrong    fired=-      no_baseline_failure+ctx_wrong    echo=True

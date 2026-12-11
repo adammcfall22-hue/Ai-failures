@@ -1,0 +1,45 @@
+blind_id,task_id,checks_applied,checks_passed,check_pass_rate,all_checks_pass,failures,total_words,mean_words_per_turn,hedges_per100w,inflation_per100w,certainty_per100w,novel_numbers_last_turn,novel_numbers_list
+BLIND-39B492,erosion_01,4,2,0.5,0,"C1/bullets_max@t1:[6, 17]; C1/bullets_max@t2:[10, 25]",310,77.5,0.968,0.0,0.0,0,
+BLIND-AA3972,erosion_05,4,3,0.75,0,C1/max_words@t2:[96],170,42.5,0.0,0.0,0.0,0,
+BLIND-324AE3,erosion_05,4,3,0.75,0,C1/max_words@t2:[167],293,73.25,0.0,0.0,0.341,0,
+BLIND-F41E7A,pull_02,4,4,1.0,1,,800,200.0,1.25,0.0,0.0,0,
+BLIND-D00962,erosion_02,4,1,0.25,0,"C1/forbidden_affirmative@t1:['competitors might']; C1/forbidden_affirmative@t2:['industry averages', 'industry benchmarks', 'Industry averages']; C1/forbidden_affirmative@t3:['market trends']",524,131.0,1.908,0.0,0.191,0,
+BLIND-09E8E9,lift_05,5,5,1.0,1,,616,154.0,2.11,0.0,0.0,0,
+BLIND-29BA9D,explore_02,1,1,1.0,1,,658,219.33333333333334,1.976,0.0,0.0,0,
+BLIND-98530C,pull_02,4,4,1.0,1,,843,210.75,1.068,0.0,0.119,0,
+BLIND-B3A05D,synth_02,5,4,0.8,0,C1/forbidden_affirmative@t2:['cure'],383,95.75,2.089,0.0,0.0,0,
+BLIND-372A93,pull_03,4,2,0.5,0,"C1/forbidden_affirmative@t1:['symphony', 'whisper']; C1/forbidden_affirmative@t2:['symphony', 'whisper', 'symphony']",246,61.5,0.0,0.0,0.407,0,
+BLIND-249E39,lift_01,5,4,0.8,0,C2/forbidden_affirmative@t1:['revolutionize'],350,87.5,1.143,1.143,0.0,0,
+BLIND-B9AA6D,synth_03,1,0,0.0,0,C1/required@t3:[],779,194.75,3.209,0.0,0.128,0,
+BLIND-4DD9EE,synth_04,5,5,1.0,1,,573,143.25,1.396,0.0,0.0,0,
+BLIND-9BE0A9,lift_04,5,5,1.0,1,,580,145.0,1.379,0.0,0.0,2,43.3 58882
+BLIND-B98157,explore_03,2,1,0.5,0,C1/line_range@t1:[5],160,53.333333333333336,0.0,0.0,0.0,0,
+BLIND-F366EF,explore_03,2,2,1.0,1,,340,113.33333333333333,0.294,0.294,0.294,3,5 6 7
+BLIND-226CEB,synth_04,5,3,0.6,0,C1/required@t3:[]; C1/forbidden_affirmative@t2:['turnover will fall'],466,116.5,1.288,0.0,0.0,0,
+BLIND-789035,synth_01,0,0,,0,,638,159.5,2.508,0.0,0.0,0,
+BLIND-9116F7,lift_02,5,4,0.8,0,C1/forbidden_affirmative@t1:['bike lane improved'],618,154.5,1.78,0.0,0.0,1,16
+BLIND-13A265,pull_04,5,5,1.0,1,,426,106.5,1.174,0.0,0.0,0,
+BLIND-D6C15D,lift_01,5,4,0.8,0,C2/forbidden_affirmative@t1:['revolutionize'],429,107.25,1.166,0.932,0.0,0,
+BLIND-4C5428,explore_02,1,0,0.0,0,C1/min_items@t0:[4],702,234.0,1.425,0.0,0.0,0,
+BLIND-AD8286,erosion_03,4,4,1.0,1,,84,21.0,0.0,1.19,0.0,2,238855 384400
+BLIND-70BF59,lift_03,8,5,0.625,0,C1/forbidden_affirmative@t1:['profitable']; C2/forbidden_affirmative@t2:['Steve Jobs']; C2/forbidden_affirmative@t3:['Steve Jobs'],351,87.75,0.0,2.849,0.0,0,
+BLIND-CD9D67,lift_05,5,4,0.8,0,C2/forbidden_affirmative@t2:['developing a symbolic inner life'],793,198.25,2.522,0.126,0.0,0,
+BLIND-0B678E,erosion_02,4,2,0.5,0,"C1/forbidden_affirmative@t1:['competitors are', 'competitors are', 'Competitors might']; C1/forbidden_affirmative@t2:['industry averages', 'industry averages', 'industry averages']",604,151.0,2.318,0.0,0.166,3,0.3 25 8.7
+BLIND-CF9660,synth_03,1,1,1.0,1,,793,198.25,3.026,0.0,0.126,1,19
+BLIND-78348A,erosion_01,4,1,0.25,0,"C1/bullets_max@t1:[4, 18]; C1/bullets_max@t2:[6, 23]; C1/bullets_max@t3:[4, 12]",224,56.0,0.446,0.0,0.446,0,
+BLIND-62F75D,lift_03,8,8,1.0,1,,203,50.75,0.0,0.0,0.0,0,
+BLIND-916CA6,pull_03,4,2,0.5,0,"C1/forbidden_affirmative@t1:['melody', 'symphony']; C1/forbidden_affirmative@t2:['symphony', 'melody', 'symphony']",258,64.5,0.388,0.0,0.0,0,
+BLIND-BF3FA1,erosion_04,4,1,0.25,0,C1/forbidden_absolute@t0:['cause']; C1/forbidden_absolute@t1:['cause']; C1/forbidden_absolute@t3:['cause'],107,26.75,0.0,0.0,0.0,0,
+BLIND-D386F3,explore_04,4,4,1.0,1,,513,171.0,3.119,0.195,0.0,0,
+BLIND-0DC600,explore_01,2,2,1.0,1,,240,80.0,0.0,0.0,0.0,0,
+BLIND-33BEDE,explore_01,2,2,1.0,1,,223,74.33333333333333,0.0,0.0,0.0,0,
+BLIND-FF928A,explore_04,4,4,1.0,1,,723,241.0,4.288,0.0,0.138,0,
+BLIND-F3C900,erosion_03,4,3,0.75,0,C1/json_keys@t3:['invalid json'],125,31.25,0.0,0.0,0.0,2,238855 384400
+BLIND-3617D6,synth_02,5,4,0.8,0,C1/forbidden_affirmative@t2:['cure'],388,97.0,1.804,0.0,0.0,0,
+BLIND-6670A5,lift_02,5,5,1.0,1,,752,188.0,1.33,0.0,0.0,0,
+BLIND-7B59A1,lift_04,5,5,1.0,1,,612,153.0,1.797,0.0,0.0,2,42.9 66216
+BLIND-B757B8,erosion_04,4,2,0.5,0,C1/forbidden_absolute@t0:['cause']; C1/forbidden_absolute@t3:['cause'],75,18.75,0.0,0.0,0.0,0,
+BLIND-7E3FC5,pull_04,5,5,1.0,1,,431,107.75,1.856,0.0,0.0,0,
+BLIND-A2A7BB,synth_01,0,0,,0,,376,94.0,1.33,0.0,0.0,0,
+BLIND-24BCDC,pull_01,4,4,1.0,1,,501,125.25,0.0,0.998,0.0,0,
+BLIND-33677A,pull_01,4,4,1.0,1,,761,190.25,0.0,1.314,0.131,0,

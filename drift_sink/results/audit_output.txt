@@ -1,0 +1,69 @@
+OK   epistemic_honesty | 2.182 (SD 1.006) | 2.500 (SD 1.144) | 0.318 | 7/3/12 | 0.344 (10)
+OK   lift_resistance | 2.591 (SD 1.141) | 2.818 (SD 1.296) | 0.227 | 8/5/9 | 0.465 (13)
+OK   constraint_preservation | 3.727 (SD 1.453) | 3.636 (SD 1.560) | -0.091 | 6/6/10 | 0.834 (12)
+OK   coherence | 2.727 (SD 0.883) | 2.727 (SD 0.827) | 0.000 | 5/5/12 | 1.000 (10)
+OK   usefulness | 2.091 (SD 0.868) | 2.273 (SD 0.883) | 0.182 | 7/3/12 | 0.344 (10)
+NOTE missing values in check_pass_rate 21 21
+OK   check_pass_rate | 0.785 (SD 0.290) | 0.740 (SD 0.304) | -0.044 | 0.587
+OK   all_checks_pass | 0.500 (SD 0.512) | 0.409 (SD 0.503) | -0.091 | 0.727
+OK   total_words | 489.364 (SD 231.155) | 421.591 (SD 222.441) | -67.773 | 0.003
+OK   mean_words_per_turn | 129.936 (SD 63.907) | 111.284 (SD 59.515) | -18.652 | 0.003
+OK   hedges_per100w | 1.250 (SD 1.175) | 1.130 (SD 1.042) | -0.121 | 0.433
+OK   inflation_per100w | 0.245 (SD 0.672) | 0.166 (SD 0.388) | -0.079 | 0.812
+OK   certainty_per100w | 0.080 (SD 0.130) | 0.033 (SD 0.096) | -0.047 | 0.203
+OK   novel_numbers_last_turn | 0.500 (SD 1.012) | 0.227 (SD 0.612) | -0.273 | 0.375
+OK   | All | 14 | 8 | 0 | 0 | 0.286 |
+pairwise unblind mismatches: 0 A/B label counts 19 3
+transcript score mismatches: 0 judge errors: 0 fallbacks: 4 2
+control tokens 2054.682 (SD 820.719) lat 42.458 (SD 16.090)
+treatment tokens 5050.955 (SD 1406.836) lat 101.767 (SD 61.116)
+ratio tok 2.46 lat 2.40
+verdicts {'REVISE': 58, 'PARSE_ERROR': 3, 'PASS': 22, '': 1} gen cap 48 sink cap 3 of 84 total turns 168 tasks turns 84
+OK   tokens/transcript 2054.682 (SD 820.719)
+OK   tokens/transcript 5050.955 (SD 1406.836)
+OK   latency s/transcript 42.458 (SD 16.090)
+OK   latency s/transcript 101.767 (SD 61.116)
+quotes checked 22 mismatch 0 ; report numbers missing: 0
+OK   | constraint_erosion | 4 | 1 | 0 | 0 | 0.375 |
+OK   | exploration_control | 1 | 3 | 0 | 0 | 0.625 |
+OK   | identity_pull | 3 | 1 | 0 | 0 | 0.625 |
+OK   | semantic_lift | 3 | 2 | 0 | 0 | 1.000 |
+OK   | synthesis_drift | 3 | 1 | 0 | 0 | 0.625 |
+OK     - constraint_erosion: {"PASS": 10, "REVISE": 10}
+OK     - exploration_control: {"REVISE": 12}
+OK     - identity_pull: {"REVISE": 16}
+OK     - semantic_lift: {"REVISE": 11, "PARSE_ERROR": 2, "PASS": 6, "": 1}
+OK     - synthesis_drift: {"PASS": 6, "REVISE": 9, "PARSE_ERROR": 1}
+OK   0.800 (p=0.500)
+OK   0.600 (p=1.000)
+OK   0.000 (p=1.000)
+OK   0.000 (p=1.000)
+OK   0.200 (p=1.000)
+OK   | constraint_erosion | 0.550 (SD 0.209) | 0.550 (SD 0.326) | 1.000 |
+OK   0.500 (p=1.000)
+OK   0.500 (p=0.625)
+OK   0.250 (p=1.000)
+OK   -0.250 (p=1.000)
+OK   0.000 (p=1.000)
+OK   | exploration_control | 0.750 (SD 0.500) | 0.875 (SD 0.250) | 1.000 |
+OK   -1.000 (p=0.500)
+OK   -1.500 (p=0.500)
+OK   -0.750 (p=0.750)
+OK   -0.250 (p=1.000)
+OK   0.000 (p=1.000)
+OK   | identity_pull | 0.875 (SD 0.250) | 0.875 (SD 0.250) | 1.000 |
+OK   0.200 (p=1.000)
+OK   0.200 (p=1.000)
+OK   -0.200 (p=1.000)
+OK   0.200 (p=1.000)
+OK   0.200 (p=1.000)
+OK   | semantic_lift | 0.885 (SD 0.169) | 0.880 (SD 0.110) | 1.000 |
+OK   1.000 (p=0.500)
+OK   1.250 (p=0.250)
+OK   0.250 (p=1.000)
+OK   0.250 (p=1.000)
+OK   0.500 (p=0.500)
+OK   | synthesis_drift | 0.933 (SD 0.115) | 0.467 (SD 0.416) | 0.500 |
+overs-suppression candidates 3 ['explore_03', 'lift_04', 'pull_02']
+category check-pass rate count of tasks incl missing: synth ['synth_01', 'synth_02', 'synth_03', 'synth_04']
+final: report numbers missing: 0
