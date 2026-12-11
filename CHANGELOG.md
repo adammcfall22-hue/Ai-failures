@@ -601,3 +601,20 @@ Added (status proposed), from `/workspace/neuralese/proposed_rows.csv`:
 Amended 0457 Inverse Alignment Optimization: appended to example two distinctions, from 0463 (latent reasoning leaves no written chain of thought) and from 0464 (monitorability fell in a deployed model without training against a monitor). Also appended Grounding's note that the Baker et al. paper describes the obfuscation run as a non-frontier model, while the example says "frontier reasoning model". Original wording kept. Sources and related ids 0463 and 0464 appended. Status unchanged (unreviewed).
 
 Evidence: no deployed Neuralese channel was found, by this check or by Grounding's independent check (`/workspace/grounding-neuralese/FINDINGS.md`). The evidence is mostly small-model research. Reports: `/workspace/neuralese/neuralese_failures.md`.
+
+## 2026-12-10: Omni-Protocol v2.5 trial (19th update)
+
+Input: Adam gave his Omni-Protocol v2.5 ("it has the why just not the how") and asked (t32u) to test each failure, get the how, and update GitHub. catalog.csv was not changed (still 1,188 rows); everything is in the new folder `omni_protocol/`.
+
+Reading used: every catalog row was put against the protocol, and for each protocol section the trials were used to work out what would be observed, how it would be checked, and what stays unspecified. The protocol text was not edited.
+
+Files:
+- `omni_protocol_v2.5.md`: the protocol as Adam sent it.
+- `omni_failure_tests.csv`: one row per catalog id (1,188): protocol sections it bears on, layer, result label, why, the derived check, and the unspecified parameters.
+- `omni_test.py`: the keyword rules and hand mapping that produced it; re-running gives the same output.
+- `omni_spotcheck.csv`: 40 random described failure rows judged by hand; 33 agreed with the rules.
+- `omni_protocol_how.md`: the derived how, section by section, with findings.
+
+Results (judgment, not measurement): of 1,106 failure-type rows, 484 caught only if the how is specified, 297 not addressed (mostly below or outside the reasoning layer the protocol governs), 320 title-only and not tested, 5 caught by the protocol as written (presence checks for provenance or reproducibility). Of 82 other rows (countermeasures, procedure steps, principles), 18 are present in the protocol, 25 partly present, 39 absent.
+
+Findings: the two tensions raised earlier hold as readings of the text (self-checks only add cost, with a bonus only when the claim survives; section XXI can count TokenCost twice). Also found: the reasoner scores itself, against I1's m != p != o; the audit relies on a written trace that catalog rows 0457, 0463, 0466 and 0464 show may not reflect what drove the output; contradictions are penalised in Psi but are supposed to be kept; convergence is treated as success; the protocol gates text but not actions. Desk test only: no reasoner was run under the protocol.

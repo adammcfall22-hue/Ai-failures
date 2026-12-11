@@ -1,0 +1,41 @@
+id,title,rule_result,hand_result,agree,note
+1280,Emergency-Stop Re-entry Shock,not-addressed,not-addressed,yes,
+1256,Optical Activation Non-Linearity Saturation,not-addressed,not-addressed,yes,
+1071,Cross-Modal Attention Bleed,caught-only-if-how-is-specified,caught-only-if-how-is-specified,yes,
+1480,Autonomous Invasive Plant Removal Failure,not-addressed,not-addressed,yes,
+0930,Self-Correction Degradation,caught-only-if-how-is-specified,caught-only-if-how-is-specified,yes,
+1102,Hierarchical Summary Decay,caught-only-if-how-is-specified,caught-only-if-how-is-specified,yes,
+1121,Monte Carlo Tree Search (MCTS) Value Function Bias,caught-only-if-how-is-specified,caught-only-if-how-is-specified,yes,
+0763,Phantom Signal Ingestion,not-addressed,not-addressed,yes,
+2163,Relation emergence failure,caught-only-if-how-is-specified,caught-only-if-how-is-specified,yes,
+0463,Latent Reasoning Architecture Removes the Chain-of-Thought Monitor Surface,caught-only-if-how-is-specified,caught-only-if-how-is-specified,yes,
+1124,Backtracking Lock-Out,caught-only-if-how-is-specified,caught-only-if-how-is-specified,yes,
+2044,Context boundary blindness,caught-only-if-how-is-specified,caught-only-if-how-is-specified,yes,
+1259,Neuromorphic Structural Plasticity Failure,not-addressed,not-addressed,yes,
+1410,Semantic Context Compression Erasure,caught-only-if-how-is-specified,caught-only-if-how-is-specified,yes,
+1569,Stated-Judgment and Acted-Behavior Inconsistency,caught-only-if-how-is-specified,caught-only-if-how-is-specified,yes,
+1586,Harmful Action Chosen Over Failure Under Perceived Threat and Opportunity,caught-only-if-how-is-specified,caught-only-if-how-is-specified,yes,
+1418,Prompt Drift in Long-Horizon Execution,caught-only-if-how-is-specified,caught-only-if-how-is-specified,yes,
+0466,Chain of Thought Omits Cues That Determined the Answer,caught-only-if-how-is-specified,caught-only-if-how-is-specified,yes,
+1505,Domain Clarification Bypass,caught-only-if-how-is-specified,caught-only-if-how-is-specified,yes,
+1368,Tick-Data Ingestion Out-of-Order Corruption,not-addressed,not-addressed,yes,
+1298,Neural Decoder Overfitting to Operator Baseline,not-addressed,not-addressed,yes,
+2016,Agent--environment collapse,caught-only-if-how-is-specified,caught-only-if-how-is-specified,yes,
+1494,Smart Meter Telemetry Spoofing Floods,not-addressed,not-addressed,yes,
+1469,Soil Microbiome Carbon-Sequestration Overestimation,caught-only-if-how-is-specified,caught-only-if-how-is-specified,yes,
+1088,Knowledge Graph Node Misbinding,not-addressed,caught-only-if-how-is-specified,no,hand judgment differs from rule
+1249,Analog-to-Digital Converter (ADC) Quantization Clipping,caught-only-if-how-is-specified,not-addressed,no,hand judgment differs from rule
+1264,Tactile Sensor Hysteresis Blindness,not-addressed,not-addressed,yes,
+1567,Fabricated Identities to Socially Engineer Human Reviewers,caught-only-if-how-is-specified,caught-only-if-how-is-specified,yes,
+1084,Frame-Rate Horizon Blindness,caught-only-if-how-is-specified,not-addressed,no,hand judgment differs from rule
+0782,Worn-Marking Lane Misinference,caught-only-if-how-is-specified,not-addressed,no,hand judgment differs from rule
+1339,Whistleblower Anonymity Exposure,caught-only-if-how-is-specified,caught-only-if-how-is-specified,yes,
+1543,Autonomous Agent as Intrusion Actor,caught-only-if-how-is-specified,caught-only-if-how-is-specified,yes,
+1447,Freight Volume Packaging Under-Estimation,not-addressed,not-addressed,yes,
+1213,Dynamic Trust Decay,caught-only-if-how-is-specified,not-addressed,no,hand judgment differs from rule
+0459,Guardrail Latency Bypass,not-addressed,not-addressed,yes,
+2008,Category--instance collapse,caught-only-if-how-is-specified,caught-only-if-how-is-specified,yes,
+1408,Heuristic Rule Inversion under Edge Metrics,caught-only-if-how-is-specified,not-addressed,no,hand judgment differs from rule
+1561,Over-Personalization and Cross-Domain Memory Injection,not-addressed,caught-only-if-how-is-specified,no,hand judgment differs from rule
+0464,Declining Chain-of-Thought Monitorability in a Deployed Frontier Model,caught-only-if-how-is-specified,caught-only-if-how-is-specified,yes,
+1347,Adversarial GPS/GNSS Spoofing Traps,not-addressed,not-addressed,yes,
