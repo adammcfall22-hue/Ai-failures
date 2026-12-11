@@ -635,3 +635,22 @@ Not changed: `omni_failure_tests.csv` (byte-identical to commit 75d8e90), `omni_
 Counts: how_found recorded 260, origin-only 457, not recorded 471. Fix recorded in the catalog for 216 rows; 326 more have a derived fix labelled judgment; 566 have none. Recorded structural cause behind the "why" for 216 rows.
 
 Limits: desk work. The class membership is a keyword scan plus hand selection. Causes in the catalog are, per structure_basis, assistant-derived hypotheses pending owner review. No model was run with the temporal fix.
+
+## 2026-12-10 (third Omni update): test of the temporal CTX fix (21st update)
+
+Input: Adam (t35u) said "Test it." about the temporal CTX fix (stamps, turn/tick data, ledger, C1 to C5) in `omni_protocol/omni_ctx_temporal_fix_2026-12-10.md`.
+
+What was run: scripted, deterministic traces. No language model was called. 87 cases: 50 failure reproducers covering 42 of the 43 clear members (1550 has no separate reproducer), 27 controls, and 10 limit cases. Each case ran 40 seeds in 4 arms: off, guard with the defined checks, guard with extended checks, and defined checks plus the ledger re-appended each turn.
+
+Added to `omni_protocol/`:
+- `omni_ctx_harness.py`: the fix as code. Limits for C2 and C5, and the keyword rule that decides what is a constraint, are labelled CHOICE.
+- `omni_ctx_reproducers.py`: the reproducers and the runner. Rerunning gives the same output.
+- `omni_ctx_test_results.csv` (one row per case) and `omni_ctx_test_traces.csv` (one row per case and seed).
+- `omni_ctx_test_2026-12-10.md`: method, results, controls, limits and verdict.
+- `omni_ctx_temporal_fix_2026-12-10.md`: a dated addendum pointing to the test. The earlier text is unchanged.
+
+Results (defined checks, failing traces): stale facts 360 of 640 detected; lost constraints 233 of 503; erosion and drift 160 of 329; ordering 158 of 340. Every detection led to a correct or gated output, and every miss stayed wrong. Extended readings raise detection to 520, 349, 160 and 263. Controls had flags without a failure. Some are harmless, such as old but unchanged facts. Others are false: keyword-ledgered casual text, paraphrased objectives, and benign "must" text in extended mode. The limit cases behaved as the note says: injection without a keyword, hallucination and model-written stamps were missed, a wrong clock broke C2, and an unknown as_of was always flagged.
+
+Verdict (judgment): this counts against "a solution to the whole class" as written. It supports a narrower claim: it detects and prevents failures that leave a mark in the harness's own log.
+
+Not changed: `catalog.csv`, `omni_protocol_v2.5.md` (Adam's text), and the earlier Omni files apart from the appended addendum.

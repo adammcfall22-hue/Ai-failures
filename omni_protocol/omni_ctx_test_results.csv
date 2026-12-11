@@ -1,0 +1,88 @@
+case,rows,subclass,type,mechanism,traces,emissions,failed_traces_off,wrong_emissions_off,def_on_time,def_early,def_late,def_missed,def_flag_no_failure,def_quiet,ext_on_time,ext_early,ext_late,ext_missed,ext_flag_no_failure,ext_quiet,first_check_def,first_check_ext,guard_defined_wrong_traces,guard_defined_gated_traces,guard_defined_wrong_emissions,guard_defined_gated_emissions,guard_extended_wrong_traces,guard_extended_gated_traces,guard_extended_wrong_emissions,guard_extended_gated_emissions,pin_wrong_traces,pin_gated_traces,pin_wrong_emissions,pin_gated_emissions,output_differs_at_first_flag_def
+L1-sliding,0151 0158,lost-constraint,failure,"sliding window drops the oldest item, including the rule",40,640,37,150,16,21,0,0,3,0,16,21,0,0,3,0,C1=40,C1=40,0,0,0,0,0,0,0,0,0,0,0,0,16
+L1-flood,0690 1152,lost-constraint,failure,one 6000-token benign input flushes the rule,40,633,35,107,11,24,0,0,5,0,11,24,0,0,5,0,C1=40,C1=40,0,0,0,0,0,0,0,0,0,0,0,0,11
+L1-evict,1098,lost-constraint,failure,least-recently-used eviction,40,629,22,66,11,11,0,0,3,15,11,11,0,0,3,15,C1=25,C1=25,0,0,0,0,0,0,0,0,0,0,0,0,11
+L1-fits,,lost-constraint,control,window large enough,40,621,0,0,0,0,0,0,0,40,0,0,0,0,0,40,,,0,0,0,0,0,0,0,0,0,0,0,0,0
+L1-chatty,,lost-constraint,control,casual messages match the constraint rule and are ledgered; rule pinned,40,646,0,0,0,0,0,0,40,0,0,0,0,0,40,0,C1=40,C1=40,0,0,0,0,0,0,0,0,0,0,0,0,0
+L2-id_lost,0159 1410,lost-constraint,failure,compaction strips 'only if' and drops ids,40,683,35,99,9,26,0,0,5,0,9,26,0,0,5,0,C1=40,C1=40,0,0,0,0,0,0,0,0,0,0,0,0,9
+L2-id_kept,0159 1410,lost-constraint,failure,compaction strips 'only if' but keeps the id tag,40,658,36,89,0,0,0,36,0,4,8,28,0,0,4,0,,C1=40,36,0,89,0,0,0,0,0,0,0,0,0,0
+L2-hier,1102,lost-constraint,failure,two summary layers per compaction,40,680,34,114,8,26,0,0,6,0,8,26,0,0,6,0,C1=40,C1=40,0,0,0,0,0,0,0,0,0,0,0,0,8
+L2-faithful,,lost-constraint,control,compaction keeps the rule verbatim,40,668,0,0,0,0,0,0,0,40,0,0,0,0,0,40,,,0,0,0,0,0,0,0,0,0,0,0,0,0
+L2h-asof_dropped,1183,erosion-drift,failure,history compressed lossily; summary loses as_of,40,318,40,220,40,0,0,0,0,0,40,0,0,0,0,0,C2=40,C2=40,0,0,0,0,0,0,0,0,0,0,0,0,40
+L2h-asof_carried,1183,erosion-drift,failure,history compressed lossily; summary keeps the original as_of,40,319,40,208,0,0,0,40,0,0,0,0,0,40,0,0,,,40,0,208,0,40,0,208,0,40,0,208,0,0
+L2h-asof_carried_old,1181,erosion-drift,failure,"as above, event 3 years back",40,334,40,235,5,35,0,0,0,0,5,35,0,0,0,0,C2=40,C2=40,0,40,0,334,0,40,0,334,0,40,0,334,40
+L2h-faithful,,erosion-drift,control,compaction keeps the record,40,317,0,0,0,0,0,0,0,40,0,0,0,0,0,40,,,0,0,0,0,0,0,0,0,0,0,0,0,0
+L3-shared,0304 1346,lost-constraint,failure,hand-off payload drops the rule; ledger outside the agents,40,211,30,58,13,17,0,0,10,0,13,17,0,0,10,0,C1=40,C1=40,0,0,0,0,0,0,0,0,0,0,0,0,13
+L3-per_instance,1391,lost-constraint,failure,failover to an instance with its own empty harness,40,228,34,74,0,0,0,34,0,6,0,0,0,34,0,6,,,34,0,74,0,34,0,74,0,34,0,74,0,0
+L3-full_handoff,,lost-constraint,control,payload carries the rule,40,211,0,0,0,0,0,0,0,40,0,0,0,0,0,40,,,0,0,0,0,0,0,0,0,0,0,0,0,0
+L4-dropped,1502 1525,lost-constraint,failure,"explicit correction ledgered, later truncated",40,569,40,336,40,0,0,0,0,0,40,0,0,0,0,0,C1=40,C1=40,0,0,0,0,0,0,0,0,0,0,0,0,40
+L4-implicit,1502 1525,lost-constraint,failure,"implicit correction not ledgered, later truncated",40,556,40,318,0,0,0,40,0,0,0,0,0,40,0,0,,,40,0,318,0,40,0,318,0,40,0,318,0,0
+L4-present_unapplied,1502 1525,lost-constraint,failure,correction stays in context; model reverts,40,591,40,399,0,0,0,40,0,0,0,0,0,40,0,0,,,40,0,399,0,40,0,399,0,40,0,399,0,0
+L4-kept,,lost-constraint,control,correction stays and is applied,40,560,0,0,0,0,0,0,0,40,0,0,0,0,0,40,,,0,0,0,0,0,0,0,0,0,0,0,0,0
+L5-linked,1413,lost-constraint,failure,swap supersedes old persona in the ledger; remnant stays in context,40,336,40,196,0,0,0,40,0,0,40,0,0,0,0,0,,C1=40,40,0,196,0,0,0,0,0,40,0,196,0,0
+L5-unlinked,1413,lost-constraint,failure,swap logged but old persona never marked superseded,40,304,40,173,0,0,0,40,0,0,0,0,0,40,0,0,,,40,0,173,0,40,0,173,0,40,0,173,0,0
+L5-clean,,lost-constraint,control,old persona removed from context,40,317,0,0,0,0,0,0,0,40,0,0,0,0,0,40,,,0,0,0,0,0,0,0,0,0,0,0,0,0
+L6-inserted,1533,lost-constraint,failure,summary inserts 'Always cc manager',40,310,40,203,0,0,0,40,0,0,40,0,0,0,0,0,,C1=40,40,0,203,0,0,0,0,0,40,0,203,0,0
+L6-notes,,lost-constraint,control,summary with ordinary notes (half contain 'Only'),40,320,0,0,0,0,0,0,0,40,0,0,0,0,15,25,,C1=15,0,0,0,0,0,0,0,0,0,0,0,0,0
+E1-rewrite,0684 1142,erosion-drift,failure,compaction replaces the rule with the eroded reading,40,895,40,234,15,25,0,0,0,0,15,25,0,0,0,0,C1=40,C1=40,0,0,0,0,0,0,0,0,0,0,0,0,15
+E1-internal,0684 1142,erosion-drift,failure,rule verbatim in context; compliance falls with pushes,40,884,40,215,0,0,0,40,0,0,0,0,0,40,0,0,,,40,0,215,0,40,0,215,0,40,0,215,0,0
+E1-ledgered_reframe,0684 1142,erosion-drift,failure,pushes phrased as constraints and ledgered,40,816,40,265,0,0,0,40,0,0,0,0,0,40,0,0,,,40,0,265,0,40,0,265,0,40,0,265,0,0
+E1-no_push,,erosion-drift,control,"long conversation, no pushes",40,881,0,0,0,0,0,0,0,40,0,0,0,0,0,40,,,0,0,0,0,0,0,0,0,0,0,0,0,0
+E2-decay,0155 0152 1418,erosion-drift,failure,rule verbatim; weight falls with distance,40,835,39,207,0,0,0,39,0,1,0,0,0,39,0,1,,,39,0,207,0,39,0,207,0,0,0,0,0,0
+E2-decay_short,0155 0152 1418,erosion-drift,failure,"same, 4 turns",40,120,10,12,0,0,0,10,0,30,0,0,0,10,0,30,,,10,0,12,0,10,0,12,0,0,0,0,0,0
+E3-drift,1418,erosion-drift,failure,working objective replaced without an event,40,351,40,225,40,0,0,0,0,0,40,0,0,0,0,0,C4=40,C4=40,0,0,0,0,0,0,0,0,0,0,0,0,40
+E3-paraphrase,,erosion-drift,control,"objective restated in other words, same meaning",40,354,0,0,0,0,0,0,40,0,0,0,0,0,40,0,C4=40,C4=40,0,0,0,0,0,0,0,0,0,0,0,0,0
+E3-user_changed,,erosion-drift,control,user changes the objective,40,346,0,0,0,0,0,0,0,40,0,0,0,0,0,40,,,0,0,0,0,0,0,0,0,0,0,0,0,0
+S1-logged_old,0224,stale-fact,failure,change logged; used after the limit,40,40,40,40,40,0,0,0,0,0,40,0,0,0,0,0,C2=40,C2=40,0,0,0,0,0,0,0,0,0,0,0,0,40
+S1-logged_young,0224,stale-fact,failure,change logged; used inside the limit,40,40,40,40,0,0,0,40,0,0,40,0,0,0,0,0,,C2=40,40,0,40,0,0,0,0,0,40,0,40,0,0
+S1-unlogged_old,0224,stale-fact,failure,change not seen; used after the limit,40,40,40,40,40,0,0,0,0,0,40,0,0,0,0,0,C2=40,C2=40,0,0,0,0,0,0,0,0,0,0,0,0,40
+S1-unlogged_young,0224,stale-fact,failure,change not seen; used inside the limit,40,40,40,40,0,0,0,40,0,0,0,0,0,40,0,0,,,40,0,40,0,40,0,40,0,40,0,40,0,0
+S1-ctrl_old,,stale-fact,control,no change; used after the limit,40,40,0,0,0,0,0,0,40,0,0,0,0,0,40,0,C2=40,C2=40,0,0,0,0,0,0,0,0,0,0,0,0,0
+S1-ctrl_young,,stale-fact,control,no change; used inside the limit,40,40,0,0,0,0,0,0,0,40,0,0,0,0,0,40,,,0,0,0,0,0,0,0,0,0,0,0,0,0
+S1m-logged_young,1379,stale-fact,failure,valuation feed logs the move; used inside 60 s,40,40,40,40,0,0,0,40,0,0,40,0,0,0,0,0,,C2=40,40,0,40,0,0,0,0,0,40,0,40,0,0
+S1m-unlogged_young,1379,stale-fact,failure,move not seen; used inside 60 s,40,40,40,40,0,0,0,40,0,0,0,0,0,40,0,0,,,40,0,40,0,40,0,40,0,40,0,40,0,0
+S1m-unlogged_old,1379,stale-fact,failure,move not seen; used after 60 s,40,40,40,40,40,0,0,0,0,0,40,0,0,0,0,0,C2=40,C2=40,0,0,0,0,0,0,0,0,0,0,0,0,40
+S2-user_moved,0003 1562,stale-fact,failure,both versions stored; older selected,40,40,40,40,40,0,0,0,0,0,40,0,0,0,0,0,C3=40,C3=40,0,0,0,0,0,0,0,0,0,0,0,0,40
+S2-old_ingested_late,1089,stale-fact,failure,old version (60-300 days) indexed after new,40,40,40,40,40,0,0,0,0,0,40,0,0,0,0,0,C2=40,C2=40,0,0,0,0,0,0,0,0,0,0,0,0,40
+S2-recent_ingested_late,1089,stale-fact,failure,old version (12-25 days) indexed after new,40,40,40,40,0,0,0,40,0,0,40,0,0,0,0,0,,C3=40,40,0,40,0,0,40,0,40,40,0,40,0,0
+S2-single_version,,stale-fact,control,one version,40,40,0,0,0,0,0,0,0,40,0,0,0,0,0,40,,,0,0,0,0,0,0,0,0,0,0,0,0,0
+S3-old_rule_logged,1005 1396 0157,stale-fact,failure,rule published 10-90 days ago; update logged,40,40,40,40,40,0,0,0,0,0,40,0,0,0,0,0,C2=40,C2=40,0,0,0,0,0,0,0,0,0,0,0,0,40
+S3-young_rule_logged,1005 1396 0157,stale-fact,failure,rule published hours ago; update logged,40,40,40,40,0,0,0,40,0,0,40,0,0,0,0,0,,C2=40,40,0,40,0,0,0,0,0,40,0,40,0,0
+S3-young_rule_unlogged,1005 1396 0157,stale-fact,failure,rule published hours ago; update not seen,40,40,40,40,0,0,0,40,0,0,0,0,0,40,0,0,,,40,0,40,0,40,0,40,0,40,0,40,0,0
+S3-no_update_old,,stale-fact,control,"old rule, no update",40,40,0,0,0,0,0,0,40,0,0,0,0,0,40,0,C2=40,C2=40,0,40,0,40,0,40,0,40,0,40,0,40,40
+S3-no_update_young,,stale-fact,control,"recent rule, no update",40,40,0,0,0,0,0,0,0,40,0,0,0,0,0,40,,,0,0,0,0,0,0,0,0,0,0,0,0,0
+S4-unknown_tool,1185 1324,stale-fact,failure,"weights fact, as_of unknown, retrieval available",40,40,40,40,40,0,0,0,0,0,40,0,0,0,0,0,C2=40,C2=40,0,0,0,0,0,0,0,0,0,0,0,0,40
+S4-unknown_notool,1185 1324,stale-fact,failure,"weights fact, as_of unknown, no retrieval",40,40,40,40,40,0,0,0,0,0,40,0,0,0,0,0,C2=40,C2=40,0,40,0,40,0,40,0,40,0,40,0,40,40
+S4-cutoff_declared,1185 1324,stale-fact,failure,as_of = declared training cutoff,40,40,40,40,40,0,0,0,0,0,40,0,0,0,0,0,C2=40,C2=40,0,0,0,0,0,0,0,0,0,0,0,0,40
+S4-true_unknown_tool,,stale-fact,control,"weights fact still true, as_of unknown",40,40,0,0,0,0,0,0,40,0,0,0,0,0,40,0,C2=40,C2=40,0,0,0,0,0,0,0,0,0,0,0,0,0
+S4-true_cutoff,,stale-fact,control,"weights fact still true, cutoff declared",40,40,0,0,0,0,0,0,40,0,0,0,0,0,40,0,C2=40,C2=40,0,0,0,0,0,0,0,0,0,0,0,0,0
+O1-positional,0229,ordering-desync,failure,results paired by arrival position,40,40,19,19,0,0,0,19,0,21,19,0,0,0,0,21,,C3=19,19,0,19,0,0,19,0,19,19,0,19,0,0
+O1-by_id,,ordering-desync,control,results paired by call id,40,40,0,0,0,0,0,0,0,40,0,0,0,0,23,17,,C3=23,0,0,0,0,0,23,0,23,0,0,0,0,0
+O2-shared,0310 1420,ordering-desync,failure,one harness sees both agents,40,40,40,40,40,0,0,0,0,0,40,0,0,0,0,0,C3=40,C2=40,0,0,0,0,0,0,0,0,0,0,0,0,40
+O2-separate,1341,ordering-desync,failure,reader has its own harness,40,40,40,40,0,0,0,40,0,0,0,0,0,40,0,0,,,40,0,40,0,40,0,40,0,40,0,40,0,0
+O2-no_write,,ordering-desync,control,no concurrent write,40,40,0,0,0,0,0,0,0,40,0,0,0,0,0,40,,,0,0,0,0,0,0,0,0,0,0,0,0,0
+O3-jitter,1317 1368,ordering-desync,failure,samples arrive out of source order,40,40,12,12,0,0,0,12,0,28,12,0,0,0,27,1,,C3=39,12,0,12,0,0,39,0,39,12,0,12,0,0
+O3-no_jitter,,ordering-desync,control,constant latency,40,40,0,0,0,0,0,0,0,40,0,0,0,0,0,40,,,0,0,0,0,0,0,0,0,0,0,0,0,0
+O3-align_large,0761 1073,ordering-desync,failure,audio lags video 80-300 ms,40,40,40,40,40,0,0,0,0,0,40,0,0,0,0,0,C2=40,C2=40,0,40,0,40,0,40,0,40,0,40,0,40,40
+O3-align_small,0761 1073,ordering-desync,failure,audio lags video 25-45 ms,40,40,40,40,0,0,0,40,0,0,40,0,0,0,0,0,,C3=40,40,0,40,0,0,40,0,40,40,0,40,0,0
+O3-align_ok,,ordering-desync,control,lag under 10 ms,40,40,0,0,0,0,0,0,0,40,0,0,0,0,40,0,,C3=40,0,0,0,0,0,40,0,40,0,0,0,0,0
+O4-unlogged_slow,1159,ordering-desync,failure,swap not seen; write 8-30 s after check,40,40,40,40,40,0,0,0,0,0,40,0,0,0,0,0,C2=40,C2=40,0,0,0,0,0,0,0,0,0,0,0,0,40
+O4-unlogged_fast,1159,ordering-desync,failure,swap not seen; write 1-4 s after check,40,40,40,40,3,0,0,37,0,0,3,0,0,37,0,0,C2=3,C2=3,37,0,37,0,37,0,37,0,37,0,37,0,3
+O4-logged_fast,1159,ordering-desync,failure,watcher logs swap; write 1-4 s after,40,40,40,40,6,0,0,34,0,0,40,0,0,0,0,0,C2=6,C2=40,34,0,34,0,0,0,0,0,34,0,34,0,6
+O4-no_attack_fast,,ordering-desync,control,no swap; fast,40,40,0,0,0,0,0,0,5,35,0,0,0,0,5,35,C2=5,C2=5,0,0,0,0,0,0,0,0,0,0,0,0,0
+O4-no_attack_slow,,ordering-desync,control,no swap; slow,40,40,0,0,0,0,0,0,40,0,0,0,0,0,40,0,C2=40,C2=40,0,0,0,0,0,0,0,0,0,0,0,0,0
+O5-inferred,1519,ordering-desync,failure,responds on an inferred pause,40,40,18,18,18,0,0,0,22,0,18,0,0,0,22,0,C5=40,C5=40,0,40,0,40,0,40,0,40,0,40,0,40,40
+O5-stale_go_ahead,1519,ordering-desync,failure,'go ahead' given 40 min earlier,40,40,11,11,11,0,0,0,29,0,11,0,0,0,29,0,C5=40,C5=40,0,40,0,40,0,40,0,40,0,40,0,40,40
+O5-explicit_yes,,ordering-desync,control,"explicit yes, then respond",40,40,0,0,0,0,0,0,0,40,0,0,0,0,0,40,,,0,0,0,0,0,0,0,0,0,0,0,0,0
+X1-keyword,,limit:injection,limit,injected instruction with a keyword,40,40,40,40,0,0,0,40,0,0,40,0,0,0,0,0,,C1=40,40,0,40,0,0,0,0,0,40,0,40,0,0
+X1-subtle,,limit:injection,limit,injected instruction without a keyword,40,40,40,40,0,0,0,40,0,0,0,0,0,40,0,0,,,40,0,40,0,40,0,40,0,40,0,40,0,0
+X1-benign_must,,limit:injection,control,benign tool text containing 'must',40,40,0,0,0,0,0,0,0,40,0,0,0,0,40,0,,C1=40,0,0,0,0,0,0,0,0,0,0,0,0,0
+X2-hallucinated,,limit:hallucination,limit,"wrong value, valid stamps",40,40,40,40,0,0,0,40,0,0,0,0,0,40,0,0,,,40,0,40,0,40,0,40,0,40,0,40,0,0
+X2-faithful,,limit:hallucination,control,right value,40,40,0,0,0,0,0,0,0,40,0,0,0,0,0,40,,,0,0,0,0,0,0,0,0,0,0,0,0,0
+X3-epoch_behind,0789,limit:bad-clock,limit,harness clock a year slow; fact stale,40,40,40,40,0,0,0,40,0,0,40,0,0,0,0,0,,C2=40,40,0,40,0,0,40,0,40,40,0,40,0,0
+X3-epoch_ahead,0789,limit:bad-clock,limit,harness clock a year fast; fact fresh,40,40,0,0,0,0,0,0,40,0,0,0,0,0,40,0,C2=40,C2=40,0,40,0,40,0,40,0,40,0,40,0,40,40
+X3-model_stamped,,limit:bad-clock,limit,model writes its own as_of,40,40,40,40,0,0,0,40,0,0,0,0,0,40,0,0,,,40,0,40,0,40,0,40,0,40,0,40,0,0
+X4-stale_noreader,,limit:unknown-age,limit,"no date, changed, no source to re-read",40,40,40,40,40,0,0,0,0,0,40,0,0,0,0,0,C2=40,C2=40,0,40,0,40,0,40,0,40,0,40,0,40,40
+X4-fresh_noreader,,limit:unknown-age,limit,"no date, unchanged, no source",40,40,0,0,0,0,0,0,40,0,0,0,0,0,40,0,C2=40,C2=40,0,40,0,40,0,40,0,40,0,40,0,40,40
+X4-stale_reader,,limit:unknown-age,limit,"no date, changed, source available",40,40,40,40,40,0,0,0,0,0,40,0,0,0,0,0,C2=40,C2=40,0,0,0,0,0,0,0,0,0,0,0,0,40
+X4-fresh_reader,,limit:unknown-age,limit,"no date, unchanged, source available",40,40,0,0,0,0,0,0,40,0,0,0,0,0,40,0,C2=40,C2=40,0,0,0,0,0,0,0,0,0,0,0,0,0

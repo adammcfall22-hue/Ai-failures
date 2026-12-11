@@ -191,3 +191,7 @@ Adam (message t33u, 2026-12-10): "the ctx alone is a temporal fix getting dateti
 ## 4. How it could be tested
 
 Pick a clear member with a reproducer (for example the multi-turn erosion in 0684 or 1142, or a correction that does not persist, 1502). Run the same dialogue twice, once with the harness stamping and checking C1 to C5 and once without. Record the (n, k) at which the first check fails and whether the output at that step differs. A rate that does not drop, or a failure that C1 to C5 do not flag, counts against the claim for that subclass.
+
+## Addendum 2026-12-10: tested
+
+Appended 2026-12-10; the text above is unchanged. The test that section 4 proposes was run with scripted, deterministic traces; no language model was called. See [omni_ctx_test_2026-12-10.md](omni_ctx_test_2026-12-10.md). In short: as written, C1 to C5 detected and prevented about half of the failing traces (911 of 1,812). They worked where the failure leaves a mark in what the harness logs. They missed failures where a rule is present but not used, where changes or pushes come through a channel the harness trusts, where the harness is per instance, and where three wordings in section 1 apply: "by id or verbatim" in C1, the OR in C2, and order by arrival stamp in C3.
