@@ -690,3 +690,34 @@ catalog.csv: 1,192 to 1,204 rows (+12), 23 columns, ids unique and ascending, CR
 
 Added `research/public_ai_failure_catalogs_2026-12-11.md`. It covers 10 public catalogs (11 URLs counting AIID and the MIT AI Incident Tracker separately): what each does, its link, and where it is blind, with stated limitations separated from structural blind spots (judgment). Scale figures come from each project's own page or data file on 2026-12-11; where a figure could not be confirmed (an OECD AIM total, an AVID total, the AIAAIC entry count) the file says so. The MITRE ATLAS site needs JavaScript, so its counts (16 tactics, 137 techniques, 98 sub-techniques, 44 mitigations, 85 case studies) were counted from `dist/v6/ATLAS-2026.11.yaml` in mitre-atlas/atlas-data. The last section lists cross-cutting blind spots and the limits of this catalog (963 of 1,204 rows `unreviewed`, 191 `proposed`, 247 with a source URL).
 - Not changed: `catalog.csv` and every other file. The README status table near the top still shows the 1,188-row counts from an earlier commit.
+
+
+## 2026-12-11 (fourth update): unreviewed rows cross-referenced to Adam's a posteriori principles, real-world examples incl. YouTube comments (25th update)
+
+Input: Adam (t43u) asked to cross-reference the unchecked (`unreviewed`) rows against his 12 a posteriori principles and to find real-world examples on Reddit, GitHub and YouTube, marked as such. Then (t44u): "Dig through comments first then push".
+
+Backup first: `backups/20261211-163020-catalog.csv` and `backups/20261211-163020-CHANGELOG.md`. `gh-push` HEAD matched `origin/main` (c9080b1) before any edit.
+
+Added in `research/` (generated in the working folder):
+- `principles_a_posteriori_2026-12-11.md`: Adam's principles verbatim, plus how the 963 unreviewed rows map onto P1 to P12.
+- `unreviewed_crossref_2026-12-11.csv`: one line per unreviewed row (963). It records candidate principles, the mapping basis (727 heuristic keyword, 182 section-prior only, 50 manual-reviewed with examples, 4 manual with no example), 262 rows flagged `insufficient-detail`, and the matched example URLs with source type and evidence tier.
+- `unreviewed_real_world_examples_2026-12-11.md`: 86 examples organized by principle. They are 33 [GitHub issue], 1 [GitHub discussion], 20 [Reddit user report], 8 [YouTube video] and 24 [YouTube comment].
+- How examples were verified:
+  - GitHub issues were opened through the API.
+  - Reddit posts were confirmed through the search index; direct fetches of reddit.com returned 403.
+  - YouTube videos were fetched with WebFetch and checked with oEmbed.
+  - YouTube comments were pulled with yt-dlp `--write-comments`: 25 videos attempted, 21 returned metadata and 3,925 comments, 4 had 0 comments, and 4 were blocked by YouTube's bot check. No cookies or sign-in were used.
+- A hand check of 40 heuristic mappings found 26 plausible, 12 partial and 2 wrong. The heuristic mapping is triage, not review.
+
+catalog.csv: still 1,204 rows, 23 columns, ids unique and ascending, CRLF, byte-identical round trip. Appended text only; no populated cell was overwritten, `result` untouched, `status` unchanged (rows stay `unreviewed`).
+- The 50 unreviewed rows with examples received an `UPDATE 2026-12-11:` note:
+  - `example`: each item tagged [source type], evidence tier and principle ids.
+  - `source`: new URLs plus the research report link.
+  - `epistemic`: an evidence-strength caveat.
+- The 50 rows: 0151 0154 0155 0156 0159 0224 0227 0230 0451 0458 0528 0604 0844 0921 0925 0929 0930 1004 1088 1101 1131 1133 1310 1329 2002 2006 2009 2063 2157 2237 2241 2244 2346 2364 2366 2451 2460 2465 2466 2504 2533 2594 2631 2810 2883 2900 2916 2917 2954 2956.
+- Script: `add_realworld_crossref_notes.py` (working folder).
+- Limits:
+  - Reddit posts and YouTube comments are unverified individual accounts.
+  - "reproducible-bug-report" on GitHub means the reporter gave steps or logs, not that maintainers confirmed the bug.
+  - Each example is matched to the nearest unreviewed row, and some fits are approximate (noted in the report).
+  - The examples show that a pattern occurs, not how often.
