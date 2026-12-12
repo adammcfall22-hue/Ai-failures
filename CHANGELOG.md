@@ -735,3 +735,19 @@ catalog.csv: 1,204 to 1,205 rows (+1), 23 columns, ids unique and ascending, CRL
 - Placement note: each earlier batch of added rows opened a new section (LXXIII for 1598 to 1601, LXXIV for 1602 to 1613), so this row opens section LXXV rather than joining LXXIV.
 - `domain_index.csv`: one matching line for 1614 ("outside index").
 - Not changed: existing rows, `NOTES.md`, `omni_protocol/` files. The README status table near the top still shows the 1,188-row counts from an earlier commit.
+
+
+## 2026-12-11 (sixth update): published-literature evidence for the taxonomy, 130 rows annotated, no new rows (27th update)
+
+Input: Adam (t47u) asked for existing evidence for the taxonomy; after the audit, he approved adding it (pt48u: "Yes").
+
+Backup first: `backups/20261211-204938-catalog.csv` and `-CHANGELOG.md` (an identical earlier pair, `20261211-204929-*`, was made by a script run that stopped before writing anything). `gh-push` HEAD matched `origin/main` (75f64a5) before any edit.
+
+Added `research/taxonomy_evidence_audit_2026-12-11.md` and `research/taxonomy_evidence_matrix_2026-12-11.csv`: 75 published sources (28 preprint, 26 peer-reviewed, 18 empirical-benchmark, 3 incident-record; 20 were already cited somewhere in the catalog, 55 are new to the repo). Each source was opened on 2026-12-11 and the claims were string-checked against the abstract or page text actually read. The matrix maps all 87 sections to their existing and new evidence counts and remaining gaps.
+
+catalog.csv: 1,205 rows, 23 columns, no rows added or removed, ids unique and ascending, CRLF throughout, byte-identical round trip.
+- 130 existing rows got an append-only `UPDATE 2026-12-11:` note in `example`, `source` and `epistemic` (162 citations added; 10 source-to-row pairs skipped because the row already cited that URL or arXiv id). Existing text in those three fields was kept as a prefix. No other column changed in any row: `status` and `result` are untouched everywhere.
+- Statuses of the 130 rows, unchanged: 115 unreviewed, 6 proposed, 5 range-judged, 4 judged. Principle 12: evidence for a section or failure class does not verify a row's exact description and does not promote an unreviewed row. The mapping of sources to rows and to P1-P12 is the assistant's judgment, pending Adam's review.
+- Every citation is tagged [Peer-reviewed paper], [arXiv preprint], [Empirical benchmark], [Incident record] or [Empirical technical report] with its evidence_tier, venue (as seen on the arXiv record or publisher page), URL and P-ids. 30 of the rows additionally carry an "ANALOGOUS-ONLY evidence, not AI-agent-specific" flag in `epistemic` (hardware faults, algorithmic trading, chemistry, supply-chain simulation, plant-disease classifiers, power-grid state estimation, BCI, driving perception, and similar).
+- Sections with at least one scholarly-host citation in catalog.csv (strict host list: arxiv, doi, ACL, OpenReview, ACM, IEEE, USENIX, nature.com, PMC, etc.): 25 -> 70 of 87. Counting MDPI, SEC, NTSB and author- or NVIDIA-hosted copies as well: 75 of 87. 12-17 sections still carry no such URL in catalog.csv: some have no published source found (6 sections un-evidenced and 26 sparse in the audit's section 3), and for others the evidence attaches to representative rows in other sections. Section-level evidence is not row-level verification.
+- Not changed: `NOTES.md`, `README.md`, `domain_index.csv`, `omni_protocol/`.
