@@ -70,3 +70,7 @@ Ids follow the Master Domain Index (`master_domain_index.md`). Domain I is 0001â
 
 ## 2026-12-11 update (public AI failure catalogs compared)
 - `research/public_ai_failure_catalogs_2026-12-11.md`: what ten public AI failure catalogs, incident databases and taxonomies do (AIID and the MIT AI Incident Tracker, OECD AIM, AIAAIC, genai_incidents, MIT AI Risk Repository, AVID, Microsoft agentic failure-mode taxonomy v2.0, OWASP Top 10 for Agentic Applications 2026, MITRE ATLAS, jkosturko/agent-failure-key), where each is blind (stated limitations kept apart from my judgment), and the limits of this catalog beside them. Pages were opened on 2026-12-11. `catalog.csv` was not changed.
+
+## 2026-12-11 update (real-world DIY / physical-world advice harm)
+- `research/real_world_diy_advice_harm_2026-12-11.md`: real-world cases where people trusted AI advice for everyday DIY, health, foraging, food, pet, plant, home or car tasks and were harmed or suffered damage, tagged by source type and evidence tier, with harmful advice caught before injury listed separately.
+- `catalog.csv` now has 1,205 rows (+1). The new row is 1614, Everyday Physical-World Advice Harm from Context-Free Plausible Remedies (Missing Contraindications), in the new section LXXV, status `proposed`, date 2026-12-11, `result` blank. No existing row was changed. Details are in the 26th update in `CHANGELOG.md`.

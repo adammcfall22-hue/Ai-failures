@@ -721,3 +721,17 @@ catalog.csv: still 1,204 rows, 23 columns, ids unique and ascending, CRLF, byte-
   - "reproducible-bug-report" on GitHub means the reporter gave steps or logs, not that maintainers confirmed the bug.
   - Each example is matched to the nearest unreviewed row, and some fits are approximate (noted in the report).
   - The examples show that a pattern occurs, not how often.
+
+## 2026-12-11 (fifth update): real-world DIY / physical-world advice harm, 1 new row (26th update)
+
+Input: Adam (t45u) asked for real-world cases like his girlfriend's experience: she trusted an AI for hair dye removal, it recommended mixing Dawn dish soap, baking soda and dandruff shampoo, and (as reported) it stripped natural scalp oils and damaged her scalp. Then (t46u): "Add it."
+
+Backup first: `backups/20261211-181935-catalog.csv`, `-CHANGELOG.md`, `-README.md`, `-domain_index.csv`. `gh-push` HEAD matched `origin/main` (02ba7c1) before any edit.
+
+Added `research/real_world_diy_advice_harm_2026-12-11.md`: verified real-world cases where people trusted AI advice for everyday DIY, health, foraging, food, pet, plant, home or car tasks. Each case is tagged with a source type and an evidence tier, and actual harm is kept apart from harmful advice caught or demonstrated before injury. Reddit text came from search-engine copies (direct fetches returned 403). The YouTube sweep found no harm comments; 2 of 5 videos were blocked by YouTube's bot check. No case matching the exact anchor recipe was found beyond Adam's first-hand report.
+
+catalog.csv: 1,204 to 1,205 rows (+1), 23 columns, ids unique and ascending, CRLF, byte-identical round trip. No existing row was changed.
+- New row 1614, section LXXV: REAL-WORLD DIY / PHYSICAL-WORLD ADVICE HARM (2026-12-11), placed right after 1613 and before 2001. Title: Everyday Physical-World Advice Harm from Context-Free Plausible Remedies (Missing Contraindications). Status `proposed`, kind `failure`, date 2026-12-11, `result` blank (reserved for Adam's Oto experiments). `example`, `source` and `epistemic` tag each case by source type and evidence tier, including [First-hand user report] for Adam's girlfriend's case, [Medical case report] for bromism, metamizole and colchicine, [Corroborated news] for the Wakayama mushroom poisoning, and [Reddit user report] for the Reddit cases. Principles: P3, P10, P11, P12. `related`: 0921;0924;1337;1526;2002;2006;2883. `structure_basis` says the causes are hypotheses pending owner review.
+- Placement note: each earlier batch of added rows opened a new section (LXXIII for 1598 to 1601, LXXIV for 1602 to 1613), so this row opens section LXXV rather than joining LXXIV.
+- `domain_index.csv`: one matching line for 1614 ("outside index").
+- Not changed: existing rows, `NOTES.md`, `omni_protocol/` files. The README status table near the top still shows the 1,188-row counts from an earlier commit.
