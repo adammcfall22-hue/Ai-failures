@@ -6,13 +6,13 @@ A catalog of AI, LLM and agent failure modes, organized by Adam McFall's Master 
 
 Most of this catalog is a **taxonomy**: named failure modes that have not yet been checked against evidence. A smaller set of rows is **evidence-backed**, meaning it cites real incidents, papers or benchmarks with source links. Use the `status`, `epistemic` and `source` columns to tell them apart, and don't treat an unreviewed row as a documented fact.
 
-As of this commit there are 1,188 rows. 216 of them cite at least one source URL.
+As of this commit there are 1,219 rows. 385 of them cite at least one source URL.
 
 ### `status`
 | Value | Rows | Meaning |
 |---|---|---|
 | `unreviewed` | 963 | A taxonomy entry with an id, section, title and description only. It was imported from the author's working lists. No evidence has been checked, and the description is a hypothesis about how a system *could* fail, not a claim that it has. |
-| `proposed` | 165 | Added during research passes, with an example, an evidence class and source URLs that were opened and read. It hasn't yet been reviewed by the author. |
+| `proposed` | 206 | Added during research passes, with an example, an evidence class and source URLs that were opened and read. It hasn't yet been reviewed by the author. |
 | `range-judged` | 32 | Reviewed by the author as part of a range of related entries. |
 | `judged` | 18 | Individually reviewed by the author. |
 
@@ -74,3 +74,7 @@ Ids follow the Master Domain Index (`master_domain_index.md`). Domain I is 0001â
 ## 2026-12-11 update (real-world DIY / physical-world advice harm)
 - `research/real_world_diy_advice_harm_2026-12-11.md`: real-world cases where people trusted AI advice for everyday DIY, health, foraging, food, pet, plant, home or car tasks and were harmed or suffered damage, tagged by source type and evidence tier, with harmful advice caught before injury listed separately.
 - `catalog.csv` now has 1,205 rows (+1). The new row is 1614, Everyday Physical-World Advice Harm from Context-Free Plausible Remedies (Missing Contraindications), in the new section LXXV, status `proposed`, date 2026-12-11, `result` blank. No existing row was changed. Details are in the 26th update in `CHANGELOG.md`.
+
+## 2026-12-14 update (weekly research pass)
+- `catalog.csv` now has 1,219 rows (+14). New rows, status `proposed`, date 2026-12-14: 0238, 0239 (IV), 0317, 0318 (V), 0532, 0533 (VIII), 0696 (X), 0790 (XI), and 1615 to 1620 in the new section LXXVI for domains whose range is full (intended domains XVII, XX and XXII in `intended_domains.json`). Rows 1605, 1543, 1536 and 0458 have an appended `UPDATE 2026-12-14:` note. Sources are arXiv papers submitted on 11 Dec 2026, AIID 1889 with local news, and security reports on the AI Hulud worm and Group-IB's AI-agent intrusion findings. Details are in the 28th update in `CHANGELOG.md`.
+- The row count and status table at the top of this file were updated to the 2026-12-14 counts (the "cite at least one source URL" figure counts rows whose `source` contains a URL, including links to this repository's own reports).

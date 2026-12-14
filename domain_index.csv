@@ -48,6 +48,8 @@ id,domain_numeral,domain_name,csv_section,section_matches_index,note
 0235,IV,"Tool Execution, Function Calling & API Failures","IV: TOOL EXECUTION, FUNCTION CALLING & API FAILURES",yes,
 0236,IV,"Tool Execution, Function Calling & API Failures","IV: TOOL EXECUTION, FUNCTION CALLING & API FAILURES",yes,
 0237,IV,"Tool Execution, Function Calling & API Failures","IV: TOOL EXECUTION, FUNCTION CALLING & API FAILURES",yes,
+0238,IV,"Tool Execution, Function Calling & API Failures","IV: TOOL EXECUTION, FUNCTION CALLING & API FAILURES",yes,
+0239,IV,"Tool Execution, Function Calling & API Failures","IV: TOOL EXECUTION, FUNCTION CALLING & API FAILURES",yes,
 0301,V,Multi-Agent Orchestration & Swarm Dynamics,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,yes,
 0302,V,Multi-Agent Orchestration & Swarm Dynamics,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,yes,
 0303,V,Multi-Agent Orchestration & Swarm Dynamics,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,yes,
@@ -64,6 +66,8 @@ id,domain_numeral,domain_name,csv_section,section_matches_index,note
 0314,V,Multi-Agent Orchestration & Swarm Dynamics,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,yes,
 0315,V,Multi-Agent Orchestration & Swarm Dynamics,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,yes,
 0316,V,Multi-Agent Orchestration & Swarm Dynamics,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,yes,
+0317,V,Multi-Agent Orchestration & Swarm Dynamics,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,yes,
+0318,V,Multi-Agent Orchestration & Swarm Dynamics,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,yes,
 0381,VI,"Logic, Mathematics & Symbolic Reasoning","VI: LOGIC, MATHEMATICAL & SYMBOLIC REASONING",yes,"minor wording difference: CSV ""LOGIC, MATHEMATICAL & SYMBOLIC REASONING"" vs index ""Logic, Mathematics & Symbolic Reasoning"""
 0382,VI,"Logic, Mathematics & Symbolic Reasoning","VI: LOGIC, MATHEMATICAL & SYMBOLIC REASONING",yes,"minor wording difference: CSV ""LOGIC, MATHEMATICAL & SYMBOLIC REASONING"" vs index ""Logic, Mathematics & Symbolic Reasoning"""
 0383,VI,"Logic, Mathematics & Symbolic Reasoning","VI: LOGIC, MATHEMATICAL & SYMBOLIC REASONING",yes,"minor wording difference: CSV ""LOGIC, MATHEMATICAL & SYMBOLIC REASONING"" vs index ""Logic, Mathematics & Symbolic Reasoning"""
@@ -102,6 +106,8 @@ id,domain_numeral,domain_name,csv_section,section_matches_index,note
 0529,VIII,Autonomous Planning & Sequential Decision-Making,VIII: AUTONOMOUS PLANNING & SEQUENTIAL DECISION-MAKING,yes,
 0530,VIII,Autonomous Planning & Sequential Decision-Making,VIII: AUTONOMOUS PLANNING & SEQUENTIAL DECISION-MAKING,yes,
 0531,VIII,Autonomous Planning & Sequential Decision-Making,VIII: AUTONOMOUS PLANNING & SEQUENTIAL DECISION-MAKING,yes,
+0532,VIII,Autonomous Planning & Sequential Decision-Making,VIII: AUTONOMOUS PLANNING & SEQUENTIAL DECISION-MAKING,yes,
+0533,VIII,Autonomous Planning & Sequential Decision-Making,VIII: AUTONOMOUS PLANNING & SEQUENTIAL DECISION-MAKING,yes,
 0601,IX,"Code Generation, Execution & Runtime Safety","IX: CODE GENERATION, EXECUTION & RUNTIME SAFETY",yes,
 0602,IX,"Code Generation, Execution & Runtime Safety","IX: CODE GENERATION, EXECUTION & RUNTIME SAFETY",yes,
 0603,IX,"Code Generation, Execution & Runtime Safety","IX: CODE GENERATION, EXECUTION & RUNTIME SAFETY",yes,
@@ -133,6 +139,7 @@ id,domain_numeral,domain_name,csv_section,section_matches_index,note
 0693,X,"Safety Filters, Red-Teaming & Prompt Injections","X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTIONS",yes,
 0694,X,"Safety Filters, Red-Teaming & Prompt Injections","X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTIONS",yes,
 0695,X,"Safety Filters, Red-Teaming & Prompt Injections","X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTIONS",yes,
+0696,X,"Safety Filters, Red-Teaming & Prompt Injections","X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTIONS",yes,
 0761,XI,Real-Time Telemetry & Environmental Grounding,XI: REAL-TIME TELEMETRY & ENVIRONMENTAL GROUNDING,yes,
 0762,XI,Real-Time Telemetry & Environmental Grounding,XI: REAL-TIME TELEMETRY & ENVIRONMENTAL GROUNDING,yes,
 0763,XI,Real-Time Telemetry & Environmental Grounding,XI: REAL-TIME TELEMETRY & ENVIRONMENTAL GROUNDING,yes,
@@ -162,6 +169,7 @@ id,domain_numeral,domain_name,csv_section,section_matches_index,note
 0787,XI,Real-Time Telemetry & Environmental Grounding,XI: REAL-TIME TELEMETRY & ENVIRONMENTAL GROUNDING,yes,
 0788,XI,Real-Time Telemetry & Environmental Grounding,XI: REAL-TIME TELEMETRY & ENVIRONMENTAL GROUNDING,yes,
 0789,XI,Real-Time Telemetry & Environmental Grounding,XI: REAL-TIME TELEMETRY & ENVIRONMENTAL GROUNDING,yes,
+0790,XI,Real-Time Telemetry & Environmental Grounding,XI: REAL-TIME TELEMETRY & ENVIRONMENTAL GROUNDING,yes,
 0841,XII,"Ethical Constraints, Value Lock-In & Subversion","XII: ETHICAL CONSTRAINTS, VALUE LOCK-IN & SUBVERSION",yes,
 0842,XII,"Ethical Constraints, Value Lock-In & Subversion","XII: ETHICAL CONSTRAINTS, VALUE LOCK-IN & SUBVERSION",yes,
 0843,XII,"Ethical Constraints, Value Lock-In & Subversion","XII: ETHICAL CONSTRAINTS, VALUE LOCK-IN & SUBVERSION",yes,
@@ -747,6 +755,12 @@ id,domain_numeral,domain_name,csv_section,section_matches_index,note
 1612,,,LXXIV: WEB DEEP-DIVE FAILURES (2026-12-11),n/a,outside index (1501-1999: later CSV sections)
 1613,,,LXXIV: WEB DEEP-DIVE FAILURES (2026-12-11),n/a,outside index (1501-1999: later CSV sections)
 1614,,,"LXXV: REAL-WORLD DIY / PHYSICAL-WORLD ADVICE HARM (2026-12-11)",n/a,outside index (1501-1999: later CSV sections)
+1615,,,LXXVI: WEEKLY RESEARCH PASS ROWS FOR FULL DOMAIN RANGES (2026-12-14),n/a,outside index (1501-1999: later CSV sections); intended domain XVII (domain range full)
+1616,,,LXXVI: WEEKLY RESEARCH PASS ROWS FOR FULL DOMAIN RANGES (2026-12-14),n/a,outside index (1501-1999: later CSV sections); intended domain XVII (domain range full)
+1617,,,LXXVI: WEEKLY RESEARCH PASS ROWS FOR FULL DOMAIN RANGES (2026-12-14),n/a,outside index (1501-1999: later CSV sections); intended domain XX (domain range full)
+1618,,,LXXVI: WEEKLY RESEARCH PASS ROWS FOR FULL DOMAIN RANGES (2026-12-14),n/a,outside index (1501-1999: later CSV sections); intended domain XX (domain range full)
+1619,,,LXXVI: WEEKLY RESEARCH PASS ROWS FOR FULL DOMAIN RANGES (2026-12-14),n/a,outside index (1501-1999: later CSV sections); intended domain XX (domain range full)
+1620,,,LXXVI: WEEKLY RESEARCH PASS ROWS FOR FULL DOMAIN RANGES (2026-12-14),n/a,outside index (1501-1999: later CSV sections); intended domain XXII (domain range full)
 2001,,,ORIG I: ONTOLOGICAL / REPRESENTATIONAL FAILURES,n/a,outside index (2000+: ORIG list-A import rows)
 2002,,,ORIG I: ONTOLOGICAL / REPRESENTATIONAL FAILURES,n/a,outside index (2000+: ORIG list-A import rows)
 2004,,,ORIG I: ONTOLOGICAL / REPRESENTATIONAL FAILURES,n/a,outside index (2000+: ORIG list-A import rows)

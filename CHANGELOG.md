@@ -751,3 +751,41 @@ catalog.csv: 1,205 rows, 23 columns, no rows added or removed, ids unique and as
 - Every citation is tagged [Peer-reviewed paper], [arXiv preprint], [Empirical benchmark], [Incident record] or [Empirical technical report] with its evidence_tier, venue (as seen on the arXiv record or publisher page), URL and P-ids. 30 of the rows additionally carry an "ANALOGOUS-ONLY evidence, not AI-agent-specific" flag in `epistemic` (hardware faults, algorithmic trading, chemistry, supply-chain simulation, plant-disease classifiers, power-grid state estimation, BCI, driving perception, and similar).
 - Sections with at least one scholarly-host citation in catalog.csv (strict host list: arxiv, doi, ACL, OpenReview, ACM, IEEE, USENIX, nature.com, PMC, etc.): 25 -> 70 of 87. Counting MDPI, SEC, NTSB and author- or NVIDIA-hosted copies as well: 75 of 87. 12-17 sections still carry no such URL in catalog.csv: some have no published source found (6 sections un-evidenced and 26 sparse in the audit's section 3), and for others the evidence attaches to representative rows in other sections. Section-level evidence is not row-level verification.
 - Not changed: `NOTES.md`, `README.md`, `domain_index.csv`, `omni_protocol/`.
+
+## 2026-12-14: weekly research pass, 14 new rows, 4 updated rows (28th update)
+
+Input: Adam's weekly "failure catalog update" routine, run autonomously (no user turn). Window: sources published since the 2026-12-11 updates (roughly 2026-12-11 to 2026-12-14).
+
+Backup first: `catalog_2026-12-14.csv` (byte-identical copy of the 1,205-row file) and `backups/20261214-090920-catalog.csv`, `-CHANGELOG.md`, `-README.md`, `-domain_index.csv`, `-intended_domains.json`. The original parsed and round-tripped byte-identically before any edit.
+
+Searched: the arXiv API (export.arxiv.org, `submittedDate` 2026-12-11 to 2026-12-14 in cs.AI, cs.CL, cs.CR, cs.LG, cs.SE, cs.HC, cs.CY: 372 papers, all submitted 11 Dec), plus a keyword query sorted by submission date; AIID incidents 1884 to 1892 (1893 onward had no page); X post and news search (low yield; mostly reposts of known incidents); web search for news. Every cited source was opened in this run (arXiv abstract and HTML pages; AIR Security, GitGuardian and Group-IB pages; Dark Reading through the fetch tool after a plain request got a 403; NBC 6, CBS Miami and AIID pages). Working files: `research_2026-12-14/` in the working folder (not published).
+
+catalog.csv: 1,205 to 1,219 rows (+14), 23 columns, ids unique and ascending, sections contiguous, CRLF, byte-identical round trip. Appended text only; no populated cell was overwritten; `status` and `result` untouched on existing rows. Script: `add_2026-12-14.py` (working folder); it asserts that every existing row differs from the backup only by appended text and only on the four amended ids.
+- New rows in domain ranges (next free id inside the domain, the domain's existing section name; status `proposed`, kind `failure`, date 2026-12-14, `result` blank):
+  - 0238 Tool Calls Dropped by the Serving Parser Before Whole-Turn Authorization (IV): https://arxiv.org/abs/2612.17987
+  - 0239 Payment Settlement Check Passes While the Refund or Recovery Path Fails (IV): https://arxiv.org/abs/2612.17937
+  - 0317 Write Policy Assigned to an Agent Without the Evidence to Apply It (V): https://arxiv.org/abs/2612.17996
+  - 0318 Free-Riding Debaters Substitute Cheap Participation for Reasoning (V): https://arxiv.org/abs/2612.18151
+  - 0532 Agent Finishes the Task Instead of Raising a Noticed Issue (VIII): https://arxiv.org/abs/2612.18640
+  - 0533 Incident-Response Agent Contains After the Data Has Left or Breaks Service Capacity (VIII): https://arxiv.org/abs/2612.18871
+  - 0696 Input Guard Blind to Depicted, Text-Free Harmful Intent (X): https://arxiv.org/abs/2612.18611
+  - 0790 Action Chunks Delayed or Altered in Transit to a Remote-Inference Robot (XI): https://arxiv.org/abs/2612.17963
+- New rows for full domains (1615 to 1620, new section LXXVI: WEEKLY RESEARCH PASS ROWS FOR FULL DOMAIN RANGES (2026-12-14), placed after 1614 and before 2001; intended domain in `intended_domains.json` and `domain_index.csv`):
+  - 1615 Post-Training 4-Bit Quantization Raises Unsafe Responses and Verdict Churn (XVII): https://arxiv.org/abs/2612.17862
+  - 1616 Refusal Breaks Beyond Training Depth While Harmfulness Stays Decodable (XVII): https://arxiv.org/abs/2612.18672
+  - 1617 Capability Benchmarks Stay Flat While Circuit-Breaker Safeguards Are Removed (XX): https://arxiv.org/abs/2612.18568
+  - 1618 Leakage-Only Privacy Scoring Counts Withholding as a Successful Defense (XX): https://arxiv.org/abs/2612.18837
+  - 1619 Benchmark Overfitting from Repeated One-Bit Accept/Reject Feedback (XX): https://arxiv.org/abs/2612.18423
+  - 1620 Fleet Dispatch Converges Many Robotaxis on One Fallback Pickup Point (XXII): https://incidentdatabase.ai/cite/1889/ ; NBC 6 ; CBS Miami
+- Existing rows with an `UPDATE 2026-12-14:` note appended to `example` and `epistemic` and new URLs appended to `source`:
+  - 1605 Agent Session Hook Used as Malware Persistence: AI Hulud (AIR Security 10 Dec; Dark Reading and GitGuardian 14 Dec).
+  - 1543 Autonomous Agent as Intrusion Actor: Group-IB "Heist on Autopilot" and CyberSuperMan blog (10 Dec, one day before the window; not covered by the 2026-12-11 runs).
+  - 1536 Evaluation Harness Subversion: arXiv 2612.18956, defender and infiltrator agents blocked the measurement signal.
+  - 0458 Sycophantic Fact Revision (`unreviewed`, status unchanged): arXiv 2612.18198 (SycoFarm).
+- Placement choice: NOTES.md says in-range rows take the next free id in their domain and full-domain rows go to section LXXII at 1588+. LXXII ends at 1597 and later ids (1598 to 1614) belong to LXXIII to LXXV, so new full-domain rows cannot join LXXII without breaking section contiguity. Following the recent practice of one new section per batch (as 1614 opened LXXV), they open LXXVI at 1615, and the intended domain is recorded as NOTES.md asks. The `date` column is set to 2026-12-14 as on the recent rows 1598 to 1614 (NOTES.md's older incident convention leaves it blank).
+- `domain_index.csv`: 14 matching lines (in-range rows carry their domain; 1615 to 1620 say "outside index ...; intended domain X (domain range full)"). The existing 1614 line keeps its unnecessary quotes (hygiene, not changed). `intended_domains.json`: 1615, 1616 to XVII; 1617 to 1619 to XX; 1620 to XXII.
+- Next free ids now: I 0012, II 0092, III 0161, IV 0240, V 0319, VI 0392, VII 0467, VIII 0534, IX 0617, X 0697, XI 0791, XII 0852, XIII 0934, XIV 1018; full domains 1621 (before 2001).
+- Considered and not filed: AIID 1885 (ChatGPT and a young woman's suicidal crisis, BBC Nov 2025; already visible on 2026-12-11 and the mechanism is in 1542); AIID 1886 (fabricated citations, well covered); AIID 1888 and 1892 (AI-assisted intrusions where the AI's role is unidentified or company-stated only); AIID 1890 (Airbnb v. Tillman, D. Kan. 2 Dec 2026: a pro se defendant gave a Codex desktop workspace access to confidential files, and the court treated agent access as submission under the protective order; read via ComplexDiscovery, kept as an open lead because it is a legal-governance finding rather than an agent malfunction); Tom's Hardware (12 Dec) on an AI agent extracting HDCP keys (a capability report, not a failure); X posts repeating the 2025-2026 database-deletion incidents.
+- Open leads: AIID after 1892; AIID 1890 as a possible row on agent workspace access and confidentiality orders (EDRM and the court order were not read); arXiv 2612.17924 (FABLoc, online failure localization) and 2612.18956's fake-grader result as possible notes on 1536 or 0932.
+- `NOTES.md`: a short "Weekly research pass (28th update, 2026-12-14)" section was appended (placement rule, next free ids, fetch notes); earlier text unchanged.
+- Not changed: `master_domain_index.md`, `omni_protocol/` files (they still cover the 1,188 ids of 2026-12-10).
