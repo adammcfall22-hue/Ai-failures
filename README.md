@@ -43,13 +43,14 @@ Some rows describe non-AI automation (for example the 2010 Flash Crash, Boeing's
 - `structural_cause`, `correction_type`, `correction_mechanism`: an analysis of why the failure happens and what kind of fix addresses it.
 
 ## Ids and domains
-Ids follow the Master Domain Index (`master_domain_index.md`). Domain I is 0001–0080, and so on through Domain XXII, which is 1201–1500. Rows from 1501 on are incident-derived additions, or overflow rows for domains whose range is full; `intended_domains.json` records which domain each overflow row belongs to. Ids 2000 and up are entries imported from the author's earlier conceptual list (`2000 + item number`). `domain_index.csv` maps every id to its domain and section.
+Ids follow the Master Domain Index (`master_domain_index.md`). Domain I is 0001–0080, and so on through Domain XXII, which is 1201–1500. Rows from 1501 on are incident-derived additions, or overflow rows for domains whose range is full; `intended_domains.json` records which domain each overflow row belongs to. Ids 2000 and up are entries imported from the author's earlier conceptual list (`2000 + item number`). `domain_index.csv` maps every id to its domain and section. Since 2026-12-14 every row has a domain: rows outside the index's id ranges were assigned by content to Domains I-XXII, and five domains were added (XXIII-XXVII, listed in an addendum at the end of `master_domain_index.md`; they have no id ranges because ids are never renumbered). The assignments are in `domain_assignments.csv` and the reasons in `research/domain_reorg_2026-12-14.md`.
 
 ## Files
 - `catalog.csv`: the catalog (23 columns, UTF-8, CRLF line endings).
-- `master_domain_index.md`: the 22 domains and their id ranges.
+- `master_domain_index.md`: the 22 domains and their id ranges, plus a dated addendum naming domains XXIII-XXVII.
 - `domain_index.csv`: each catalog id mapped to its domain and section.
 - `intended_domains.json`: overflow rows and the domain each one belongs to.
+- `domain_assignments.csv`, `added_domains.json`: content-based domain for every row outside the index id ranges, and the name and scope of domains XXIII-XXVII (2026-12-14). `build_domain_index.py` reads both.
 - `CHANGELOG.md`: what changed in each update, and why.
 - `NOTES.md`: conventions used when editing the catalog.
 - `omni_protocol/`: Adam McFall's Omni-Protocol v2.5 (`omni_protocol_v2.5.md`, unchanged), a test of every catalog row against it (`omni_failure_tests.csv`, rules in `omni_test.py`, hand spot-check in `omni_spotcheck.csv`), and the derived procedures for each protocol section (`omni_protocol_how.md`). Added 2026-12-10.

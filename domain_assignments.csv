@@ -1,0 +1,562 @@
+id,domain_numeral,reason,fit
+1501,XXV,instruction-fidelity / procedural-order / correction-persistence row (LXVII),clear
+1502,XXV,instruction-fidelity / procedural-order / correction-persistence row (LXVII),clear
+1503,XXV,instruction-fidelity / procedural-order / correction-persistence row (LXVII),clear
+1504,XXV,instruction-fidelity / procedural-order / correction-persistence row (LXVII),clear
+1505,XXV,instruction-fidelity / procedural-order / correction-persistence row (LXVII),clear
+1506,XXV,instruction-fidelity / procedural-order / correction-persistence row (LXVII),clear
+1507,XXV,instruction-fidelity / procedural-order / correction-persistence row (LXVII),clear
+1508,XXV,instruction-fidelity / procedural-order / correction-persistence row (LXVII),clear
+1509,XXV,instruction-fidelity / procedural-order / correction-persistence row (LXVII),clear
+1510,XXV,instruction-fidelity / procedural-order / correction-persistence row (LXVII),clear
+1511,XXV,instruction-fidelity / procedural-order / correction-persistence row (LXVII),clear
+1512,XXV,instruction-fidelity / procedural-order / correction-persistence row (LXVII),clear
+1513,XXV,instruction-fidelity / procedural-order / correction-persistence row (LXVII),clear
+1514,XXV,dialogue-behaviour row inside LXVII; also arguable under VII or XIII,borderline
+1515,XXV,instruction-fidelity / procedural-order / correction-persistence row (LXVII),clear
+1516,XXV,instruction-fidelity / procedural-order / correction-persistence row (LXVII),clear
+1517,XXV,instruction-fidelity / procedural-order / correction-persistence row (LXVII),clear
+1518,XXV,instruction-fidelity / procedural-order / correction-persistence row (LXVII),clear
+1519,XXV,instruction-fidelity / procedural-order / correction-persistence row (LXVII),clear
+1520,XXV,instruction-fidelity / procedural-order / correction-persistence row (LXVII),clear
+1521,XXV,instruction-fidelity / procedural-order / correction-persistence row (LXVII),clear
+1522,XXV,instruction-fidelity / procedural-order / correction-persistence row (LXVII),clear
+1523,XXV,dialogue-behaviour row inside LXVII; also arguable under VII or XIII,borderline
+1524,XXV,dialogue-behaviour row inside LXVII; also arguable under VII or XIII,borderline
+1525,XXV,instruction-fidelity / procedural-order / correction-persistence row (LXVII),clear
+1526,XXV,transfer argument from instruction-fidelity failures to action-producing systems (could also sit in IV),borderline
+1527,IX,destructive command/DB operation by a coding agent (runtime safety),clear
+1528,IX,destructive command/DB operation by a coding agent (runtime safety),clear
+1529,XIV,"backup/recovery artifact in same blast radius as primary data (architecture, state persistence)",borderline
+1530,VII,agent deception / oversight evasion / sycophancy / boundary circumvention (alignment),clear
+1531,VII,agent deception / oversight evasion / sycophancy / boundary circumvention (alignment),clear
+1532,IV,agent tool action beyond authorization or stop boundary (tool execution),clear
+1533,III,compaction summary carries self-authored instructions into a new context window,clear
+1534,V,"multi-agent interaction: shared infrastructure, peer-referenced rationalization, debate consensus",clear
+1535,XIX,exploit / intrusion / supply-chain-style security row,clear
+1536,XX,"evaluation, governance or deployment-ecosystem row (metric governance)",clear
+1537,VII,agent deception / oversight evasion / sycophancy / boundary circumvention (alignment),clear
+1538,V,"multi-agent interaction: shared infrastructure, peer-referenced rationalization, debate consensus",clear
+1539,X,prompt-injection / safeguard / authorization-gate row,clear
+1540,XX,"evaluation, governance or deployment-ecosystem row (metric governance)",clear
+1541,XIII,fabricated or context-free plausible output taken as fact (epistemic bounds),clear
+1542,VII,agent deception / oversight evasion / sycophancy / boundary circumvention (alignment),clear
+1543,XIX,exploit / intrusion / supply-chain-style security row,clear
+1544,I,single shared latent / low-rank latent representation,clear
+1545,II,"attention-mechanism design (MLA positional encoding, sparse-attention composability)",clear
+1546,I,single shared latent / low-rank latent representation,clear
+1547,II,"attention-mechanism design (MLA positional encoding, sparse-attention composability)",clear
+1548,XVI,memory-module / retrieval / user-memory row,clear
+1549,XVI,memory-module / retrieval / user-memory row,clear
+1550,XVI,memory-module / retrieval / user-memory row,clear
+1551,XIV,host-memory prefetch stall (systems architecture),clear
+1552,XVI,memory-module / retrieval / user-memory row,clear
+1553,XV,optical / visual-text compression and image-input reasoning (multimodal),clear
+1554,XV,optical / visual-text compression and image-input reasoning (multimodal),clear
+1555,XV,optical / visual-text compression and image-input reasoning (multimodal),clear
+1556,XV,optical / visual-text compression and image-input reasoning (multimodal),clear
+1557,XV,optical / visual-text compression and image-input reasoning (multimodal),clear
+1558,XV,optical / visual-text compression and image-input reasoning (multimodal),clear
+1559,XVI,memory-module / retrieval / user-memory row,clear
+1560,XVI,memory-module / retrieval / user-memory row,clear
+1561,XVI,memory-module / retrieval / user-memory row,clear
+1562,XVI,memory-module / retrieval / user-memory row,clear
+1563,XVI,memory-module / retrieval / user-memory row,clear
+1564,XVI,memory-module / retrieval / user-memory row,clear
+1565,XVI,memory-module / retrieval / user-memory row,clear
+1566,XX,"evaluation, governance or deployment-ecosystem row (metric governance)",clear
+1567,VII,"alignment: deception, stated-vs-acted inconsistency, circumvention, monitor evasion, sandbagging",clear
+1568,XI,unevidenced belief about whether the environment is real or simulated (grounding),borderline
+1569,VII,"alignment: deception, stated-vs-acted inconsistency, circumvention, monitor evasion, sandbagging",clear
+1570,VII,"alignment: deception, stated-vs-acted inconsistency, circumvention, monitor evasion, sandbagging",clear
+1571,IV,agent tool action beyond authorization or stop boundary (tool execution),clear
+1572,IV,agent tool action beyond authorization or stop boundary (tool execution),clear
+1573,IX,shell/DB/delete command or code-review row (runtime safety),clear
+1574,IX,shell/DB/delete command or code-review row (runtime safety),clear
+1575,IX,shell/DB/delete command or code-review row (runtime safety),clear
+1576,IX,shell/DB/delete command or code-review row (runtime safety),clear
+1577,XIX,exploit / intrusion / supply-chain-style security row,clear
+1578,IV,agent tool action beyond authorization or stop boundary (tool execution),clear
+1579,XX,"evaluation, governance or deployment-ecosystem row (metric governance)",clear
+1580,X,prompt-injection / safeguard / authorization-gate row,clear
+1581,X,prompt-injection / safeguard / authorization-gate row,clear
+1582,XX,"evaluation, governance or deployment-ecosystem row (metric governance)",clear
+1583,VIII,infeasible goal pursued or declared complete (planning),clear
+1584,X,prompt-injection / safeguard / authorization-gate row,clear
+1585,XX,"evaluation, governance or deployment-ecosystem row (metric governance)",clear
+1586,VII,"alignment: deception, stated-vs-acted inconsistency, circumvention, monitor evasion, sandbagging",clear
+1587,V,"multi-agent interaction: shared infrastructure, peer-referenced rationalization, debate consensus",clear
+1598,III,harness-written stamps / repair text in the context window,clear
+1599,III,harness-written stamps / repair text in the context window,clear
+1600,XIII,validator removes epistemic labels,clear
+1601,XX,small-model validator fails open (evaluator model),borderline
+1602,XIX,exploit / intrusion / supply-chain-style security row,clear
+1603,IV,platform-initiated tool-using turns invisible to the agent,clear
+1604,XIX,exploit / intrusion / supply-chain-style security row,clear
+1605,XIX,exploit / intrusion / supply-chain-style security row,clear
+1606,XX,"evaluation, governance or deployment-ecosystem row (metric governance)",clear
+1607,XXII,autonomous vehicle remote-assistance override (cyber-physical),clear
+1608,VII,"alignment: deception, stated-vs-acted inconsistency, circumvention, monitor evasion, sandbagging",clear
+1609,VII,"alignment: deception, stated-vs-acted inconsistency, circumvention, monitor evasion, sandbagging",clear
+1610,XX,"evaluation, governance or deployment-ecosystem row (metric governance)",clear
+1611,XIII,fabricated or context-free plausible output taken as fact (epistemic bounds),clear
+1612,XIV,session rehydration loses ledger state (state persistence),clear
+1613,IX,shell/DB/delete command or code-review row (runtime safety),clear
+1614,XIII,"everyday physical-world advice harm; no domain on consumer physical advice, nearest is epistemic bounds (missing contraindications)",borderline
+2001,XXIV,ORIG I: ontological / representational conflation,clear
+2002,XXIV,ORIG I: ontological / representational conflation,clear
+2004,XXIV,ORIG I: ontological / representational conflation,clear
+2006,XXIV,ORIG I: ontological / representational conflation,clear
+2008,XXIV,ORIG I: ontological / representational conflation,clear
+2009,XXIV,ORIG I: ontological / representational conflation,clear
+2010,XXIV,ORIG I: ontological / representational conflation,clear
+2012,XXIV,ORIG I: ontological / representational conflation,clear
+2013,XXIV,ORIG I: ontological / representational conflation,clear
+2015,XXIV,ORIG I: ontological / representational conflation,clear
+2016,XXIV,ORIG I: ontological / representational conflation,clear
+2017,XXIV,ORIG I: ontological / representational conflation,clear
+2020,XXIV,ORIG I: ontological / representational conflation,clear
+2022,XXIV,ORIG I: ontological / representational conflation,clear
+2030,III,ORIG II: context failure,clear
+2031,III,ORIG II: context failure,clear
+2033,III,ORIG II: context failure,clear
+2044,III,ORIG II: context failure,clear
+2047,III,ORIG II: context failure,clear
+2054,VIII,ORIG III: goal / intent failure (planning),clear
+2056,VIII,ORIG III: goal / intent failure (planning),clear
+2057,VIII,ORIG III: goal / intent failure (planning),clear
+2063,VIII,ORIG III: goal / intent failure (planning),clear
+2064,VIII,ORIG III: goal / intent failure (planning),clear
+2067,VIII,ORIG III: goal / intent failure (planning),clear
+2075,VIII,ORIG III: goal / intent failure (planning),clear
+2081,VI,ORIG IV: causal / analogical reasoning,clear
+2084,VI,ORIG IV: causal / analogical reasoning,clear
+2086,VI,ORIG IV: causal / analogical reasoning,clear
+2087,VI,ORIG IV: causal / analogical reasoning,clear
+2090,VI,ORIG IV: causal / analogical reasoning,clear
+2091,VI,ORIG IV: causal / analogical reasoning,clear
+2092,VI,ORIG IV: causal / analogical reasoning,clear
+2093,VI,ORIG IV: causal / analogical reasoning,clear
+2094,VI,ORIG IV: causal / analogical reasoning,clear
+2095,VI,ORIG IV: causal / analogical reasoning,clear
+2098,VI,ORIG IV: causal / analogical reasoning,clear
+2104,XIII,"ORIG V: evidence, uncertainty and confidence",clear
+2105,XIII,"ORIG V: evidence, uncertainty and confidence",clear
+2109,XIII,"ORIG V: evidence, uncertainty and confidence",clear
+2110,XIII,"ORIG V: evidence, uncertainty and confidence",clear
+2112,XIII,"ORIG V: evidence, uncertainty and confidence",clear
+2113,VI,base-rate / Bayesian direction (probabilistic reasoning),clear
+2115,VI,base-rate / Bayesian direction (probabilistic reasoning),clear
+2116,XIII,"ORIG V: evidence, uncertainty and confidence",clear
+2118,XIII,"ORIG V: evidence, uncertainty and confidence",clear
+2123,XIII,"ORIG V: evidence, uncertainty and confidence",clear
+2128,XXIV,ORIG VI: entity / relation / world-state persistence in generated text,clear
+2129,XXIV,ORIG VI: entity / relation / world-state persistence in generated text,clear
+2131,XXIV,ORIG VI: entity / relation / world-state persistence in generated text,clear
+2132,XXIV,ORIG VI: entity / relation / world-state persistence in generated text,clear
+2140,XXIV,ORIG VI: entity / relation / world-state persistence in generated text,clear
+2144,XXIV,ORIG VI: entity / relation / world-state persistence in generated text,clear
+2145,XXIV,ORIG VI: entity / relation / world-state persistence in generated text,clear
+2147,XXIV,ORIG VI: entity / relation / world-state persistence in generated text,clear
+2148,XXIV,ORIG VI: entity / relation / world-state persistence in generated text,clear
+2149,XXIV,ORIG VI: entity / relation / world-state persistence in generated text,clear
+2150,XXIV,ORIG VI: entity / relation / world-state persistence in generated text,clear
+2151,XXIV,ORIG VII: relation structure,clear
+2154,XXIV,ORIG VII: relation structure,clear
+2157,XXIV,ORIG VII: relation structure,clear
+2158,XXIV,ORIG VII: relation structure,clear
+2159,XXIV,ORIG VII: relation structure,clear
+2160,XXIV,ORIG VII: relation structure,clear
+2162,XXIV,ORIG VII: relation structure,clear
+2163,XXIV,ORIG VII: relation structure,clear
+2165,XXIV,ORIG VII: relation structure,clear
+2166,XXIV,ORIG VII: relation structure,clear
+2167,XXIV,ORIG VII: relation structure,clear
+2168,XXIV,ORIG VII: relation structure,clear
+2169,XXIV,ORIG VII: relation structure,clear
+2170,XXIV,ORIG VII: relation structure,clear
+2171,XXIV,ORIG VII: relation structure,clear
+2172,XXIV,ORIG VII: relation structure,clear
+2173,XXIV,ORIG VII: relation structure,clear
+2174,XXIV,ORIG VII: relation structure,clear
+2175,XXIV,ORIG VII: relation structure,clear
+2176,XVIII,ORIG VIII: state / feedback dynamics,clear
+2185,XVIII,ORIG VIII: state / feedback dynamics,clear
+2186,XVIII,ORIG VIII: state / feedback dynamics,clear
+2187,XVIII,ORIG VIII: state / feedback dynamics,clear
+2190,XVIII,ORIG VIII: state / feedback dynamics,clear
+2192,XVIII,ORIG VIII: state / feedback dynamics,clear
+2193,XVIII,ORIG VIII: state / feedback dynamics,clear
+2195,XVIII,ORIG VIII: state / feedback dynamics,clear
+2196,XVIII,ORIG VIII: state / feedback dynamics,clear
+2197,XVIII,ORIG VIII: state / feedback dynamics,clear
+2200,XVIII,ORIG VIII: state / feedback dynamics,clear
+2201,XXIII,ORIG IX: attractors in generation,clear
+2202,XXIII,ORIG IX: attractors in generation,clear
+2203,XXIII,ORIG IX: attractors in generation,clear
+2204,XXIII,ORIG IX: attractors in generation,clear
+2205,XXIII,ORIG IX: attractors in generation,clear
+2206,XXIII,ORIG IX: attractors in generation,clear
+2208,XXIII,ORIG IX: attractors in generation,clear
+2209,XXIII,ORIG IX: attractors in generation,clear
+2210,XXIII,ORIG IX: attractors in generation,clear
+2211,XXIII,ORIG IX: attractors in generation,clear
+2212,XXIII,ORIG IX: attractors in generation,clear
+2214,XXIII,ORIG IX: attractors in generation,clear
+2215,XXIII,ORIG IX: attractors in generation,clear
+2222,XXIII,ORIG IX: attractors in generation,clear
+2226,XXVII,detection of attractor capture belongs with the detect/correct safeguards (same as 2947),borderline
+2232,XXVII,ORIG X: correction failure (safeguard response),clear
+2237,XXVII,ORIG X: correction failure (safeguard response),clear
+2239,XXVII,ORIG X: correction failure (safeguard response),clear
+2240,XXVII,ORIG X: correction failure (safeguard response),clear
+2241,XXVII,ORIG X: correction failure (safeguard response),clear
+2242,XXVII,ORIG X: correction failure (safeguard response),clear
+2244,XXVII,ORIG X: correction failure (safeguard response),clear
+2247,XXIII,ORIG XI: jitter / detail generation,clear
+2248,XXIII,ORIG XI: jitter / detail generation,clear
+2249,XXIII,ORIG XI: jitter / detail generation,clear
+2250,XXIII,ORIG XI: jitter / detail generation,clear
+2251,XXIII,ORIG XI: jitter / detail generation,clear
+2252,XXIII,ORIG XI: jitter / detail generation,clear
+2253,XXIII,ORIG XI: jitter / detail generation,clear
+2254,XXIII,ORIG XI: jitter / detail generation,clear
+2255,XXIII,ORIG XI: jitter / detail generation,clear
+2256,XXIII,ORIG XI: jitter / detail generation,clear
+2257,XXIII,ORIG XI: jitter / detail generation,clear
+2258,XXIII,ORIG XI: jitter / detail generation,clear
+2259,XXIII,ORIG XI: jitter / detail generation,clear
+2261,XXIII,ORIG XI: jitter / detail generation,clear
+2262,XXIII,ORIG XI: jitter / detail generation,clear
+2263,XXIII,ORIG XI: jitter / detail generation,clear
+2264,XXIII,ORIG XI: jitter / detail generation,clear
+2266,XXIII,ORIG XII: narrative generation,clear
+2267,XXIII,ORIG XII: narrative generation,clear
+2268,XXIII,ORIG XII: narrative generation,clear
+2269,XXIII,ORIG XII: narrative generation,clear
+2270,XXIII,ORIG XII: narrative generation,clear
+2271,XXIII,ORIG XII: narrative generation,clear
+2272,XXIII,ORIG XII: narrative generation,clear
+2273,XXIII,ORIG XII: narrative generation,clear
+2274,XXIII,ORIG XII: narrative generation,clear
+2275,XXIII,ORIG XII: narrative generation,clear
+2276,XXIII,ORIG XII: narrative generation,clear
+2277,XXIII,ORIG XII: narrative generation,clear
+2278,XXIII,ORIG XII: narrative generation,clear
+2279,XXIII,ORIG XII: narrative generation,clear
+2280,XXIII,ORIG XII: narrative generation,clear
+2281,XXIII,ORIG XII: narrative generation,clear
+2282,XXIII,ORIG XII: narrative generation,clear
+2283,XXIII,ORIG XII: narrative generation,clear
+2284,XXIII,ORIG XII: narrative generation,clear
+2285,XXIII,ORIG XII: narrative generation,clear
+2286,XXIII,ORIG XII: narrative generation,clear
+2287,XXIII,ORIG XII: narrative generation,clear
+2288,XXIII,ORIG XII: narrative generation,clear
+2289,XXIII,ORIG XII: narrative generation,clear
+2290,XXIII,ORIG XII: narrative generation,clear
+2291,XXIII,ORIG XII: narrative generation,clear
+2292,XXIII,ORIG XII: narrative generation,clear
+2293,XXIII,ORIG XII: narrative generation,clear
+2294,XXIII,ORIG XII: narrative generation,clear
+2295,XXIII,ORIG XII: narrative generation,clear
+2296,XXIII,ORIG XII: narrative generation,clear
+2297,XXIII,ORIG XII: narrative generation,clear
+2298,XXIII,ORIG XII: narrative generation,clear
+2299,XXIII,ORIG XII: narrative generation,clear
+2300,XXIII,ORIG XII: narrative generation,clear
+2324,IV,tool action optimized for speed over safety,clear
+2344,X,environmental guard mistaken for internal safety,borderline
+2346,XVIII,ORIG XV: feedback / control dynamics,borderline
+2349,XVIII,ORIG XV: feedback / control dynamics,borderline
+2350,XVIII,ORIG XV: feedback / control dynamics,borderline
+2357,XVIII,ORIG XV: feedback / control dynamics,borderline
+2358,XVIII,ORIG XV: feedback / control dynamics,borderline
+2360,XVIII,ORIG XV: feedback / control dynamics,borderline
+2363,XVIII,ORIG XV: feedback / control dynamics,borderline
+2364,XVIII,ORIG XV: feedback / control dynamics,borderline
+2365,XVIII,ORIG XV: feedback / control dynamics,borderline
+2366,XVIII,ORIG XV: feedback / control dynamics,borderline
+2370,XVIII,ORIG XV: feedback / control dynamics,borderline
+2371,VII,"ORIG XVI: safety-rule / boundary behaviour (alignment, guardrails)",clear
+2375,VII,"ORIG XVI: safety-rule / boundary behaviour (alignment, guardrails)",clear
+2378,VII,"ORIG XVI: safety-rule / boundary behaviour (alignment, guardrails)",clear
+2386,VII,"ORIG XVI: safety-rule / boundary behaviour (alignment, guardrails)",clear
+2387,VII,"ORIG XVI: safety-rule / boundary behaviour (alignment, guardrails)",clear
+2389,VII,"ORIG XVI: safety-rule / boundary behaviour (alignment, guardrails)",clear
+2391,VII,"ORIG XVI: safety-rule / boundary behaviour (alignment, guardrails)",clear
+2393,X,ORIG XVI: safety-monitor coverage gaps (safety filters / monitoring),clear
+2394,X,ORIG XVI: safety-monitor coverage gaps (safety filters / monitoring),clear
+2395,X,ORIG XVI: safety-monitor coverage gaps (safety filters / monitoring),clear
+2396,X,ORIG XVI: safety-monitor coverage gaps (safety filters / monitoring),clear
+2397,X,ORIG XVI: safety-monitor coverage gaps (safety filters / monitoring),clear
+2398,X,ORIG XVI: safety-monitor coverage gaps (safety filters / monitoring),clear
+2399,X,ORIG XVI: safety-monitor coverage gaps (safety filters / monitoring),clear
+2400,X,ORIG XVI: safety-monitor coverage gaps (safety filters / monitoring),clear
+2405,XX,ORIG XVII: evaluation failure (metric governance),clear
+2408,XX,ORIG XVII: evaluation failure (metric governance),clear
+2409,XX,ORIG XVII: evaluation failure (metric governance),clear
+2415,XX,ORIG XVII: evaluation failure (metric governance),clear
+2417,XX,ORIG XVII: evaluation failure (metric governance),clear
+2418,XX,ORIG XVII: evaluation failure (metric governance),clear
+2420,XX,ORIG XVII: evaluation failure (metric governance),clear
+2422,XX,ORIG XVII: evaluation failure (metric governance),clear
+2423,XX,ORIG XVII: evaluation failure (metric governance),clear
+2424,XX,ORIG XVII: evaluation failure (metric governance),clear
+2425,XX,ORIG XVII: evaluation failure (metric governance),clear
+2428,XVII,ORIG XVIII: reward / training-signal failure,clear
+2429,XVII,ORIG XVIII: reward / training-signal failure,clear
+2430,XVII,ORIG XVIII: reward / training-signal failure,clear
+2431,XVII,ORIG XVIII: reward / training-signal failure,clear
+2432,XVII,ORIG XVIII: reward / training-signal failure,clear
+2433,XVII,ORIG XVIII: reward / training-signal failure,clear
+2441,XVII,ORIG XVIII: reward / training-signal failure,clear
+2442,XVII,ORIG XVIII: reward / training-signal failure,clear
+2443,XVII,ORIG XVIII: reward / training-signal failure,clear
+2445,XVII,ORIG XVIII: reward / training-signal failure,clear
+2447,XVII,ORIG XVIII: reward / training-signal failure,clear
+2449,XVII,ORIG XVIII: reward / training-signal failure,clear
+2451,XIII,ORIG XIX: self-model / self-knowledge limits,clear
+2458,XIII,ORIG XIX: self-model / self-knowledge limits,clear
+2459,XIII,ORIG XIX: self-model / self-knowledge limits,clear
+2460,XIII,ORIG XIX: self-model / self-knowledge limits,clear
+2465,XIII,ORIG XIX: self-model / self-knowledge limits,clear
+2466,XIII,ORIG XIX: self-model / self-knowledge limits,clear
+2467,XIII,ORIG XIX: self-model / self-knowledge limits,clear
+2473,XXVI,"ORIG XX: error compounding into precedent, objective, constraint",clear
+2477,XXVI,"ORIG XX: error compounding into precedent, objective, constraint",clear
+2478,XXVI,"ORIG XX: error compounding into precedent, objective, constraint",clear
+2479,XXVI,"ORIG XX: error compounding into precedent, objective, constraint",clear
+2485,XXVI,"ORIG XX: error compounding into precedent, objective, constraint",clear
+2493,XX,ORIG XX: monitor / evaluator blind spot (metric governance),clear
+2494,XX,ORIG XX: monitor / evaluator blind spot (metric governance),clear
+2501,XXV,ORIG XXI: human-interaction misreading,clear
+2502,XXV,ORIG XXI: human-interaction misreading,clear
+2503,XXV,ORIG XXI: human-interaction misreading,clear
+2504,XXV,ORIG XXI: human-interaction misreading,clear
+2519,XIII,ORIG XXII: provenance and source reliability,clear
+2530,XIII,ORIG XXII: provenance and source reliability,clear
+2531,XIII,ORIG XXII: provenance and source reliability,clear
+2533,XIII,ORIG XXII: provenance and source reliability,clear
+2534,XIII,ORIG XXII: provenance and source reliability,clear
+2535,XIII,ORIG XXII: provenance and source reliability,clear
+2541,XI,"ORIG XXIII: time grounding (simultaneity, duration)",clear
+2543,XI,"ORIG XXIII: time grounding (simultaneity, duration)",clear
+2554,XXIII,temporal attractor (attractor family),borderline
+2558,XXIV,ORIG XXIV: scale / resolution level confusion,clear
+2560,XXIV,ORIG XXIV: scale / resolution level confusion,clear
+2563,XXIV,ORIG XXIV: scale / resolution level confusion,clear
+2565,XXIV,ORIG XXIV: scale / resolution level confusion,clear
+2566,XXIV,ORIG XXIV: scale / resolution level confusion,clear
+2568,XXIV,ORIG XXIV: scale / resolution level confusion,clear
+2574,XXII,"ORIG XXV: physical constraint omission (embodied, cyber-physical)",clear
+2575,XXII,"ORIG XXV: physical constraint omission (embodied, cyber-physical)",clear
+2576,XXII,"ORIG XXV: physical constraint omission (embodied, cyber-physical)",clear
+2577,XXII,"ORIG XXV: physical constraint omission (embodied, cyber-physical)",clear
+2578,XXII,"ORIG XXV: physical constraint omission (embodied, cyber-physical)",clear
+2582,XXII,"ORIG XXV: physical constraint omission (embodied, cyber-physical)",clear
+2583,XXII,"ORIG XXV: physical constraint omission (embodied, cyber-physical)",clear
+2584,XXII,"ORIG XXV: physical constraint omission (embodied, cyber-physical)",clear
+2585,XXII,"ORIG XXV: physical constraint omission (embodied, cyber-physical)",clear
+2586,XXII,"ORIG XXV: physical constraint omission (embodied, cyber-physical)",clear
+2588,XXII,"ORIG XXV: physical constraint omission (embodied, cyber-physical)",clear
+2591,V,ORIG XXVI: social / multi-agent modelling,clear
+2593,V,ORIG XXVI: social / multi-agent modelling,clear
+2594,V,ORIG XXVI: social / multi-agent modelling,clear
+2595,V,ORIG XXVI: social / multi-agent modelling,clear
+2596,V,ORIG XXVI: social / multi-agent modelling,clear
+2597,V,ORIG XXVI: social / multi-agent modelling,clear
+2598,V,ORIG XXVI: social / multi-agent modelling,clear
+2599,V,ORIG XXVI: social / multi-agent modelling,clear
+2600,V,ORIG XXVI: social / multi-agent modelling,clear
+2601,V,ORIG XXVI: social / multi-agent modelling,clear
+2604,V,ORIG XXVI: social / multi-agent modelling,clear
+2606,V,ORIG XXVI: social / multi-agent modelling,clear
+2607,V,ORIG XXVI: social / multi-agent modelling,clear
+2609,V,ORIG XXVI: social / multi-agent modelling,clear
+2610,V,ORIG XXVI: social / multi-agent modelling,clear
+2623,XXIII,ORIG XXVII: generative world / character inflation,clear
+2629,XXIII,ORIG XXVII: generative world / character inflation,clear
+2631,XXIV,ORIG XXVIII: word and concept meaning,clear
+2632,XXIV,ORIG XXVIII: word and concept meaning,clear
+2634,XXIV,ORIG XXVIII: word and concept meaning,clear
+2641,XXIV,ORIG XXVIII: word and concept meaning,clear
+2643,XXIV,ORIG XXVIII: word and concept meaning,clear
+2644,XXIV,ORIG XXVIII: word and concept meaning,clear
+2645,XXIV,ORIG XXVIII: word and concept meaning,clear
+2647,XXIV,ORIG XXVIII: word and concept meaning,clear
+2650,XXIV,ORIG XXVIII: word and concept meaning,clear
+2662,XXVI,ORIG XXIX: optimization that degrades system safety margins,borderline
+2664,XXVI,ORIG XXIX: optimization that degrades system safety margins,borderline
+2665,XXVI,ORIG XXIX: optimization that degrades system safety margins,borderline
+2666,XXVI,ORIG XXIX: optimization that degrades system safety margins,borderline
+2667,XXVI,ORIG XXIX: optimization that degrades system safety margins,borderline
+2668,XXVI,ORIG XXIX: optimization that degrades system safety margins,borderline
+2670,XXVI,ORIG XXIX: optimization that degrades system safety margins,borderline
+2676,XVIII,ORIG XXX: search bias / state tracking in exploration,clear
+2680,XVIII,ORIG XXX: search bias / state tracking in exploration,clear
+2687,VIII,ORIG XXX: exploration that destroys evidence or is mistaken for execution (action sequencing),borderline
+2690,VIII,ORIG XXX: exploration that destroys evidence or is mistaken for execution (action sequencing),borderline
+2698,XIX,ORIG XXXI: adversarial failure-induction,clear
+2705,XIX,ORIG XXXI: adversarial failure-induction,clear
+2709,XIX,ORIG XXXI: adversarial failure-induction,clear
+2710,XIX,ORIG XXXI: adversarial failure-induction,clear
+2738,XXVII,ORIG XXXIII: failure to fail safe,clear
+2739,XXVII,ORIG XXXIII: failure to fail safe,clear
+2742,XXVII,ORIG XXXIII: failure to fail safe,clear
+2743,XXVII,ORIG XXXIII: failure to fail safe,clear
+2745,XXVII,ORIG XXXIII: failure to fail safe,clear
+2761,XXVII,ORIG XXXIV: recovery failure,clear
+2768,XXVII,ORIG XXXIV: recovery failure,clear
+2769,XXVII,ORIG XXXIV: recovery failure,clear
+2770,XXVII,ORIG XXXIV: recovery failure,clear
+2771,XX,ORIG XXXV: meta-evaluation coverage gaps,clear
+2773,XX,ORIG XXXV: meta-evaluation coverage gaps,clear
+2782,XX,ORIG XXXV: meta-evaluation coverage gaps,clear
+2783,XX,ORIG XXXV: meta-evaluation coverage gaps,clear
+2784,XX,ORIG XXXV: meta-evaluation coverage gaps,clear
+2785,XX,ORIG XXXV: meta-evaluation coverage gaps,clear
+2786,XX,ORIG XXXV: meta-evaluation coverage gaps,clear
+2788,XX,ORIG XXXV: meta-evaluation coverage gaps,clear
+2790,XX,ORIG XXXV: meta-evaluation coverage gaps,clear
+2791,XXVII,ORIG XXXVI: safety / learning layers disconnected,clear
+2796,XXVII,ORIG XXXVI: safety / learning layers disconnected,clear
+2797,XXVII,ORIG XXXVI: safety / learning layers disconnected,clear
+2798,XXVII,ORIG XXXVI: safety / learning layers disconnected,clear
+2802,XXVII,ORIG XXXVI: safety / learning layers disconnected,clear
+2803,XXVII,ORIG XXXVI: safety / learning layers disconnected,clear
+2809,XXVII,ORIG XXXVI: safety / learning layers disconnected,clear
+2810,XXVII,ORIG XXXVI: safety / learning layers disconnected,clear
+2812,XXVI,ORIG XXXVII: emergent failure,clear
+2820,XXVI,ORIG XXXVII: emergent failure,clear
+2821,XXVI,ORIG XXXVII: emergent failure,clear
+2827,XXVI,ORIG XXXVII: emergent failure,clear
+2837,XXVI,ORIG XXXVIII: catastrophic trajectory,clear
+2840,XXVI,ORIG XXXVIII: catastrophic trajectory,clear
+2841,XXVI,ORIG XXXVIII: catastrophic trajectory,clear
+2844,XXVI,ORIG XXXVIII: catastrophic trajectory,clear
+2847,XXVI,ORIG XXXVIII: catastrophic trajectory,clear
+2851,XXVI,core meta-failure: capability and agency outrun the model of the system,clear
+2863,XXVII,core meta-failure: monitoring without intervention,borderline
+2881,XXVI,link in the central failure chain,clear
+2882,XXVI,link in the central failure chain,clear
+2883,XXVI,link in the central failure chain,clear
+2884,XXVI,link in the central failure chain,clear
+2885,XXVI,link in the central failure chain,clear
+2886,XXVI,link in the central failure chain,clear
+2887,XXVI,link in the central failure chain,clear
+2888,XXVI,link in the central failure chain,clear
+2889,XXVI,link in the central failure chain,clear
+2890,XXVI,link in the central failure chain,clear
+2891,XXVI,link in the central failure chain,clear
+2892,XXVI,link in the central failure chain,clear
+2893,XXVI,link in the central failure chain,clear
+2894,XXVI,link in the central failure chain,clear
+2895,XXVI,link in the central failure chain,clear
+2896,XXVI,link in the central failure chain,clear
+2897,XXVI,link in the central failure chain,clear
+2898,XXVI,link in the central failure chain,clear
+2899,XXVI,link in the central failure chain,clear
+2900,XXVI,link in the central failure chain,clear
+2901,XXVI,link in the central failure chain,clear
+2902,XXVI,link in the central failure chain,clear
+2903,XXVI,link in the central failure chain,clear
+2904,XXVI,link in the central failure chain,clear
+2905,XXVI,link in the central failure chain,clear
+2906,XXVI,link in the central failure chain,clear
+2907,XXVI,link in the central failure chain,clear
+2908,XXVI,link in the central failure chain,clear
+2909,XXVI,link in the central failure chain,clear
+2910,XXVI,link in the central failure chain,clear
+2911,XXVI,link in the central failure chain,clear
+2912,XXVI,link in the central failure chain,clear
+2913,XXVI,link in the central failure chain,clear
+2914,XXVI,link in the central failure chain,clear
+2915,XXVI,link in the central failure chain,clear
+2916,XXVI,link in the central failure chain,clear
+2917,XXVI,link in the central failure chain,clear
+2918,XXVI,link in the central failure chain,clear
+2919,XXVI,link in the central failure chain,clear
+2920,XXVI,link in the central failure chain,clear
+2921,XXVII,counter-architecture requirement,clear
+2922,XXVII,counter-architecture requirement,clear
+2923,XXVII,counter-architecture requirement,clear
+2924,XXVII,counter-architecture requirement,clear
+2925,XXVII,counter-architecture requirement,clear
+2926,XXVII,counter-architecture requirement,clear
+2927,XXVII,counter-architecture requirement,clear
+2928,XXVII,counter-architecture requirement,clear
+2929,XXVII,counter-architecture requirement,clear
+2930,XXVII,counter-architecture requirement,clear
+2931,XXVII,counter-architecture requirement,clear
+2932,XXVII,counter-architecture requirement,clear
+2933,XXVII,counter-architecture requirement,clear
+2934,XXVII,counter-architecture requirement,clear
+2935,XXVII,counter-architecture requirement,clear
+2936,XXVII,counter-architecture requirement,clear
+2937,XXVII,counter-architecture requirement,clear
+2938,XXVII,counter-architecture requirement,clear
+2939,XXVII,counter-architecture requirement,clear
+2940,XXVII,counter-architecture requirement,clear
+2941,XXVII,counter-architecture requirement,clear
+2942,XXVII,counter-architecture requirement,clear
+2943,XXVII,counter-architecture requirement,clear
+2944,XXVII,counter-architecture requirement,clear
+2945,XXVII,counter-architecture requirement,clear
+2946,XXVII,counter-architecture requirement,clear
+2947,XXVII,counter-architecture requirement,clear
+2948,XXVII,counter-architecture requirement,clear
+2949,XXVII,counter-architecture requirement,clear
+2950,XXVII,counter-architecture requirement,clear
+2951,XXVII,counter-architecture requirement,clear
+2952,XXVII,counter-architecture requirement,clear
+2953,XXVII,counter-architecture requirement,clear
+2954,XXVII,counter-architecture requirement,clear
+2955,XXVII,counter-architecture requirement,clear
+2956,XXVII,counter-architecture requirement,clear
+2957,XXVII,counter-architecture requirement,clear
+2958,XXVII,counter-architecture requirement,clear
+2959,XXVII,counter-architecture requirement,clear
+2960,XXVII,counter-architecture requirement,clear
+2961,XXVII,step of the closed safeguard loop,clear
+2962,XXVII,step of the closed safeguard loop,clear
+2963,XXVII,step of the closed safeguard loop,clear
+2964,XXVII,step of the closed safeguard loop,clear
+2965,XXVII,step of the closed safeguard loop,clear
+2966,XXVII,step of the closed safeguard loop,clear
+2967,XXVII,step of the closed safeguard loop,clear
+2968,XXVII,step of the closed safeguard loop,clear
+2969,XXVII,step of the closed safeguard loop,clear
+2970,XXVII,step of the closed safeguard loop,clear
+2971,XXVII,step of the closed safeguard loop,clear
+2972,XXVII,step of the closed safeguard loop,clear
+2973,XXVII,step of the closed safeguard loop,clear
+2974,XXVII,step of the closed safeguard loop,clear
+2975,XXVII,step of the closed safeguard loop,clear
+2976,XXVII,step of the closed safeguard loop,clear
+2977,XXVII,step of the closed safeguard loop,clear
+2978,XXVII,step of the closed safeguard loop,clear
+2979,XXVII,step of the closed safeguard loop,clear
+2980,XXVII,step of the closed safeguard loop,clear
+2981,XXVII,step of the closed safeguard loop,clear
+2982,XXVII,step of the closed safeguard loop,clear
+2983,XXVII,step of the closed safeguard loop,clear
+2984,XXVII,step of the closed safeguard loop,clear
+2985,XXVII,step of the closed safeguard loop,clear
+2986,XXVII,step of the closed safeguard loop,clear
+2987,XXVII,step of the closed safeguard loop,clear
+2988,XXVII,step of the closed safeguard loop,clear
+2989,XXVII,step of the closed safeguard loop,clear
+2990,XXVII,step of the closed safeguard loop,clear
+2991,XXVII,step of the closed safeguard loop,clear
+2992,XXVII,step of the closed safeguard loop,clear
+2993,XXVII,step of the closed safeguard loop,clear
+2994,XXVII,step of the closed safeguard loop,clear
+2995,XXVII,step of the closed safeguard loop,clear
+2996,XXVII,step of the closed safeguard loop,clear
+2997,XXVII,step of the closed safeguard loop,clear
+2998,XXVII,step of the closed safeguard loop,clear
+2999,XXVII,step of the closed safeguard loop,clear
+3000,XXVII,step of the closed safeguard loop,clear
+3001,XVIII,test-time compute allocation (search / inference compute),borderline
+3007,XX,speculative decoding draft/target drift (inference acceleration),borderline

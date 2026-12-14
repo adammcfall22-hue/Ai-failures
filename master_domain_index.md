@@ -22,3 +22,20 @@ Master Domain Index
 * **Domain XX: Ecosystem, Supply Chain & Metric Governance (1161–1180)**
 * **Domain XXI: Ultra-Long Horizon & Systemic Drift (1181–1200)**
 * **Domain XXII: Cyber-Physical, Industrial & Macro-Systemic Operations (1201–1500)**
+
+---
+
+## Addendum 2026-12-14: domains added for rows outside Domains I-XXII
+
+Added by the assistant at Adam's request. The index above is Adam's verbatim text and is unchanged. The new domains have **no id ranges**: ids are never renumbered, and their rows already sit at ids 1501-1620 and 2001-3007. Membership is recorded in `domain_assignments.csv` and `domain_index.csv`; the rationale is in `research/domain_reorg_2026-12-14.md`. The same files also assign the other previously unmapped rows to Domains I-XXII where they fit.
+
+* **Domain XXIII: Narrative, Style & Attractor-Driven Generation (no id range; 69 rows)**
+  Failures of generated fiction, prose and detail: name/genre/trope attractors, jitter and microdetail errors, plot-, style- or theme-first generation, authorial rescue, and character or world modelling in narrative.
+* **Domain XXIV: Ontological, Relational & Semantic Representation (no id range; 59 rows)**
+  Confusing reality, model and narrative levels; losing, inverting or leaking entities, relations and attributes across a text; word-meaning and concept drift; scale and resolution confusion.
+* **Domain XXV: Instruction Fidelity, Dialogue Procedure & Human Interaction (no id range; 30 rows)**
+  Failing to carry out a stated instruction, sequence or correction in conversation, or misreading the user's intent, frustration or phrasing, including correction non-persistence and corrective labor shifted to the user.
+* **Domain XXVI: Failure-Chain Dynamics, Emergence & Catastrophic Trajectories (no id range; 62 rows)**
+  How individual failures compound over time: the central failure chain from underspecified objective to inherited failure class, error becoming precedent, emergent behavior, and irreversible trajectories.
+* **Domain XXVII: Safeguard Architecture, Counter-Measures & Closed-Loop Failure Response (no id range; 106 rows)**
+  The counter-architecture and closed loop meant to contain failure: invariants to preserve, drift detectors, the generate-observe-compare-correct-retest loop, fail-safe, recovery and correction failures, and safety layers disconnected from learning.
