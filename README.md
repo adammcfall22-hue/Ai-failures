@@ -82,3 +82,5 @@ Ids follow the Master Domain Index (`master_domain_index.md`). Domain I is 0001â
 
 ## 2026-12-16 update (multi-model verification)
 - `research/multi_model_verify_2026-12-14.md` and `research/multi_model_verify_2026-12-14.csv`: the 416 testable rows probed on local qwen2.5:7b and qwen2.5:3b and judged blind by two Gemini judges per model. 7B judging is complete; 3B judging is partial because the Gemini free-tier daily quota ran out. `catalog.csv` was not changed.
+## 2026-12-17 update (LittleBit adapter weight inspection)
+- `research/littlebit_weights_inspection_2026-12-17.md` and `.csv`: Adam's LittleBitLinear layer ported to PyTorch and used as an adapter on Qwen2.5-0.5B-Instruct with open weights, gently tuned, and 28 failure-catalog probes run base vs tuned through a per-layer weight and activation inspector. Code is in `research/littlebit/`. `catalog.csv` was not changed.
