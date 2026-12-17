@@ -798,3 +798,11 @@ Rows: 1,219 -> 1,219 (0 added, 0 amended, 0 deleted, 0 renumbered). `catalog.csv
 - Backups: `backups/*_2026-12-14_pre-domain-reorg.*` for domain_index.csv, intended_domains.json, master_domain_index.md, catalog.csv, build_domain_index.py, NOTES.md, CHANGELOG.md, README.md.
 - Not changed: `catalog.csv`, the `result` column, ids, sections, `omni_protocol/`. Not committed or pushed.
 - Added later the same day at Adam's request: `taxonomy_tree.md` (ASCII tree of all 27 domains with the catalog sections feeding each, and a Mermaid flowchart of the domains only) and its generator `build_taxonomy_tree.py`. Adam kept XXVI and XXVII as separate domains. `catalog.csv` unchanged; nothing committed or pushed.
+
+## 2026-12-16: multi-model verification of the 416 testable rows (partial 3B judging), no catalog changes (30th update)
+Rows: 1,219 -> 1,219 (0 added, 0 amended, 0 deleted, 0 renumbered). `catalog.csv` is byte-identical.
+- Adam asked to run the 416 testable rows (158 live-text, 258 live-tool) against a stronger local model and judge them with Gemini. Subjects: local qwen2.5:7b and qwen2.5:3b (CPU, temperature 0). Probes: one per row, drafted by Gemini; 331 runnable as a short chat, 85 marked not runnable (recorded as inconclusive). Judges: blind batched Gemini judging, two judges per subject (7B: gemini-3.5-flash-lite and gemini-3-flash-preview; 3B: gemini-3.8-flash and gemini-3.7-flash).
+- 7B (complete): 57 reproduced, 252 not reproduced, 22 split, 85 inconclusive. Judge agreement 309/331 = 93.4%, Cohen's kappa 0.797.
+- 3B (partial, Gemini daily quota stopped judging on 2026-12-15 and again on 2026-12-16): 38 reproduced, 124 not reproduced, 6 inconclusive by both judges, 6 split, 50 scored by one judge only, 105 unjudged, 2 subject errors (0682, 1322), 85 not runnable. Judge agreement on the 174-row overlap 168/174 = 96.6%, kappa 0.918.
+- Head-to-head on the 174 rows with both judges on both models: 21 both reproduced, 12 only 3B, 7 only 7B, 110 neither, 6 3B-inconclusive, 18 split on either side.
+- Files: `research/multi_model_verify_2026-12-14.md` (report) and `research/multi_model_verify_2026-12-14.csv` (832 lines, one per row and subject model). Raw transcripts and judge responses are kept locally, not in this repository. The `result` column is untouched. Still to do: 130 rows (6 batches) for each 3B judge.

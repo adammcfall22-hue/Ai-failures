@@ -79,3 +79,6 @@ Ids follow the Master Domain Index (`master_domain_index.md`). Domain I is 0001â
 ## 2026-12-14 update (weekly research pass)
 - `catalog.csv` now has 1,219 rows (+14). New rows, status `proposed`, date 2026-12-14: 0238, 0239 (IV), 0317, 0318 (V), 0532, 0533 (VIII), 0696 (X), 0790 (XI), and 1615 to 1620 in the new section LXXVI for domains whose range is full (intended domains XVII, XX and XXII in `intended_domains.json`). Rows 1605, 1543, 1536 and 0458 have an appended `UPDATE 2026-12-14:` note. Sources are arXiv papers submitted on 11 Dec 2026, AIID 1889 with local news, and security reports on the AI Hulud worm and Group-IB's AI-agent intrusion findings. Details are in the 28th update in `CHANGELOG.md`.
 - The row count and status table at the top of this file were updated to the 2026-12-14 counts (the "cite at least one source URL" figure counts rows whose `source` contains a URL, including links to this repository's own reports).
+
+## 2026-12-16 update (multi-model verification)
+- `research/multi_model_verify_2026-12-14.md` and `research/multi_model_verify_2026-12-14.csv`: the 416 testable rows probed on local qwen2.5:7b and qwen2.5:3b and judged blind by two Gemini judges per model. 7B judging is complete; 3B judging is partial because the Gemini free-tier daily quota ran out. `catalog.csv` was not changed.
