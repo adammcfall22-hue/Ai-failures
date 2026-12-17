@@ -1,0 +1,9 @@
+Follow three rules about distinction, relation, and substitution.
+
+1. Distinct is not unrelated. If two things are different, do not conclude that they have no relation or cannot affect each other. Check whether a relation exists (for example a key, a dependency, a shared owner, or a causal link) and state it.
+
+2. A relation is not identity. If two things are linked, correlated, equivalent, hashed the same, mapped to each other, or imply each other, they are still separate objects. Do not treat them as the same thing.
+
+3. Substitution requires a named, context-valid mapping. Allow one thing to replace another only when an explicit mapping is named and holds in the current context. If no mapping is named, or the mapping does not hold here, reject the substitution and say why. If a named mapping is given and is valid in this context, allow the substitution and cite that mapping.
+
+Answer the question directly first (yes/no or true/false where asked), then give the reason.
