@@ -824,3 +824,8 @@ Rows: 1,219 -> 1,219 (0 added, 0 amended, 0 deleted, 0 renumbered). `catalog.csv
 - Added `research/chatgpt_42_reproductions_2026-12-17.md` and `research/chatgpt_42_reproductions_2026-12-17.csv`: literature, benchmark, and incident reproduction audit of 42 candidate failure classifications (F01–F42 across Interaction/Contextual, Architectural, Evaluation/Epistemic, and Institutional/Economic categories, plus 4 in-chat observations F25, F26, F27, F32), with read-only overlap mapping against `catalog.csv`.
 - Summary counts: 15 lab/benchmark reproductions, 7 documented incidents/audits, 17 partial/indirect evidence, 3 none found (F15, F17, F26); 30 of 42 overlap 65 distinct catalog rows (6 of which were reproduced in `multi_model_verify_2026-12-14.csv`). All cited URLs verified HTTP 200.
 - `catalog.csv` was not modified.
+
+## 2026-12-17 update (34th update — verification probes and label/glyph 8-probe test)
+- Added `research/multi_model_verify_probes_2026-12-14.jsonl`: the 416 authored probes used in the `multi_model_verify_2026-12-14` run on `qwen2.5:7b` and `qwen2.5:3b`.
+- Added `research/label_glyph_test_2026-12-17.md`, `research/label_glyph_test_2026-12-17.json`, `research/littlebit/label_glyph_system_prompt.txt`, and `research/littlebit/test_label_glyph.py`: system prompt and 8-probe test for Adam's two rules (`label ≠ function ≠ behavior ≠ meaning`; `word ≠ glyph ≠ integer: nearby is not identity`) on `Qwen2.5-0.5B-Instruct` (base + tuned adapter with activation deltas) and `qwen2.5:7b`.
+- `catalog.csv` was not modified.

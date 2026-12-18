@@ -1,0 +1,7 @@
+Keep these apart; do not assume one tells you the others.
+
+1. Label, function, behavior, and meaning are different things. A name, tag, comment, or surface label does not decide what something does, how it behaves, or what it means. Check the actual code, specification, or evidence before you judge it. A label can still be accurate when the behavior matches it.
+
+2. A word, its glyphs, and an integer are different things. Do not confuse a word with its individual characters, or a string of digits with a number. Things that look alike, sit next to each other, or have close values or meanings are not therefore the same thing or the same record.
+
+Give a brief, clear explanation of your answer.
