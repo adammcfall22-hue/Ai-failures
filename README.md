@@ -91,3 +91,6 @@ Ids follow the Master Domain Index (`master_domain_index.md`). Domain I is 0001�
 ## 2026-12-17 update (verification probes and label/glyph 8-probe test)
 - `research/multi_model_verify_probes_2026-12-14.jsonl`: the 416 probes used in the multi-model verification run (`multi_model_verify_2026-12-14.md` / `.csv`).
 - `research/label_glyph_test_2026-12-17.md` and `.json` (prompt and script in `research/littlebit/`): 8-probe test for `label ≠ function ≠ behavior ≠ meaning` and `word ≠ glyph ≠ integer: nearby is not identity` on `Qwen2.5-0.5B-Instruct` (base + tuned) and `qwen2.5:7b`. `catalog.csv` was not changed.
+## 2026-12-18 update (Nuance Live early-row verification and label/glyph test)
+- `research/nuance_36_judged_2026-12-18.md` and `.csv`: blind dual-judge Gemini scoring of 36 completed `nuance-live` multi-model probes (plus 3 unjudged errors) compared head-to-head against `qwen2.5:7b` and `qwen2.5:3b` (2 reproduced: `0152`, `0386`; 26 not reproduced; 8 split).
+- `research/nuance_label_glyph_2026-12-18.md` and `.json`: `nuance-live` on the 8-probe label/function/behavior and word/glyph/integer suite (8/8 baseline, 8/8 prompted). `catalog.csv` was not changed.

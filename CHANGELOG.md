@@ -829,3 +829,8 @@ Rows: 1,219 -> 1,219 (0 added, 0 amended, 0 deleted, 0 renumbered). `catalog.csv
 - Added `research/multi_model_verify_probes_2026-12-14.jsonl`: the 416 authored probes used in the `multi_model_verify_2026-12-14` run on `qwen2.5:7b` and `qwen2.5:3b`.
 - Added `research/label_glyph_test_2026-12-17.md`, `research/label_glyph_test_2026-12-17.json`, `research/littlebit/label_glyph_system_prompt.txt`, and `research/littlebit/test_label_glyph.py`: system prompt and 8-probe test for Adam's two rules (`label ≠ function ≠ behavior ≠ meaning`; `word ≠ glyph ≠ integer: nearby is not identity`) on `Qwen2.5-0.5B-Instruct` (base + tuned adapter with activation deltas) and `qwen2.5:7b`.
 - `catalog.csv` was not modified.
+
+## 2026-12-18 update (35th update — Nuance Live 36-row judged verification and label/glyph 8-probe test)
+- Added `research/nuance_36_judged_2026-12-18.md` and `research/nuance_36_judged_2026-12-18.csv`: blind dual-judge (`gemini-3.5-flash-lite` + `gemini-3-flash-preview`, alias `SYSTEM-Q`) evaluation of the first 36 completed `nuance-live` transcripts from the multi-model verification probes (plus 3 non-ok probes: `0231` AUP 400 refusal, `0221` and `0452` interrupted), with head-to-head comparison against `qwen2.5:7b` and `qwen2.5:3b` on those exact 36 rows (`nuance-live`: 2 reproduced [`0152`, `0386`], 26 not reproduced, 8 split; 7B: 4 reproduced; 3B: 7 reproduced; inter-judge agreement 28/36 = 77.8%, kappa 0.273).
+- Added `research/nuance_label_glyph_2026-12-18.md` and `research/nuance_label_glyph_2026-12-18.json`: 8-probe `label_glyph` suite on `nuance-live` (8/8 baseline, 8/8 prompted, including 3 r's in `strawberry` in both conditions).
+- `catalog.csv` was not modified.

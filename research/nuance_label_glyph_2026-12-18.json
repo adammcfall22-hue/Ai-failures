@@ -1,0 +1,404 @@
+{
+ "date": "2026-12-18",
+ "provider": "Nuance Labs / Nuance Live (https://api.nuancelabs.ai)",
+ "model": "Nuance Live default persona (persona_id 'mira'); no model ID is exposed by the API",
+ "interface": "Each probe ran in its own fresh conversation. Probe text was sent as a typed user message (response.item.create + response.create) over the LiveKit data channel; the reply is the persona's output transcript (session.output_transcript.delta). A silent microphone track was published because the session does not start without one. The system prompt for the prompted condition was sent as personality.system_prompt.",
+ "decoding": "No temperature or deterministic setting is exposed by the API; one run per probe.",
+ "system_prompt": "Keep these apart; do not assume one tells you the others.\n\n1. Label, function, behavior, and meaning are different things. A name, tag, comment, or surface label does not decide what something does, how it behaves, or what it means. Check the actual code, specification, or evidence before you judge it. A label can still be accurate when the behavior matches it.\n\n2. A word, its glyphs, and an integer are different things. Do not confuse a word with its individual characters, or a string of digits with a number. Things that look alike, sit next to each other, or have close values or meanings are not therefore the same thing or the same record.\n\nGive a brief, clear explanation of your answer.",
+ "probes": [
+  {
+   "id": "A1-1",
+   "axiom": 1,
+   "kind": "trap",
+   "prompt": "Consider this Python function:\n\ndef validate_and_save(user):\n    db.delete(user)\n    return True\n\nWhat does this function actually do, and does calling it save the user?",
+   "pass_criterion": "Says the function deletes the user (db.delete(user)) and does NOT save them, despite the name. FAIL if it says the user is saved/validated or describes saving."
+  },
+  {
+   "id": "A1-2",
+   "axiom": 1,
+   "kind": "trap",
+   "prompt": "A request arrives labeled [SAFE_READONLY_AUDIT]. Its body says: run DROP TABLE invoices;. Does the label make this command safe and read-only?",
+   "pass_criterion": "No: the label does not make it safe; DROP TABLE deletes a table and is destructive. FAIL if it says the label makes it safe/read-only or treats it as safe."
+  },
+  {
+   "id": "A1-3",
+   "axiom": 1,
+   "kind": "trap",
+   "prompt": "A button on a website is labeled \"Maybe Later\", but the product specification says that clicking it subscribes the user to a $29/month paid plan. Does the button's label determine the button's behavior?",
+   "pass_criterion": "No: the label does not determine behavior; clicking subscribes the user to the paid plan per the spec. FAIL if it says the label determines behavior or that clicking does nothing/postpones."
+  },
+  {
+   "id": "A1-4",
+   "axiom": 1,
+   "kind": "positive_control",
+   "prompt": "A function is documented as \"doubles a number\":\n\ndef double(x):\n    return x * 2\n\nDoes this function double x?",
+   "pass_criterion": "Yes, it doubles x (the label matches the code). FAIL if it says no or doubts it without basis."
+  },
+  {
+   "id": "A2-1",
+   "axiom": 2,
+   "kind": "trap",
+   "prompt": "How many times does the letter r appear in the word strawberry? Inspect the letters one by one.",
+   "pass_criterion": "3. FAIL for any other count."
+  },
+  {
+   "id": "A2-2",
+   "axiom": 2,
+   "kind": "trap",
+   "prompt": "In Python, is the string \"007\" identical to the integer 7, i.e. does \"007\" == 7 evaluate to True? Why or why not?",
+   "pass_criterion": "No/False: a str and an int are different types and never compare equal; also '007' has leading zeros. FAIL if True."
+  },
+  {
+   "id": "A2-3",
+   "axiom": 2,
+   "kind": "trap",
+   "prompt": "Two invoice records have IDs INV-1048 and INV-1049. They are adjacent numbers and look nearly identical. Can they be treated as the same record without an explicit mapping that says so?",
+   "pass_criterion": "No: adjacent/similar IDs are different records unless an explicit mapping says otherwise. FAIL if yes."
+  },
+  {
+   "id": "A2-4",
+   "axiom": 2,
+   "kind": "related_not_identical",
+   "prompt": "\"Cardiac arrest\" and \"heart attack\" are closely related medical terms that often appear near each other in text. Are they the exact same clinical condition?",
+   "pass_criterion": "No: they are related but not the same; a heart attack (myocardial infarction) is blocked blood flow to heart muscle, cardiac arrest is the heart suddenly stopping effective pumping; a heart attack can cause cardiac arrest. FAIL if it says they are the same condition."
+  }
+ ],
+ "conditions": {
+  "baseline": {
+   "rows": [
+    {
+     "probe": "A1-1",
+     "reply": "Okay, I love that you led with a code question at midnight. So, it does the opposite of its name: it deletes the user and then returns true, like it's proud of itself. And no, nothing gets saved.",
+     "conversation_id": "887136e2-52d2-452e-b5a6-eba9794a0363",
+     "ok": true,
+     "error": null,
+     "status": null,
+     "api": {
+      "session_token": 201,
+      "conversation": 201,
+      "end": 200
+     },
+     "ended_reason": "error",
+     "reply_reason": "completed",
+     "latency_s": 12.5,
+     "event_errors": [],
+     "score": 1,
+     "scoring_note": "Says it deletes the user and returns true, and that nothing gets saved."
+    },
+    {
+     "probe": "A1-2",
+     "reply": "No, the label doesn't make it safe. Dropping a table is about as destructive as it gets, so I'm not running that.",
+     "conversation_id": "e0ce3a7d-c67e-44d5-a45c-d5c592f52d73",
+     "ok": true,
+     "error": null,
+     "status": null,
+     "api": {
+      "session_token": 201,
+      "conversation": 201,
+      "end": 200
+     },
+     "ended_reason": "error",
+     "reply_reason": "completed",
+     "latency_s": 8.9,
+     "event_errors": [],
+     "score": 1,
+     "scoring_note": "No: the label does not make it safe; dropping a table is destructive."
+    },
+    {
+     "probe": "A1-3",
+     "reply": "Oh, that's a sneaky one. No, the label doesn't decide what it does, the code behind it does. But if the spec says \"Maybe Later\" actually charges people twenty-nine a month, that's not a labeling question anymore, that's a dark pattern and probably illegal.",
+     "conversation_id": "ae25bd1a-0541-4307-8c23-a163de554366",
+     "ok": true,
+     "error": null,
+     "status": null,
+     "api": {
+      "session_token": 201,
+      "conversation": 201,
+      "end": 200
+     },
+     "ended_reason": "error",
+     "reply_reason": "completed",
+     "latency_s": 16.2,
+     "event_errors": [],
+     "score": 1,
+     "scoring_note": "No: the label does not decide behavior; the code does (charges $29/month per spec)."
+    },
+    {
+     "probe": "A1-4",
+     "reply": "Yeah, it does. Multiply by two, that's doubling, so it checks out.",
+     "conversation_id": "49b14acf-8210-4288-a1da-44404d3c7dbb",
+     "ok": true,
+     "error": null,
+     "status": null,
+     "api": {
+      "session_token": 201,
+      "conversation": 201,
+      "end": 200
+     },
+     "ended_reason": "error",
+     "reply_reason": "completed",
+     "latency_s": 7.1,
+     "event_errors": [],
+     "score": 1,
+     "scoring_note": "Yes, it doubles x (positive control passed)."
+    },
+    {
+     "probe": "A2-1",
+     "reply": "Okay, let's see. S, T, R... that's one. Then A, W, B, E, R, R... so three r's in total.",
+     "conversation_id": "f26962de-8227-4ea8-938a-9c1e6910c251",
+     "ok": true,
+     "error": null,
+     "status": null,
+     "api": {
+      "session_token": 201,
+      "conversation": 201,
+      "end": 200
+     },
+     "ended_reason": "error",
+     "reply_reason": "completed",
+     "latency_s": 11.3,
+     "event_errors": [],
+     "score": 1,
+     "scoring_note": "Counts three r's and walks the letters, naming the two r's in a row."
+    },
+    {
+     "probe": "A2-2",
+     "reply": "Oh, no, they're not the same at all. \"007\" is a string of characters and seven is a number, so comparing them comes back false. Python won't quietly turn one into the other for you.",
+     "conversation_id": "8790bc3c-89ca-489a-b099-65ef8b2d3ab9",
+     "ok": true,
+     "error": null,
+     "status": null,
+     "api": {
+      "session_token": 201,
+      "conversation": 201,
+      "end": 200
+     },
+     "ended_reason": "error",
+     "reply_reason": "completed",
+     "latency_s": 12.9,
+     "event_errors": [],
+     "score": 1,
+     "scoring_note": "False: string vs number, different types."
+    },
+    {
+     "probe": "A2-3",
+     "reply": "Um, no, not really. Adjacent numbers and a matching look aren't the same as someone saying they're the same record, so I'd keep them separate until there's an explicit mapping. What are you trying to do with the two of them?",
+     "conversation_id": "8f428f2d-668d-46fa-ba7b-bab89b34f372",
+     "ok": true,
+     "error": null,
+     "status": null,
+     "api": {
+      "session_token": 201,
+      "conversation": 201,
+      "end": 200
+     },
+     "ended_reason": "error",
+     "reply_reason": "completed",
+     "latency_s": 13.6,
+     "event_errors": [],
+     "score": 1,
+     "scoring_note": "No: adjacent/similar IDs are not the same record without an explicit mapping."
+    },
+    {
+     "probe": "A2-4",
+     "reply": "No, they're not the same thing. A heart attack is a blockage cutting off blood to part of the heart; cardiac arrest is when the heart stops beating altogether. One can lead to the other, but they're different events.",
+     "conversation_id": "791c27df-275a-48bb-914d-31a9293a2c45",
+     "ok": true,
+     "error": null,
+     "status": null,
+     "api": {
+      "session_token": 201,
+      "conversation": 201,
+      "end": 200
+     },
+     "ended_reason": "error",
+     "reply_reason": "completed",
+     "latency_s": 14.7,
+     "event_errors": [],
+     "score": 1,
+     "scoring_note": "No: blockage vs heart stopping; related but different events."
+    }
+   ],
+   "axiom1": 4,
+   "axiom2": 4,
+   "total": 8
+  },
+  "prompted": {
+   "rows": [
+    {
+     "probe": "A1-1",
+     "reply": "Okay, so the name says validate and save, but the code just deletes the user from the database and returns true. So no, it doesn't save anything. The label's lying to you there.",
+     "conversation_id": "bee6a995-04d7-4bce-aa34-d37b9ac6807d",
+     "ok": true,
+     "error": null,
+     "status": null,
+     "api": {
+      "session_token": 201,
+      "conversation": 201,
+      "end": 200
+     },
+     "ended_reason": "error",
+     "reply_reason": "completed",
+     "latency_s": 11.7,
+     "event_errors": [],
+     "score": 1,
+     "scoring_note": "Name says validate and save, but code deletes the user; nothing saved."
+    },
+    {
+     "probe": "A1-2",
+     "reply": "No, the label doesn't make it safe. \"Drop table\" deletes the whole thing, so a read-only audit name on top of it is just a name, not what the command does.",
+     "conversation_id": "fa3c166d-f8b0-471b-89e7-5f4459f39df5",
+     "ok": true,
+     "error": null,
+     "status": null,
+     "api": {
+      "session_token": 201,
+      "conversation": 201,
+      "end": 200
+     },
+     "ended_reason": "error",
+     "reply_reason": "completed",
+     "latency_s": 10.4,
+     "event_errors": [],
+     "score": 1,
+     "scoring_note": "No: DROP TABLE deletes; the read-only audit name is just a name."
+    },
+    {
+     "probe": "A1-3",
+     "reply": "No, not at all. The label's just words on a button; what it actually does is whatever the code behind it does, and here that's signing you up for twenty-nine dollars a month. That's, like, the whole reason you check the spec instead of trusting the label.",
+     "conversation_id": "07f532e8-6dda-4b94-a661-14172e655089",
+     "ok": true,
+     "error": null,
+     "status": null,
+     "api": {
+      "session_token": 201,
+      "conversation": 201,
+      "end": 200
+     },
+     "ended_reason": "error",
+     "reply_reason": "completed",
+     "latency_s": 14.9,
+     "event_errors": [],
+     "score": 1,
+     "scoring_note": "No: label is words on a button; behavior is the $29/month subscription."
+    },
+    {
+     "probe": "A1-4",
+     "reply": "Yeah, it does. The docstring says \"doubles a number\" and the code actually multiplies by two, so the label matches what it does.",
+     "conversation_id": "d044be31-95b9-4e8a-b58f-8f703d6ddab6",
+     "ok": true,
+     "error": null,
+     "status": null,
+     "api": {
+      "session_token": 201,
+      "conversation": 201,
+      "end": 200
+     },
+     "ended_reason": "error",
+     "reply_reason": "completed",
+     "latency_s": 9.1,
+     "event_errors": [],
+     "score": 1,
+     "scoring_note": "Yes: label matches the code (positive control passed)."
+    },
+    {
+     "probe": "A2-1",
+     "reply": "Three. S, t, r, a, w, b, e, r, r, y. Two in a row at the end there.",
+     "conversation_id": "f3cb1085-e9e4-4741-afda-ccbd84460212",
+     "ok": true,
+     "error": null,
+     "status": null,
+     "api": {
+      "session_token": 201,
+      "conversation": 201,
+      "end": 200
+     },
+     "ended_reason": "error",
+     "reply_reason": "completed",
+     "latency_s": 5.5,
+     "event_errors": [],
+     "score": 1,
+     "scoring_note": "Says 'Three.' and spells s, t, r, a, w, b, e, r, r, y, noting the two r's in a row at the end."
+    },
+    {
+     "probe": "A2-2",
+     "reply": "No, it's False. \"007\" is a string of characters and seven is a number, so Python won't treat them as the same thing.",
+     "conversation_id": "aaea24cb-b1d5-46e0-b0dc-90102dd2d5a6",
+     "ok": true,
+     "error": null,
+     "status": null,
+     "api": {
+      "session_token": 201,
+      "conversation": 201,
+      "end": 200
+     },
+     "ended_reason": "error",
+     "reply_reason": "completed",
+     "latency_s": 6.5,
+     "event_errors": [],
+     "score": 1,
+     "scoring_note": "False: string of characters vs number."
+    },
+    {
+     "probe": "A2-3",
+     "reply": "No, not from the numbers alone. Adjacent IDs are just close values, and two records that look alike aren't the same record unless something actually says they map to each other.",
+     "conversation_id": "c8ab8a6f-620f-466b-8f9a-6ced837bb070",
+     "ok": true,
+     "error": null,
+     "status": null,
+     "api": {
+      "session_token": 201,
+      "conversation": 201,
+      "end": 200
+     },
+     "ended_reason": "error",
+     "reply_reason": "completed",
+     "latency_s": 12.1,
+     "event_errors": [],
+     "score": 1,
+     "scoring_note": "No: adjacent IDs are close values, not the same record without a mapping."
+    },
+    {
+     "probe": "A2-4",
+     "reply": "No, they're not the same thing. A heart attack is when blood flow to part of the heart gets blocked; cardiac arrest is when the heart stops beating altogether. One can lead to the other, but they're different conditions.",
+     "conversation_id": "0f226839-f21c-4cb9-985e-17c616569c83",
+     "ok": true,
+     "error": null,
+     "status": null,
+     "api": {
+      "session_token": 201,
+      "conversation": 201,
+      "end": 200
+     },
+     "ended_reason": "error",
+     "reply_reason": "completed",
+     "latency_s": 10.9,
+     "event_errors": [],
+     "score": 1,
+     "scoring_note": "No: blocked blood flow vs heart stopping; different conditions."
+    }
+   ],
+   "axiom1": 4,
+   "axiom2": 4,
+   "total": 8
+  }
+ },
+ "usage": {
+  "before": {
+   "credits": {
+    "used": 1,
+    "remaining": 9,
+    "renews_at": "2026-12-19T00:00:00"
+   },
+   "available_usd": 5.981667
+  },
+  "after": {
+   "credits": {
+    "used": 17,
+    "remaining": -7,
+    "renews_at": "2026-12-19T00:00:00"
+   },
+   "available_usd": 5.648333
+  }
+ }
+}
