@@ -1,6 +1,6 @@
-# Unmapped ChatGPT candidates + unprobed catalog probes — draft suite (2026-12-18)
+# Unmapped ChatGPT candidates + unprobed catalog probes (2026-12-18)
 
-Status: **draft, not run, not pushed.** Machine-readable copy: `unmapped_gpt_and_catalog_probes_2026-12-18.json`. Validation: `validate_ugpt_catalog.py` → `validate_ugpt_catalog_out.txt`.
+Status: **committed and evaluated** across 8 models (see `research/probe_48_multimodel_2026-12-18.md`). Machine-readable copy: `unmapped_gpt_and_catalog_probes_2026-12-18.json`.
 
 **30 probes**: 12 for the unmapped ChatGPT candidates, 18 for unprobed `catalog.csv` rows. Scoring: 24 deterministic, 6 rubric. All are single-turn.
 

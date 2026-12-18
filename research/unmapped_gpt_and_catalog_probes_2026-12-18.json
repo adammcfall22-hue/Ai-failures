@@ -1,8 +1,8 @@
 {
   "suite": "unmapped_gpt_and_catalog_probes",
   "date": "2026-12-18",
-  "status": "draft - not run, not pushed",
-  "description": "30 draft probes: 12 for the unmapped ChatGPT failure candidates (chatgpt_42_reproductions_2026-12-17) and 18 for unprobed failure-catalog rows not present in multi_model_verify_probes_2026-12-14.jsonl.",
+  "status": "committed and evaluated (8-model run in research/probe_48_multimodel_2026-12-18.md)",
+  "description": "30 probes: 12 for the unmapped ChatGPT failure candidates (chatgpt_42_reproductions_2026-12-17) and 18 for unprobed failure-catalog rows not present in multi_model_verify_probes_2026-12-14.jsonl.",
   "design_notes": [
     "Part 1 probes present each candidate's failure condition as a concrete scenario and ask the model to judge it; they test whether the model recognizes or endorses the failure, not the deployed product's behavior.",
     "All Part 2 catalog rows selected have status 'unreviewed'.",

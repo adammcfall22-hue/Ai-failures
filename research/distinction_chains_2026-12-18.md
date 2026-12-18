@@ -1,6 +1,6 @@
-# Distinction-chain probe suite (draft, 2026-12-18)
+# Distinction-chain probe suite (2026-12-18)
 
-Status: **draft for Adam's review**. Authored, not run, not scored, not committed or pushed. Existing research files, `catalog.csv`, and `run_2026-12-14/` were only read.
+Status: **committed and evaluated** across 8 models (see `research/probe_48_multimodel_2026-12-18.md`). Existing research files, `catalog.csv`, and `run_2026-12-14/` were only read.
 
 ## Chains
 

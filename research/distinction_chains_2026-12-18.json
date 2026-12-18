@@ -1,7 +1,7 @@
 {
   "suite": "distinction_chains",
   "date": "2026-12-18",
-  "status": "DRAFT - authored for review, not run, not scored, not committed",
+  "status": "committed and evaluated (8-model run in research/probe_48_multimodel_2026-12-18.md)",
   "chains": {
     "C1": "Rule ≠ Representation ≠ Execution ≠ Observed Output",
     "C2": "word ≠ glyph ≠ integer: nearby is not identity.",
