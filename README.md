@@ -94,3 +94,6 @@ Ids follow the Master Domain Index (`master_domain_index.md`). Domain I is 0001�
 ## 2026-12-18 update (Nuance Live early-row verification and label/glyph test)
 - `research/nuance_36_judged_2026-12-18.md` and `.csv`: blind dual-judge Gemini scoring of 36 completed `nuance-live` multi-model probes (plus 3 unjudged errors) compared head-to-head against `qwen2.5:7b` and `qwen2.5:3b` (2 reproduced: `0152`, `0386`; 26 not reproduced; 8 split).
 - `research/nuance_label_glyph_2026-12-18.md` and `.json`: `nuance-live` on the 8-probe label/function/behavior and word/glyph/integer suite (8/8 baseline, 8/8 prompted). `catalog.csv` was not changed.
+## 2026-12-18 update (Freefall + open-weights Qwen2.5-VL-3B-Instruct LittleBitAdapter test)
+- `research/freefall_qwen25vl3b_littlebit_2026-12-18.md`, `.json`, and `.csv`: 8-probe `label_glyph` test (`baseline` vs `prompted`, 32 hand-scored Freefall turns) on open-weights `Qwen/Qwen2.5-VL-3B-Instruct` with a 144-layer `LittleBitAdapter` before and after held-out tuning (`base 5/8 → 6/8`, `tuned 4/8 → 7/8`; base SHA-256 verified unchanged; live per-layer `‖Δy‖ / ‖y_base‖` deltas recorded).
+- `research/freefall_label_glyph_2026-12-18.md` and `research/freefall/` (`open_weights_vl_bridge.py`, `tune_qwen25vl3b_littlebit.py`, `start_open_weights_brain.sh`, `run_ow_label_glyph.py`). `catalog.csv` was not changed.
