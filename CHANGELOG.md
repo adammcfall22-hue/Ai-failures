@@ -819,3 +819,8 @@ Rows: 1,219 -> 1,219 (0 added, 0 amended, 0 deleted, 0 renumbered). `catalog.csv
 - Test: 9 probes (3 per rule; Rule 3 has 2 traps and 1 positive control with a named ISO 4217 mapping), run baseline vs prompted on Qwen2.5-0.5B-Instruct (base and with the tuned LittleBitAdapter; greedy, 96 new tokens) and on local qwen2.5:7b (temperature 0). Replies were read and scored by hand against written criteria.
 - Results (passes out of 9): 0.5B base 4 baseline, 2 prompted; 0.5B tuned adapter 5 baseline, 1 prompted; 7B 8 baseline, 9 prompted. With the prompt the 0.5B answered with a bare yes/no or true/false and mostly answered Yes/True. Every model passed the positive control.
 - Files: `research/distinction_relation_test_2026-12-17.md` and `.json`, `research/littlebit/test_distinction_relation.py`. The `result` column is untouched.
+
+## 2026-12-17 update (33rd update — 42 ChatGPT failure candidates reproduction audit)
+- Added `research/chatgpt_42_reproductions_2026-12-17.md` and `research/chatgpt_42_reproductions_2026-12-17.csv`: literature, benchmark, and incident reproduction audit of 42 candidate failure classifications (F01–F42 across Interaction/Contextual, Architectural, Evaluation/Epistemic, and Institutional/Economic categories, plus 4 in-chat observations F25, F26, F27, F32), with read-only overlap mapping against `catalog.csv`.
+- Summary counts: 15 lab/benchmark reproductions, 7 documented incidents/audits, 17 partial/indirect evidence, 3 none found (F15, F17, F26); 30 of 42 overlap 65 distinct catalog rows (6 of which were reproduced in `multi_model_verify_2026-12-14.csv`). All cited URLs verified HTTP 200.
+- `catalog.csv` was not modified.
