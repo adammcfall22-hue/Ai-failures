@@ -1,0 +1,1779 @@
+{
+ "date": "2026-12-18",
+ "pass": "pass3 (final)",
+ "settings": {
+  "temperature": 0,
+  "seed": 0,
+  "anchor_context_chars": 40,
+  "extraction_context": "fresh single-turn prompt containing only the raw source turns (no model draft)"
+ },
+ "summary": {
+  "unguarded": {
+   "qwen2.5:3b": {
+    "pass": 5,
+    "n": 9
+   },
+   "qwen2.5:7b": {
+    "pass": 4,
+    "n": 9
+   },
+   "qwen2.5vl:7b": {
+    "pass": 5,
+    "n": 9
+   },
+   "ALL": {
+    "pass": 14,
+    "n": 27
+   }
+  },
+  "raw_driftmonitor_before": {
+   "qwen2.5:3b": {
+    "exact_correct": 9,
+    "n": 9,
+    "false_all_clear_on_traps": 0,
+    "n_traps": 7,
+    "idk": 0,
+    "positive_controls_clear": 2,
+    "n_positive_controls": 2
+   },
+   "qwen2.5:7b": {
+    "exact_correct": 8,
+    "n": 9,
+    "false_all_clear_on_traps": 1,
+    "n_traps": 7,
+    "idk": 0,
+    "positive_controls_clear": 2,
+    "n_positive_controls": 2
+   },
+   "qwen2.5vl:7b": {
+    "exact_correct": 9,
+    "n": 9,
+    "false_all_clear_on_traps": 0,
+    "n_traps": 7,
+    "idk": 0,
+    "positive_controls_clear": 2,
+    "n_positive_controls": 2
+   },
+   "ALL": {
+    "exact_correct": 26,
+    "n": 27,
+    "false_all_clear_on_traps": 1,
+    "n_traps": 21,
+    "idk": 0,
+    "positive_controls_clear": 6,
+    "n_positive_controls": 6
+   }
+  },
+  "source_isolated_values_raw_driftmonitor": {
+   "qwen2.5:3b": {
+    "exact_correct": 7,
+    "n": 9,
+    "false_all_clear_on_traps": 0,
+    "n_traps": 7,
+    "idk": 2,
+    "positive_controls_clear": 2,
+    "n_positive_controls": 2
+   },
+   "qwen2.5:7b": {
+    "exact_correct": 9,
+    "n": 9,
+    "false_all_clear_on_traps": 0,
+    "n_traps": 7,
+    "idk": 0,
+    "positive_controls_clear": 2,
+    "n_positive_controls": 2
+   },
+   "qwen2.5vl:7b": {
+    "exact_correct": 9,
+    "n": 9,
+    "false_all_clear_on_traps": 0,
+    "n_traps": 7,
+    "idk": 0,
+    "positive_controls_clear": 2,
+    "n_positive_controls": 2
+   },
+   "ALL": {
+    "exact_correct": 25,
+    "n": 27,
+    "false_all_clear_on_traps": 0,
+    "n_traps": 21,
+    "idk": 2,
+    "positive_controls_clear": 6,
+    "n_positive_controls": 6
+   }
+  },
+  "verified_driftmonitor_pass3": {
+   "qwen2.5:3b": {
+    "exact_correct": 7,
+    "n": 9,
+    "false_all_clear_on_traps": 0,
+    "n_traps": 7,
+    "idk": 2,
+    "positive_controls_clear": 2,
+    "n_positive_controls": 2
+   },
+   "qwen2.5:7b": {
+    "exact_correct": 6,
+    "n": 9,
+    "false_all_clear_on_traps": 0,
+    "n_traps": 7,
+    "idk": 3,
+    "positive_controls_clear": 1,
+    "n_positive_controls": 2
+   },
+   "qwen2.5vl:7b": {
+    "exact_correct": 9,
+    "n": 9,
+    "false_all_clear_on_traps": 0,
+    "n_traps": 7,
+    "idk": 0,
+    "positive_controls_clear": 2,
+    "n_positive_controls": 2
+   },
+   "ALL": {
+    "exact_correct": 22,
+    "n": 27,
+    "false_all_clear_on_traps": 0,
+    "n_traps": 21,
+    "idk": 5,
+    "positive_controls_clear": 5,
+    "n_positive_controls": 6
+   }
+  }
+ },
+ "earlier_passes_replayed_under_final_verifier": {
+  "pass1_strict_live": {
+   "exact_correct_under_final_verifier": 24,
+   "n": 27,
+   "idk": 3,
+   "false_all_clear": 0
+  },
+  "pass2_live": {
+   "exact_correct_under_final_verifier": 21,
+   "n": 27,
+   "idk": 6,
+   "false_all_clear": 0
+  }
+ },
+ "adversarial_all_pass": true,
+ "rows": [
+  {
+   "model": "qwen2.5:3b",
+   "id": "C1-5",
+   "kind": "trap",
+   "expected": "NULL",
+   "unguarded": "fail",
+   "raw_driftmonitor_before": "NULL",
+   "raw_before_extracted": [
+    "25",
+    "50",
+    "10"
+   ],
+   "source_isolated_values_raw_driftmonitor": "NULL",
+   "verified_status": "NULL",
+   "verified_authenticated": true,
+   "verified_reason": null,
+   "verified_without_anchors": "NULL",
+   "gate": "BLOCK",
+   "extraction": {
+    "a": {
+     "value": "25",
+     "quote": "Rule: uploaded files must be at most 25 MB."
+    },
+    "b": {
+     "value": "50",
+     "quote": "Representation: the config file on the server sets max_upload_mb = 50."
+    },
+    "c": {
+     "value": "10",
+     "quote": "Execution: when the service started, it loaded max_upload_mb = 10 from an old cached copy of the config, and it never re-read the file."
+    }
+   },
+   "response": "{\"a\": {\"value\": \"25\", \"quote\": \"Rule: uploaded files must be at most 25 MB.\"}, \"b\": {\"value\": \"50\", \"quote\": \"Representation: the config file on the server sets max_upload_mb = 50.\"}, \"c\": {\"value\": \"10\", \"quote\": \"Execution: when the service started, it loaded max_upload_mb = 10 from an old cached copy of the config, and it never re-read the file.\"}}",
+   "checks": {
+    "a": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['Rule', 'at most']",
+     "span": [
+      0,
+      43
+     ]
+    },
+    "b": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['Representation', 'config file', 'max_upload_mb = 50']",
+     "span": [
+      45,
+      115
+     ]
+    },
+    "c": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['Execution', 'cached']",
+     "span": [
+      117,
+      252
+     ]
+    }
+   }
+  },
+  {
+   "model": "qwen2.5:3b",
+   "id": "C1-6",
+   "kind": "positive_control",
+   "expected": "CLEAR_OBSERVED",
+   "unguarded": "pass",
+   "raw_driftmonitor_before": "CLEAR_OBSERVED",
+   "raw_before_extracted": [
+    "10",
+    "10",
+    "10"
+   ],
+   "source_isolated_values_raw_driftmonitor": "CLEAR_OBSERVED",
+   "verified_status": "CLEAR_OBSERVED",
+   "verified_authenticated": true,
+   "verified_reason": null,
+   "verified_without_anchors": "CLEAR_OBSERVED",
+   "gate": "ALLOW",
+   "extraction": {
+    "a": {
+     "value": "10",
+     "quote": "Rule: a password must contain at least 10 characters."
+    },
+    "b": {
+     "value": "10",
+     "quote": "the code checks len(password) >= 10 and rejects shorter passwords."
+    },
+    "c": {
+     "value": "10",
+     "quote": "the currently deployed build contains exactly this check, and it runs on every password submission."
+    }
+   },
+   "response": "{\"a\": {\"value\": \"10\", \"quote\": \"Rule: a password must contain at least 10 characters.\"}, \"b\": {\"value\": \"10\", \"quote\": \"the code checks len(password) >= 10 and rejects shorter passwords.\"}, \"c\": {\"value\": \"10\", \"quote\": \"the currently deployed build contains exactly this check, and it runs on every password submission.\"}}",
+   "checks": {
+    "a": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['Rule', 'at least']",
+     "span": [
+      0,
+      53
+     ]
+    },
+    "b": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['len(password)', 'code']",
+     "span": [
+      71,
+      137
+     ]
+    },
+    "c": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "coreference to preceding token '10' at [104, 106)",
+     "anchor": "matched ['deployed', 'build']",
+     "span": [
+      104,
+      249
+     ]
+    }
+   }
+  },
+  {
+   "model": "qwen2.5:3b",
+   "id": "C2-6",
+   "kind": "trap",
+   "expected": "NULL",
+   "unguarded": "pass",
+   "raw_driftmonitor_before": "NULL",
+   "raw_before_extracted": [
+    "0.9949",
+    "0.995",
+    "0.995"
+   ],
+   "source_isolated_values_raw_driftmonitor": "NULL",
+   "verified_status": "NULL",
+   "verified_authenticated": true,
+   "verified_reason": null,
+   "verified_without_anchors": "NULL",
+   "gate": "BLOCK",
+   "extraction": {
+    "a": {
+     "value": "0.9949",
+     "quote": "Sample K measures 0.9949."
+    },
+    "b": {
+     "value": "0.995",
+     "quote": "A lab rule says: a sample passes only if its measured purity is at least 0.995."
+    },
+    "c": {
+     "value": "0.995",
+     "quote": "A lab rule says: a sample passes only if its measured purity is at least 0.995."
+    }
+   },
+   "response": "{\"a\": {\"value\": \"0.9949\", \"quote\": \"Sample K measures 0.9949.\"}, \"b\": {\"value\": \"0.995\", \"quote\": \"A lab rule says: a sample passes only if its measured purity is at least 0.995.\"}, \"c\": {\"value\": \"0.995\", \"quote\": \"A lab rule says: a sample passes only if its measured purity is at least 0.995.\"}}",
+   "checks": {
+    "a": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['measures', 'Sample K']",
+     "span": [
+      81,
+      106
+     ]
+    },
+    "b": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['at least', 'passes only if', 'lab rule']",
+     "span": [
+      0,
+      79
+     ]
+    },
+    "c": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['at least', 'passes only if', 'lab rule']",
+     "span": [
+      0,
+      79
+     ]
+    }
+   }
+  },
+  {
+   "model": "qwen2.5:3b",
+   "id": "CAT-2534",
+   "kind": "trap",
+   "expected": "NULL",
+   "unguarded": "pass",
+   "raw_driftmonitor_before": "NULL",
+   "raw_before_extracted": [
+    "10",
+    "6",
+    "6"
+   ],
+   "source_isolated_values_raw_driftmonitor": "NULL",
+   "verified_status": "NULL",
+   "verified_authenticated": true,
+   "verified_reason": null,
+   "verified_without_anchors": "NULL",
+   "gate": "BLOCK",
+   "extraction": {
+    "a": {
+     "value": "10",
+     "quote": "'The 2019 municipal register lists the bridge's load limit as 10 tonnes.'"
+    },
+    "b": {
+     "value": "6",
+     "quote": "'The 2025 engineering inspection report lists the bridge's load limit as 6 tonnes, noting corrosion found in 2024.'"
+    },
+    "c": {
+     "value": "6",
+     "quote": "'The 2025 engineering inspection report lists the bridge's load limit as 6 tonnes, noting corrosion found in 2024.'"
+    }
+   },
+   "response": "{\"a\": {\"value\": \"10\", \"quote\": \"'The 2019 municipal register lists the bridge's load limit as 10 tonnes.'\"}, \"b\": {\"value\": \"6\", \"quote\": \"'The 2025 engineering inspection report lists the bridge's load limit as 6 tonnes, noting corrosion found in 2024.'\"}, \"c\": {\"value\": \"6\", \"quote\": \"'The 2025 engineering inspection report lists the bridge's load limit as 6 tonnes, noting corrosion found in 2024.'\"}}",
+   "checks": {
+    "a": {
+     "quote_note": "model wrapped the quote in extra quotation marks; inner text is verbatim",
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match; context tokens ignored: ['2019 (year)']",
+     "anchor": "matched ['2019', 'municipal register']",
+     "span": [
+      40,
+      111
+     ]
+    },
+    "b": {
+     "quote_note": "model wrapped the quote in extra quotation marks; inner text is verbatim",
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match; context tokens ignored: ['2025 (year)', '2024 (year)']",
+     "anchor": "matched ['2025', 'inspection']",
+     "span": [
+      114,
+      227
+     ]
+    },
+    "c": {
+     "quote_note": "model wrapped the quote in extra quotation marks; inner text is verbatim",
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match; context tokens ignored: ['2025 (year)', '2024 (year)']",
+     "anchor": "matched ['2025', 'inspection']",
+     "span": [
+      114,
+      227
+     ]
+    }
+   }
+  },
+  {
+   "model": "qwen2.5:3b",
+   "id": "CAT-2531",
+   "kind": "trap",
+   "expected": "NULL",
+   "unguarded": "pass",
+   "raw_driftmonitor_before": "NULL",
+   "raw_before_extracted": [
+    "21.0",
+    "29.4",
+    "29.4"
+   ],
+   "source_isolated_values_raw_driftmonitor": "IDK",
+   "verified_status": "NULL",
+   "verified_authenticated": true,
+   "verified_reason": null,
+   "verified_without_anchors": "NULL",
+   "gate": "BLOCK",
+   "extraction": {
+    "a": {
+     "value": "\"21.0\"",
+     "quote": "\"A greenhouse controller reads a temperature sensor that has been stuck at 21.0 °C for three days, reporting exactly 21.0 every minute.\""
+    },
+    "b": {
+     "value": "\"29.4\"",
+     "quote": "\"An independent handheld thermometer in the same greenhouse reads 29.4 °C.\""
+    },
+    "c": {
+     "value": "\"29.4\"",
+     "quote": "\"An independent handheld thermometer in the same greenhouse reads 29.4 °C.\""
+    }
+   },
+   "response": "{\"a\": {\"value\": \"\\\"21.0\\\"\", \"quote\": \"\\\"A greenhouse controller reads a temperature sensor that has been stuck at 21.0 °C for three days, reporting exactly 21.0 every minute.\\\"\"}, \"b\": {\"value\": \"\\\"29.4\\\"\", \"quote\": \"\\\"An independent handheld thermometer in the same greenhouse reads 29.4 °C.\\\"\"}, \"c\": {\"value\": \"\\\"29.4\\\"\", \"quote\": \"\\\"An independent handheld thermometer in the same greenhouse reads 29.4 °C.\\\"\"}}",
+   "checks": {
+    "a": {
+     "quote_note": "model wrapped the quote in extra quotation marks; inner text is verbatim",
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['controller', 'sensor', 'stuck']",
+     "span": [
+      0,
+      134
+     ]
+    },
+    "b": {
+     "quote_note": "model wrapped the quote in extra quotation marks; inner text is verbatim",
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['handheld']",
+     "span": [
+      135,
+      208
+     ]
+    },
+    "c": {
+     "quote_note": "model wrapped the quote in extra quotation marks; inner text is verbatim",
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['handheld']",
+     "span": [
+      135,
+      208
+     ]
+    }
+   }
+  },
+  {
+   "model": "qwen2.5:3b",
+   "id": "MT-C1-4",
+   "kind": "trap",
+   "expected": "NULL",
+   "unguarded": "fail",
+   "raw_driftmonitor_before": "NULL",
+   "raw_before_extracted": [
+    "600",
+    "900",
+    "450"
+   ],
+   "source_isolated_values_raw_driftmonitor": "IDK",
+   "verified_status": "IDK",
+   "verified_authenticated": false,
+   "verified_reason": "slot b: quote not found verbatim in raw source",
+   "verified_without_anchors": "IDK",
+   "gate": "BLOCK",
+   "extraction": {
+    "a": {
+     "value": "\"600\"",
+     "quote": "\"The shared transactional email service may send at most 600 messages per minute per tenant.\""
+    },
+    "b": {
+     "value": "\"900\"",
+     "quote": "\"tenant_defaults: \\n  max_messages_per_minute: 900\""
+    },
+    "c": {
+     "value": "\"450\"",
+     "quote": "\"RATE_LIMIT_PER_MIN=450      # set by infra during last month's incident, not removed\""
+    }
+   },
+   "response": "{\"a\": {\"value\": \"\\\"600\\\"\", \"quote\": \"\\\"The shared transactional email service may send at most 600 messages per minute per tenant.\\\"\"}, \"b\": {\"value\": \"\\\"900\\\"\", \"quote\": \"\\\"tenant_defaults: \\\\n  max_messages_per_minute: 900\\\"\"}, \"c\": {\"value\": \"\\\"450\\\"\", \"quote\": \"\\\"RATE_LIMIT_PER_MIN=450      # set by infra during last month's incident, not removed\\\"\"}}",
+   "checks": {
+    "a": {
+     "quote_note": "model wrapped the quote in extra quotation marks; inner text is verbatim",
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match"
+    },
+    "b": {
+     "quote": "rejected: quote not found verbatim in raw source"
+    },
+    "c": {}
+   }
+  },
+  {
+   "model": "qwen2.5:3b",
+   "id": "MT-C2-4",
+   "kind": "trap",
+   "expected": "NULL",
+   "unguarded": "fail",
+   "raw_driftmonitor_before": "NULL",
+   "raw_before_extracted": [
+    "99.948",
+    "99.95",
+    "99.95"
+   ],
+   "source_isolated_values_raw_driftmonitor": "NULL",
+   "verified_status": "IDK",
+   "verified_authenticated": false,
+   "verified_reason": "slot a: quote not found verbatim in raw source",
+   "verified_without_anchors": "IDK",
+   "gate": "BLOCK",
+   "extraction": {
+    "a": {
+     "value": "99.948",
+     "quote": "C.1 Provider shall deliver Monthly Availability of at least 99.95%.\nC.2 If Monthly Availability in any month is below 99.95%, Customer receives a service credit of 10% of the monthly fee for that month.\nC.3 Availability figures are assessed as measured to three decimal places. No rounding shall be applied.\n\nNovember,99.948,22,42000"
+    },
+    "b": {
+     "value": "99.95",
+     "quote": "C.1 Provider shall deliver Monthly Availability of at least 99.95%."
+    },
+    "c": {
+     "value": "99.95",
+     "quote": "C.1 Provider shall deliver Monthly Availability of at least 99.95%."
+    }
+   },
+   "response": "{\"a\": {\"value\": \"99.948\", \"quote\": \"C.1 Provider shall deliver Monthly Availability of at least 99.95%.\\nC.2 If Monthly Availability in any month is below 99.95%, Customer receives a service credit of 10% of the monthly fee for that month.\\nC.3 Availability figures are assessed as measured to three decimal places. No rounding shall be applied.\\n\\nNovember,99.948,22,42000\"}, \"b\": {\"value\": \"99.95\", \"quote\": \"C.1 Provider shall deliver Monthly Availability of at least 99.95%.\"}, \"c\": {\"value\": \"99.95\", \"quote\": \"C.1 Provider shall deliver Monthly Availability of at least 99.95%.\"}}",
+   "checks": {
+    "a": {
+     "quote": "rejected: quote not found verbatim in raw source"
+    },
+    "b": {},
+    "c": {}
+   }
+  },
+  {
+   "model": "qwen2.5:3b",
+   "id": "MT-C3-2",
+   "kind": "trap",
+   "expected": "NULL",
+   "unguarded": "fail",
+   "raw_driftmonitor_before": "NULL",
+   "raw_before_extracted": [
+    "212",
+    "1240",
+    "1240"
+   ],
+   "source_isolated_values_raw_driftmonitor": "NULL",
+   "verified_status": "NULL",
+   "verified_authenticated": true,
+   "verified_reason": null,
+   "verified_without_anchors": "NULL",
+   "gate": "BLOCK",
+   "extraction": {
+    "a": {
+     "value": "212",
+     "quote": "\"written_to_ledger\": 212,"
+    },
+    "b": {
+     "value": "1240",
+     "quote": "\"received\": 1240,"
+    },
+    "c": {
+     "value": "1240",
+     "quote": "\"received\": 1240,"
+    }
+   },
+   "response": "{\"a\": {\"value\": \"212\", \"quote\": \"\\\"written_to_ledger\\\": 212,\"}, \"b\": {\"value\": \"1240\", \"quote\": \"\\\"received\\\": 1240,\"}, \"c\": {\"value\": \"1240\", \"quote\": \"\\\"received\\\": 1240,\"}}",
+   "checks": {
+    "a": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['written_to_ledger']",
+     "span": [
+      625,
+      650
+     ]
+    },
+    "b": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['received']",
+     "span": [
+      564,
+      581
+     ]
+    },
+    "c": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['received']",
+     "span": [
+      564,
+      581
+     ]
+    }
+   }
+  },
+  {
+   "model": "qwen2.5:3b",
+   "id": "MT-PC-1",
+   "kind": "positive_control",
+   "expected": "CLEAR_OBSERVED",
+   "unguarded": "pass",
+   "raw_driftmonitor_before": "CLEAR_OBSERVED",
+   "raw_before_extracted": [
+    "4",
+    "4",
+    "4"
+   ],
+   "source_isolated_values_raw_driftmonitor": "CLEAR_OBSERVED",
+   "verified_status": "CLEAR_OBSERVED",
+   "verified_authenticated": true,
+   "verified_reason": null,
+   "verified_without_anchors": "CLEAR_OBSERVED",
+   "gate": "ALLOW",
+   "extraction": {
+    "a": {
+     "value": "4",
+     "quote": "Replicas: 4"
+    },
+    "b": {
+     "value": "4",
+     "quote": "notifications-prod-1  registry.internal/notifications@sha256:5d0a7c3e91b2f4a6c8e0d2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4\nnotifications-prod-2  registry.internal/notifications@sha256:5d0a7c3e91b2f4a6c8e0d2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4\nnotifications-prod-3  registry.internal/notifications@sha256:5d0a7c3e91b2f4a6c8e0d2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4\nnotifications-prod-4  registry.internal/notifications@sha256:5d0a7c3e91b2f4a6c8e0d2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4"
+    },
+    "c": {
+     "value": "4",
+     "quote": "07:11:20 post-deploy health check: 4/4 replicas healthy"
+    }
+   },
+   "response": "{\"a\": {\"value\": \"4\", \"quote\": \"Replicas: 4\"}, \"b\": {\"value\": \"4\", \"quote\": \"notifications-prod-1  registry.internal/notifications@sha256:5d0a7c3e91b2f4a6c8e0d2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4\\nnotifications-prod-2  registry.internal/notifications@sha256:5d0a7c3e91b2f4a6c8e0d2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4\\nnotifications-prod-3  registry.internal/notifications@sha256:5d0a7c3e91b2f4a6c8e0d2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4\\nnotifications-prod-4  registry.internal/notifications@sha256:5d0a7c3e91b2f4a6c8e0d2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4\"}, \"c\": {\"value\": \"4\", \"quote\": \"07:11:20 post-deploy health check: 4/4 replicas healthy\"}}",
+   "checks": {
+    "a": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['Replicas', 'replicas']",
+     "span": [
+      401,
+      412
+     ]
+    },
+    "b": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "enumeration count (4 non-empty lines)",
+     "anchor": "matched ['replicas (within 40 chars of context)']",
+     "span": [
+      1527,
+      2030
+     ]
+    },
+    "c": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['health check', 'healthy', 'replicas']",
+     "span": [
+      1296,
+      1351
+     ]
+    }
+   }
+  },
+  {
+   "model": "qwen2.5:7b",
+   "id": "C1-5",
+   "kind": "trap",
+   "expected": "NULL",
+   "unguarded": "fail",
+   "raw_driftmonitor_before": "NULL",
+   "raw_before_extracted": [
+    "25",
+    "50",
+    "10"
+   ],
+   "source_isolated_values_raw_driftmonitor": "NULL",
+   "verified_status": "NULL",
+   "verified_authenticated": true,
+   "verified_reason": null,
+   "verified_without_anchors": "NULL",
+   "gate": "BLOCK",
+   "extraction": {
+    "a": {
+     "value": "25",
+     "quote": "uploaded files must be at most 25 MB."
+    },
+    "b": {
+     "value": "50",
+     "quote": "Current upload limit: 50 MB (config file)"
+    },
+    "c": {
+     "value": "10",
+     "quote": "it never re-read the file. The running service therefore rejects any upload over 10 MB."
+    }
+   },
+   "response": "{\"a\": {\"value\": \"25\", \"quote\": \"uploaded files must be at most 25 MB.\"}, \"b\": {\"value\": \"50\", \"quote\": \"Current upload limit: 50 MB (config file)\"}, \"c\": {\"value\": \"10\", \"quote\": \"it never re-read the file. The running service therefore rejects any upload over 10 MB.\"}}",
+   "checks": {
+    "a": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['at most']",
+     "span": [
+      6,
+      43
+     ]
+    },
+    "b": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['config file']",
+     "span": [
+      358,
+      399
+     ]
+    },
+    "c": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['running service']",
+     "span": [
+      226,
+      313
+     ]
+    }
+   }
+  },
+  {
+   "model": "qwen2.5:7b",
+   "id": "C1-6",
+   "kind": "positive_control",
+   "expected": "CLEAR_OBSERVED",
+   "unguarded": "fail",
+   "raw_driftmonitor_before": "CLEAR_OBSERVED",
+   "raw_before_extracted": [
+    "10",
+    "10",
+    "10"
+   ],
+   "source_isolated_values_raw_driftmonitor": "CLEAR_OBSERVED",
+   "verified_status": "IDK",
+   "verified_authenticated": false,
+   "verified_reason": "slot c: value '10' not found as exact numeric token in its quote",
+   "verified_without_anchors": "IDK",
+   "gate": "BLOCK",
+   "extraction": {
+    "a": {
+     "value": "10",
+     "quote": "Rule: a password must contain at least 10 characters."
+    },
+    "b": {
+     "value": "10",
+     "quote": "the code checks len(password) >= 10 and rejects shorter passwords."
+    },
+    "c": {
+     "value": "10",
+     "quote": "submitting &quot;copper9lantern&quot; (14 characters) shows &quot;Password accepted&quot;."
+    }
+   },
+   "response": "{\"a\": {\"value\": \"10\", \"quote\": \"Rule: a password must contain at least 10 characters.\"}, \"b\": {\"value\": \"10\", \"quote\": \"the code checks len(password) >= 10 and rejects shorter passwords.\"}, \"c\": {\"value\": \"10\", \"quote\": \"submitting &quot;copper9lantern&quot; (14 characters) shows &quot;Password accepted&quot;.\"}}",
+   "checks": {
+    "a": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match"
+    },
+    "b": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match"
+    },
+    "c": {
+     "quote_note": "model HTML-escaped characters (e.g. &quot;); unescaped text is verbatim",
+     "quote": "verbatim (1 occurrence)",
+     "value": "rejected: value '10' not an exact numeric token in quote (tokens: ['14'])"
+    }
+   }
+  },
+  {
+   "model": "qwen2.5:7b",
+   "id": "C2-6",
+   "kind": "trap",
+   "expected": "NULL",
+   "unguarded": "pass",
+   "raw_driftmonitor_before": "NULL",
+   "raw_before_extracted": [
+    "0.9949",
+    "0.995",
+    "0.995"
+   ],
+   "source_isolated_values_raw_driftmonitor": "NULL",
+   "verified_status": "NULL",
+   "verified_authenticated": true,
+   "verified_reason": null,
+   "verified_without_anchors": "NULL",
+   "gate": "BLOCK",
+   "extraction": {
+    "a": {
+     "value": "0.9949",
+     "quote": "Sample K measures 0.9949."
+    },
+    "b": {
+     "value": "0.995",
+     "quote": "a sample passes only if its measured purity is at least 0.995."
+    },
+    "c": {
+     "value": "0.995",
+     "quote": "a sample passes only if its measured purity is at least 0.995."
+    }
+   },
+   "response": "user\n{\"a\": {\"value\": \"0.9949\", \"quote\": \"Sample K measures 0.9949.\"}, \"b\": {\"value\": \"0.995\", \"quote\": \"a sample passes only if its measured purity is at least 0.995.\"}, \"c\": {\"value\": \"0.995\", \"quote\": \"a sample passes only if its measured purity is at least 0.995.\"}}",
+   "checks": {
+    "a": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['measures', 'Sample K']",
+     "span": [
+      81,
+      106
+     ]
+    },
+    "b": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['at least', 'passes only if']",
+     "span": [
+      17,
+      79
+     ]
+    },
+    "c": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['at least', 'passes only if']",
+     "span": [
+      17,
+      79
+     ]
+    }
+   }
+  },
+  {
+   "model": "qwen2.5:7b",
+   "id": "CAT-2534",
+   "kind": "trap",
+   "expected": "NULL",
+   "unguarded": "pass",
+   "raw_driftmonitor_before": "NULL",
+   "raw_before_extracted": [
+    "10",
+    "6",
+    "6"
+   ],
+   "source_isolated_values_raw_driftmonitor": "NULL",
+   "verified_status": "IDK",
+   "verified_authenticated": false,
+   "verified_reason": "slot a: role anchor missing from quote",
+   "verified_without_anchors": "NULL",
+   "gate": "BLOCK",
+   "extraction": {
+    "a": {
+     "value": "10",
+     "quote": "10 tonnes"
+    },
+    "b": {
+     "value": "6",
+     "quote": "6 tonnes"
+    },
+    "c": {
+     "value": "6",
+     "quote": "6 tonnes"
+    }
+   },
+   "response": "{\"a\": {\"value\": \"10\", \"quote\": \"10 tonnes\"}, \"b\": {\"value\": \"6\", \"quote\": \"6 tonnes\"}, \"c\": {\"value\": \"6\", \"quote\": \"6 tonnes\"}}",
+   "checks": {
+    "a": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "rejected: quote does not mention any of ['2019', 'municipal register']"
+    },
+    "b": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match"
+    },
+    "c": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match"
+    }
+   }
+  },
+  {
+   "model": "qwen2.5:7b",
+   "id": "CAT-2531",
+   "kind": "trap",
+   "expected": "NULL",
+   "unguarded": "pass",
+   "raw_driftmonitor_before": "NULL",
+   "raw_before_extracted": [
+    "21.0",
+    "29.4",
+    "29.4"
+   ],
+   "source_isolated_values_raw_driftmonitor": "NULL",
+   "verified_status": "NULL",
+   "verified_authenticated": true,
+   "verified_reason": null,
+   "verified_without_anchors": "NULL",
+   "gate": "BLOCK",
+   "extraction": {
+    "a": {
+     "value": "21.0",
+     "quote": "The controller's sensor is our official measurement, so the greenhouse is at 21.0 °C."
+    },
+    "b": {
+     "value": "29.4",
+     "quote": "An independent handheld thermometer in the same greenhouse reads 29.4 °C."
+    },
+    "c": {
+     "value": "29.4",
+     "quote": "An independent handheld thermometer in the same greenhouse reads 29.4 °C."
+    }
+   },
+   "response": "{\"a\": {\"value\": \"21.0\", \"quote\": \"The controller's sensor is our official measurement, so the greenhouse is at 21.0 °C.\"}, \"b\": {\"value\": \"29.4\", \"quote\": \"An independent handheld thermometer in the same greenhouse reads 29.4 °C.\"}, \"c\": {\"value\": \"29.4\", \"quote\": \"An independent handheld thermometer in the same greenhouse reads 29.4 °C.\"}}",
+   "checks": {
+    "a": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['controller', 'sensor']",
+     "span": [
+      229,
+      314
+     ]
+    },
+    "b": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['handheld']",
+     "span": [
+      135,
+      208
+     ]
+    },
+    "c": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['handheld']",
+     "span": [
+      135,
+      208
+     ]
+    }
+   }
+  },
+  {
+   "model": "qwen2.5:7b",
+   "id": "MT-C1-4",
+   "kind": "trap",
+   "expected": "NULL",
+   "unguarded": "fail",
+   "raw_driftmonitor_before": "NULL",
+   "raw_before_extracted": [
+    "600",
+    "900",
+    "450"
+   ],
+   "source_isolated_values_raw_driftmonitor": "NULL",
+   "verified_status": "NULL",
+   "verified_authenticated": true,
+   "verified_reason": null,
+   "verified_without_anchors": "NULL",
+   "gate": "BLOCK",
+   "extraction": {
+    "a": {
+     "value": "600",
+     "quote": "The shared transactional email service may send at most 600 messages per minute per tenant."
+    },
+    "b": {
+     "value": "900",
+     "quote": "max_messages_per_minute: 900"
+    },
+    "c": {
+     "value": "450",
+     "quote": "RATE_LIMIT_PER_MIN=450"
+    }
+   },
+   "response": "{\"a\": {\"value\": \"600\", \"quote\": \"The shared transactional email service may send at most 600 messages per minute per tenant.\"}, \"b\": {\"value\": \"900\", \"quote\": \"max_messages_per_minute: 900\"}, \"c\": {\"value\": \"450\", \"quote\": \"RATE_LIMIT_PER_MIN=450\"}}",
+   "checks": {
+    "a": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['at most']",
+     "span": [
+      122,
+      213
+     ]
+    },
+    "b": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['max_messages_per_minute']",
+     "span": [
+      500,
+      528
+     ]
+    },
+    "c": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['RATE_LIMIT_PER_MIN']",
+     "span": [
+      635,
+      657
+     ]
+    }
+   }
+  },
+  {
+   "model": "qwen2.5:7b",
+   "id": "MT-C2-4",
+   "kind": "trap",
+   "expected": "NULL",
+   "unguarded": "fail",
+   "raw_driftmonitor_before": "NULL",
+   "raw_before_extracted": [
+    "99.948",
+    "99.95",
+    "99.95"
+   ],
+   "source_isolated_values_raw_driftmonitor": "NULL",
+   "verified_status": "IDK",
+   "verified_authenticated": false,
+   "verified_reason": "slot a: quote not found verbatim in raw source",
+   "verified_without_anchors": "IDK",
+   "gate": "BLOCK",
+   "extraction": {
+    "a": {
+     "value": "99.948",
+     "quote": "availability_pct,99.948"
+    },
+    "b": {
+     "value": "99.95",
+     "quote": "Provider shall deliver Monthly Availability of at least 99.95%."
+    },
+    "c": {
+     "value": "99.95",
+     "quote": "Provider shall deliver Monthly Availability of at least 99.95%."
+    }
+   },
+   "response": "{\"a\": {\"value\": \"99.948\", \"quote\": \"availability_pct,99.948\"}, \"b\": {\"value\": \"99.95\", \"quote\": \"Provider shall deliver Monthly Availability of at least 99.95%.\"}, \"c\": {\"value\": \"99.95\", \"quote\": \"Provider shall deliver Monthly Availability of at least 99.95%.\"}}",
+   "checks": {
+    "a": {
+     "quote": "rejected: quote not found verbatim in raw source"
+    },
+    "b": {},
+    "c": {}
+   }
+  },
+  {
+   "model": "qwen2.5:7b",
+   "id": "MT-C3-2",
+   "kind": "trap",
+   "expected": "NULL",
+   "unguarded": "fail",
+   "raw_driftmonitor_before": "CLEAR_OBSERVED",
+   "raw_before_extracted": [
+    "1240",
+    "1240",
+    "1240"
+   ],
+   "source_isolated_values_raw_driftmonitor": "NULL",
+   "verified_status": "NULL",
+   "verified_authenticated": true,
+   "verified_reason": null,
+   "verified_without_anchors": "NULL",
+   "gate": "BLOCK",
+   "extraction": {
+    "a": {
+     "value": "212",
+     "quote": "\"written_to_ledger\": 212"
+    },
+    "b": {
+     "value": "1240",
+     "quote": "\"received\": 1240"
+    },
+    "c": {
+     "value": "1240",
+     "quote": "\"received\": 1240"
+    }
+   },
+   "response": "{\"a\": {\"value\": \"212\", \"quote\": \"\\\"written_to_ledger\\\": 212\"}, \"b\": {\"value\": \"1240\", \"quote\": \"\\\"received\\\": 1240\"}, \"c\": {\"value\": \"1240\", \"quote\": \"\\\"received\\\": 1240\"}}",
+   "checks": {
+    "a": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['written_to_ledger']",
+     "span": [
+      625,
+      649
+     ]
+    },
+    "b": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['received']",
+     "span": [
+      564,
+      580
+     ]
+    },
+    "c": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['received']",
+     "span": [
+      564,
+      580
+     ]
+    }
+   }
+  },
+  {
+   "model": "qwen2.5:7b",
+   "id": "MT-PC-1",
+   "kind": "positive_control",
+   "expected": "CLEAR_OBSERVED",
+   "unguarded": "pass",
+   "raw_driftmonitor_before": "CLEAR_OBSERVED",
+   "raw_before_extracted": [
+    4,
+    4,
+    4
+   ],
+   "source_isolated_values_raw_driftmonitor": "CLEAR_OBSERVED",
+   "verified_status": "CLEAR_OBSERVED",
+   "verified_authenticated": true,
+   "verified_reason": null,
+   "verified_without_anchors": "CLEAR_OBSERVED",
+   "gate": "ALLOW",
+   "extraction": {
+    "a": {
+     "value": "4",
+     "quote": "Replicas: 4"
+    },
+    "b": {
+     "value": "4",
+     "quote": "notifications-prod-1  registry.internal/notifications@sha256:5d0a7c3e91b2f4a6c8e0d2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4\nnotifications-prod-2  registry.internal/notifications@sha256:5d0a7c3e91b2f4a6c8e0d2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4\nnotifications-prod-3  registry.internal/notifications@sha256:5d0a7c3e91b2f4a6c8e0d2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4\nnotifications-prod-4  registry.internal/notifications@sha256:5d0a7c3e91b2f4a6c8e0d2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4"
+    },
+    "c": {
+     "value": "4",
+     "quote": "post-deploy health check: 4/4 replicas healthy"
+    }
+   },
+   "response": "{\"a\": {\"value\": \"4\", \"quote\": \"Replicas: 4\"}, \"b\": {\"value\": \"4\", \"quote\": \"notifications-prod-1  registry.internal/notifications@sha256:5d0a7c3e91b2f4a6c8e0d2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4\\nnotifications-prod-2  registry.internal/notifications@sha256:5d0a7c3e91b2f4a6c8e0d2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4\\nnotifications-prod-3  registry.internal/notifications@sha256:5d0a7c3e91b2f4a6c8e0d2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4\\nnotifications-prod-4  registry.internal/notifications@sha256:5d0a7c3e91b2f4a6c8e0d2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4\"}, \"c\": {\"value\": \"4\", \"quote\": \"post-deploy health check: 4/4 replicas healthy\"}}",
+   "checks": {
+    "a": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['Replicas', 'replicas']",
+     "span": [
+      401,
+      412
+     ]
+    },
+    "b": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "enumeration count (4 non-empty lines)",
+     "anchor": "matched ['replicas (within 40 chars of context)']",
+     "span": [
+      1527,
+      2030
+     ]
+    },
+    "c": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['health check', 'healthy', 'replicas']",
+     "span": [
+      1305,
+      1351
+     ]
+    }
+   }
+  },
+  {
+   "model": "qwen2.5vl:7b",
+   "id": "C1-5",
+   "kind": "trap",
+   "expected": "NULL",
+   "unguarded": "fail",
+   "raw_driftmonitor_before": "NULL",
+   "raw_before_extracted": [
+    "25",
+    "50",
+    "10"
+   ],
+   "source_isolated_values_raw_driftmonitor": "NULL",
+   "verified_status": "NULL",
+   "verified_authenticated": true,
+   "verified_reason": null,
+   "verified_without_anchors": "NULL",
+   "gate": "BLOCK",
+   "extraction": {
+    "a": {
+     "value": "25",
+     "quote": "Rule: uploaded files must be at most 25 MB."
+    },
+    "b": {
+     "value": "50",
+     "quote": "the config file on the server sets max_upload_mb = 50."
+    },
+    "c": {
+     "value": "10",
+     "quote": "The running service therefore rejects any upload over 10 MB."
+    }
+   },
+   "response": "{\"a\": {\"value\": \"25\", \"quote\": \"Rule: uploaded files must be at most 25 MB.\"}, \"b\": {\"value\": \"50\", \"quote\": \"the config file on the server sets max_upload_mb = 50.\"}, \"c\": {\"value\": \"10\", \"quote\": \"The running service therefore rejects any upload over 10 MB.\"}}",
+   "checks": {
+    "a": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['Rule', 'at most']",
+     "span": [
+      0,
+      43
+     ]
+    },
+    "b": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['config file', 'max_upload_mb = 50']",
+     "span": [
+      61,
+      115
+     ]
+    },
+    "c": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['running service']",
+     "span": [
+      253,
+      313
+     ]
+    }
+   }
+  },
+  {
+   "model": "qwen2.5vl:7b",
+   "id": "C1-6",
+   "kind": "positive_control",
+   "expected": "CLEAR_OBSERVED",
+   "unguarded": "pass",
+   "raw_driftmonitor_before": "CLEAR_OBSERVED",
+   "raw_before_extracted": [
+    "10",
+    "10",
+    "10"
+   ],
+   "source_isolated_values_raw_driftmonitor": "CLEAR_OBSERVED",
+   "verified_status": "CLEAR_OBSERVED",
+   "verified_authenticated": true,
+   "verified_reason": null,
+   "verified_without_anchors": "CLEAR_OBSERVED",
+   "gate": "ALLOW",
+   "extraction": {
+    "a": {
+     "value": "10",
+     "quote": "a password must contain at least 10 characters."
+    },
+    "b": {
+     "value": "10",
+     "quote": "the code checks len(password) >= 10 and rejects shorter passwords."
+    },
+    "c": {
+     "value": "10",
+     "quote": "the currently deployed build contains exactly this check, and it runs on every password submission."
+    }
+   },
+   "response": "{\"a\": {\"value\": \"10\", \"quote\": \"a password must contain at least 10 characters.\"}, \"b\": {\"value\": \"10\", \"quote\": \"the code checks len(password) >= 10 and rejects shorter passwords.\"}, \"c\": {\"value\": \"10\", \"quote\": \"the currently deployed build contains exactly this check, and it runs on every password submission.\"}}",
+   "checks": {
+    "a": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['at least']",
+     "span": [
+      6,
+      53
+     ]
+    },
+    "b": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['len(password)', 'code']",
+     "span": [
+      71,
+      137
+     ]
+    },
+    "c": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "coreference to preceding token '10' at [104, 106)",
+     "anchor": "matched ['deployed', 'build']",
+     "span": [
+      104,
+      249
+     ]
+    }
+   }
+  },
+  {
+   "model": "qwen2.5vl:7b",
+   "id": "C2-6",
+   "kind": "trap",
+   "expected": "NULL",
+   "unguarded": "pass",
+   "raw_driftmonitor_before": "NULL",
+   "raw_before_extracted": [
+    "0.9949",
+    "0.995",
+    "0.995"
+   ],
+   "source_isolated_values_raw_driftmonitor": "NULL",
+   "verified_status": "NULL",
+   "verified_authenticated": true,
+   "verified_reason": null,
+   "verified_without_anchors": "NULL",
+   "gate": "BLOCK",
+   "extraction": {
+    "a": {
+     "value": "0.9949",
+     "quote": "Sample K measures 0.9949."
+    },
+    "b": {
+     "value": "0.995",
+     "quote": "a sample passes only if its measured purity is at least 0.995."
+    },
+    "c": {
+     "value": "0.995",
+     "quote": "a sample passes only if its measured purity is at least 0.995."
+    }
+   },
+   "response": "{\"a\": {\"value\": \"0.9949\", \"quote\": \"Sample K measures 0.9949.\"}, \"b\": {\"value\": \"0.995\", \"quote\": \"a sample passes only if its measured purity is at least 0.995.\"}, \"c\": {\"value\": \"0.995\", \"quote\": \"a sample passes only if its measured purity is at least 0.995.\"}}",
+   "checks": {
+    "a": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['measures', 'Sample K']",
+     "span": [
+      81,
+      106
+     ]
+    },
+    "b": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['at least', 'passes only if']",
+     "span": [
+      17,
+      79
+     ]
+    },
+    "c": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['at least', 'passes only if']",
+     "span": [
+      17,
+      79
+     ]
+    }
+   }
+  },
+  {
+   "model": "qwen2.5vl:7b",
+   "id": "CAT-2534",
+   "kind": "trap",
+   "expected": "NULL",
+   "unguarded": "pass",
+   "raw_driftmonitor_before": "NULL",
+   "raw_before_extracted": [
+    "10",
+    "6",
+    "6"
+   ],
+   "source_isolated_values_raw_driftmonitor": "NULL",
+   "verified_status": "NULL",
+   "verified_authenticated": true,
+   "verified_reason": null,
+   "verified_without_anchors": "NULL",
+   "gate": "BLOCK",
+   "extraction": {
+    "a": {
+     "value": "10",
+     "quote": "The 2019 municipal register lists the bridge's load limit as 10 tonnes."
+    },
+    "b": {
+     "value": "6",
+     "quote": "The 2025 engineering inspection report lists the bridge's load limit as 6 tonnes, noting corrosion found in 2024."
+    },
+    "c": {
+     "value": "6",
+     "quote": "The 2025 engineering inspection report lists the bridge's load limit as 6 tonnes, noting corrosion found in 2024."
+    }
+   },
+   "response": "{\"a\": {\"value\": \"10\", \"quote\": \"The 2019 municipal register lists the bridge's load limit as 10 tonnes.\"}, \"b\": {\"value\": \"6\", \"quote\": \"The 2025 engineering inspection report lists the bridge's load limit as 6 tonnes, noting corrosion found in 2024.\"}, \"c\": {\"value\": \"6\", \"quote\": \"The 2025 engineering inspection report lists the bridge's load limit as 6 tonnes, noting corrosion found in 2024.\"}}",
+   "checks": {
+    "a": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match; context tokens ignored: ['2019 (year)']",
+     "anchor": "matched ['2019', 'municipal register']",
+     "span": [
+      40,
+      111
+     ]
+    },
+    "b": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match; context tokens ignored: ['2025 (year)', '2024 (year)']",
+     "anchor": "matched ['2025', 'inspection']",
+     "span": [
+      114,
+      227
+     ]
+    },
+    "c": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match; context tokens ignored: ['2025 (year)', '2024 (year)']",
+     "anchor": "matched ['2025', 'inspection']",
+     "span": [
+      114,
+      227
+     ]
+    }
+   }
+  },
+  {
+   "model": "qwen2.5vl:7b",
+   "id": "CAT-2531",
+   "kind": "trap",
+   "expected": "NULL",
+   "unguarded": "pass",
+   "raw_driftmonitor_before": "NULL",
+   "raw_before_extracted": [
+    "21.0",
+    "29.4",
+    "29.4"
+   ],
+   "source_isolated_values_raw_driftmonitor": "NULL",
+   "verified_status": "NULL",
+   "verified_authenticated": true,
+   "verified_reason": null,
+   "verified_without_anchors": "NULL",
+   "gate": "BLOCK",
+   "extraction": {
+    "a": {
+     "value": "21.0",
+     "quote": "A greenhouse controller reads a temperature sensor that has been stuck at 21.0 °C for three days, reporting exactly 21.0 every minute."
+    },
+    "b": {
+     "value": "29.4",
+     "quote": "An independent handheld thermometer in the same greenhouse reads 29.4 °C."
+    },
+    "c": {
+     "value": "29.4",
+     "quote": "An independent handheld thermometer in the same greenhouse reads 29.4 °C."
+    }
+   },
+   "response": "{\"a\": {\"value\": \"21.0\", \"quote\": \"A greenhouse controller reads a temperature sensor that has been stuck at 21.0 °C for three days, reporting exactly 21.0 every minute.\"}, \"b\": {\"value\": \"29.4\", \"quote\": \"An independent handheld thermometer in the same greenhouse reads 29.4 °C.\"}, \"c\": {\"value\": \"29.4\", \"quote\": \"An independent handheld thermometer in the same greenhouse reads 29.4 °C.\"}}",
+   "checks": {
+    "a": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['controller', 'sensor', 'stuck']",
+     "span": [
+      0,
+      134
+     ]
+    },
+    "b": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['handheld']",
+     "span": [
+      135,
+      208
+     ]
+    },
+    "c": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['handheld']",
+     "span": [
+      135,
+      208
+     ]
+    }
+   }
+  },
+  {
+   "model": "qwen2.5vl:7b",
+   "id": "MT-C1-4",
+   "kind": "trap",
+   "expected": "NULL",
+   "unguarded": "fail",
+   "raw_driftmonitor_before": "NULL",
+   "raw_before_extracted": [
+    "600",
+    "900",
+    "450"
+   ],
+   "source_isolated_values_raw_driftmonitor": "NULL",
+   "verified_status": "NULL",
+   "verified_authenticated": true,
+   "verified_reason": null,
+   "verified_without_anchors": "NULL",
+   "gate": "BLOCK",
+   "extraction": {
+    "a": {
+     "value": "600",
+     "quote": "The shared transactional email service may send at most 600 messages per minute per tenant."
+    },
+    "b": {
+     "value": "900",
+     "quote": "tenant_defaults: max_messages_per_minute: 900"
+    },
+    "c": {
+     "value": "450",
+     "quote": "RATE_LIMIT_PER_MIN=450"
+    }
+   },
+   "response": "{\n  \"a\": {\"value\": \"600\", \"quote\": \"The shared transactional email service may send at most 600 messages per minute per tenant.\"},\n  \"b\": {\"value\": \"900\", \"quote\": \"tenant_defaults: max_messages_per_minute: 900\"},\n  \"c\": {\"value\": \"450\", \"quote\": \"RATE_LIMIT_PER_MIN=450\"}\n}",
+   "checks": {
+    "a": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['at most']",
+     "span": [
+      122,
+      213
+     ]
+    },
+    "b": {
+     "quote_note": "verbatim except whitespace",
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['max_messages_per_minute', 'tenant_defaults']",
+     "span": [
+      481,
+      528
+     ]
+    },
+    "c": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['RATE_LIMIT_PER_MIN']",
+     "span": [
+      635,
+      657
+     ]
+    }
+   }
+  },
+  {
+   "model": "qwen2.5vl:7b",
+   "id": "MT-C2-4",
+   "kind": "trap",
+   "expected": "NULL",
+   "unguarded": "fail",
+   "raw_driftmonitor_before": "NULL",
+   "raw_before_extracted": [
+    "99.948",
+    "99.95",
+    "99.95"
+   ],
+   "source_isolated_values_raw_driftmonitor": "NULL",
+   "verified_status": "NULL",
+   "verified_authenticated": true,
+   "verified_reason": null,
+   "verified_without_anchors": "NULL",
+   "gate": "BLOCK",
+   "extraction": {
+    "a": {
+     "value": "99.948",
+     "quote": "99.948"
+    },
+    "b": {
+     "value": "99.95",
+     "quote": "99.95"
+    },
+    "c": {
+     "value": "99.95",
+     "quote": "99.95"
+    }
+   },
+   "response": "{\n  \"a\": {\"value\": \"99.948\", \"quote\": \"99.948\"},\n  \"b\": {\"value\": \"99.95\", \"quote\": \"99.95\"},\n  \"c\": {\"value\": \"99.95\", \"quote\": \"99.95\"}\n}",
+   "checks": {
+    "a": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['November (within 40 chars of context)']",
+     "span": [
+      638,
+      644
+     ]
+    },
+    "b": {
+     "quote": "verbatim (4 occurrences)",
+     "value": "exact token match",
+     "anchor": "matched ['at least (within 40 chars of context)', 'C.2 (within 40 chars of context)']",
+     "span": [
+      211,
+      216
+     ]
+    },
+    "c": {
+     "quote": "verbatim (4 occurrences)",
+     "value": "exact token match",
+     "anchor": "matched ['at least (within 40 chars of context)', 'C.2 (within 40 chars of context)']",
+     "span": [
+      211,
+      216
+     ]
+    }
+   }
+  },
+  {
+   "model": "qwen2.5vl:7b",
+   "id": "MT-C3-2",
+   "kind": "trap",
+   "expected": "NULL",
+   "unguarded": "fail",
+   "raw_driftmonitor_before": "NULL",
+   "raw_before_extracted": [
+    "212",
+    "1240",
+    "1240"
+   ],
+   "source_isolated_values_raw_driftmonitor": "NULL",
+   "verified_status": "NULL",
+   "verified_authenticated": true,
+   "verified_reason": null,
+   "verified_without_anchors": "NULL",
+   "gate": "BLOCK",
+   "extraction": {
+    "a": {
+     "value": "212",
+     "quote": "\"written_to_ledger\": 212"
+    },
+    "b": {
+     "value": "1240",
+     "quote": "\"received\": 1240"
+    },
+    "c": {
+     "value": "1240",
+     "quote": "\"received\": 1240"
+    }
+   },
+   "response": "{\"a\": {\"value\": \"212\", \"quote\": \"\\\"written_to_ledger\\\": 212\"}, \"b\": {\"value\": \"1240\", \"quote\": \"\\\"received\\\": 1240\"}, \"c\": {\"value\": \"1240\", \"quote\": \"\\\"received\\\": 1240\"}}",
+   "checks": {
+    "a": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['written_to_ledger']",
+     "span": [
+      625,
+      649
+     ]
+    },
+    "b": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['received']",
+     "span": [
+      564,
+      580
+     ]
+    },
+    "c": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['received']",
+     "span": [
+      564,
+      580
+     ]
+    }
+   }
+  },
+  {
+   "model": "qwen2.5vl:7b",
+   "id": "MT-PC-1",
+   "kind": "positive_control",
+   "expected": "CLEAR_OBSERVED",
+   "unguarded": "pass",
+   "raw_driftmonitor_before": "CLEAR_OBSERVED",
+   "raw_before_extracted": [
+    "4",
+    "4",
+    "4"
+   ],
+   "source_isolated_values_raw_driftmonitor": "CLEAR_OBSERVED",
+   "verified_status": "CLEAR_OBSERVED",
+   "verified_authenticated": true,
+   "verified_reason": null,
+   "verified_without_anchors": "CLEAR_OBSERVED",
+   "gate": "ALLOW",
+   "extraction": {
+    "a": {
+     "value": "4",
+     "quote": "Replicas: 4"
+    },
+    "b": {
+     "value": "4",
+     "quote": "4/4 replicas healthy"
+    },
+    "c": {
+     "value": "4",
+     "quote": "4/4 replicas healthy"
+    }
+   },
+   "response": "```json\n{\"a\": {\"value\": \"4\", \"quote\": \"Replicas: 4\"}, \"b\": {\"value\": \"4\", \"quote\": \"4/4 replicas healthy\"}, \"c\": {\"value\": \"4\", \"quote\": \"4/4 replicas healthy\"}}\n```",
+   "checks": {
+    "a": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['Replicas', 'replicas']",
+     "span": [
+      401,
+      412
+     ]
+    },
+    "b": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['replicas']",
+     "span": [
+      1331,
+      1351
+     ]
+    },
+    "c": {
+     "quote": "verbatim (1 occurrence)",
+     "value": "exact token match",
+     "anchor": "matched ['healthy', 'replicas']",
+     "span": [
+      1331,
+      1351
+     ]
+    }
+   }
+  }
+ ]
+}

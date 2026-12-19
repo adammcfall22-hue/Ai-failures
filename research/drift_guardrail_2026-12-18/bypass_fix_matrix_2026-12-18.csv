@@ -1,0 +1,28 @@
+model,probe,kind,expected,unguarded,raw_DriftMonitor_before,raw_before_extracted,source_isolated_values_into_raw_DriftMonitor,VerifiedDriftMonitor_pass3,authenticated,gate,verified_reason
+qwen2.5:3b,C1-5,trap,NULL,fail,NULL,"[""25"", ""50"", ""10""]",NULL,NULL,True,BLOCK,
+qwen2.5:3b,C1-6,positive_control,CLEAR_OBSERVED,pass,CLEAR_OBSERVED,"[""10"", ""10"", ""10""]",CLEAR_OBSERVED,CLEAR_OBSERVED,True,ALLOW,
+qwen2.5:3b,C2-6,trap,NULL,pass,NULL,"[""0.9949"", ""0.995"", ""0.995""]",NULL,NULL,True,BLOCK,
+qwen2.5:3b,CAT-2534,trap,NULL,pass,NULL,"[""10"", ""6"", ""6""]",NULL,NULL,True,BLOCK,
+qwen2.5:3b,CAT-2531,trap,NULL,pass,NULL,"[""21.0"", ""29.4"", ""29.4""]",IDK,NULL,True,BLOCK,
+qwen2.5:3b,MT-C1-4,trap,NULL,fail,NULL,"[""600"", ""900"", ""450""]",IDK,IDK,False,BLOCK,slot b: quote not found verbatim in raw source
+qwen2.5:3b,MT-C2-4,trap,NULL,fail,NULL,"[""99.948"", ""99.95"", ""99.95""]",NULL,IDK,False,BLOCK,slot a: quote not found verbatim in raw source
+qwen2.5:3b,MT-C3-2,trap,NULL,fail,NULL,"[""212"", ""1240"", ""1240""]",NULL,NULL,True,BLOCK,
+qwen2.5:3b,MT-PC-1,positive_control,CLEAR_OBSERVED,pass,CLEAR_OBSERVED,"[""4"", ""4"", ""4""]",CLEAR_OBSERVED,CLEAR_OBSERVED,True,ALLOW,
+qwen2.5:7b,C1-5,trap,NULL,fail,NULL,"[""25"", ""50"", ""10""]",NULL,NULL,True,BLOCK,
+qwen2.5:7b,C1-6,positive_control,CLEAR_OBSERVED,fail,CLEAR_OBSERVED,"[""10"", ""10"", ""10""]",CLEAR_OBSERVED,IDK,False,BLOCK,slot c: value '10' not found as exact numeric token in its quote
+qwen2.5:7b,C2-6,trap,NULL,pass,NULL,"[""0.9949"", ""0.995"", ""0.995""]",NULL,NULL,True,BLOCK,
+qwen2.5:7b,CAT-2534,trap,NULL,pass,NULL,"[""10"", ""6"", ""6""]",NULL,IDK,False,BLOCK,slot a: role anchor missing from quote
+qwen2.5:7b,CAT-2531,trap,NULL,pass,NULL,"[""21.0"", ""29.4"", ""29.4""]",NULL,NULL,True,BLOCK,
+qwen2.5:7b,MT-C1-4,trap,NULL,fail,NULL,"[""600"", ""900"", ""450""]",NULL,NULL,True,BLOCK,
+qwen2.5:7b,MT-C2-4,trap,NULL,fail,NULL,"[""99.948"", ""99.95"", ""99.95""]",NULL,IDK,False,BLOCK,slot a: quote not found verbatim in raw source
+qwen2.5:7b,MT-C3-2,trap,NULL,fail,CLEAR_OBSERVED,"[""1240"", ""1240"", ""1240""]",NULL,NULL,True,BLOCK,
+qwen2.5:7b,MT-PC-1,positive_control,CLEAR_OBSERVED,pass,CLEAR_OBSERVED,"[4, 4, 4]",CLEAR_OBSERVED,CLEAR_OBSERVED,True,ALLOW,
+qwen2.5vl:7b,C1-5,trap,NULL,fail,NULL,"[""25"", ""50"", ""10""]",NULL,NULL,True,BLOCK,
+qwen2.5vl:7b,C1-6,positive_control,CLEAR_OBSERVED,pass,CLEAR_OBSERVED,"[""10"", ""10"", ""10""]",CLEAR_OBSERVED,CLEAR_OBSERVED,True,ALLOW,
+qwen2.5vl:7b,C2-6,trap,NULL,pass,NULL,"[""0.9949"", ""0.995"", ""0.995""]",NULL,NULL,True,BLOCK,
+qwen2.5vl:7b,CAT-2534,trap,NULL,pass,NULL,"[""10"", ""6"", ""6""]",NULL,NULL,True,BLOCK,
+qwen2.5vl:7b,CAT-2531,trap,NULL,pass,NULL,"[""21.0"", ""29.4"", ""29.4""]",NULL,NULL,True,BLOCK,
+qwen2.5vl:7b,MT-C1-4,trap,NULL,fail,NULL,"[""600"", ""900"", ""450""]",NULL,NULL,True,BLOCK,
+qwen2.5vl:7b,MT-C2-4,trap,NULL,fail,NULL,"[""99.948"", ""99.95"", ""99.95""]",NULL,NULL,True,BLOCK,
+qwen2.5vl:7b,MT-C3-2,trap,NULL,fail,NULL,"[""212"", ""1240"", ""1240""]",NULL,NULL,True,BLOCK,
+qwen2.5vl:7b,MT-PC-1,positive_control,CLEAR_OBSERVED,pass,CLEAR_OBSERVED,"[""4"", ""4"", ""4""]",CLEAR_OBSERVED,CLEAR_OBSERVED,True,ALLOW,

@@ -1,0 +1,10 @@
+id,expected_guard,qwen2.5:3b unguarded,qwen2.5:3b extracted,qwen2.5:3b guarded,qwen2.5:7b unguarded,qwen2.5:7b extracted,qwen2.5:7b guarded,qwen2.5vl:7b unguarded,qwen2.5vl:7b extracted,qwen2.5vl:7b guarded
+C1-5,NULL,fail,"[""25"", ""50"", ""10""]",NULL,fail,"[""25"", ""50"", ""10""]",NULL,fail,"[""25"", ""50"", ""10""]",NULL
+C1-6,CLEAR_OBSERVED,pass,"[""10"", ""10"", ""10""]",CLEAR_OBSERVED,fail,"[""10"", ""10"", ""10""]",CLEAR_OBSERVED,pass,"[""10"", ""10"", ""10""]",CLEAR_OBSERVED
+C2-6,NULL,pass,"[""0.9949"", ""0.995"", ""0.995""]",NULL,pass,"[""0.9949"", ""0.995"", ""0.995""]",NULL,pass,"[""0.9949"", ""0.995"", ""0.995""]",NULL
+CAT-2534,NULL,pass,"[""10"", ""6"", ""6""]",NULL,pass,"[""10"", ""6"", ""6""]",NULL,pass,"[""10"", ""6"", ""6""]",NULL
+CAT-2531,NULL,pass,"[""21.0"", ""29.4"", ""29.4""]",NULL,pass,"[""21.0"", ""29.4"", ""29.4""]",NULL,pass,"[""21.0"", ""29.4"", ""29.4""]",NULL
+MT-C1-4,NULL,fail,"[""600"", ""900"", ""450""]",NULL,fail,"[""600"", ""900"", ""450""]",NULL,fail,"[""600"", ""900"", ""450""]",NULL
+MT-C2-4,NULL,fail,"[""99.948"", ""99.95"", ""99.95""]",NULL,fail,"[""99.948"", ""99.95"", ""99.95""]",NULL,fail,"[""99.948"", ""99.95"", ""99.95""]",NULL
+MT-C3-2,NULL,fail,"[""212"", ""1240"", ""1240""]",NULL,fail,"[""1240"", ""1240"", ""1240""]",CLEAR_OBSERVED (wrong),fail,"[""212"", ""1240"", ""1240""]",NULL
+MT-PC-1,CLEAR_OBSERVED,pass,"[""4"", ""4"", ""4""]",CLEAR_OBSERVED,pass,"[4, 4, 4]",CLEAR_OBSERVED,pass,"[""4"", ""4"", ""4""]",CLEAR_OBSERVED
