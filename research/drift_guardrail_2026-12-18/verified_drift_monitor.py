@@ -286,7 +286,7 @@ class VerifiedDriftMonitor:
             quote = extraction[s]["quote"]
             hit = [k for k in anchors if _anchor_pattern(k).search(quote)]
             if not hit and anchor_context_chars > 0:
-                for (st, en) in occ:
+                for (st, en) in spans[s]:
                     ctx = source_text[max(0, st - anchor_context_chars): min(len(source_text), en + anchor_context_chars)]
                     h2 = [k for k in anchors if _anchor_pattern(k).search(ctx)]
                     if h2:

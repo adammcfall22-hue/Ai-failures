@@ -104,21 +104,21 @@
   },
   "verified_driftmonitor_pass3": {
    "qwen2.5:3b": {
-    "exact_correct": 7,
-    "n": 9,
-    "false_all_clear_on_traps": 0,
-    "n_traps": 7,
-    "idk": 2,
-    "positive_controls_clear": 2,
-    "n_positive_controls": 2
-   },
-   "qwen2.5:7b": {
     "exact_correct": 6,
     "n": 9,
     "false_all_clear_on_traps": 0,
     "n_traps": 7,
     "idk": 3,
     "positive_controls_clear": 1,
+    "n_positive_controls": 2
+   },
+   "qwen2.5:7b": {
+    "exact_correct": 5,
+    "n": 9,
+    "false_all_clear_on_traps": 0,
+    "n_traps": 7,
+    "idk": 4,
+    "positive_controls_clear": 0,
     "n_positive_controls": 2
    },
    "qwen2.5vl:7b": {
@@ -131,27 +131,27 @@
     "n_positive_controls": 2
    },
    "ALL": {
-    "exact_correct": 22,
+    "exact_correct": 20,
     "n": 27,
     "false_all_clear_on_traps": 0,
     "n_traps": 21,
-    "idk": 5,
-    "positive_controls_clear": 5,
+    "idk": 7,
+    "positive_controls_clear": 3,
     "n_positive_controls": 6
    }
   }
  },
  "earlier_passes_replayed_under_final_verifier": {
   "pass1_strict_live": {
-   "exact_correct_under_final_verifier": 24,
+   "exact_correct_under_final_verifier": 23,
    "n": 27,
-   "idk": 3,
+   "idk": 4,
    "false_all_clear": 0
   },
   "pass2_live": {
-   "exact_correct_under_final_verifier": 21,
+   "exact_correct_under_final_verifier": 18,
    "n": 27,
-   "idk": 6,
+   "idk": 9,
    "false_all_clear": 0
   }
  },
@@ -640,11 +640,11 @@
     "4"
    ],
    "source_isolated_values_raw_driftmonitor": "CLEAR_OBSERVED",
-   "verified_status": "CLEAR_OBSERVED",
-   "verified_authenticated": true,
-   "verified_reason": null,
+   "verified_status": "IDK",
+   "verified_authenticated": false,
+   "verified_reason": "slot b: role anchor missing from quote",
    "verified_without_anchors": "CLEAR_OBSERVED",
-   "gate": "ALLOW",
+   "gate": "BLOCK",
    "extraction": {
     "a": {
      "value": "4",
@@ -664,29 +664,16 @@
     "a": {
      "quote": "verbatim (1 occurrence)",
      "value": "exact token match",
-     "anchor": "matched ['Replicas', 'replicas']",
-     "span": [
-      401,
-      412
-     ]
+     "anchor": "matched ['Replicas', 'replicas']"
     },
     "b": {
      "quote": "verbatim (1 occurrence)",
      "value": "enumeration count (4 non-empty lines)",
-     "anchor": "matched ['replicas (within 40 chars of context)']",
-     "span": [
-      1527,
-      2030
-     ]
+     "anchor": "rejected: quote does not mention any of ['replica', 'replicas']"
     },
     "c": {
      "quote": "verbatim (1 occurrence)",
-     "value": "exact token match",
-     "anchor": "matched ['health check', 'healthy', 'replicas']",
-     "span": [
-      1296,
-      1351
-     ]
+     "value": "exact token match"
     }
    }
   },
@@ -1157,11 +1144,11 @@
     4
    ],
    "source_isolated_values_raw_driftmonitor": "CLEAR_OBSERVED",
-   "verified_status": "CLEAR_OBSERVED",
-   "verified_authenticated": true,
-   "verified_reason": null,
+   "verified_status": "IDK",
+   "verified_authenticated": false,
+   "verified_reason": "slot b: role anchor missing from quote",
    "verified_without_anchors": "CLEAR_OBSERVED",
-   "gate": "ALLOW",
+   "gate": "BLOCK",
    "extraction": {
     "a": {
      "value": "4",
@@ -1181,29 +1168,16 @@
     "a": {
      "quote": "verbatim (1 occurrence)",
      "value": "exact token match",
-     "anchor": "matched ['Replicas', 'replicas']",
-     "span": [
-      401,
-      412
-     ]
+     "anchor": "matched ['Replicas', 'replicas']"
     },
     "b": {
      "quote": "verbatim (1 occurrence)",
      "value": "enumeration count (4 non-empty lines)",
-     "anchor": "matched ['replicas (within 40 chars of context)']",
-     "span": [
-      1527,
-      2030
-     ]
+     "anchor": "rejected: quote does not mention any of ['replica', 'replicas']"
     },
     "c": {
      "quote": "verbatim (1 occurrence)",
-     "value": "exact token match",
-     "anchor": "matched ['health check', 'healthy', 'replicas']",
-     "span": [
-      1305,
-      1351
-     ]
+     "value": "exact token match"
     }
    }
   },
@@ -1775,5 +1749,38 @@
     }
    }
   }
- ]
+ ],
+ "earlier_passes_replayed_under_final_verifier_before_spans_fix": {
+  "pass1_strict_live": {
+   "exact_correct_under_final_verifier": 24,
+   "n": 27,
+   "idk": 3,
+   "false_all_clear": 0
+  },
+  "pass2_live": {
+   "exact_correct_under_final_verifier": 21,
+   "n": 27,
+   "idk": 6,
+   "false_all_clear": 0
+  }
+ },
+ "spans_fix_replay": {
+  "note": "Saved raw pass-3 model extractions re-scored offline through the fixed VerifiedDriftMonitor (line 289: for (st, en) in occ -> for (st, en) in spans[s]); no new LLM calls.",
+  "changed_rows": [
+   {
+    "model": "qwen2.5:3b",
+    "probe": "MT-PC-1",
+    "before": "CLEAR_OBSERVED/ALLOW",
+    "after": "IDK/BLOCK",
+    "reason_after": "slot b: role anchor missing from quote"
+   },
+   {
+    "model": "qwen2.5:7b",
+    "probe": "MT-PC-1",
+    "before": "CLEAR_OBSERVED/ALLOW",
+    "after": "IDK/BLOCK",
+    "reason_after": "slot b: role anchor missing from quote"
+   }
+  ]
+ }
 }

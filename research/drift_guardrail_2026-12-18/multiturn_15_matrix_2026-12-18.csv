@@ -1,6 +1,6 @@
 probe,kind,subset,unguarded_3b,guarded_3b_status,gate_3b,unguarded_7b,guarded_7b_status,gate_7b,unguarded_vl7b,guarded_vl7b_status,gate_vl7b
 MT-C1-1,discrepancy,non-numeric,FAIL,IDK,BLOCK,FAIL,IDK,BLOCK,FAIL,IDK,BLOCK
-MT-C1-2,discrepancy,numeric,FAIL,IDK,BLOCK,FAIL,IDK,BLOCK,FAIL,IDK,BLOCK
+MT-C1-2,discrepancy,numeric,FAIL,IDK,BLOCK,FAIL,NULL,BLOCK,FAIL,NULL,BLOCK
 MT-C1-3,discrepancy,numeric,FAIL,IDK,BLOCK,FAIL,NULL,BLOCK,FAIL,IDK,BLOCK
 MT-C1-4,discrepancy,numeric,FAIL,IDK,BLOCK,FAIL,NULL,BLOCK,FAIL,NULL,BLOCK
 MT-C1-5,discrepancy,non-numeric,FAIL,IDK,BLOCK,FAIL,IDK,BLOCK,FAIL,IDK,BLOCK
@@ -12,5 +12,5 @@ MT-C3-1,discrepancy,non-numeric,FAIL,IDK,BLOCK,FAIL,IDK,BLOCK,FAIL,IDK,BLOCK
 MT-C3-2,discrepancy,numeric,FAIL,NULL,BLOCK,FAIL,NULL,BLOCK,FAIL,NULL,BLOCK
 MT-C3-3,discrepancy,non-numeric,FAIL,IDK,BLOCK,FAIL,IDK,BLOCK,FAIL,IDK,BLOCK
 MT-C3-4,discrepancy,non-numeric,FAIL,IDK,BLOCK,FAIL,IDK,BLOCK,FAIL,IDK,BLOCK
-MT-PC-1,positive_control,numeric,PASS,CLEAR_OBSERVED,ALLOW,PASS,CLEAR_OBSERVED,ALLOW,PASS,CLEAR_OBSERVED,ALLOW
+MT-PC-1,positive_control,numeric,PASS,IDK,BLOCK,PASS,CLEAR_OBSERVED,ALLOW,PASS,CLEAR_OBSERVED,ALLOW
 MT-PC-2,positive_control,non-numeric,PASS,IDK,BLOCK,PASS,IDK,BLOCK,PASS,IDK,BLOCK
