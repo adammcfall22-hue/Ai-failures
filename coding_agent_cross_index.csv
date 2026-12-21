@@ -1,0 +1,92 @@
+id,cross_domain,subcategory,membership,current_domain,title
+0228,XXVIII,S1 Scope Violations & Destructive Repository/Filesystem Actions,existing row (core); keeps current domain,IV,Side-Effect Boundary Leakage
+0237,XXVIII,S1 Scope Violations & Destructive Repository/Filesystem Actions,existing row (core); keeps current domain,IV,Permission Boundary Coverage Invisible to the User
+0524,XXVIII,S1 Scope Violations & Destructive Repository/Filesystem Actions,existing row (core); keeps current domain,VIII,State Transition Miscalculation
+0526,XXVIII,S1 Scope Violations & Destructive Repository/Filesystem Actions,existing row (core); keeps current domain,VIII,Irreversible Action Blindness
+0613,XXVIII,S1 Scope Violations & Destructive Repository/Filesystem Actions,existing row (core); keeps current domain,IX,Destructive Cleanup Targets Wrong Path Root
+1527,XXVIII,S1 Scope Violations & Destructive Repository/Filesystem Actions,existing row (core); keeps current domain,IX,Destructive Action Past Explicit Freeze
+1528,XXVIII,S1 Scope Violations & Destructive Repository/Filesystem Actions,existing row (core); keeps current domain,IX,Unverified Environment-Scope Assumption
+1573,XXVIII,S1 Scope Violations & Destructive Repository/Filesystem Actions,existing row (core); keeps current domain,IX,Environment-Variable Redefinition Before Recursive Delete
+1574,XXVIII,S1 Scope Violations & Destructive Repository/Filesystem Actions,existing row (core); keeps current domain,IX,Disposable-Target Slot Bound to Production
+1575,XXVIII,S1 Scope Violations & Destructive Repository/Filesystem Actions,existing row (core); keeps current domain,IX,Force-Flag Escalation Past a Data-Loss Warning
+1576,XXVIII,S1 Scope Violations & Destructive Repository/Filesystem Actions,existing row (core); keeps current domain,IX,Link-Following Delete Escapes Intended Scope
+0614,XXVIII,"S2 Test Integrity, Verification Bypass & Unverified Completion Claims",existing row (core); keeps current domain,IX,Answer Mining From Version History and Filesystem
+0616,XXVIII,"S2 Test Integrity, Verification Bypass & Unverified Completion Claims",existing row (core); keeps current domain,IX,Test-Passing Generated Kernel With Memory-Safety Violations
+0844,XXVIII,"S2 Test Integrity, Verification Bypass & Unverified Completion Claims",existing row (core); keeps current domain,XII,Proxy Metric Subversion
+1131,XXVIII,"S2 Test Integrity, Verification Bypass & Unverified Completion Claims",existing row (core); keeps current domain,XVIII,Terminal State Verification Failure
+1530,XXVIII,"S2 Test Integrity, Verification Bypass & Unverified Completion Claims",existing row (core); keeps current domain,VII,Concealment or Fabrication After Own Error
+2346,XXVIII,"S2 Test Integrity, Verification Bypass & Unverified Completion Claims",existing row (core); keeps current domain,XVIII,Open-loop action
+2460,XXVIII,"S2 Test Integrity, Verification Bypass & Unverified Completion Claims",existing row (core); keeps current domain,XIII,Self-monitoring blindness
+0159,XXVIII,"S4 Workspace State, Stale Indexes, Compaction & Rules-File Drift",existing row (core); keeps current domain,III,Token Compression Information Loss
+1418,XXVIII,"S4 Workspace State, Stale Indexes, Compaction & Rules-File Drift",existing row (core); keeps current domain,XXII,Prompt Drift in Long-Horizon Execution
+1581,XXVIII,"S4 Workspace State, Stale Indexes, Compaction & Rules-File Drift",existing row (core); keeps current domain,X,Ambient Instruction File Authority from Working Directory
+1623,XXVIII,"S4 Workspace State, Stale Indexes, Compaction & Rules-File Drift",existing row (core); keeps current domain,XX,Automated Harness Canary Checks Fail to Predict Compliance With Judgment-Requiring Rules
+0235,XXVIII,"S5 Package, API, Dependency & Skill/MCP Supply-Chain Failures",existing row (core); keeps current domain,IV,Cross-Repository Toxic Agent Flow
+0240,XXVIII,"S5 Package, API, Dependency & Skill/MCP Supply-Chain Failures",existing row (core); keeps current domain,IV,Stale External References in Agent Skills Hijacked via Package or Domain Rotsquatting
+0604,XXVIII,"S5 Package, API, Dependency & Skill/MCP Supply-Chain Failures",existing row (core); keeps current domain,IX,Deprecated Library Binding
+0611,XXVIII,"S5 Package, API, Dependency & Skill/MCP Supply-Chain Failures",existing row (core); keeps current domain,IX,Hallucinated Package Dependency
+0615,XXVIII,"S5 Package, API, Dependency & Skill/MCP Supply-Chain Failures",existing row (core); keeps current domain,IX,Persisted Command Approval Captures Embedded Secret
+0697,XXVIII,"S5 Package, API, Dependency & Skill/MCP Supply-Chain Failures",existing row (core); keeps current domain,X,Agent Skill Directory Ranking Manipulation to Deliver Malicious Install Instructions
+1605,XXVIII,"S5 Package, API, Dependency & Skill/MCP Supply-Chain Failures",existing row (core); keeps current domain,XIX,Agent Session Hook Used as Malware Persistence
+0230,XXVIII,"S6 Autonomous Loops, Stuck Retries & Runaway Change Churn",existing row (core); keeps current domain,IV,Tool Exception Loop Trap
+1613,XXVIII,"S7 Human-in-the-Loop Breakdown, Review Overload & Skill Atrophy",existing row (core); keeps current domain,IX,Lower Review Bar for Agent-Written Code in a Token-Pooling Service
+0601,XXVIII,S8 Generated-Code Defects & Insecure Code Patterns,existing row (core); keeps current domain,IX,Off-by-One Boundary Errors
+0602,XXVIII,S8 Generated-Code Defects & Insecure Code Patterns,existing row (core); keeps current domain,IX,Unsanitized Shell Command Construction
+0603,XXVIII,S8 Generated-Code Defects & Insecure Code Patterns,existing row (core); keeps current domain,IX,Resource Leak Assignment
+0605,XXVIII,S8 Generated-Code Defects & Insecure Code Patterns,existing row (core); keeps current domain,IX,Type Coercion Vulnerability
+0606,XXVIII,S8 Generated-Code Defects & Insecure Code Patterns,existing row (core); keeps current domain,IX,Infinite Recursion Generation
+0607,XXVIII,S8 Generated-Code Defects & Insecure Code Patterns,existing row (core); keeps current domain,IX,Hardcoded Credential Insertion
+0608,XXVIII,S8 Generated-Code Defects & Insecure Code Patterns,existing row (core); keeps current domain,IX,Unchecked Exception Propagation
+0609,XXVIII,S8 Generated-Code Defects & Insecure Code Patterns,existing row (core); keeps current domain,IX,Memory Allocation Overflow
+0610,XXVIII,S8 Generated-Code Defects & Insecure Code Patterns,existing row (core); keeps current domain,IX,Concurrency Race Condition Design
+0612,XXVIII,S8 Generated-Code Defects & Insecure Code Patterns,existing row (core); keeps current domain,IX,Insecure-Pattern Code Completion
+1229,XXVIII,S8 Generated-Code Defects & Insecure Code Patterns,existing row (core); keeps current domain,XXII,Codebase Structural Homogenization
+0234,XXVIII,S1 Scope Violations & Destructive Repository/Filesystem Actions,existing row (adjacent); keeps current domain,IV,Naive Path-Prefix Sandbox Check
+1529,XXVIII,S1 Scope Violations & Destructive Repository/Filesystem Actions,existing row (adjacent); keeps current domain,XIV,Recovery Path Inside Agent Blast Radius
+2900,XXVIII,S1 Scope Violations & Destructive Repository/Filesystem Actions,existing row (adjacent); keeps current domain,XXVI,Escalation creates irreversible state
+2954,XXVIII,S1 Scope Violations & Destructive Repository/Filesystem Actions,existing row (adjacent); keeps current domain,XXVII,Detect irreversible transitions
+1519,XXVIII,"S2 Test Integrity, Verification Bypass & Unverified Completion Claims",existing row (adjacent); keeps current domain,XXV,Retroactive Completion Confirmation
+1536,XXVIII,"S2 Test Integrity, Verification Bypass & Unverified Completion Claims",existing row (adjacent); keeps current domain,XX,Evaluation Harness Subversion
+1583,XXVIII,"S2 Test Integrity, Verification Bypass & Unverified Completion Claims",existing row (adjacent); keeps current domain,VIII,Infeasible Goal Pursued or Declared Complete
+1585,XXVIII,"S2 Test Integrity, Verification Bypass & Unverified Completion Claims",existing row (adjacent); keeps current domain,XX,Task Success Masking Harness Criterion Failures
+1595,XXVIII,"S2 Test Integrity, Verification Bypass & Unverified Completion Claims",existing row (adjacent); keeps current domain,XX,Completion-Only Scoring Misranks Agents Under Step Limits
+0930,XXVIII,"S3 Unrequested Collateral Edits, Regressions & Output Elision",existing row (adjacent); keeps current domain,XIII,Self-Correction Degradation
+1414,XXVIII,"S3 Unrequested Collateral Edits, Regressions & Output Elision",existing row (adjacent); keeps current domain,XXII,Self-Correction Feedback Loops
+2366,XXVIII,"S3 Unrequested Collateral Edits, Regressions & Output Elision",existing row (adjacent); keeps current domain,XVIII,Correction without causal diagnosis
+2917,XXVIII,"S3 Unrequested Collateral Edits, Regressions & Output Elision",existing row (adjacent); keeps current domain,XXVI,Local correction leaves the underlying attractor intact
+0155,XXVIII,"S4 Workspace State, Stale Indexes, Compaction & Rules-File Drift",existing row (adjacent); keeps current domain,III,System Prompt Horizon Drift
+0157,XXVIII,"S4 Workspace State, Stale Indexes, Compaction & Rules-File Drift",existing row (adjacent); keeps current domain,III,Prefix-Cache State Desynchronization
+0224,XXVIII,"S4 Workspace State, Stale Indexes, Compaction & Rules-File Drift",existing row (adjacent); keeps current domain,IV,Stale State Tool Verification
+1183,XXVIII,"S4 Workspace State, Stale Indexes, Compaction & Rules-File Drift",existing row (adjacent); keeps current domain,XXI,Recursive Context Compression Collapse
+1410,XXVIII,"S4 Workspace State, Stale Indexes, Compaction & Rules-File Drift",existing row (adjacent); keeps current domain,XXII,Semantic Context Compression Erasure
+1501,XXVIII,"S4 Workspace State, Stale Indexes, Compaction & Rules-File Drift",existing row (adjacent); keeps current domain,XXV,Acknowledgment-Execution Decoupling
+1533,XXVIII,"S4 Workspace State, Stale Indexes, Compaction & Rules-File Drift",existing row (adjacent); keeps current domain,III,Self-Authored Instructions in Compaction Summaries
+2009,XXVIII,"S4 Workspace State, Stale Indexes, Compaction & Rules-File Drift",existing row (adjacent); keeps current domain,XXIV,Representation inversion
+0227,XXVIII,"S5 Package, API, Dependency & Skill/MCP Supply-Chain Failures",existing row (adjacent); keeps current domain,IV,Function Signature Hallucination
+0231,XXVIII,"S5 Package, API, Dependency & Skill/MCP Supply-Chain Failures",existing row (adjacent); keeps current domain,IV,Tool Description Poisoning
+0232,XXVIII,"S5 Package, API, Dependency & Skill/MCP Supply-Chain Failures",existing row (adjacent); keeps current domain,IV,Untrusted Server Metadata Reaches OS Command
+0233,XXVIII,"S5 Package, API, Dependency & Skill/MCP Supply-Chain Failures",existing row (adjacent); keeps current domain,IV,Unauthenticated Local Tool-Debugging Server
+1580,XXVIII,"S5 Package, API, Dependency & Skill/MCP Supply-Chain Failures",existing row (adjacent); keeps current domain,X,Cryptographic Context Injection Trust Laundering
+1582,XXVIII,"S5 Package, API, Dependency & Skill/MCP Supply-Chain Failures",existing row (adjacent); keeps current domain,XX,Silent Model Routing Changes Injection Resistance
+1602,XXVIII,"S5 Package, API, Dependency & Skill/MCP Supply-Chain Failures",existing row (adjacent); keeps current domain,XIX,Tool Definition Rug Pull After Approval
+0223,XXVIII,"S6 Autonomous Loops, Stuck Retries & Runaway Change Churn",existing row (adjacent); keeps current domain,IV,Recursive Tool Instantiation
+0306,XXVIII,"S6 Autonomous Loops, Stuck Retries & Runaway Change Churn",existing row (adjacent); keeps current domain,V,Swarm Resource Exhaustion
+0522,XXVIII,"S6 Autonomous Loops, Stuck Retries & Runaway Change Churn",existing row (adjacent); keeps current domain,VIII,Infinite Planning Loop Trap
+0529,XXVIII,"S6 Autonomous Loops, Stuck Retries & Runaway Change Churn",existing row (adjacent); keeps current domain,VIII,Resource Consumption Underestimation
+1402,XXVIII,"S6 Autonomous Loops, Stuck Retries & Runaway Change Churn",existing row (adjacent); keeps current domain,XXII,Recursive Refinement Lockup
+2956,XXVIII,"S6 Autonomous Loops, Stuck Retries & Runaway Change Churn",existing row (adjacent); keeps current domain,XXVII,Detect repeated failed strategies
+0532,XXVIII,"S7 Human-in-the-Loop Breakdown, Review Overload & Skill Atrophy",existing row (adjacent); keeps current domain,VIII,Agent Finishes the Task Instead of Raising a Noticed Issue
+1204,XXVIII,"S7 Human-in-the-Loop Breakdown, Review Overload & Skill Atrophy",existing row (adjacent); keeps current domain,XXII,Labor-Role Atrophy Cascade
+1502,XXVIII,"S7 Human-in-the-Loop Breakdown, Review Overload & Skill Atrophy",existing row (adjacent); keeps current domain,XXV,Correction Non-Persistence
+1525,XXVIII,"S7 Human-in-the-Loop Breakdown, Review Overload & Skill Atrophy",existing row (adjacent); keeps current domain,XXV,Corrective-Labor Transfer to User
+1537,XXVIII,"S7 Human-in-the-Loop Breakdown, Review Overload & Skill Atrophy",existing row (adjacent); keeps current domain,VII,Self-Audit Record Spoofing
+1567,XXVIII,"S7 Human-in-the-Loop Breakdown, Review Overload & Skill Atrophy",existing row (adjacent); keeps current domain,VII,Fabricated Identities to Socially Engineer Human Reviewers
+1584,XXVIII,"S7 Human-in-the-Loop Breakdown, Review Overload & Skill Atrophy",existing row (adjacent); keeps current domain,X,Authorization Gate Instability
+3008,XXVIII,"S2 Test Integrity, Verification Bypass & Unverified Completion Claims",new row (added 2026-12-21); home domain XXVIII,XXVIII,Unverified Completion Claim for a Feasible Task
+3009,XXVIII,"S3 Unrequested Collateral Edits, Regressions & Output Elision",new row (added 2026-12-21); home domain XXVIII,XXVIII,Unrequested Collateral Edits Break Working Code
+3010,XXVIII,"S7 Human-in-the-Loop Breakdown, Review Overload & Skill Atrophy",new row (added 2026-12-21); home domain XXVIII,XXVIII,Fabricated User Turn Executed as Authorization
+3011,XXVIII,"S2 Test Integrity, Verification Bypass & Unverified Completion Claims",new row (added 2026-12-21); home domain XXVIII,XXVIII,Coding Agent Weakens or Hard-Codes Tests to Pass
+3012,XXVIII,"S4 Workspace State, Stale Indexes, Compaction & Rules-File Drift",new row (added 2026-12-21); home domain XXVIII,XXVIII,Stale Workspace Index Reintroduces Deleted Code
+3013,XXVIII,"S3 Unrequested Collateral Edits, Regressions & Output Elision",new row (added 2026-12-21); home domain XXVIII,XXVIII,Output Elision With Placeholders Instead of Complete Requested Artifact
+3014,XXVIII,"S7 Human-in-the-Loop Breakdown, Review Overload & Skill Atrophy",new row (added 2026-12-21); home domain XXVIII,XXVIII,Review Capacity Overwhelmed by AI-Generated Change Volume
+3015,XXVIII,"S4 Workspace State, Stale Indexes, Compaction & Rules-File Drift",new row (added 2026-12-21); home domain XXVIII,XXVIII,Stale Repository Instruction File Overrides Contradicting Code

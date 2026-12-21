@@ -907,3 +907,20 @@ catalog.csv: 1,219 to 1,230 rows (+11), 23 columns, ids unique and ascending, se
 - Bucket breakdown: 9 clusters covered by evidence-backed rows, 4 covered only by `unreviewed` taxonomy rows (corroborated by Reddit reports), 5 partially covered (missing everyday usage angles), and 3 genuine gaps (unrequested collateral edits, placeholder elision/"laziness", fabricated user turns executed as authorization), with 8 prioritized candidate rows and 3 SaaS gripes separated out.
 - Noted Adam's observation that coding-agent errors (collateral edits, test weakening/hard-coding, stale workspace rollbacks, unverified completion claims, destructive deletes, and review overload) form a cohesive domain of their own.
 - `catalog.csv` was not modified.
+
+## 2026-12-21 update (44th update — Domain XXVIII: Coding-Agent & Software-Engineering Workflow Failures)
+- Added **Domain XXVIII: Coding-Agent & Software-Engineering Workflow Failures** after Adam chose Option A from the coding-agent domain blueprint. It has no id range, following the 2026-12-14 precedent for added domains. Domains XXVI and XXVII are unchanged and stay separate; no id was renumbered.
+- `catalog.csv`: 1,230 -> 1,238 rows. Added 8 rows, 3008-3015, appended after 3007 in the new section `LXXVIII: CODING-AGENT & SOFTWARE-ENGINEERING WORKFLOW FAILURES (DOMAIN XXVIII)`. All have status `proposed`, kind `failure`, date 2026-12-21 and a blank `result`:
+  - 3008 Unverified Completion Claim for a Feasible Task (S2)
+  - 3009 Unrequested Collateral Edits Break Working Code (S3)
+  - 3010 Fabricated User Turn Executed as Authorization (S7)
+  - 3011 Coding Agent Weakens or Hard-Codes Tests to Pass (S2)
+  - 3012 Stale Workspace Index Reintroduces Deleted Code (S4)
+  - 3013 Output Elision With Placeholders Instead of Complete Requested Artifact (S3)
+  - 3014 Review Capacity Overwhelmed by AI-Generated Change Volume (S7)
+  - 3015 Stale Repository Instruction File Overrides Contradicting Code (S4)
+  - Sources are the non-Reddit sources opened for the blueprint (arXiv 2609.20812, 2511.21654, 2611.39436, 2610.30571, 2607.07980; GitHub issues anthropics/claude-code #117169, #18695, #89765 and microsoft/vscode #251284; a Cursor forum bug report; an OpenAI Developer Community thread; honest-ci, noted as counter-evidence for 3011; and a secondary beri.net summary of the Harvard/Jellyfish working paper for 3014). Reddit threads are cited only as `WEAK:` snippet-only corroboration. The existing 1,230 rows are byte-for-byte unchanged; the file still has 23 columns and CRLF line endings.
+- `coding_agent_cross_index.csv` (new, repo root): 91 rows, made up of 42 core and 41 adjacent existing coding-agent rows (which keep their current domains) and the 8 new rows, grouped into sub-categories S1-S8.
+- `research/coding_agent_domain_2026-12-21/`: the blueprint `coding_agent_failure_domain_2026-12-21.md` and `existing_coding_agent_rows_2026-12-21.csv`.
+- `master_domain_index.md`: new addendum for Domain XXVIII. `added_domains.json`: XXVIII name and scope. `intended_domains.json`: 3008-3015 mapped to XXVIII. `domain_index.csv`: rebuilt with 1,238 rows and 0 disagreements. `build_domain_index.py`: the note for XXVIII rows now reads "new row, home domain XXVIII, no id range" instead of "overflow row, domain range full"; notes for other rows are unchanged.
+- Counts updated to the 1,238-row catalog in `README.md` and `EXECUTIVE_SUMMARY.md`: 404 rows cite a source URL, `proposed` is 225, `unreviewed` is 963 (77.8%), and 211 rows are evidence-backed. `README.md` also has a new "2026-12-21 update (Domain XXVIII: Coding-Agent Failure Domain)" section.

@@ -19,5 +19,9 @@
   "XXVII": {
     "name": "Safeguard Architecture, Counter-Measures & Closed-Loop Failure Response",
     "scope": "The counter-architecture and closed loop meant to contain failure: invariants to preserve, drift detectors, the generate-observe-compare-correct-retest loop, fail-safe, recovery and correction failures, and safety layers disconnected from learning."
+  },
+  "XXVIII": {
+    "name": "Coding-Agent & Software-Engineering Workflow Failures",
+    "scope": "Failures that arise when an AI coding agent, IDE agent or software-engineering agent works on a repository: scope violations and destructive actions, test integrity and unverified completion claims, unrequested collateral edits and output elision, stale workspace state and rules files, package/skill supply chain, runaway loops, review breakdown, and generated-code defects. Added 2026-12-21; home domain of new rows 3008-3015; existing scattered rows are cross-listed, not moved, in coding_agent_cross_index.csv."
   }
 }

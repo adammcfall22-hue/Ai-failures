@@ -46,7 +46,7 @@ for r in rows:
         lab='outside index (1501-1999: later CSV sections)' if i<2000 else 'outside index (2000+: ORIG list-A import rows)'
         if r['id'] in INTENDED:
             n=INTENDED[r['id']]
-            out.append({'id':r['id'],'domain_numeral':n,'domain_name':NAMES[n],'csv_section':sec,'section_matches_index':'n/a','note':f"assigned from intended_domains.json (overflow row, domain {n} range full)"})
+            out.append({'id':r['id'],'domain_numeral':n,'domain_name':NAMES[n],'csv_section':sec,'section_matches_index':'n/a','note':(f"assigned from intended_domains.json (new row, home domain {n}, no id range)" if n=='XXVIII' else f"assigned from intended_domains.json (overflow row, domain {n} range full)")})
         elif r['id'] in ASSIGN:
             a=ASSIGN[r['id']]; n=a['domain_numeral']
             kind='existing domain' if n in dict((x[0],1) for x in IDX) else 'added domain (2026-12-14)'

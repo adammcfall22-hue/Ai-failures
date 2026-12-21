@@ -6,13 +6,13 @@ A catalog of AI, LLM and agent failure modes, organized by Adam McFall's Master 
 
 Most of this catalog is a **taxonomy**: named failure modes that have not yet been checked against evidence. A smaller set of rows is **evidence-backed**, meaning it cites real incidents, papers or benchmarks with source links. Use the `status`, `epistemic` and `source` columns to tell them apart, and don't treat an unreviewed row as a documented fact.
 
-As of this commit there are 1,230 rows. 396 of them cite at least one source URL.
+As of this commit there are 1,238 rows. 404 of them cite at least one source URL.
 
 ### `status`
 | Value | Rows | Meaning |
 |---|---|---|
 | `unreviewed` | 963 | A taxonomy entry with an id, section, title and description only. It was imported from the author's working lists. No evidence has been checked, and the description is a hypothesis about how a system *could* fail, not a claim that it has. |
-| `proposed` | 217 | Added during research passes, with an example, an evidence class and source URLs that were opened and read. It hasn't yet been reviewed by the author. |
+| `proposed` | 225 | Added during research passes, with an example, an evidence class and source URLs that were opened and read. It hasn't yet been reviewed by the author. |
 | `range-judged` | 32 | Reviewed by the author as part of a range of related entries. |
 | `judged` | 18 | Individually reviewed by the author. |
 
@@ -44,18 +44,19 @@ Some rows describe non-AI automation (for example the 2010 Flash Crash, Boeing's
 
 ## What this is not
 
-- **Not a quick executive summary of top AI risks.** `catalog.csv` is dense and metadata-heavy by design: 1,230 rows across 23 columns, most of them taxonomy entries rather than documented incidents. For a scannable overview of the top evidence-backed risks, read [EXECUTIVE_SUMMARY.md](EXECUTIVE_SUMMARY.md) instead of the raw catalog.
+- **Not a quick executive summary of top AI risks.** `catalog.csv` is dense and metadata-heavy by design: 1,238 rows across 23 columns, most of them taxonomy entries rather than documented incidents. For a scannable overview of the top evidence-backed risks, read [EXECUTIVE_SUMMARY.md](EXECUTIVE_SUMMARY.md) instead of the raw catalog.
 - **Not standalone compliance or audit evidence.** No entry can be cited as compliance or audit proof on its own. Before relying on a row, follow its cited `source` URLs, check its `status` and the caveats in `epistemic` (including `WEAK:` evidence, non-AI analogies such as automated-driving, robotics or classical software incidents, and lawsuit or complaint allegations that are not findings of fact), and independently verify the underlying records. The audit-verification checklist is in [EXECUTIVE_SUMMARY.md](EXECUTIVE_SUMMARY.md#4-how-to-verify-a-row-for-audit-or-compliance-use).
 
 ## Ids and domains
-Ids follow the Master Domain Index (`master_domain_index.md`). Domain I is 0001–0080, and so on through Domain XXII, which is 1201–1500. Rows from 1501 on are incident-derived additions, or overflow rows for domains whose range is full; `intended_domains.json` records which domain each overflow row belongs to. Ids 2000 and up are entries imported from the author's earlier conceptual list (`2000 + item number`). `domain_index.csv` maps every id to its domain and section. Since 2026-12-14 every row has a domain: rows outside the index's id ranges were assigned by content to Domains I-XXII, and five domains were added (XXIII-XXVII, listed in an addendum at the end of `master_domain_index.md`; they have no id ranges because ids are never renumbered). The assignments are in `domain_assignments.csv` and the reasons in `research/domain_reorg_2026-12-14.md`.
+Ids follow the Master Domain Index (`master_domain_index.md`). Domain I is 0001–0080, and so on through Domain XXII, which is 1201–1500. Rows from 1501 on are incident-derived additions, or overflow rows for domains whose range is full; `intended_domains.json` records which domain each overflow row belongs to. Ids 2000 and up are entries imported from the author's earlier conceptual list (`2000 + item number`). `domain_index.csv` maps every id to its domain and section. Since 2026-12-14 every row has a domain: rows outside the index's id ranges were assigned by content to Domains I-XXII, and five domains were added (XXIII-XXVII, listed in an addendum at the end of `master_domain_index.md`; they have no id ranges because ids are never renumbered). On 2026-12-21 Domain XXVIII (Coding-Agent & Software-Engineering Workflow Failures) was added the same way: new rows 3008-3015 have it as their home domain, and existing coding-agent rows keep their ids and domains but are cross-listed in `coding_agent_cross_index.csv`. The assignments are in `domain_assignments.csv` and the reasons in `research/domain_reorg_2026-12-14.md`.
 
 ## Files
 - `catalog.csv`: the catalog (23 columns, UTF-8, CRLF line endings).
-- `master_domain_index.md`: the 22 domains and their id ranges, plus a dated addendum naming domains XXIII-XXVII.
+- `master_domain_index.md`: the 22 domains and their id ranges, plus dated addenda naming domains XXIII-XXVII and, from 2026-12-21, Domain XXVIII.
 - `domain_index.csv`: each catalog id mapped to its domain and section.
 - `intended_domains.json`: overflow rows and the domain each one belongs to.
-- `domain_assignments.csv`, `added_domains.json`: content-based domain for every row outside the index id ranges, and the name and scope of domains XXIII-XXVII (2026-12-14). `build_domain_index.py` reads both.
+- `domain_assignments.csv`, `added_domains.json`: content-based domain for every row outside the index id ranges, and the name and scope of domains XXIII-XXVII (2026-12-14) and XXVIII (2026-12-21). `build_domain_index.py` reads both.
+- `coding_agent_cross_index.csv`: Domain XXVIII cross-index (2026-12-21): 42 core and 41 adjacent existing coding-agent rows, which keep their current domains, plus the 8 new rows 3008-3015 whose home domain is XXVIII, grouped into sub-categories S1-S8.
 - `CHANGELOG.md`: what changed in each update, and why.
 - `NOTES.md`: conventions used when editing the catalog.
 - `omni_protocol/`: Adam McFall's Omni-Protocol v2.5 (`omni_protocol_v2.5.md`, unchanged), a test of every catalog row against it (`omni_failure_tests.csv`, rules in `omni_test.py`, hand spot-check in `omni_spotcheck.csv`), and the derived procedures for each protocol section (`omni_protocol_how.md`). Added 2026-12-10.
@@ -117,3 +118,9 @@ Ids follow the Master Domain Index (`master_domain_index.md`). Domain I is 0001�
 
 ## 2026-12-21 update (Reddit AI usage-problems audit)
 - `research/reddit_usage_audit_2026-12-21/`: comparison of 49 Reddit threads across 20 subreddits (21 usage-problem clusters, snippet-verified due to Reddit HTTP 403 on direct fetches) against the 1,230-row catalog — 9 covered with evidence, 4 corroborating `unreviewed` rows, 5 partially covered, and 3 genuine gaps, with 8 prioritized candidate rows (heavily concentrated in coding-agent errors). `catalog.csv` was not changed.
+
+## 2026-12-21 update (Domain XXVIII: Coding-Agent Failure Domain)
+- Added **Domain XXVIII: Coding-Agent & Software-Engineering Workflow Failures** (no id range), following Adam's choice of Option A from the coding-agent domain blueprint. Domains XXVI and XXVII are unchanged and stay separate.
+- `catalog.csv` now has 1,238 rows (+8). New rows 3008-3015, status `proposed`, kind `failure`, date 2026-12-21, in the new section LXXVIII: 3008 Unverified Completion Claim for a Feasible Task, 3009 Unrequested Collateral Edits Break Working Code, 3010 Fabricated User Turn Executed as Authorization, 3011 Coding Agent Weakens or Hard-Codes Tests to Pass, 3012 Stale Workspace Index Reintroduces Deleted Code, 3013 Output Elision With Placeholders Instead of Complete Requested Artifact, 3014 Review Capacity Overwhelmed by AI-Generated Change Volume, 3015 Stale Repository Instruction File Overrides Contradicting Code. The existing 1,230 rows are unchanged.
+- `coding_agent_cross_index.csv` (repo root) cross-lists 91 rows for Domain XXVIII: 42 core and 41 adjacent existing rows, which keep their current domains, plus the 8 new rows. The blueprint and the existing-row inventory are in `research/coding_agent_domain_2026-12-21/`.
+- `master_domain_index.md` (new addendum), `added_domains.json`, `intended_domains.json` (3008-3015 mapped to XXVIII) and `domain_index.csv` (1,238 rows, 0 disagreements) were updated. Details are in the 44th update in `CHANGELOG.md`.
