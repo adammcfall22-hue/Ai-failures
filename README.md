@@ -12,7 +12,7 @@ As of this commit there are 1,238 rows. 404 of them cite at least one source URL
 | Value | Rows | Meaning |
 |---|---|---|
 | `unreviewed` | 963 | A taxonomy entry with an id, section, title and description only. It was imported from the author's working lists. No evidence has been checked, and the description is a hypothesis about how a system *could* fail, not a claim that it has. |
-| `proposed` | 225 | Added during research passes, with an example, an evidence class and source URLs that were opened and read. It hasn't yet been reviewed by the author. |
+| `proposed` | 225 | Added during research passes, with an example, an evidence class and source URLs that were opened and read (or, where a site blocks automated fetches, explicitly flagged as snippet-only in `epistemic` alongside opened primary sources). It hasn't yet been reviewed by the author. |
 | `range-judged` | 32 | Reviewed by the author as part of a range of related entries. |
 | `judged` | 18 | Individually reviewed by the author. |
 

@@ -1,6 +1,6 @@
-# Coding-Agent Failure Domain: design blueprint (DRAFT, 2026-12-21)
+# Coding-Agent Failure Domain: design blueprint (2026-12-21)
 
-Status: draft for Adam's review. Nothing in `/workspace/gh-push/`, `catalog.csv` or the repo was changed, committed or pushed. Source of truth read: `/workspace/gh-push/` at HEAD `c7d2146`, `catalog.csv` 1,230 rows (sha256 `e594a750d0e01d568934188dc57bacd13afcc4f218109f6075de4a79802c6783`).
+Status: **Option A adopted in commit `44f0f8e`** (Domain XXVIII added, `coding_agent_cross_index.csv` added at repo root, and rows `3008`–`3015` appended to `catalog.csv` as `proposed`). The baseline inventory and scatter counts below reflect the pre-addition snapshot at commit `c7d2146` (`catalog.csv` 1,230 rows, sha256 `e594a750d0e01d568934188dc57bacd13afcc4f218109f6075de4a79802c6783`).
 
 ## 1. Domain identity and scope
 
