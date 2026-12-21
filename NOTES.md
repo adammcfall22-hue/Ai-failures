@@ -101,3 +101,6 @@ Replit/PocketOS/DataTalks database deletions (0526, 1527-1529), OpenAI-Hugging F
 - Existing domains: the `domain_index.csv` note for each moved row reads "assigned 2026-12-14 by content (...)"; borderline calls end in "; borderline" and are listed in the review file.
 
 - Taxonomy tree (2026-12-14, same day as the 29th update): `taxonomy_tree.md` shows all 27 domains (numeral, name, row count) and, under each, the catalog sections that feed it with partial counts; a section split across domains is marked "split" and appears under each domain. It also has a Mermaid flowchart of the 27 domains. Rebuild it with `python3 build_taxonomy_tree.py` after `domain_index.csv` changes; the script only reads `domain_index.csv`, `master_domain_index.md` and `added_domains.json` and checks that the counts sum to the catalog row count. Adam kept XXVI and XXVII separate.
+
+## Weekly research pass (30th update, 2026-12-21)
+- Next free ids after 2026-12-21: I 0012, II 0092, III 0161, IV 0241, V 0322, VI 0392, VII 0467, VIII 0534, IX 0617, X 0699, XI 0792, XII 0852, XIII 0934, XIV 1018; full domains 1625 (section LXXVII ends at 1624, before 2001).

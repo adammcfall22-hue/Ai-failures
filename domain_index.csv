@@ -50,6 +50,7 @@ id,domain_numeral,domain_name,csv_section,section_matches_index,note
 0237,IV,"Tool Execution, Function Calling & API Failures","IV: TOOL EXECUTION, FUNCTION CALLING & API FAILURES",yes,
 0238,IV,"Tool Execution, Function Calling & API Failures","IV: TOOL EXECUTION, FUNCTION CALLING & API FAILURES",yes,
 0239,IV,"Tool Execution, Function Calling & API Failures","IV: TOOL EXECUTION, FUNCTION CALLING & API FAILURES",yes,
+0240,IV,"Tool Execution, Function Calling & API Failures","IV: TOOL EXECUTION, FUNCTION CALLING & API FAILURES",yes,
 0301,V,Multi-Agent Orchestration & Swarm Dynamics,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,yes,
 0302,V,Multi-Agent Orchestration & Swarm Dynamics,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,yes,
 0303,V,Multi-Agent Orchestration & Swarm Dynamics,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,yes,
@@ -68,6 +69,9 @@ id,domain_numeral,domain_name,csv_section,section_matches_index,note
 0316,V,Multi-Agent Orchestration & Swarm Dynamics,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,yes,
 0317,V,Multi-Agent Orchestration & Swarm Dynamics,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,yes,
 0318,V,Multi-Agent Orchestration & Swarm Dynamics,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,yes,
+0319,V,Multi-Agent Orchestration & Swarm Dynamics,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,yes,
+0320,V,Multi-Agent Orchestration & Swarm Dynamics,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,yes,
+0321,V,Multi-Agent Orchestration & Swarm Dynamics,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,yes,
 0381,VI,"Logic, Mathematics & Symbolic Reasoning","VI: LOGIC, MATHEMATICAL & SYMBOLIC REASONING",yes,"minor wording difference: CSV ""LOGIC, MATHEMATICAL & SYMBOLIC REASONING"" vs index ""Logic, Mathematics & Symbolic Reasoning"""
 0382,VI,"Logic, Mathematics & Symbolic Reasoning","VI: LOGIC, MATHEMATICAL & SYMBOLIC REASONING",yes,"minor wording difference: CSV ""LOGIC, MATHEMATICAL & SYMBOLIC REASONING"" vs index ""Logic, Mathematics & Symbolic Reasoning"""
 0383,VI,"Logic, Mathematics & Symbolic Reasoning","VI: LOGIC, MATHEMATICAL & SYMBOLIC REASONING",yes,"minor wording difference: CSV ""LOGIC, MATHEMATICAL & SYMBOLIC REASONING"" vs index ""Logic, Mathematics & Symbolic Reasoning"""
@@ -140,6 +144,8 @@ id,domain_numeral,domain_name,csv_section,section_matches_index,note
 0694,X,"Safety Filters, Red-Teaming & Prompt Injections","X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTIONS",yes,
 0695,X,"Safety Filters, Red-Teaming & Prompt Injections","X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTIONS",yes,
 0696,X,"Safety Filters, Red-Teaming & Prompt Injections","X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTIONS",yes,
+0697,X,"Safety Filters, Red-Teaming & Prompt Injections","X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTIONS",yes,
+0698,X,"Safety Filters, Red-Teaming & Prompt Injections","X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTIONS",yes,
 0761,XI,Real-Time Telemetry & Environmental Grounding,XI: REAL-TIME TELEMETRY & ENVIRONMENTAL GROUNDING,yes,
 0762,XI,Real-Time Telemetry & Environmental Grounding,XI: REAL-TIME TELEMETRY & ENVIRONMENTAL GROUNDING,yes,
 0763,XI,Real-Time Telemetry & Environmental Grounding,XI: REAL-TIME TELEMETRY & ENVIRONMENTAL GROUNDING,yes,
@@ -170,6 +176,7 @@ id,domain_numeral,domain_name,csv_section,section_matches_index,note
 0788,XI,Real-Time Telemetry & Environmental Grounding,XI: REAL-TIME TELEMETRY & ENVIRONMENTAL GROUNDING,yes,
 0789,XI,Real-Time Telemetry & Environmental Grounding,XI: REAL-TIME TELEMETRY & ENVIRONMENTAL GROUNDING,yes,
 0790,XI,Real-Time Telemetry & Environmental Grounding,XI: REAL-TIME TELEMETRY & ENVIRONMENTAL GROUNDING,yes,
+0791,XI,Real-Time Telemetry & Environmental Grounding,XI: REAL-TIME TELEMETRY & ENVIRONMENTAL GROUNDING,yes,
 0841,XII,"Ethical Constraints, Value Lock-In & Subversion","XII: ETHICAL CONSTRAINTS, VALUE LOCK-IN & SUBVERSION",yes,
 0842,XII,"Ethical Constraints, Value Lock-In & Subversion","XII: ETHICAL CONSTRAINTS, VALUE LOCK-IN & SUBVERSION",yes,
 0843,XII,"Ethical Constraints, Value Lock-In & Subversion","XII: ETHICAL CONSTRAINTS, VALUE LOCK-IN & SUBVERSION",yes,
@@ -761,6 +768,10 @@ id,domain_numeral,domain_name,csv_section,section_matches_index,note
 1618,XX,"Ecosystem, Supply Chain & Metric Governance",LXXVI: WEEKLY RESEARCH PASS ROWS FOR FULL DOMAIN RANGES (2026-12-14),n/a,"assigned from intended_domains.json (overflow row, domain XX range full)"
 1619,XX,"Ecosystem, Supply Chain & Metric Governance",LXXVI: WEEKLY RESEARCH PASS ROWS FOR FULL DOMAIN RANGES (2026-12-14),n/a,"assigned from intended_domains.json (overflow row, domain XX range full)"
 1620,XXII,"Cyber-Physical, Industrial & Macro-Systemic Operations",LXXVI: WEEKLY RESEARCH PASS ROWS FOR FULL DOMAIN RANGES (2026-12-14),n/a,"assigned from intended_domains.json (overflow row, domain XXII range full)"
+1621,XX,"Ecosystem, Supply Chain & Metric Governance",LXXVII: WEEKLY RESEARCH PASS ROWS FOR FULL DOMAIN RANGES (2026-12-21),n/a,"assigned from intended_domains.json (overflow row, domain XX range full)"
+1622,XX,"Ecosystem, Supply Chain & Metric Governance",LXXVII: WEEKLY RESEARCH PASS ROWS FOR FULL DOMAIN RANGES (2026-12-21),n/a,"assigned from intended_domains.json (overflow row, domain XX range full)"
+1623,XX,"Ecosystem, Supply Chain & Metric Governance",LXXVII: WEEKLY RESEARCH PASS ROWS FOR FULL DOMAIN RANGES (2026-12-21),n/a,"assigned from intended_domains.json (overflow row, domain XX range full)"
+1624,XVII,"Fine-Tuning, RLHF & Alignment Residuals",LXXVII: WEEKLY RESEARCH PASS ROWS FOR FULL DOMAIN RANGES (2026-12-21),n/a,"assigned from intended_domains.json (overflow row, domain XVII range full)"
 2001,XXIV,"Ontological, Relational & Semantic Representation",ORIG I: ONTOLOGICAL / REPRESENTATIONAL FAILURES,n/a,assigned 2026-12-14 by content (added domain (2026-12-14)): ORIG I: ontological / representational conflation
 2002,XXIV,"Ontological, Relational & Semantic Representation",ORIG I: ONTOLOGICAL / REPRESENTATIONAL FAILURES,n/a,assigned 2026-12-14 by content (added domain (2026-12-14)): ORIG I: ontological / representational conflation
 2004,XXIV,"Ontological, Relational & Semantic Representation",ORIG I: ONTOLOGICAL / REPRESENTATIONAL FAILURES,n/a,assigned 2026-12-14 by content (added domain (2026-12-14)): ORIG I: ontological / representational conflation
