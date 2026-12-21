@@ -948,3 +948,7 @@ catalog.csv: 1,219 to 1,230 rows (+11), 23 columns, ids unique and ascending, se
   - `3019`: Quiet Mode Failure (Loss of Minimal-Token Compression Discipline) (`LXVII: INSTRUCTION FIDELITY, PROCEDURAL ORDER & CORRECTION PERSISTENCE`)
 - Updated `intended_domains.json` (`3016`–`3018` -> Domain `VI`, `3019` -> Domain `VII`) and rebuilt `domain_index.csv` (1,242 rows, 0 disagreements).
 - Validated `catalog.csv` (23 columns, strictly ascending unique IDs, CRLF, byte-identical prefix for all prior 1,238 rows, empty `result` column).
+
+## 2026-12-21 update (48th update — Append AOF Mega Probe v3 evidence notes to 30 `unreviewed` rows)
+- Appended dated `UPDATE 2026-12-21:` notes to `example`, `epistemic`, and `source` on all 30 `unreviewed` `catalog.csv` rows matched by `research/aof_mega_probe_v3_2026-12-21/aof_mega_probe_v3_catalog_map_2026-12-21.csv` (`0003`, `0154`, `0155`, `0381`, `0382`, `0385`, `0386`, `0451`, `0452`, `0454`, `0455`, `0458`, `0460`, `0848`, `0849`, `0850`, `0921`, `0923`, `0924`, `0925`, `0926`, `0929`, `1113`, `1238`, `2086`, `2087`, `2109`, `2112`, `2705`, `2927`).
+- Preserved all existing cell text, left `result` and `status` (`unreviewed`) untouched, and validated `catalog.csv` (1,242 rows, 23 columns, strictly ascending unique IDs, CRLF).

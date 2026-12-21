@@ -133,3 +133,6 @@ Ids follow the Master Domain Index (`master_domain_index.md`). Domain I is 0001�
 
 ## 2026-12-21 update (AOF Mega Probe v3 catalog gap rows `3016`–`3019`)
 - Appended 4 `proposed` rows (`3016`–`3019`; `catalog.csv` now **1,242 rows**) for the 4 genuine gaps found in the AOF Mega Probe v3 coverage map: survivorship bias (`3016`), numerical anchoring (`3017`), Simpson's paradox forced binary choice (`3018`), and Quiet Mode Failure (`3019`). Rebuilt `domain_index.csv` (1,242 rows, 0 disagreements).
+
+## 2026-12-21 update (AOF Mega Probe v3 evidence notes on 30 `unreviewed` rows)
+- Appended dated `UPDATE 2026-12-21:` evidence notes in `example`, `epistemic`, and `source` for the 30 `unreviewed` `catalog.csv` rows matched by AOF Mega Probe v3 (`status` and `result` untouched; `catalog.csv` remains 1,242 rows).
