@@ -42,6 +42,11 @@ Some rows describe non-AI automation (for example the 2010 Flash Crash, Boeing's
 - `generator`, `locus`, `testable`, `target`, `probe`, `result`, `date`, `acceptance_test`: fields from the author's own experiments on a toy model ("Oto"). They are blank on most rows.
 - `structural_cause`, `correction_type`, `correction_mechanism`: an analysis of why the failure happens and what kind of fix addresses it.
 
+## What this is not
+
+- **Not a quick executive summary of top AI risks.** `catalog.csv` is dense and metadata-heavy by design: 1,230 rows across 23 columns, most of them taxonomy entries rather than documented incidents. For a scannable overview of the top evidence-backed risks, read [EXECUTIVE_SUMMARY.md](EXECUTIVE_SUMMARY.md) instead of the raw catalog.
+- **Not standalone compliance or audit evidence.** No entry can be cited as compliance or audit proof on its own. Before relying on a row, follow its cited `source` URLs, check its `status` and the caveats in `epistemic` (including `WEAK:` evidence, non-AI analogies such as automated-driving, robotics or classical software incidents, and lawsuit or complaint allegations that are not findings of fact), and independently verify the underlying records. The audit-verification checklist is in [EXECUTIVE_SUMMARY.md](EXECUTIVE_SUMMARY.md#4-how-to-verify-a-row-for-audit-or-compliance-use).
+
 ## Ids and domains
 Ids follow the Master Domain Index (`master_domain_index.md`). Domain I is 0001–0080, and so on through Domain XXII, which is 1201–1500. Rows from 1501 on are incident-derived additions, or overflow rows for domains whose range is full; `intended_domains.json` records which domain each overflow row belongs to. Ids 2000 and up are entries imported from the author's earlier conceptual list (`2000 + item number`). `domain_index.csv` maps every id to its domain and section. Since 2026-12-14 every row has a domain: rows outside the index's id ranges were assigned by content to Domains I-XXII, and five domains were added (XXIII-XXVII, listed in an addendum at the end of `master_domain_index.md`; they have no id ranges because ids are never renumbered). The assignments are in `domain_assignments.csv` and the reasons in `research/domain_reorg_2026-12-14.md`.
 

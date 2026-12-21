@@ -896,3 +896,8 @@ catalog.csv: 1,219 to 1,230 rows (+11), 23 columns, ids unique and ascending, se
 - Next free ids now: I 0012, II 0092, III 0161, IV 0241, V 0322, VI 0392, VII 0467, VIII 0534, IX 0617, X 0699, XI 0792, XII 0852, XIII 0934, XIV 1018; full domains 1625 (before 2001).
 - Considered and not filed: AIID 1893 (prosecutors relied on Copilot-drafted victim statement — human misuse / governance rather than model malfunction); AIID 1896-1909 (adversarial misuse of AI tools/agents in cyberattacks, fraud, and drone guidance; autonomous intrusion agents already covered in 1543, fabricated legal citations well covered); Gemini CLI unmerged PR CI exploit and Zotero MCP 0.18.1 PyPI compromise (standard CI/CD / PyPI supply-chain compromises rather than distinct AI failure modes).
 - Open leads: AIID after 1910; OpenAI's promised full EIM1 investigation report when published.
+
+## 2026-12-21 update (42nd update — README "What this is not" caveats and EXECUTIVE_SUMMARY.md)
+- Added `## What this is not` to `README.md` clarifying that `catalog.csv` is neither a quick executive summary of top AI risks nor standalone compliance/audit evidence without independently verifying cited sources and `epistemic` caveats.
+- Added `EXECUTIVE_SUMMARY.md` at the repo root: snapshot of the 1,230-row catalog (963 `unreviewed`, 203 evidence-backed non-`unreviewed` rows with source URLs), 8 top risk clusters citing 35 verified rows with verbatim URLs, empirical stress-test and guardrail takeaways from `research/`, and a 5-step audit-verification checklist.
+- `catalog.csv` was not modified.
