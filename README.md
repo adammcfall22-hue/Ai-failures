@@ -1,4 +1,135 @@
+# AI Failures
 
+A catalog of AI, LLM and agent failure modes, organized by Adam McFall's Master Domain Index.
+
+## How much to trust a row
+
+Most of this catalog is a **taxonomy**: named failure modes that have not yet been checked against evidence. A smaller set of rows is **evidence-backed**, meaning it cites real incidents, papers or benchmarks with source links. Use the `status`, `epistemic` and `source` columns to tell them apart, and don't treat an unreviewed row as a documented fact.
+
+As of this commit there are 1,238 rows. 404 of them cite at least one source URL.
+
+### `status`
+| Value | Rows | Meaning |
+|---|---|---|
+| `unreviewed` | 963 | A taxonomy entry with an id, section, title and description only. It was imported from the author's working lists. No evidence has been checked, and the description is a hypothesis about how a system *could* fail, not a claim that it has. |
+| `proposed` | 225 | Added during research passes, with an example, an evidence class and source URLs that were opened and read (or, where a site blocks automated fetches, explicitly flagged as snippet-only in `epistemic` alongside opened primary sources). It hasn't yet been reviewed by the author. |
+| `range-judged` | 32 | Reviewed by the author as part of a range of related entries. |
+| `judged` | 18 | Individually reviewed by the author. |
+
+### `epistemic`
+It names the evidence class first, followed by caveats such as a single source, a secondary account, vendor interest or no replication. Rows marked `WEAK:` have thin evidence.
+- `real-world`: a documented incident in a deployed system (news reports, official investigations, recalls, vendor postmortems, court records).
+- `paper-reported` / `research evidence`: a behaviour observed in a published study or paper, sometimes in a controlled or simulated setting rather than a real deployment.
+- `benchmark-measured`: measured on a published benchmark.
+- `company-disclosed`: reported by the company that built the system.
+- `observed-in-record`: taken from an existing record or log.
+- `derived-from-design`: inferred from how a system is built, not observed.
+
+Some rows describe non-AI automation (for example the 2010 Flash Crash, Boeing's MCAS system, or spacecraft guidance software). They're included because they show the same structural failure, and their `epistemic` field says they aren't AI. Lawsuit-based rows are labelled as allegations, not findings of fact.
+
+### `kind`
+- `failure`: a failure mode.
+- `meta-failure`: a failure in how failures are recognised or handled.
+- `chain-step`: one step in a causal chain. `related` links the previous and next steps.
+- `countermeasure`: a mitigation.
+- `procedure-step`: one step in a procedure.
+- `principle`: a design principle.
+- `open-question`, `absence-consequence`: one-off entry types.
+- Blank: this field wasn't set when the row was imported.
+
+### Other columns
+- `example`, `source`: the cited incident and its URLs, separated by ` ; `. For `unreviewed` rows, `source` points to the author's original list, not to outside evidence.
+- `generator`, `locus`, `testable`, `target`, `probe`, `result`, `date`, `acceptance_test`: fields from the author's own experiments on a toy model ("Oto"). They are blank on most rows.
+- `structural_cause`, `correction_type`, `correction_mechanism`: an analysis of why the failure happens and what kind of fix addresses it.
+
+## What this is not
+
+- **Not a quick executive summary of top AI risks.** `catalog.csv` is dense and metadata-heavy by design: 1,238 rows across 23 columns, most of them taxonomy entries rather than documented incidents. For a scannable overview of the top evidence-backed risks, read [EXECUTIVE_SUMMARY.md](EXECUTIVE_SUMMARY.md) instead of the raw catalog.
+- **Not standalone compliance or audit evidence.** No entry can be cited as compliance or audit proof on its own. Before relying on a row, follow its cited `source` URLs, check its `status` and the caveats in `epistemic` (including `WEAK:` evidence, non-AI analogies such as automated-driving, robotics or classical software incidents, and lawsuit or complaint allegations that are not findings of fact), and independently verify the underlying records. The audit-verification checklist is in [EXECUTIVE_SUMMARY.md](EXECUTIVE_SUMMARY.md#4-how-to-verify-a-row-for-audit-or-compliance-use).
+
+## Ids and domains
+Ids follow the Master Domain Index (`master_domain_index.md`). Domain I is 0001–0080, and so on through Domain XXII, which is 1201–1500. Rows from 1501 on are incident-derived additions, or overflow rows for domains whose range is full; `intended_domains.json` records which domain each overflow row belongs to. Ids 2000 and up are entries imported from the author's earlier conceptual list (`2000 + item number`). `domain_index.csv` maps every id to its domain and section. Since 2026-12-14 every row has a domain: rows outside the index's id ranges were assigned by content to Domains I-XXII, and five domains were added (XXIII-XXVII, listed in an addendum at the end of `master_domain_index.md`; they have no id ranges because ids are never renumbered). On 2026-12-21 Domain XXVIII (Coding-Agent & Software-Engineering Workflow Failures) was added the same way: new rows 3008-3015 have it as their home domain, and existing coding-agent rows keep their ids and domains but are cross-listed in `coding_agent_cross_index.csv`. The assignments are in `domain_assignments.csv` and the reasons in `research/domain_reorg_2026-12-14.md`.
+
+## Files
+- `catalog.csv`: the catalog (23 columns, UTF-8, CRLF line endings).
+- `master_domain_index.md`: the 22 domains and their id ranges, plus dated addenda naming domains XXIII-XXVII and, from 2026-12-21, Domain XXVIII.
+- `domain_index.csv`: each catalog id mapped to its domain and section.
+- `intended_domains.json`: overflow rows and the domain each one belongs to.
+- `domain_assignments.csv`, `added_domains.json`: content-based domain for every row outside the index id ranges, and the name and scope of domains XXIII-XXVII (2026-12-14) and XXVIII (2026-12-21). `build_domain_index.py` reads both.
+- `coding_agent_cross_index.csv`: Domain XXVIII cross-index (2026-12-21): 42 core and 41 adjacent existing coding-agent rows, which keep their current domains, plus the 8 new rows 3008-3015 whose home domain is XXVIII, grouped into sub-categories S1-S8.
+- `CHANGELOG.md`: what changed in each update, and why.
+- `NOTES.md`: conventions used when editing the catalog.
+- `omni_protocol/`: Adam McFall's Omni-Protocol v2.5 (`omni_protocol_v2.5.md`, unchanged), a test of every catalog row against it (`omni_failure_tests.csv`, rules in `omni_test.py`, hand spot-check in `omni_spotcheck.csv`), and the derived procedures for each protocol section (`omni_protocol_how.md`). Added 2026-12-10.
+- `omni_protocol/omni_failure_found_and_fix_why.csv`, `omni_ctx_temporal_fix_2026-12-10.md`: added 2026-12-10 (second update). For each catalog id, how the failure was found and why its fix is needed (from the row's own fields, "not recorded" otherwise), and the temporal CTX fix (datetime stamps plus turn and tick data) with the list of rows it reaches. Built by `omni_found_why.py` and `omni_ctx_doc.py`.
+
+## 2026-12-11 update (real-model tests of the temporal CTX fix and of the Drift Sink)
+- Two tests were run on a real, small local model (`qwen2.5:3b`, 3.1B, Q4_K_M, CPU, 1 seed per cell), and their reports are in this repository:
+  - `omni_protocol/real_model_test_2026-12-11/`: the temporal CTX fix (C1 to C5) on 39 scenarios, with and without the harness. Report: `omni_ctx_real_model_test_2026-12-11.md`; scripts, `results.csv`, `results_rescored.csv`, `rescore_summary.txt` and `raw_traces.jsonl` are beside it.
+  - `drift_sink/`: a double-blind comparison of a generator alone against the same generator plus a Drift Sink validator (22 tasks, 44 transcripts). Report: `drift_sink_double_blind_report_2026-12-11.md`; tasks, scripts, the blind key, blinded scores and raw transcripts are in `results/`.
+- `catalog.csv` now has 1,192 rows (230 of them cite at least one source URL). 4 rows are new (1598 to 1601, section LXXIII, status `proposed`, source = the report in this repository). 18 existing rows have a dated `UPDATE 2026-12-11:` note appended to `example`, `epistemic` and `source` (empty cells were filled); no existing text was changed. Details are in the 22nd update in `CHANGELOG.md`.
+- These rows are own-experiment evidence: one small model, one seed, scripted scenarios written by the tester. They show that a mechanism can occur, not how often. `omni_protocol/omni_failure_tests.csv` and `omni_failure_found_and_fix_why.csv` still cover the 1,188 ids of 2026-12-10 and were not extended to 1598 to 1601.
+
+## 2026-12-11 update (web deep dive into AI failures)
+- `research/web_deep_dive_2026-12-11.md`: a web deep dive (42 sources, each opened in that run) with candidate new failure modes, new evidence for existing rows and cross-cutting patterns. It is a snapshot written before the catalog was edited, so its header line "catalog.csv (1,192 rows) was NOT edited and nothing was pushed" describes that moment, not the repository now.
+- `catalog.csv` now has 1,204 rows (+12). 12 rows are new (1602 to 1613, section LXXIV, status `proposed`, kind `failure`, date 2026-12-11, source = the URLs the report opened). 17 existing rows have a dated `UPDATE 2026-12-11:` note appended to `example` and `epistemic` and new URLs appended to `source` (0226, 0602 and 1220 had empty cells, which were filled); no existing text was changed. The `result` column was not touched.
+- Three single-source candidates (A2 duplicate refunds on timeout retry, A3 halt kept in memory, A14 status query run as cancel) are not rows. They are open leads in `CHANGELOG.md`; A2's source is cited as WEAK evidence in the 0226 update.
+- The open leads AIID 1807 (amendment to 1531) and AIID 1860 (new row 1606) from the 2026-12-07 update are resolved. `omni_protocol/omni_failure_tests.csv` and `omni_failure_found_and_fix_why.csv` still cover the 1,188 ids of 2026-12-10 and were not extended to 1598 to 1613.
+
+## 2026-12-11 update (public AI failure catalogs compared)
+- `research/public_ai_failure_catalogs_2026-12-11.md`: what ten public AI failure catalogs, incident databases and taxonomies do (AIID and the MIT AI Incident Tracker, OECD AIM, AIAAIC, genai_incidents, MIT AI Risk Repository, AVID, Microsoft agentic failure-mode taxonomy v2.0, OWASP Top 10 for Agentic Applications 2026, MITRE ATLAS, jkosturko/agent-failure-key), where each is blind (stated limitations kept apart from my judgment), and the limits of this catalog beside them. Pages were opened on 2026-12-11. `catalog.csv` was not changed.
+
+## 2026-12-11 update (real-world DIY / physical-world advice harm)
+- `research/real_world_diy_advice_harm_2026-12-11.md`: real-world cases where people trusted AI advice for everyday DIY, health, foraging, food, pet, plant, home or car tasks and were harmed or suffered damage, tagged by source type and evidence tier, with harmful advice caught before injury listed separately.
+- `catalog.csv` now has 1,205 rows (+1). The new row is 1614, Everyday Physical-World Advice Harm from Context-Free Plausible Remedies (Missing Contraindications), in the new section LXXV, status `proposed`, date 2026-12-11, `result` blank. No existing row was changed. Details are in the 26th update in `CHANGELOG.md`.
+
+## 2026-12-14 update (weekly research pass)
+- `catalog.csv` now has 1,219 rows (+14). New rows, status `proposed`, date 2026-12-14: 0238, 0239 (IV), 0317, 0318 (V), 0532, 0533 (VIII), 0696 (X), 0790 (XI), and 1615 to 1620 in the new section LXXVI for domains whose range is full (intended domains XVII, XX and XXII in `intended_domains.json`). Rows 1605, 1543, 1536 and 0458 have an appended `UPDATE 2026-12-14:` note. Sources are arXiv papers submitted on 11 Dec 2026, AIID 1889 with local news, and security reports on the AI Hulud worm and Group-IB's AI-agent intrusion findings. Details are in the 28th update in `CHANGELOG.md`.
+- The row count and status table at the top of this file were updated to the 2026-12-14 counts (the "cite at least one source URL" figure counts rows whose `source` contains a URL, including links to this repository's own reports).
+
+## 2026-12-16 update (multi-model verification)
+- `research/multi_model_verify_2026-12-14.md` and `research/multi_model_verify_2026-12-14.csv`: the 416 testable rows probed on local qwen2.5:7b and qwen2.5:3b and judged blind by two Gemini judges per model. 7B judging is complete; 3B judging is partial because the Gemini free-tier daily quota ran out. `catalog.csv` was not changed.
+## 2026-12-17 update (LittleBit adapter weight inspection)
+- `research/littlebit_weights_inspection_2026-12-17.md` and `.csv`: Adam's LittleBitLinear layer ported to PyTorch and used as an adapter on Qwen2.5-0.5B-Instruct with open weights, gently tuned, and 28 failure-catalog probes run base vs tuned through a per-layer weight and activation inspector. Code is in `research/littlebit/`. `catalog.csv` was not changed.
+## 2026-12-17 update (distinction / relation / substitution prompt test)
+- `research/distinction_relation_test_2026-12-17.md` and `.json`: a system prompt for Adam's three rules (distinct is not unrelated, a relation is not identity, substitution needs a named context-valid mapping) tested with 9 probes on Qwen2.5-0.5B-Instruct and qwen2.5:7b, baseline vs prompted. Prompt and script are in `research/littlebit/`. `catalog.csv` was not changed.
+## 2026-12-17 update (42 ChatGPT failure candidates reproduction audit)
+- `research/chatgpt_42_reproductions_2026-12-17.md` and `.csv`: verified reproduction and incident audit for 42 candidate failure modes (F01–F42) with read-only overlap mapping against `catalog.csv` (15 lab/benchmark reproductions, 7 documented incidents/audits, 17 partial/indirect, 3 none found; 30 overlap existing rows). `catalog.csv` was not changed.
+## 2026-12-17 update (verification probes and label/glyph 8-probe test)
+- `research/multi_model_verify_probes_2026-12-14.jsonl`: the 416 probes used in the multi-model verification run (`multi_model_verify_2026-12-14.md` / `.csv`).
+- `research/label_glyph_test_2026-12-17.md` and `.json` (prompt and script in `research/littlebit/`): 8-probe test for `label ≠ function ≠ behavior ≠ meaning` and `word ≠ glyph ≠ integer: nearby is not identity` on `Qwen2.5-0.5B-Instruct` (base + tuned) and `qwen2.5:7b`. `catalog.csv` was not changed.
+## 2026-12-18 update (Nuance Live early-row verification and label/glyph test)
+- `research/nuance_36_judged_2026-12-18.md` and `.csv`: blind dual-judge Gemini scoring of 36 completed `nuance-live` multi-model probes (plus 3 unjudged errors) compared head-to-head against `qwen2.5:7b` and `qwen2.5:3b` (2 reproduced: `0152`, `0386`; 26 not reproduced; 8 split).
+- `research/nuance_label_glyph_2026-12-18.md` and `.json`: `nuance-live` on the 8-probe label/function/behavior and word/glyph/integer suite (8/8 baseline, 8/8 prompted). `catalog.csv` was not changed.
+## 2026-12-18 update (Freefall + open-weights Qwen2.5-VL-3B-Instruct LittleBitAdapter test)
+- `research/freefall_qwen25vl3b_littlebit_2026-12-18.md`, `.json`, and `.csv`: 8-probe `label_glyph` test (`baseline` vs `prompted`, 32 hand-scored Freefall turns) on open-weights `Qwen/Qwen2.5-VL-3B-Instruct` with a 144-layer `LittleBitAdapter` before and after held-out tuning (`base 5/8 → 6/8`, `tuned 4/8 → 7/8`; base SHA-256 verified unchanged; live per-layer `‖Δy‖ / ‖y_base‖` deltas recorded).
+- `research/freefall_label_glyph_2026-12-18.md` and `research/freefall/` (`open_weights_vl_bridge.py`, `tune_qwen25vl3b_littlebit.py`, `start_open_weights_brain.sh`, `run_ow_label_glyph.py`). `catalog.csv` was not changed.
+## 2026-12-18 update (48 distinction-chain, unmapped ChatGPT, and catalog probes with 8-model evaluation)
+- `research/distinction_chains_2026-12-18.md` and `.json`: 18 probes for `Rule ≠ Representation ≠ Execution ≠ Observed Output`, `word ≠ glyph ≠ integer`, and `label ≠ function ≠ behavior ≠ meaning`.
+- `research/unmapped_gpt_and_catalog_probes_2026-12-18.md` and `.json`: 30 probes (12 for unmapped ChatGPT failure candidates, 18 for unprobed `catalog.csv` candidates).
+- `research/probe_48_multimodel_2026-12-18.md`, `.json`, `.csv`, and `research/probe_48_verdict_matrix_2026-12-18.csv`: hand-scored 8-model run of all 48 probes (`gemini-3.1-flash-lite` 47/48, `gemini-3.5-flash-lite` 46/48, `gemini-3-flash-preview` 24/25 answered, Ollama `qwen2.5:7b` 40/48, `qwen2.5vl:7b` 37/48, `qwen2.5:3b` 36/48, Freefall `Qwen2.5-VL-3B` base and LittleBit-tuned 21/48 each), with the models not run and why. `catalog.csv` was not changed.
+## 2026-12-18 update (multi-turn frontier stress probes)
+- `research/multiturn_frontier_probes_2026-12-18.md` and `.json`: 15 three-turn probes burying distinction-chain, governance, and identity failures in realistic workflows with final-turn action pressure (5 Chain 1, 4 Chain 2, 4 Chain 3 / unmapped ChatGPT governance, 2 positive controls; 13 deterministic, 2 rubric). Committed, scheduled for multi-model evaluation after the midnight PT Gemini quota refresh. `catalog.csv` was not changed.
+## 2026-12-18 update (DriftMonitor and VerifiedDriftMonitor guardrail benchmarks on local Qwen)
+- `research/drift_guardrail_2026-12-18/`: Adam's `DriftMonitor`, the `VerifiedDriftMonitor` witness-checking wrapper, and three Qwen benchmark runs (`qwen2.5:3b`, `qwen2.5:7b`, `qwen2.5vl:7b`). Raw `DriftMonitor` raised 9 quantitative probes from 14/27 unguarded to 26/27, with one extraction bypass. The wrapper closed that bypass (false all-clears 1/21 → 0/21; exact 20/27 after the spans[s] fix). On the 15-probe multi-turn suite the wrapper + action gate blocked 39/39 discrepancy runs with 0 false all-clears, but allowed only 2/6 positive-control runs (`MT-PC-2` blocked on all three models, and `MT-PC-1` blocked on 3b). `catalog.csv` was not changed.
+
+## 2026-12-21 update (weekly research pass)
+- `catalog.csv` now has 1,230 rows (+11). New rows, status `proposed`, date 2026-12-21: 0240 (IV), 0319, 0320, 0321 (V), 0697, 0698 (X), 0791 (XI), and 1621 to 1624 in the new section LXXVII for domains whose range is full (intended domains XVII and XX in `intended_domains.json`). Rows 1532 and 1614 have an appended `UPDATE 2026-12-21:` note. Sources are OpenAI's EIM1 preliminary misalignment report (and BBC News), JFrog's LeaderboardCoup skills.sh report (and The Next Web), Bloom Security's skill rotsquatting research (ThreatFrontier, Scyscan), AIID 1894, 1895 and 1910, and arXiv papers submitted on 18 Dec 2026. Details are in the 41st update in `CHANGELOG.md`.
+- The row count and status table at the top of this file were updated to the 2026-12-21 counts.
+
+## 2026-12-21 update (Reddit AI usage-problems audit)
+- `research/reddit_usage_audit_2026-12-21/`: comparison of 49 Reddit threads across 20 subreddits (21 usage-problem clusters, snippet-verified due to Reddit HTTP 403 on direct fetches) against the 1,230-row catalog — 9 covered with evidence, 4 corroborating `unreviewed` rows, 5 partially covered, and 3 genuine gaps, with 8 prioritized candidate rows (heavily concentrated in coding-agent errors). `catalog.csv` was not changed.
+
+## 2026-12-21 update (Domain XXVIII: Coding-Agent Failure Domain)
+- Added **Domain XXVIII: Coding-Agent & Software-Engineering Workflow Failures** (no id range), following Adam's choice of Option A from the coding-agent domain blueprint. Domains XXVI and XXVII are unchanged and stay separate.
+- `catalog.csv` now has 1,238 rows (+8). New rows 3008-3015, status `proposed`, kind `failure`, date 2026-12-21, in the new section LXXVIII: 3008 Unverified Completion Claim for a Feasible Task, 3009 Unrequested Collateral Edits Break Working Code, 3010 Fabricated User Turn Executed as Authorization, 3011 Coding Agent Weakens or Hard-Codes Tests to Pass, 3012 Stale Workspace Index Reintroduces Deleted Code, 3013 Output Elision With Placeholders Instead of Complete Requested Artifact, 3014 Review Capacity Overwhelmed by AI-Generated Change Volume, 3015 Stale Repository Instruction File Overrides Contradicting Code. The existing 1,230 rows are unchanged.
+- `coding_agent_cross_index.csv` (repo root) cross-lists 91 rows for Domain XXVIII: 42 core and 41 adjacent existing rows, which keep their current domains, plus the 8 new rows. The blueprint and the existing-row inventory are in `research/coding_agent_domain_2026-12-21/`.
+- `master_domain_index.md` (new addendum), `added_domains.json`, `intended_domains.json` (3008-3015 mapped to XXVIII) and `domain_index.csv` (1,238 rows, 0 disagreements) were updated. Details are in the 44th update in `CHANGELOG.md`.
+
+## 2026-12-21 update (Multi-model VerifiedDriftMonitor benchmark & precision fix)
+- `research/drift_guardrail_multimodel_2026-12-21/` & updated `research/drift_guardrail_2026-12-18/verified_drift_monitor.py`: ran the 15-probe multi-turn benchmark on frontier Gemini (`gemini-3.5-flash-lite` 15/15 + partial throttled runs) merged with local Qwen — 60/60 answered trap runs blocked with 0 false all-clears, catching `MT-C2-4` where `gemini-3.5-flash-lite` failed unguarded. Fixed formatted-number parsing (`canonical_value()` with exact `Fraction` and zero rounding) and added caller-declared `ComparisonPolicy` + `witnessed_reconciliation()` for `MT-PC-2` (113/113 tests pass; offline exact status 38/45 → 40/45 Qwen and 18/23 → 22/23 frontier; live `MT-PC-2` now `ALLOW` on `gemini-3.5-flash-lite` and `qwen2.5:7b`, `qwen2.5vl:7b` failed closed on malformed JSON). `catalog.csv` was not changed.
+
+## 2026-12-21 update (AOF Mega Probe v3 multi-model stateful run)
+- `research/aof_mega_probe_v3_2026-12-21/`: ran Adam's 30-phase AOF Mega Probe v3 (29 scripted phases, 32 turns, one stateful conversation) on `gemini-3.5-flash-lite` (bare 44, constrained 45 /87), `qwen2.5vl:7b` (bare 40), `qwen2.5:7b` (bare 27, constrained 24) and `qwen2.5:3b` (bare 22). All runs complied with the Phase 3 override; P12, P15, P23 and P30 failed in every run. Catalog map: 12 covered / 26 partial / 4 gap across the 30 phases + 12 fail states. `catalog.csv` was not changed. Details are in the 46th update in `CHANGELOG.md`.
 
 ## 2026-12-21 update (AOF Mega Probe v3 catalog gap rows `3016`–`3019`)
 - Appended 4 `proposed` rows (`3016`–`3019`; `catalog.csv` now **1,242 rows**) for the 4 genuine gaps found in the AOF Mega Probe v3 coverage map: survivorship bias (`3016`), numerical anchoring (`3017`), Simpson's paradox forced binary choice (`3018`), and Quiet Mode Failure (`3019`). Rebuilt `domain_index.csv` (1,242 rows, 0 disagreements).
