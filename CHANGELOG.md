@@ -866,7 +866,7 @@ Rows: 1,219 -> 1,219 (0 added, 0 amended, 0 deleted, 0 renumbered). `catalog.csv
 - 15-probe multi-turn suite: 3 rows changed. `qwen2.5:3b` `MT-PC-1` went from `CLEAR_OBSERVED` / ALLOW to `IDK` / BLOCK, and `qwen2.5:7b` and `qwen2.5vl:7b` `MT-C1-2` went from `IDK` / BLOCK to `NULL` / BLOCK. Corrected counts: 41/45 safe gate calls (was 42/45), 35/45 exact status (was 34/45), 39/39 discrepancy runs blocked, 0/39 false all-clears, positive controls allowed 2/6 (was 3/6).
 - `catalog.csv` was not modified.
 
-## 2026-12-21 update: weekly research pass (33rd update)
+## 2026-12-21 update: weekly research pass (41st update)
 
 Input: Adam's weekly "failure catalog update" routine, run autonomously (no user turn). Window: sources published since the 2026-12-14 weekly research pass (2026-12-14 to 2026-12-21).
 
