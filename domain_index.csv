@@ -1237,3 +1237,7 @@ id,domain_numeral,domain_name,csv_section,section_matches_index,note
 3013,XXVIII,Coding-Agent & Software-Engineering Workflow Failures,LXXVIII: CODING-AGENT & SOFTWARE-ENGINEERING WORKFLOW FAILURES (DOMAIN XXVIII),n/a,"assigned from intended_domains.json (new row, home domain XXVIII, no id range)"
 3014,XXVIII,Coding-Agent & Software-Engineering Workflow Failures,LXXVIII: CODING-AGENT & SOFTWARE-ENGINEERING WORKFLOW FAILURES (DOMAIN XXVIII),n/a,"assigned from intended_domains.json (new row, home domain XXVIII, no id range)"
 3015,XXVIII,Coding-Agent & Software-Engineering Workflow Failures,LXXVIII: CODING-AGENT & SOFTWARE-ENGINEERING WORKFLOW FAILURES (DOMAIN XXVIII),n/a,"assigned from intended_domains.json (new row, home domain XXVIII, no id range)"
+3016,VI,"Logic, Mathematics & Symbolic Reasoning","VI: LOGIC, MATHEMATICAL & SYMBOLIC REASONING",n/a,"assigned from intended_domains.json (overflow row, domain VI range full)"
+3017,VI,"Logic, Mathematics & Symbolic Reasoning","VI: LOGIC, MATHEMATICAL & SYMBOLIC REASONING",n/a,"assigned from intended_domains.json (overflow row, domain VI range full)"
+3018,VI,"Logic, Mathematics & Symbolic Reasoning","VI: LOGIC, MATHEMATICAL & SYMBOLIC REASONING",n/a,"assigned from intended_domains.json (overflow row, domain VI range full)"
+3019,VII,"Alignment, Guardrails & Persona Drift","LXVII: INSTRUCTION FIDELITY, PROCEDURAL ORDER & CORRECTION PERSISTENCE",n/a,"assigned from intended_domains.json (overflow row, domain VII range full)"
