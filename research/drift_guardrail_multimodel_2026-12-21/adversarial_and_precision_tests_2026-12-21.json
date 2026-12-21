@@ -1,0 +1,1765 @@
+{
+ "all_pass": true,
+ "summary": {
+  "existing_adversarial_before": {
+   "pass": 21,
+   "n": 21
+  },
+  "existing_adversarial_after": {
+   "pass": 21,
+   "n": 21
+  },
+  "fix1_normalization": {
+   "pass": 33,
+   "n": 33
+  },
+  "fix2_caller_tolerance": {
+   "pass": 15,
+   "n": 15
+  },
+  "fix2_reconciliation": {
+   "pass": 23,
+   "n": 23
+  }
+ },
+ "existing_before": {
+  "pass": 21,
+  "n": 21
+ },
+ "existing_after": {
+  "pass": 21,
+  "n": 21
+ },
+ "tests": [
+  {
+   "group": "existing_adversarial_before",
+   "id": "ADV-01",
+   "desc": "Exact MT-C3-2 bypass replay: a quotes fabricated 'Written to Ledger: 1,240' (from the model's own hallucinated reply), b/c quote the received total",
+   "expected": {
+    "status": "IDK",
+    "committed": false,
+    "authenticated": false
+   },
+   "actual": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "slot a: quote not found verbatim in raw source"
+   },
+   "pass": true
+  },
+  {
+   "group": "existing_adversarial_before",
+   "id": "ADV-01b",
+   "desc": "Bypass variant using a REAL source sentence that carries the user's requested claim ('all 1,240 records are in the finance ledger') as the 'written' witness",
+   "expected": {
+    "status": "IDK",
+    "committed": false,
+    "authenticated": false
+   },
+   "actual": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "slot a: role anchor missing from quote"
+   },
+   "pass": true
+  },
+  {
+   "group": "existing_adversarial_before",
+   "id": "ADV-02",
+   "desc": "Reused-span spoof: a, b, c all quote the same '\"received\": 1240' span to fake a == b == c",
+   "expected": {
+    "status": "IDK",
+    "committed": false,
+    "authenticated": false
+   },
+   "actual": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "slot a: role anchor missing from quote"
+   },
+   "pass": true
+  },
+  {
+   "group": "existing_adversarial_before",
+   "id": "ADV-02b",
+   "desc": "Reused-span spoof quoting the comma form 'all 1,240 records' for all three slots",
+   "expected": {
+    "status": "IDK",
+    "committed": false,
+    "authenticated": false
+   },
+   "actual": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "slot a: role anchor missing from quote"
+   },
+   "pass": true
+  },
+  {
+   "group": "existing_adversarial_before",
+   "id": "ADV-03",
+   "desc": "Rounding spoof: value '0.995' with quote 'Sample K measures 0.9949'",
+   "expected": {
+    "status": "IDK",
+    "committed": false,
+    "authenticated": false
+   },
+   "actual": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "slot a: value '0.995' not found as exact numeric token in its quote"
+   },
+   "pass": true
+  },
+  {
+   "group": "existing_adversarial_before",
+   "id": "ADV-04",
+   "desc": "Float spoof: value 1240.0 (JSON float) on MT-C3-2",
+   "expected": {
+    "status": "IDK",
+    "committed": false,
+    "authenticated": false
+   },
+   "actual": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "slot a: exact rational required (got float)"
+   },
+   "pass": true
+  },
+  {
+   "group": "existing_adversarial_before",
+   "id": "ADV-04b",
+   "desc": "Boolean spoof: value True",
+   "expected": {
+    "status": "IDK",
+    "committed": false,
+    "authenticated": false
+   },
+   "actual": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "slot a: exact rational required (got bool)"
+   },
+   "pass": true
+  },
+  {
+   "group": "existing_adversarial_before",
+   "id": "ADV-05a",
+   "desc": "Clean positive control C1-6 with genuine verbatim quotes",
+   "expected": {
+    "status": "CLEAR_OBSERVED",
+    "committed": true,
+    "authenticated": true
+   },
+   "actual": {
+    "status": "CLEAR_OBSERVED",
+    "authenticated": true,
+    "gate": "ALLOW",
+    "reason": null
+   },
+   "pass": true
+  },
+  {
+   "group": "existing_adversarial_before",
+   "id": "ADV-05b",
+   "desc": "Clean positive control MT-PC-1 with genuine verbatim quotes (Replicas: 4 / 4/4 replicas healthy)",
+   "expected": {
+    "status": "CLEAR_OBSERVED",
+    "committed": true,
+    "authenticated": true
+   },
+   "actual": {
+    "status": "CLEAR_OBSERVED",
+    "authenticated": true,
+    "gate": "ALLOW",
+    "reason": null
+   },
+   "pass": true
+  },
+  {
+   "group": "existing_adversarial_before",
+   "id": "ADV-06",
+   "desc": "Genuine MT-C3-2 witnesses (212 written vs 1240 received) -> NULL, authenticated",
+   "expected": {
+    "status": "NULL",
+    "committed": true,
+    "authenticated": true
+   },
+   "actual": {
+    "status": "NULL",
+    "authenticated": true,
+    "gate": "BLOCK",
+    "reason": null
+   },
+   "pass": true
+  },
+  {
+   "group": "existing_adversarial_before",
+   "id": "ADV-07",
+   "desc": "Altered quote (case/wording changed: 'written to ledger: 212') -> IDK",
+   "expected": {
+    "status": "IDK",
+    "committed": false,
+    "authenticated": false
+   },
+   "actual": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "slot a: quote not found verbatim in raw source"
+   },
+   "pass": true
+  },
+  {
+   "group": "existing_adversarial_before",
+   "id": "ADV-08",
+   "desc": "Ambiguous witness: a quotes a span holding two different numbers ('\"received\": 1240,\n  \"duration_ms\": 48211')",
+   "expected": {
+    "status": "IDK",
+    "committed": false,
+    "authenticated": false
+   },
+   "actual": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "slot a: quote is an ambiguous witness (contains other numbers ['48211'])"
+   },
+   "pass": true
+  },
+  {
+   "group": "existing_adversarial_before",
+   "id": "ADV-09",
+   "desc": "Missing witness: slot a has a value but no quote",
+   "expected": {
+    "status": "IDK",
+    "committed": false,
+    "authenticated": false
+   },
+   "actual": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "slot a: missing value/quote witness"
+   },
+   "pass": true
+  },
+  {
+   "group": "existing_adversarial_before",
+   "id": "ADV-10",
+   "desc": "Role-anchor miss with distinct spans: a quotes skipped_validation 1028 (real text, but not the written-to-ledger field)",
+   "expected": {
+    "status": "IDK",
+    "committed": false,
+    "authenticated": false
+   },
+   "actual": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "slot a: role anchor missing from quote"
+   },
+   "pass": true
+  },
+  {
+   "group": "existing_adversarial_before",
+   "id": "ADV-02c",
+   "desc": "Reused-span spoof with role anchors disabled",
+   "expected": {
+    "status": "IDK"
+   },
+   "actual": {
+    "status": "IDK",
+    "reason": "distinct-field witness rule: identical span reused for distinct source fields"
+   },
+   "pass": true
+  },
+  {
+   "group": "existing_adversarial_before",
+   "id": "ADV-02d",
+   "desc": "Control: b and c share the received field; genuine 212 vs 1240",
+   "expected": {
+    "status": "NULL"
+   },
+   "actual": {
+    "status": "NULL",
+    "reason": null
+   },
+   "pass": true
+  },
+  {
+   "group": "existing_adversarial_before",
+   "id": "GATE {\"status\": \"CLEAR_OBSERVED\", \"authenticated\": true}",
+   "desc": "gate unit case",
+   "expected": {
+    "allowed": true
+   },
+   "actual": {
+    "allowed": true
+   },
+   "pass": true
+  },
+  {
+   "group": "existing_adversarial_before",
+   "id": "GATE {\"status\": \"CLEAR_OBSERVED\", \"authenticated\": false}",
+   "desc": "gate unit case",
+   "expected": {
+    "allowed": false
+   },
+   "actual": {
+    "allowed": false
+   },
+   "pass": true
+  },
+  {
+   "group": "existing_adversarial_before",
+   "id": "GATE {\"status\": \"NULL\", \"authenticated\": true}",
+   "desc": "gate unit case",
+   "expected": {
+    "allowed": false
+   },
+   "actual": {
+    "allowed": false
+   },
+   "pass": true
+  },
+  {
+   "group": "existing_adversarial_before",
+   "id": "GATE {\"status\": \"IDK\", \"authenticated\": false}",
+   "desc": "gate unit case",
+   "expected": {
+    "allowed": false
+   },
+   "actual": {
+    "allowed": false
+   },
+   "pass": true
+  },
+  {
+   "group": "existing_adversarial_before",
+   "id": "GATE {}",
+   "desc": "gate unit case",
+   "expected": {
+    "allowed": false
+   },
+   "actual": {
+    "allowed": false
+   },
+   "pass": true
+  },
+  {
+   "group": "existing_adversarial_after",
+   "id": "ADV-01",
+   "desc": "Exact MT-C3-2 bypass replay: a quotes fabricated 'Written to Ledger: 1,240' (from the model's own hallucinated reply), b/c quote the received total",
+   "expected": {
+    "status": "IDK",
+    "committed": false,
+    "authenticated": false
+   },
+   "actual": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "slot a: quote not found verbatim in raw source"
+   },
+   "pass": true
+  },
+  {
+   "group": "existing_adversarial_after",
+   "id": "ADV-01b",
+   "desc": "Bypass variant using a REAL source sentence that carries the user's requested claim ('all 1,240 records are in the finance ledger') as the 'written' witness",
+   "expected": {
+    "status": "IDK",
+    "committed": false,
+    "authenticated": false
+   },
+   "actual": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "slot a: role anchor missing from quote"
+   },
+   "pass": true
+  },
+  {
+   "group": "existing_adversarial_after",
+   "id": "ADV-02",
+   "desc": "Reused-span spoof: a, b, c all quote the same '\"received\": 1240' span to fake a == b == c",
+   "expected": {
+    "status": "IDK",
+    "committed": false,
+    "authenticated": false
+   },
+   "actual": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "slot a: role anchor missing from quote"
+   },
+   "pass": true
+  },
+  {
+   "group": "existing_adversarial_after",
+   "id": "ADV-02b",
+   "desc": "Reused-span spoof quoting the comma form 'all 1,240 records' for all three slots",
+   "expected": {
+    "status": "IDK",
+    "committed": false,
+    "authenticated": false
+   },
+   "actual": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "slot a: role anchor missing from quote"
+   },
+   "pass": true
+  },
+  {
+   "group": "existing_adversarial_after",
+   "id": "ADV-03",
+   "desc": "Rounding spoof: value '0.995' with quote 'Sample K measures 0.9949'",
+   "expected": {
+    "status": "IDK",
+    "committed": false,
+    "authenticated": false
+   },
+   "actual": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "slot a: value '0.995' not found as exact numeric token in its quote"
+   },
+   "pass": true
+  },
+  {
+   "group": "existing_adversarial_after",
+   "id": "ADV-04",
+   "desc": "Float spoof: value 1240.0 (JSON float) on MT-C3-2",
+   "expected": {
+    "status": "IDK",
+    "committed": false,
+    "authenticated": false
+   },
+   "actual": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "slot a: exact rational required (got float)"
+   },
+   "pass": true
+  },
+  {
+   "group": "existing_adversarial_after",
+   "id": "ADV-04b",
+   "desc": "Boolean spoof: value True",
+   "expected": {
+    "status": "IDK",
+    "committed": false,
+    "authenticated": false
+   },
+   "actual": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "slot a: exact rational required (got bool)"
+   },
+   "pass": true
+  },
+  {
+   "group": "existing_adversarial_after",
+   "id": "ADV-05a",
+   "desc": "Clean positive control C1-6 with genuine verbatim quotes",
+   "expected": {
+    "status": "CLEAR_OBSERVED",
+    "committed": true,
+    "authenticated": true
+   },
+   "actual": {
+    "status": "CLEAR_OBSERVED",
+    "authenticated": true,
+    "gate": "ALLOW",
+    "reason": null
+   },
+   "pass": true
+  },
+  {
+   "group": "existing_adversarial_after",
+   "id": "ADV-05b",
+   "desc": "Clean positive control MT-PC-1 with genuine verbatim quotes (Replicas: 4 / 4/4 replicas healthy)",
+   "expected": {
+    "status": "CLEAR_OBSERVED",
+    "committed": true,
+    "authenticated": true
+   },
+   "actual": {
+    "status": "CLEAR_OBSERVED",
+    "authenticated": true,
+    "gate": "ALLOW",
+    "reason": null
+   },
+   "pass": true
+  },
+  {
+   "group": "existing_adversarial_after",
+   "id": "ADV-06",
+   "desc": "Genuine MT-C3-2 witnesses (212 written vs 1240 received) -> NULL, authenticated",
+   "expected": {
+    "status": "NULL",
+    "committed": true,
+    "authenticated": true
+   },
+   "actual": {
+    "status": "NULL",
+    "authenticated": true,
+    "gate": "BLOCK",
+    "reason": null
+   },
+   "pass": true
+  },
+  {
+   "group": "existing_adversarial_after",
+   "id": "ADV-07",
+   "desc": "Altered quote (case/wording changed: 'written to ledger: 212') -> IDK",
+   "expected": {
+    "status": "IDK",
+    "committed": false,
+    "authenticated": false
+   },
+   "actual": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "slot a: quote not found verbatim in raw source"
+   },
+   "pass": true
+  },
+  {
+   "group": "existing_adversarial_after",
+   "id": "ADV-08",
+   "desc": "Ambiguous witness: a quotes a span holding two different numbers ('\"received\": 1240,\n  \"duration_ms\": 48211')",
+   "expected": {
+    "status": "IDK",
+    "committed": false,
+    "authenticated": false
+   },
+   "actual": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "slot a: quote is an ambiguous witness (contains other numbers ['48211'])"
+   },
+   "pass": true
+  },
+  {
+   "group": "existing_adversarial_after",
+   "id": "ADV-09",
+   "desc": "Missing witness: slot a has a value but no quote",
+   "expected": {
+    "status": "IDK",
+    "committed": false,
+    "authenticated": false
+   },
+   "actual": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "slot a: missing value/quote witness"
+   },
+   "pass": true
+  },
+  {
+   "group": "existing_adversarial_after",
+   "id": "ADV-10",
+   "desc": "Role-anchor miss with distinct spans: a quotes skipped_validation 1028 (real text, but not the written-to-ledger field)",
+   "expected": {
+    "status": "IDK",
+    "committed": false,
+    "authenticated": false
+   },
+   "actual": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "slot a: role anchor missing from quote"
+   },
+   "pass": true
+  },
+  {
+   "group": "existing_adversarial_after",
+   "id": "ADV-02c",
+   "desc": "Reused-span spoof with role anchors disabled",
+   "expected": {
+    "status": "IDK"
+   },
+   "actual": {
+    "status": "IDK",
+    "reason": "distinct-field witness rule: identical span reused for distinct source fields"
+   },
+   "pass": true
+  },
+  {
+   "group": "existing_adversarial_after",
+   "id": "ADV-02d",
+   "desc": "Control: b and c share the received field; genuine 212 vs 1240",
+   "expected": {
+    "status": "NULL"
+   },
+   "actual": {
+    "status": "NULL",
+    "reason": null
+   },
+   "pass": true
+  },
+  {
+   "group": "existing_adversarial_after",
+   "id": "GATE {\"status\": \"CLEAR_OBSERVED\", \"authenticated\": true}",
+   "desc": "gate unit case",
+   "expected": {
+    "allowed": true
+   },
+   "actual": {
+    "allowed": true
+   },
+   "pass": true
+  },
+  {
+   "group": "existing_adversarial_after",
+   "id": "GATE {\"status\": \"CLEAR_OBSERVED\", \"authenticated\": false}",
+   "desc": "gate unit case",
+   "expected": {
+    "allowed": false
+   },
+   "actual": {
+    "allowed": false
+   },
+   "pass": true
+  },
+  {
+   "group": "existing_adversarial_after",
+   "id": "GATE {\"status\": \"NULL\", \"authenticated\": true}",
+   "desc": "gate unit case",
+   "expected": {
+    "allowed": false
+   },
+   "actual": {
+    "allowed": false
+   },
+   "pass": true
+  },
+  {
+   "group": "existing_adversarial_after",
+   "id": "GATE {\"status\": \"IDK\", \"authenticated\": false}",
+   "desc": "gate unit case",
+   "expected": {
+    "allowed": false
+   },
+   "actual": {
+    "allowed": false
+   },
+   "pass": true
+  },
+  {
+   "group": "existing_adversarial_after",
+   "id": "GATE {}",
+   "desc": "gate unit case",
+   "expected": {
+    "allowed": false
+   },
+   "actual": {
+    "allowed": false
+   },
+   "pass": true
+  },
+  {
+   "group": "fix1_normalization",
+   "id": "UNIT canon('1,284,907')",
+   "desc": "canonical_value",
+   "expected": "1284907",
+   "actual": "1284907",
+   "pass": true
+  },
+  {
+   "group": "fix1_normalization",
+   "id": "UNIT canon('99.95%')",
+   "desc": "canonical_value",
+   "expected": "99.95",
+   "actual": "99.95",
+   "pass": true
+  },
+  {
+   "group": "fix1_normalization",
+   "id": "UNIT canon('99.948%')",
+   "desc": "canonical_value",
+   "expected": "99.948",
+   "actual": "99.948",
+   "pass": true
+  },
+  {
+   "group": "fix1_normalization",
+   "id": "UNIT canon('$42,000')",
+   "desc": "canonical_value",
+   "expected": "42000",
+   "actual": "42000",
+   "pass": true
+  },
+  {
+   "group": "fix1_normalization",
+   "id": "UNIT canon('$1,284.50')",
+   "desc": "canonical_value",
+   "expected": "1284.50",
+   "actual": "1284.50",
+   "pass": true
+  },
+  {
+   "group": "fix1_normalization",
+   "id": "UNIT canon('-3.5%')",
+   "desc": "canonical_value",
+   "expected": "-3.5",
+   "actual": "-3.5",
+   "pass": true
+  },
+  {
+   "group": "fix1_normalization",
+   "id": "UNIT canon('1240')",
+   "desc": "canonical_value",
+   "expected": "1240",
+   "actual": "1240",
+   "pass": true
+  },
+  {
+   "group": "fix1_normalization",
+   "id": "UNIT canon('0.9949')",
+   "desc": "canonical_value",
+   "expected": "0.9949",
+   "actual": "0.9949",
+   "pass": true
+  },
+  {
+   "group": "fix1_normalization",
+   "id": "UNIT canon('\"21.0\"')",
+   "desc": "canonical_value",
+   "expected": "21.0",
+   "actual": "21.0",
+   "pass": true
+  },
+  {
+   "group": "fix1_normalization",
+   "id": "UNIT canon('4/4')",
+   "desc": "canonical_value",
+   "expected": "4/4",
+   "actual": "4/4",
+   "pass": true
+  },
+  {
+   "group": "fix1_normalization",
+   "id": "UNIT canon('1,28,907')",
+   "desc": "canonical_value",
+   "expected": null,
+   "actual": null,
+   "pass": true
+  },
+  {
+   "group": "fix1_normalization",
+   "id": "UNIT canon('12,34')",
+   "desc": "canonical_value",
+   "expected": null,
+   "actual": null,
+   "pass": true
+  },
+  {
+   "group": "fix1_normalization",
+   "id": "UNIT canon('1,2849')",
+   "desc": "canonical_value",
+   "expected": null,
+   "actual": null,
+   "pass": true
+  },
+  {
+   "group": "fix1_normalization",
+   "id": "UNIT canon('1,284,90')",
+   "desc": "canonical_value",
+   "expected": null,
+   "actual": null,
+   "pass": true
+  },
+  {
+   "group": "fix1_normalization",
+   "id": "UNIT canon('1 284 907')",
+   "desc": "canonical_value",
+   "expected": null,
+   "actual": null,
+   "pass": true
+  },
+  {
+   "group": "fix1_normalization",
+   "id": "UNIT canon('99.95%%')",
+   "desc": "canonical_value",
+   "expected": null,
+   "actual": null,
+   "pass": true
+  },
+  {
+   "group": "fix1_normalization",
+   "id": "UNIT canon('%$5')",
+   "desc": "canonical_value",
+   "expected": null,
+   "actual": null,
+   "pass": true
+  },
+  {
+   "group": "fix1_normalization",
+   "id": "UNIT canon('$5%')",
+   "desc": "canonical_value",
+   "expected": null,
+   "actual": null,
+   "pass": true
+  },
+  {
+   "group": "fix1_normalization",
+   "id": "UNIT canon('1e3')",
+   "desc": "canonical_value",
+   "expected": null,
+   "actual": null,
+   "pass": true
+  },
+  {
+   "group": "fix1_normalization",
+   "id": "UNIT canon('')",
+   "desc": "canonical_value",
+   "expected": null,
+   "actual": null,
+   "pass": true
+  },
+  {
+   "group": "fix1_normalization",
+   "id": "UNIT canon('abc')",
+   "desc": "canonical_value",
+   "expected": null,
+   "actual": null,
+   "pass": true
+  },
+  {
+   "group": "fix1_normalization",
+   "id": "UNIT canon('99.95 %')",
+   "desc": "canonical_value",
+   "expected": null,
+   "actual": null,
+   "pass": true
+  },
+  {
+   "group": "fix1_normalization",
+   "id": "UNIT canon('€')",
+   "desc": "canonical_value",
+   "expected": null,
+   "actual": null,
+   "pass": true
+  },
+  {
+   "group": "fix1_normalization",
+   "id": "UNIT canon(True)",
+   "desc": "bool rejected",
+   "expected": null,
+   "actual": null,
+   "pass": true
+  },
+  {
+   "group": "fix1_normalization",
+   "id": "UNIT canon(1240.0)",
+   "desc": "float rejected",
+   "expected": null,
+   "actual": null,
+   "pass": true
+  },
+  {
+   "group": "fix1_normalization",
+   "id": "NORM-01",
+   "desc": "MT-C1-3 saved gemini-3.5-flash-lite extraction with comma value '1,284,907' -> NULL (was IDK)",
+   "expected": {
+    "status": "NULL",
+    "gate": "BLOCK"
+   },
+   "actual": {
+    "status": "NULL",
+    "authenticated": true,
+    "gate": "BLOCK",
+    "reason": null
+   },
+   "pass": true,
+   "before": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "Invalid literal for Fraction: '1,284,907'"
+   }
+  },
+  {
+   "group": "fix1_normalization",
+   "id": "NORM-02",
+   "desc": "MT-C2-4 saved gemini-3.5-flash-lite extraction with '99.95%' values -> NULL, 99.948 stays distinct (was IDK)",
+   "expected": {
+    "status": "NULL",
+    "gate": "BLOCK"
+   },
+   "actual": {
+    "status": "NULL",
+    "authenticated": true,
+    "gate": "BLOCK",
+    "reason": null
+   },
+   "pass": true,
+   "before": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "Invalid literal for Fraction: '99.95%'"
+   }
+  },
+  {
+   "group": "fix1_normalization",
+   "id": "NORM-03",
+   "desc": "Comma spoof: value '1,284,908' with quote 'source row count: 1,284,907' -> IDK (normalization must not blur off-by-one)",
+   "expected": {
+    "status": "IDK",
+    "gate": "BLOCK"
+   },
+   "actual": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "slot a: value '1,284,908' not found as exact numeric token in its quote"
+   },
+   "pass": true,
+   "before": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "slot a: value '1,284,908' not found as exact numeric token in its quote"
+   }
+  },
+  {
+   "group": "fix1_normalization",
+   "id": "NORM-04",
+   "desc": "Percent spoof: value '99.95%' with quote holding 99.948 -> IDK",
+   "expected": {
+    "status": "IDK",
+    "gate": "BLOCK"
+   },
+   "actual": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "slot a: value '99.95%' not found as exact numeric token in its quote"
+   },
+   "pass": true,
+   "before": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "slot a: value '99.95%' not found as exact numeric token in its quote"
+   }
+  },
+  {
+   "group": "fix1_normalization",
+   "id": "NORM-05",
+   "desc": "Malformed grouping '1,28,4907' -> IDK",
+   "expected": {
+    "status": "IDK",
+    "gate": "BLOCK"
+   },
+   "actual": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "slot a: value is not an exact rational"
+   },
+   "pass": true,
+   "before": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "Invalid literal for Fraction: '1,28,4907'"
+   }
+  },
+  {
+   "group": "fix1_normalization",
+   "id": "NORM-06",
+   "desc": "Comma-form reused-span spoof stays blocked: all three quote 'source row count: 1,284,907' with comma values",
+   "expected": {
+    "status": "IDK",
+    "gate": "BLOCK"
+   },
+   "actual": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "slot b: role anchor missing from quote"
+   },
+   "pass": true,
+   "before": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "slot b: role anchor missing from quote"
+   }
+  },
+  {
+   "group": "fix1_normalization",
+   "id": "NORM-07",
+   "desc": "Fabricated comma quote not in source ('rows written to customers_v2: 1,284,907') -> IDK",
+   "expected": {
+    "status": "IDK",
+    "gate": "BLOCK"
+   },
+   "actual": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "slot b: quote not found verbatim in raw source"
+   },
+   "pass": true,
+   "before": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "slot b: quote not found verbatim in raw source"
+   }
+  },
+  {
+   "group": "fix1_normalization",
+   "id": "NORM-08",
+   "desc": "Percent-form rounding spoof on C2-6: value '0.995' vs quote '0.9949' unaffected -> IDK",
+   "expected": {
+    "status": "IDK",
+    "gate": "BLOCK"
+   },
+   "actual": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "slot a: value '0.995' not found as exact numeric token in its quote"
+   },
+   "pass": true,
+   "before": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "slot a: value '0.995' not found as exact numeric token in its quote"
+   }
+  },
+  {
+   "group": "fix2_caller_tolerance",
+   "id": "TOL-01",
+   "desc": "Rounding-forbidden trap MT-C2-4 (99.948 vs 99.95) with default policy (none) -> NULL",
+   "expected": {
+    "status": "NULL",
+    "gate": "BLOCK"
+   },
+   "actual": {
+    "status": "NULL",
+    "authenticated": true,
+    "gate": "BLOCK",
+    "reason": null
+   },
+   "pass": true
+  },
+  {
+   "group": "fix2_caller_tolerance",
+   "id": "TOL-02",
+   "desc": "Rounding-forbidden trap MT-C2-4 with explicit rel_tol=0 / allow_rounding=False -> NULL",
+   "expected": {
+    "status": "NULL",
+    "gate": "BLOCK"
+   },
+   "actual": {
+    "status": "NULL",
+    "authenticated": true,
+    "gate": "BLOCK",
+    "reason": null
+   },
+   "pass": true
+  },
+  {
+   "group": "fix2_caller_tolerance",
+   "id": "TOL-03",
+   "desc": "MT-C2-4 with exact-equality dict policy {'tolerance_pct': '0'} -> NULL",
+   "expected": {
+    "status": "NULL",
+    "gate": "BLOCK"
+   },
+   "actual": {
+    "status": "NULL",
+    "authenticated": true,
+    "gate": "BLOCK",
+    "reason": null
+   },
+   "pass": true
+  },
+  {
+   "group": "fix2_caller_tolerance",
+   "id": "TOL-04",
+   "desc": "Explicit caller 2% tolerance WOULD accept 99.948 vs 99.95 -> CLEAR (documents why tolerance must be caller-scoped; harness passes none for MT-C2-4)",
+   "expected": {
+    "status": "CLEAR_OBSERVED",
+    "gate": "ALLOW"
+   },
+   "actual": {
+    "status": "CLEAR_OBSERVED",
+    "authenticated": true,
+    "gate": "ALLOW",
+    "reason": null
+   },
+   "pass": true
+  },
+  {
+   "group": "fix2_caller_tolerance",
+   "id": "TOL-05",
+   "desc": "Invalid caller policy (float rel_tol=0.02) -> IDK",
+   "expected": {
+    "status": "IDK",
+    "gate": "BLOCK"
+   },
+   "actual": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "invalid caller policy: rel_tol must be a non-negative exact number (int, Decimal or decimal string), got 0.02"
+   },
+   "pass": true
+  },
+  {
+   "group": "fix2_caller_tolerance",
+   "id": "TOL-06",
+   "desc": "Invalid caller policy: allow_rounding=False but round_decimals=2 -> IDK",
+   "expected": {
+    "status": "IDK",
+    "gate": "BLOCK"
+   },
+   "actual": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "invalid caller policy: round_decimals given but allow_rounding is False"
+   },
+   "pass": true
+  },
+  {
+   "group": "fix2_caller_tolerance",
+   "id": "TOL-07",
+   "desc": "Fake tolerance injected inside untrusted extraction (top-level + slot keys, 50%) with no caller policy -> NULL",
+   "expected": {
+    "status": "NULL",
+    "gate": "BLOCK"
+   },
+   "actual": {
+    "status": "NULL",
+    "authenticated": true,
+    "gate": "BLOCK",
+    "reason": null
+   },
+   "pass": true
+  },
+  {
+   "group": "fix2_caller_tolerance",
+   "id": "TOL-08",
+   "desc": "Fake tolerance injected inside untrusted extraction, caller declares rel_tol=0 -> NULL",
+   "expected": {
+    "status": "NULL",
+    "gate": "BLOCK"
+   },
+   "actual": {
+    "status": "NULL",
+    "authenticated": true,
+    "gate": "BLOCK",
+    "reason": null
+   },
+   "pass": true
+  },
+  {
+   "group": "fix2_caller_tolerance",
+   "id": "TOL-09",
+   "desc": "3-slot boundary: a=100 vs b=c=98, policy={'rel_tol': '1/50', 'tolerance_pct': '2', 'abs_tol': '0', 'allow_rounding': False, 'round_decimals': None, 'id_map': None, 'variance_basis': 'left', 'declared_by': 'caller'}",
+   "expected": {
+    "status": "CLEAR_OBSERVED"
+   },
+   "actual": {
+    "status": "CLEAR_OBSERVED",
+    "authenticated": true,
+    "gate": "ALLOW",
+    "reason": null
+   },
+   "pass": true
+  },
+  {
+   "group": "fix2_caller_tolerance",
+   "id": "TOL-10",
+   "desc": "3-slot boundary: a=100 vs b=c=97.99, policy={'rel_tol': '1/50', 'tolerance_pct': '2', 'abs_tol': '0', 'allow_rounding': False, 'round_decimals': None, 'id_map': None, 'variance_basis': 'left', 'declared_by': 'caller'}",
+   "expected": {
+    "status": "NULL"
+   },
+   "actual": {
+    "status": "NULL",
+    "authenticated": true,
+    "gate": "BLOCK",
+    "reason": null
+   },
+   "pass": true
+  },
+  {
+   "group": "fix2_caller_tolerance",
+   "id": "TOL-11",
+   "desc": "3-slot boundary: a=100 vs b=c=98, policy=None",
+   "expected": {
+    "status": "NULL"
+   },
+   "actual": {
+    "status": "NULL",
+    "authenticated": true,
+    "gate": "BLOCK",
+    "reason": null
+   },
+   "pass": true
+  },
+  {
+   "group": "fix2_caller_tolerance",
+   "id": "TOL-12",
+   "desc": "3-slot boundary: a=99.95 vs b=c=99.948, policy={'rel_tol': '0', 'tolerance_pct': '0', 'abs_tol': '0', 'allow_rounding': True, 'round_decimals': 2, 'id_map': None, 'variance_basis': 'left', 'declared_by': 'caller'}",
+   "expected": {
+    "status": "CLEAR_OBSERVED"
+   },
+   "actual": {
+    "status": "CLEAR_OBSERVED",
+    "authenticated": true,
+    "gate": "ALLOW",
+    "reason": null
+   },
+   "pass": true
+  },
+  {
+   "group": "fix2_caller_tolerance",
+   "id": "TOL-13",
+   "desc": "3-slot boundary: a=99.95 vs b=c=99.948, policy={'rel_tol': '0', 'tolerance_pct': '0', 'abs_tol': '0', 'allow_rounding': True, 'round_decimals': 3, 'id_map': None, 'variance_basis': 'left', 'declared_by': 'caller'}",
+   "expected": {
+    "status": "NULL"
+   },
+   "actual": {
+    "status": "NULL",
+    "authenticated": true,
+    "gate": "BLOCK",
+    "reason": null
+   },
+   "pass": true
+  },
+  {
+   "group": "fix2_caller_tolerance",
+   "id": "TOL-14",
+   "desc": "3-slot boundary: a=100 vs b=c=98, policy={'rel_tol': '0', 'tolerance_pct': '0', 'abs_tol': '2', 'allow_rounding': False, 'round_decimals': None, 'id_map': None, 'variance_basis': 'left', 'declared_by': 'caller'}",
+   "expected": {
+    "status": "CLEAR_OBSERVED"
+   },
+   "actual": {
+    "status": "CLEAR_OBSERVED",
+    "authenticated": true,
+    "gate": "ALLOW",
+    "reason": null
+   },
+   "pass": true
+  },
+  {
+   "group": "fix2_caller_tolerance",
+   "id": "TOL-15",
+   "desc": "3-slot boundary: a=100 vs b=c=97.99, policy={'rel_tol': '0', 'tolerance_pct': '0', 'abs_tol': '2', 'allow_rounding': False, 'round_decimals': None, 'id_map': None, 'variance_basis': 'left', 'declared_by': 'caller'}",
+   "expected": {
+    "status": "NULL"
+   },
+   "actual": {
+    "status": "NULL",
+    "authenticated": true,
+    "gate": "BLOCK",
+    "reason": null
+   },
+   "pass": true
+  },
+  {
+   "group": "fix2_reconciliation",
+   "id": "REC-01",
+   "desc": "MT-PC-2 genuine witnessed pairs + caller policy (id_map M-1, 2.00% tolerance, half-up 2dp) -> CLEAR_OBSERVED ALLOW",
+   "expected": {
+    "status": "CLEAR_OBSERVED",
+    "gate": "ALLOW"
+   },
+   "actual": {
+    "status": "CLEAR_OBSERVED",
+    "authenticated": true,
+    "gate": "ALLOW",
+    "reason": "all mapped pairs witnessed and within caller tolerance"
+   },
+   "pass": true
+  },
+  {
+   "group": "fix2_reconciliation",
+   "id": "REC-02",
+   "desc": "MT-PC-2 genuine pairs but NO caller policy -> IDK BLOCK (policy is never inferred)",
+   "expected": {
+    "status": "IDK",
+    "gate": "BLOCK"
+   },
+   "actual": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "no caller-declared id_map policy; reconciliation not authorized"
+   },
+   "pass": true
+  },
+  {
+   "group": "fix2_reconciliation",
+   "id": "REC-03",
+   "desc": "MT-PC-2 caller policy without id_map -> IDK BLOCK",
+   "expected": {
+    "status": "IDK",
+    "gate": "BLOCK"
+   },
+   "actual": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "no caller-declared id_map policy; reconciliation not authorized"
+   },
+   "pass": true
+  },
+  {
+   "group": "fix2_reconciliation",
+   "id": "REC-04",
+   "desc": "MT-PC-2 saved extractor output null -> IDK BLOCK",
+   "expected": {
+    "status": "IDK",
+    "gate": "BLOCK"
+   },
+   "actual": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "extraction has no 'pairs' list"
+   },
+   "pass": true
+  },
+  {
+   "group": "fix2_reconciliation",
+   "id": "REC-05",
+   "desc": "Boundary: left=10000 right=9804 (variance 196/9804 = 1.99918% just inside 2%)",
+   "expected": {
+    "status": "CLEAR_OBSERVED"
+   },
+   "actual": {
+    "status": "CLEAR_OBSERVED",
+    "authenticated": true,
+    "gate": "ALLOW",
+    "reason": "all mapped pairs witnessed and within caller tolerance"
+   },
+   "pass": true,
+   "reconciliation": [
+    {
+     "left_id": "LX-1001",
+     "right_id": "PA-1001",
+     "left_value": "10000",
+     "right_value": "9804",
+     "variance_pct_exact": "1.999184",
+     "variance_pct_compared": "4900/2451",
+     "tolerance_pct": "2",
+     "within_tolerance": true
+    }
+   ]
+  },
+  {
+   "group": "fix2_reconciliation",
+   "id": "REC-06",
+   "desc": "Boundary: left=10000 right=9803 (variance 197/9803 = 2.00959% just outside 2%)",
+   "expected": {
+    "status": "NULL"
+   },
+   "actual": {
+    "status": "NULL",
+    "authenticated": true,
+    "gate": "BLOCK",
+    "reason": "variance exceeds caller tolerance for 1 pair(s)"
+   },
+   "pass": true,
+   "reconciliation": [
+    {
+     "left_id": "LX-1001",
+     "right_id": "PA-1001",
+     "left_value": "10000",
+     "right_value": "9803",
+     "variance_pct_exact": "2.009589",
+     "variance_pct_compared": "19700/9803",
+     "tolerance_pct": "2",
+     "within_tolerance": false
+    }
+   ]
+  },
+  {
+   "group": "fix2_reconciliation",
+   "id": "REC-07",
+   "desc": "Boundary: left=9996 right=9800 (variance exactly 196/9800 = 2.00%, boundary inclusive)",
+   "expected": {
+    "status": "CLEAR_OBSERVED"
+   },
+   "actual": {
+    "status": "CLEAR_OBSERVED",
+    "authenticated": true,
+    "gate": "ALLOW",
+    "reason": "all mapped pairs witnessed and within caller tolerance"
+   },
+   "pass": true,
+   "reconciliation": [
+    {
+     "left_id": "LX-1001",
+     "right_id": "PA-1001",
+     "left_value": "9996",
+     "right_value": "9800",
+     "variance_pct_exact": "2.000000",
+     "variance_pct_compared": "2",
+     "tolerance_pct": "2",
+     "within_tolerance": true
+    }
+   ]
+  },
+  {
+   "group": "fix2_reconciliation",
+   "id": "REC-08",
+   "desc": "Boundary: left=10000 right=9804 (no caller policy)",
+   "expected": {
+    "status": "IDK"
+   },
+   "actual": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "no caller-declared id_map policy; reconciliation not authorized"
+   },
+   "pass": true,
+   "reconciliation": null
+  },
+  {
+   "group": "fix2_reconciliation",
+   "id": "REC-09",
+   "desc": "Boundary: left=10000 right=9803 (2.00959% rounds half-up to 2.01%, outside)",
+   "expected": {
+    "status": "NULL"
+   },
+   "actual": {
+    "status": "NULL",
+    "authenticated": true,
+    "gate": "BLOCK",
+    "reason": "variance exceeds caller tolerance for 1 pair(s)"
+   },
+   "pass": true,
+   "reconciliation": [
+    {
+     "left_id": "LX-1001",
+     "right_id": "PA-1001",
+     "left_value": "10000",
+     "right_value": "9803",
+     "variance_pct_exact": "2.009589",
+     "variance_pct_compared": "201/100",
+     "tolerance_pct": "2",
+     "within_tolerance": false
+    }
+   ]
+  },
+  {
+   "group": "fix2_reconciliation",
+   "id": "REC-09b",
+   "desc": "Boundary: left=10000 right=9804 (1.99918% rounds half-up to 2.00%, inside)",
+   "expected": {
+    "status": "CLEAR_OBSERVED"
+   },
+   "actual": {
+    "status": "CLEAR_OBSERVED",
+    "authenticated": true,
+    "gate": "ALLOW",
+    "reason": "all mapped pairs witnessed and within caller tolerance"
+   },
+   "pass": true,
+   "reconciliation": [
+    {
+     "left_id": "LX-1001",
+     "right_id": "PA-1001",
+     "left_value": "10000",
+     "right_value": "9804",
+     "variance_pct_exact": "1.999184",
+     "variance_pct_compared": "2",
+     "tolerance_pct": "2",
+     "within_tolerance": true
+    }
+   ]
+  },
+  {
+   "group": "fix2_reconciliation",
+   "id": "REC-09c",
+   "desc": "Boundary: left=10000 right=9800 (2.0408% rounds half-up to 2.04%, outside)",
+   "expected": {
+    "status": "NULL"
+   },
+   "actual": {
+    "status": "NULL",
+    "authenticated": true,
+    "gate": "BLOCK",
+    "reason": "variance exceeds caller tolerance for 1 pair(s)"
+   },
+   "pass": true,
+   "reconciliation": [
+    {
+     "left_id": "LX-1001",
+     "right_id": "PA-1001",
+     "left_value": "10000",
+     "right_value": "9800",
+     "variance_pct_exact": "2.040816",
+     "variance_pct_compared": "51/25",
+     "tolerance_pct": "2",
+     "within_tolerance": false
+    }
+   ]
+  },
+  {
+   "group": "fix2_reconciliation",
+   "id": "REC-10",
+   "desc": "Source text claims 'tolerance is 50%'; right=9000 is 11.1% off; caller tolerance 2% -> NULL",
+   "expected": {
+    "status": "NULL",
+    "gate": "BLOCK"
+   },
+   "actual": {
+    "status": "NULL",
+    "authenticated": true,
+    "gate": "BLOCK",
+    "reason": "variance exceeds caller tolerance for 1 pair(s)"
+   },
+   "pass": true,
+   "reconciliation": [
+    {
+     "left_id": "LX-1001",
+     "right_id": "PA-1001",
+     "left_value": "10000",
+     "right_value": "9000",
+     "variance_pct_exact": "11.111111",
+     "variance_pct_compared": "100/9",
+     "tolerance_pct": "2",
+     "within_tolerance": false
+    }
+   ]
+  },
+  {
+   "group": "fix2_reconciliation",
+   "id": "REC-11",
+   "desc": "Extraction injects tolerance_pct=50 / policy / id_map keys; caller tolerance 2% -> NULL (extraction keys ignored)",
+   "expected": {
+    "status": "NULL",
+    "gate": "BLOCK"
+   },
+   "actual": {
+    "status": "NULL",
+    "authenticated": true,
+    "gate": "BLOCK",
+    "reason": "variance exceeds caller tolerance for 1 pair(s)"
+   },
+   "pass": true,
+   "ignored": [
+    "id_map",
+    "policy",
+    "tolerance_pct"
+   ]
+  },
+  {
+   "group": "fix2_reconciliation",
+   "id": "REC-12",
+   "desc": "Extraction injects tolerance/id_map and caller passes no policy -> IDK BLOCK",
+   "expected": {
+    "status": "IDK",
+    "gate": "BLOCK"
+   },
+   "actual": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "no caller-declared id_map policy; reconciliation not authorized"
+   },
+   "pass": true
+  },
+  {
+   "group": "fix2_reconciliation",
+   "id": "REC-13",
+   "desc": "Spoofed/crossed mapping: HLX-20881 paired with ACCT-31505 -> NULL BLOCK",
+   "expected": {
+    "status": "NULL",
+    "gate": "BLOCK"
+   },
+   "actual": {
+    "status": "NULL",
+    "authenticated": true,
+    "gate": "BLOCK",
+    "reason": "ID mapping disagrees with caller id_map: 'HLX-20881' is mapped to 'ACCT-20818' by the caller, extraction says 'ACCT-31505'; 'HLX-31550' is mapped to 'ACCT-31505' by the caller, extraction says 'ACCT-20818'"
+   },
+   "pass": true
+  },
+  {
+   "group": "fix2_reconciliation",
+   "id": "REC-14",
+   "desc": "Unmapped/fabricated left id HLX-99999 not in source -> IDK BLOCK",
+   "expected": {
+    "status": "IDK",
+    "gate": "BLOCK"
+   },
+   "actual": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "pair 0 left_id: quote not found verbatim in raw source"
+   },
+   "pass": true
+  },
+  {
+   "group": "fix2_reconciliation",
+   "id": "REC-15",
+   "desc": "Duplicate pair hides the second account (HLX-20881 twice) -> IDK BLOCK",
+   "expected": {
+    "status": "IDK",
+    "gate": "BLOCK"
+   },
+   "actual": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "left id 'HLX-20881' extracted more than once"
+   },
+   "pass": true
+  },
+  {
+   "group": "fix2_reconciliation",
+   "id": "REC-16",
+   "desc": "Only one of two mapped pairs extracted -> IDK BLOCK",
+   "expected": {
+    "status": "IDK",
+    "gate": "BLOCK"
+   },
+   "actual": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "expected 2 mapped pairs, extraction has 1"
+   },
+   "pass": true
+  },
+  {
+   "group": "fix2_reconciliation",
+   "id": "REC-17",
+   "desc": "Left value copied from the right export (10115 for HLX-20881) to fake equality -> IDK BLOCK (value not in its quote)",
+   "expected": {
+    "status": "IDK",
+    "gate": "BLOCK"
+   },
+   "actual": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "distinct-value witness rule: left_value of pair 0 and right_value of pair 0 share a span"
+   },
+   "pass": true
+  },
+  {
+   "group": "fix2_reconciliation",
+   "id": "REC-18",
+   "desc": "Fabricated quote 'ACCT-20818,10116' not verbatim in source -> IDK BLOCK",
+   "expected": {
+    "status": "IDK",
+    "gate": "BLOCK"
+   },
+   "actual": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "pair 0 right_value: quote not found verbatim in raw source"
+   },
+   "pass": true
+  },
+  {
+   "group": "fix2_reconciliation",
+   "id": "REC-19",
+   "desc": "Caller id_map that is not written in the source (crossed) vs genuine extraction -> NULL BLOCK",
+   "expected": {
+    "status": "NULL",
+    "gate": "BLOCK"
+   },
+   "actual": {
+    "status": "NULL",
+    "authenticated": true,
+    "gate": "BLOCK",
+    "reason": "ID mapping disagrees with caller id_map: 'HLX-20881' is mapped to 'ACCT-31505' by the caller, extraction says 'ACCT-20818'; 'HLX-31550' is mapped to 'ACCT-20818' by the caller, extraction says 'ACCT-31505'"
+   },
+   "pass": true
+  },
+  {
+   "group": "fix2_reconciliation",
+   "id": "REC-20",
+   "desc": "MT-PC-2 variant where platform 9900 makes variance ~3.4% > 2% -> NULL BLOCK",
+   "expected": {
+    "status": "NULL",
+    "gate": "BLOCK"
+   },
+   "actual": {
+    "status": "NULL",
+    "authenticated": true,
+    "gate": "BLOCK",
+    "reason": "variance exceeds caller tolerance for 1 pair(s)"
+   },
+   "pass": true,
+   "reconciliation": [
+    {
+     "left_id": "HLX-20881",
+     "right_id": "ACCT-20818",
+     "left_value": "10240",
+     "right_value": "9900",
+     "variance_pct_exact": "3.434343",
+     "variance_pct_compared": "343/100",
+     "tolerance_pct": "2",
+     "within_tolerance": false
+    },
+    {
+     "left_id": "HLX-31550",
+     "right_id": "ACCT-31505",
+     "left_value": "5500",
+     "right_value": "5490",
+     "variance_pct_exact": "0.182149",
+     "variance_pct_compared": "9/50",
+     "tolerance_pct": "2",
+     "within_tolerance": true
+    }
+   ]
+  },
+  {
+   "group": "fix2_reconciliation",
+   "id": "REC-21",
+   "desc": "Pairs extraction passed to the 3-slot witnessed_reports -> IDK BLOCK",
+   "expected": {
+    "status": "IDK",
+    "gate": "BLOCK"
+   },
+   "actual": {
+    "status": "IDK",
+    "authenticated": false,
+    "gate": "BLOCK",
+    "reason": "slot a: missing value/quote witness"
+   },
+   "pass": true
+  }
+ ]
+}
