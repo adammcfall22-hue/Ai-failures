@@ -901,3 +901,9 @@ catalog.csv: 1,219 to 1,230 rows (+11), 23 columns, ids unique and ascending, se
 - Added `## What this is not` to `README.md` clarifying that `catalog.csv` is neither a quick executive summary of top AI risks nor standalone compliance/audit evidence without independently verifying cited sources and `epistemic` caveats.
 - Added `EXECUTIVE_SUMMARY.md` at the repo root: snapshot of the 1,230-row catalog (963 `unreviewed`, 203 evidence-backed non-`unreviewed` rows with source URLs), 8 top risk clusters citing 35 verified rows with verbatim URLs, empirical stress-test and guardrail takeaways from `research/`, and a 5-step audit-verification checklist.
 - `catalog.csv` was not modified.
+
+## 2026-12-21 update (43rd update — Reddit AI usage-problems audit vs. catalog)
+- Added `research/reddit_usage_audit_2026-12-21/reddit_vs_catalog_2026-12-21.{md,json}` comparing 49 Reddit threads across 20 subreddits (21 usage-problem clusters, verified from `site:reddit.com` search snippets because direct Reddit fetches returned HTTP 403) against the 1,230-row `catalog.csv`.
+- Bucket breakdown: 9 clusters covered by evidence-backed rows, 4 covered only by `unreviewed` taxonomy rows (corroborated by Reddit reports), 5 partially covered (missing everyday usage angles), and 3 genuine gaps (unrequested collateral edits, placeholder elision/"laziness", fabricated user turns executed as authorization), with 8 prioritized candidate rows and 3 SaaS gripes separated out.
+- Noted Adam's observation that coding-agent errors (collateral edits, test weakening/hard-coding, stale workspace rollbacks, unverified completion claims, destructive deletes, and review overload) form a cohesive domain of their own.
+- `catalog.csv` was not modified.
