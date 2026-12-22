@@ -4,6 +4,8 @@
 
 A catalog of AI, LLM and agent failure modes, organized by Adam McFall's Master Domain Index.
 
+**New here? Start with the beginner's guide:** [BEGINNERS_GUIDE.md](BEGINNERS_GUIDE.md) explains in plain English what the catalog is, which file to open first, how to read a row (`status`, `kind`, `epistemic`, `source`, `related`, `result`), and how to filter it in a spreadsheet or with Python.
+
 **Domain definitions and crosswalk:** [DOMAIN_BOUNDARIES.md](DOMAIN_BOUNDARIES.md) gives the definitions of all 23 `catalog.csv` columns and `status` values, the `source`/`epistemic` anti-circularity rule, tie-breaker rules for picking one domain, inclusion and exclusion boundaries for all 28 domains (I-XXVIII, with XXVI and XXVII kept separate), and a crosswalk to OWASP, MITRE ATLAS, NIST AI RMF, AIID and the AI Failure Index.
 
 ## How much to trust a row
