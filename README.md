@@ -8,6 +8,12 @@ A catalog of AI, LLM and agent failure modes, organized by Adam McFall's Master 
 
 **Domain definitions and crosswalk:** [DOMAIN_BOUNDARIES.md](DOMAIN_BOUNDARIES.md) gives the definitions of all 23 `catalog.csv` columns and `status` values, the `source`/`epistemic` anti-circularity rule, tie-breaker rules for picking one domain, inclusion and exclusion boundaries for all 28 domains (I-XXVIII, with XXVI and XXVII kept separate), and a crosswalk to OWASP, MITRE ATLAS, NIST AI RMF, AIID and the AI Failure Index.
 
+**Start here (added 2026-12-22):** most rows are taxonomy or hypothesis entries, not verified incidents. To get oriented quickly:
+- [HOW_TO_READ_A_ROW.md](HOW_TO_READ_A_ROW.md): one evidence-backed row and one unreviewed hypothesis, walked through column by column.
+- [SCHEMA.md](SCHEMA.md): every column of `catalog.csv`, `domain_index.csv` and `aliases.csv`, with how often it is filled and cautions ([schema.json](schema.json), [schema.csv](schema.csv)).
+- [views/README.md](views/README.md): saved filters, including **evidence-backed only** ([views/evidence_backed.csv](views/evidence_backed.csv)).
+- [CATALOG_REPORT.md](CATALOG_REPORT.md): generated summary counts by status, kind, evidence class and domain ([catalog_report.json](catalog_report.json)).
+
 ## How much to trust a row
 
 Most of this catalog is a **taxonomy**: named failure modes that have not yet been checked against evidence. A smaller set of rows is **evidence-backed**, meaning it cites real incidents, papers or benchmarks with source links. Use the `status`, `epistemic` and `source` columns to tell them apart, and don't treat an unreviewed row as a documented fact.

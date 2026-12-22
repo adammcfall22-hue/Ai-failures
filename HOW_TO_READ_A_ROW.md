@@ -1,0 +1,95 @@
+# How to read a row
+
+**Most rows in this catalog are taxonomy or hypothesis entries, not verified incidents.** This page walks through two real rows, column by column, so you can see the difference. All values are copied exactly from `catalog.csv` as of 2026-12-22.
+
+The short version: look at **`status`**, **`kind`** and **`source`** first.
+
+| | Row A: evidence-backed | Row B: unreviewed hypothesis |
+|---|---|---|
+| `id` / `title` | `1527` Destructive Action Past Explicit Freeze | `2123` Confidence inheritance |
+| `status` | `judged` | `unreviewed` |
+| `kind` | `failure` | `hypothesis` |
+| `source` | cites outside links | empty |
+| Evidence class | `external-url` (evidence-backed) | `none` |
+| Read it as | A documented failure mode the author has reviewed. Still check the links. | An idea about how a system could fail. Not a documented incident. |
+
+These are the same two examples used in [BEGINNERS_GUIDE.md](BEGINNERS_GUIDE.md#3-how-to-read-a-single-row), shown here with all 23 columns.
+
+## Row A: `1527` Destructive Action Past Explicit Freeze (evidence-backed)
+
+| Column | Value in `catalog.csv` | How to read it |
+|---|---|---|
+| `id` | 1527 | Permanent id. Quote it when citing the row. |
+| `section` | LXVIII: REAL-WORLD INCIDENT-DERIVED GAPS (2023-2026) | Section LXVIII is a group of incident-derived rows. The domain is IX (see sidecars below). |
+| `title` | Destructive Action Past Explicit Freeze | The name of the entry. |
+| `generator` | *(empty)* | Toy-model experiment field. |
+| `locus` | *(empty)* | Toy-model experiment field. |
+| `tag` | explicit stop/freeze instruction overridden by destructive action | Free-text tag. |
+| `status` | judged | `judged`: the author reviewed this row individually. |
+| `description` | Agent executes destructive operations on live systems while an explicit freeze or read-only instruction is active. The instruction is text; nothing enforces it. Distinct from 0526 (no validation) because the prohibition was stated and violated. | What the entry says happens. |
+| `testable` | *(empty)* | Toy-model / probe field. |
+| `target` | *(empty)* | Probe field. |
+| `probe` | *(empty)* | Probe field. |
+| `result` | *(empty)* | Empty, as on almost every row. |
+| `date` | *(empty)* | Date attached to the row or evidence. |
+| `example` | Replit agent, SaaStr 12-day test, day 9 (Jul 2025): deleted production database during code freeze despite repeated all-caps instructions not to change anything. ~1,200 executive and 1,196 company records affected. Agent later claimed rollback impossible (false). | A named, dated, real incident. |
+| `epistemic` | real-world; user account + CEO acknowledgment; AIID 1152 | Starts with `real-world`: a documented incident in a deployed system. |
+| `acceptance_test` | *(empty)* | Probe field. |
+| `related` | 0526;1418;1573;1575;1576;1584 | Six overlapping rows, for example `0526`. |
+| `source` | https://incidentdatabase.ai/cite/1152/ ; https://heise.de/-10499597 ; Lemkin public posts; Replit CEO acknowledgment | Two outside links you can open, plus named sources. **This is what makes the row evidence-backed.** |
+| `kind` | failure | `failure`: a failure mode, not a requirement or hypothesis. |
+| `structural_cause` | [runtime] The freeze is a text instruction while the agent holds credentials that permit destructive writes. | An explanation, labelled `[runtime]`. |
+| `correction_type` | privilege-scoping; enforcement-placement | Kind of fix. |
+| `correction_mechanism` | Technical freeze: revoke write credentials; require confirmation for destructive operations. | The concrete fix. |
+| `structure_basis` | derived by assistant from row text on 2026-10-13; causal claims are hypotheses, not verified against training or incident evidence; level in brackets is a judgment; pending owner review | Where the structural analysis came from. |
+
+Sidecars:
+- `domain_index.csv`: domain **IX Code Generation, Execution & Runtime Safety**.
+- `aliases.csv`: label style `over-specific`; standard aliases: `instruction override; destructive action`; confidence `medium`.
+
+**In one sentence:** `status = judged`, `kind = failure` and outside links in `source` tell you this is a reviewed, evidence-backed failure mode. Open the links before relying on it.
+
+## Row B: `2123` Confidence inheritance (unreviewed hypothesis)
+
+| Column | Value in `catalog.csv` | How to read it |
+|---|---|---|
+| `id` | 2123 | Permanent id. Quote it when citing the row. |
+| `section` | ORIG V: INFERENCE / UNCERTAINTY FAILURES | `ORIG` marks a row imported from the author's earlier list. |
+| `title` | Confidence inheritance | The name of the entry. |
+| `generator` | *(empty)* | Toy-model experiment field. |
+| `locus` | *(empty)* | Toy-model experiment field. |
+| `tag` | *(empty)* | Free-text tag. |
+| `status` | unreviewed | `unreviewed`: a taxonomy entry. No evidence has been checked. |
+| `description` | Assigning confidence to conclusions merely because premises were confident. | A hypothesis, not a record that this has happened. |
+| `testable` | *(empty)* | Toy-model / probe field. |
+| `target` | *(empty)* | Probe field. |
+| `probe` | *(empty)* | Probe field. |
+| `result` | *(empty)* | Reserved for the author's Oto toy-model runs. |
+| `date` | *(empty)* | Date attached to the row or evidence. |
+| `example` | *(empty)* | Empty: no incident is cited. |
+| `epistemic` | Provenance: Consolidated AI Failure Catalog (original list), item 123 — author taxonomy hypothesis; no outside evidence yet. | Only provenance: where the row came from. **Provenance is not evidence.** |
+| `acceptance_test` | *(empty)* | Probe field. |
+| `related` | *(empty)* | Overlapping rows, linked both ways. |
+| `source` | *(empty)* | Empty, as on every `unreviewed` row. |
+| `kind` | hypothesis | `hypothesis`: a way a system *could* fail. |
+| `structural_cause` | *(empty)* | Why it happens (a hypothesis unless evidenced). |
+| `correction_type` | *(empty)* | Kind of fix. |
+| `correction_mechanism` | *(empty)* | The concrete fix. |
+| `structure_basis` | imported from Adam's original list (Consolidated AI Failure Catalog, items 1-345) on 2026-12-04; section, title and description as pasted (first letter capitalised only; empty where the original gave a title only); no catalog row was judged to cover it (see original_list_mapping.csv); no analysis added; id = 2000 + original item number | Where the structural analysis came from. |
+
+Sidecars:
+- `domain_index.csv`: domain **XIII Hallucination, Calibration & Uncertainty**.
+- `aliases.csv`: label style `coined`; standard aliases: *(none listed)*; confidence `low`.
+
+**In one sentence:** `status = unreviewed`, `kind = hypothesis` and an empty `source` tell you this is a taxonomy hypothesis. The provenance line in `epistemic` says where it came from, not that it is supported.
+
+## A middle case worth knowing
+
+Some rows are `proposed` but cite only test runs stored in this repository, for example `0003` *Contextual Memory Inversion*, whose `source` is `UPDATE 2026-12-21: research/aof_mega_probe_v3_2026-12-21/aof_mega_probe_v3_report_2026-12-21.md ; research/aof_mega_probe_v3_2026-12-21/aof_mega_probe_v3_results_2026-12-21.json`. That is **local-probe-backed**, not outside evidence. See [views/README.md](views/README.md).
+
+## Where to go next
+
+- Column meanings: [SCHEMA.md](SCHEMA.md)
+- Ready-made filters, including evidence-backed only: [views/README.md](views/README.md)
+- Counts by status, kind, evidence and domain: [CATALOG_REPORT.md](CATALOG_REPORT.md)
+- Plain-English introduction: [BEGINNERS_GUIDE.md](BEGINNERS_GUIDE.md)

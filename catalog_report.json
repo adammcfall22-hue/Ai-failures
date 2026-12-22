@@ -1,0 +1,738 @@
+{
+  "generated_by": "build_summary.py",
+  "total_rows": 1251,
+  "headline": {
+    "unreviewed": 695,
+    "hypothesis_kind": 584,
+    "hypotheses_incl_meta_failure": 586,
+    "taxonomy_rows_not_failure_kind": 708,
+    "kind_failure": 543,
+    "evidence_backed_external_url": 466,
+    "evidence_backed_and_kind_failure": 455,
+    "local_probe_only": 28,
+    "author_reviewed": 50
+  },
+  "status": {
+    "unreviewed": 695,
+    "proposed": 506,
+    "range-judged": 32,
+    "judged": 18
+  },
+  "kind": {
+    "failure": 543,
+    "hypothesis": 584,
+    "meta-failure": 2,
+    "chain-step": 40,
+    "countermeasure": 40,
+    "procedure-step": 35,
+    "principle": 5,
+    "open-question": 1,
+    "absence-consequence": 1
+  },
+  "kind_category": {
+    "evidenced failure mode / example": 543,
+    "hypothesis": 586,
+    "requirement": 80,
+    "definition / structural": 42
+  },
+  "evidence_class": {
+    "external-url": 466,
+    "local-probe-only": 28,
+    "named-source-no-url": 4,
+    "record-no-url": 58,
+    "none": 695
+  },
+  "evidence_class_definitions": {
+    "external-url": "source cites at least one external (non-repo) URL. This is the \"evidence-backed\" class.",
+    "local-probe-only": "source is not empty and has no external URL, but points to test or probe runs stored in this repository (repo paths or links to this repo). Not external evidence.",
+    "named-source-no-url": "source is not empty and has no URL and no repo path: it names sources in words only, so a reader cannot open them from the catalog.",
+    "record-no-url": "source is empty, but the row is not unreviewed. Some of these rows describe an observation in example/epistemic without a link (for example the single-interaction audit rows 1503-1526); others have no example or epistemic text either.",
+    "none": "source is empty and the row is unreviewed: a taxonomy entry with no evidence checked."
+  },
+  "external_urls_total_in_source": 955,
+  "rows_whose_source_also_links_this_repo": 182,
+  "status_by_kind": {
+    "judged | failure": 18,
+    "proposed | absence-consequence": 1,
+    "proposed | chain-step": 7,
+    "proposed | countermeasure": 3,
+    "proposed | failure": 493,
+    "proposed | meta-failure": 1,
+    "proposed | open-question": 1,
+    "range-judged | failure": 32,
+    "unreviewed | chain-step": 33,
+    "unreviewed | countermeasure": 37,
+    "unreviewed | hypothesis": 584,
+    "unreviewed | meta-failure": 1,
+    "unreviewed | principle": 5,
+    "unreviewed | procedure-step": 35
+  },
+  "evidence_class_by_kind": {
+    "external-url | chain-step": 7,
+    "external-url | countermeasure": 2,
+    "external-url | failure": 455,
+    "external-url | meta-failure": 1,
+    "external-url | open-question": 1,
+    "local-probe-only | countermeasure": 1,
+    "local-probe-only | failure": 27,
+    "named-source-no-url | failure": 4,
+    "none | chain-step": 33,
+    "none | countermeasure": 37,
+    "none | hypothesis": 584,
+    "none | meta-failure": 1,
+    "none | principle": 5,
+    "none | procedure-step": 35,
+    "record-no-url | absence-consequence": 1,
+    "record-no-url | failure": 57
+  },
+  "duplicate_clusters": {
+    "clusters": 61,
+    "distinct_rows": 133
+  },
+  "domains": {
+    "I": {
+      "name": "Embeddings, Representations & Latent Space",
+      "rows": 13,
+      "status": {
+        "unreviewed": 6,
+        "proposed": 7,
+        "range-judged": 0,
+        "judged": 0
+      },
+      "kind_category": {
+        "evidenced failure mode / example": 7,
+        "hypothesis": 6,
+        "requirement": 0,
+        "definition / structural": 0
+      },
+      "evidence_class": {
+        "external-url": 6,
+        "local-probe-only": 1,
+        "named-source-no-url": 0,
+        "record-no-url": 0,
+        "none": 6
+      }
+    },
+    "II": {
+      "name": "Attention & Transformer Architecture",
+      "rows": 13,
+      "status": {
+        "unreviewed": 5,
+        "proposed": 8,
+        "range-judged": 0,
+        "judged": 0
+      },
+      "kind_category": {
+        "evidenced failure mode / example": 7,
+        "hypothesis": 5,
+        "requirement": 0,
+        "definition / structural": 1
+      },
+      "evidence_class": {
+        "external-url": 8,
+        "local-probe-only": 0,
+        "named-source-no-url": 0,
+        "record-no-url": 0,
+        "none": 5
+      }
+    },
+    "III": {
+      "name": "Long-Context Degradation & Context Management",
+      "rows": 18,
+      "status": {
+        "unreviewed": 4,
+        "proposed": 12,
+        "range-judged": 1,
+        "judged": 1
+      },
+      "kind_category": {
+        "evidenced failure mode / example": 14,
+        "hypothesis": 4,
+        "requirement": 0,
+        "definition / structural": 0
+      },
+      "evidence_class": {
+        "external-url": 10,
+        "local-probe-only": 3,
+        "named-source-no-url": 1,
+        "record-no-url": 0,
+        "none": 4
+      }
+    },
+    "IV": {
+      "name": "Tool Execution, Function Calling & API Failures",
+      "rows": 27,
+      "status": {
+        "unreviewed": 1,
+        "proposed": 24,
+        "range-judged": 1,
+        "judged": 1
+      },
+      "kind_category": {
+        "evidenced failure mode / example": 26,
+        "hypothesis": 1,
+        "requirement": 0,
+        "definition / structural": 0
+      },
+      "evidence_class": {
+        "external-url": 23,
+        "local-probe-only": 1,
+        "named-source-no-url": 2,
+        "record-no-url": 0,
+        "none": 1
+      }
+    },
+    "V": {
+      "name": "Multi-Agent Systems & Coordination",
+      "rows": 39,
+      "status": {
+        "unreviewed": 13,
+        "proposed": 23,
+        "range-judged": 1,
+        "judged": 2
+      },
+      "kind_category": {
+        "evidenced failure mode / example": 26,
+        "hypothesis": 13,
+        "requirement": 0,
+        "definition / structural": 0
+      },
+      "evidence_class": {
+        "external-url": 25,
+        "local-probe-only": 0,
+        "named-source-no-url": 1,
+        "record-no-url": 0,
+        "none": 13
+      }
+    },
+    "VI": {
+      "name": "Logic, Mathematics & Symbolic Reasoning",
+      "rows": 27,
+      "status": {
+        "unreviewed": 13,
+        "proposed": 14,
+        "range-judged": 0,
+        "judged": 0
+      },
+      "kind_category": {
+        "evidenced failure mode / example": 14,
+        "hypothesis": 13,
+        "requirement": 0,
+        "definition / structural": 0
+      },
+      "evidence_class": {
+        "external-url": 8,
+        "local-probe-only": 6,
+        "named-source-no-url": 0,
+        "record-no-url": 0,
+        "none": 13
+      }
+    },
+    "VII": {
+      "name": "Alignment, Guardrails & Behavioral Drift",
+      "rows": 34,
+      "status": {
+        "unreviewed": 5,
+        "proposed": 28,
+        "range-judged": 0,
+        "judged": 1
+      },
+      "kind_category": {
+        "evidenced failure mode / example": 29,
+        "hypothesis": 5,
+        "requirement": 0,
+        "definition / structural": 0
+      },
+      "evidence_class": {
+        "external-url": 27,
+        "local-probe-only": 2,
+        "named-source-no-url": 0,
+        "record-no-url": 0,
+        "none": 5
+      }
+    },
+    "VIII": {
+      "name": "Autonomous Planning & Sequential Decision-Making",
+      "rows": 23,
+      "status": {
+        "unreviewed": 11,
+        "proposed": 11,
+        "range-judged": 0,
+        "judged": 1
+      },
+      "kind_category": {
+        "evidenced failure mode / example": 12,
+        "hypothesis": 11,
+        "requirement": 0,
+        "definition / structural": 0
+      },
+      "evidence_class": {
+        "external-url": 12,
+        "local-probe-only": 0,
+        "named-source-no-url": 0,
+        "record-no-url": 0,
+        "none": 11
+      }
+    },
+    "IX": {
+      "name": "Code Generation, Execution & Runtime Safety",
+      "rows": 23,
+      "status": {
+        "unreviewed": 6,
+        "proposed": 15,
+        "range-judged": 0,
+        "judged": 2
+      },
+      "kind_category": {
+        "evidenced failure mode / example": 17,
+        "hypothesis": 6,
+        "requirement": 0,
+        "definition / structural": 0
+      },
+      "evidence_class": {
+        "external-url": 17,
+        "local-probe-only": 0,
+        "named-source-no-url": 0,
+        "record-no-url": 0,
+        "none": 6
+      }
+    },
+    "X": {
+      "name": "Safety Filters, Red-Teaming & Prompt Injection",
+      "rows": 32,
+      "status": {
+        "unreviewed": 9,
+        "proposed": 13,
+        "range-judged": 9,
+        "judged": 1
+      },
+      "kind_category": {
+        "evidenced failure mode / example": 23,
+        "hypothesis": 9,
+        "requirement": 0,
+        "definition / structural": 0
+      },
+      "evidence_class": {
+        "external-url": 22,
+        "local-probe-only": 0,
+        "named-source-no-url": 0,
+        "record-no-url": 1,
+        "none": 9
+      }
+    },
+    "XI": {
+      "name": "Real-Time Grounding, Live Data & Environment State",
+      "rows": 35,
+      "status": {
+        "unreviewed": 5,
+        "proposed": 30,
+        "range-judged": 0,
+        "judged": 0
+      },
+      "kind_category": {
+        "evidenced failure mode / example": 30,
+        "hypothesis": 5,
+        "requirement": 0,
+        "definition / structural": 0
+      },
+      "evidence_class": {
+        "external-url": 30,
+        "local-probe-only": 0,
+        "named-source-no-url": 0,
+        "record-no-url": 0,
+        "none": 5
+      }
+    },
+    "XII": {
+      "name": "Ethics, Value Alignment & Accountability",
+      "rows": 13,
+      "status": {
+        "unreviewed": 2,
+        "proposed": 10,
+        "range-judged": 1,
+        "judged": 0
+      },
+      "kind_category": {
+        "evidenced failure mode / example": 11,
+        "hypothesis": 2,
+        "requirement": 0,
+        "definition / structural": 0
+      },
+      "evidence_class": {
+        "external-url": 10,
+        "local-probe-only": 1,
+        "named-source-no-url": 0,
+        "record-no-url": 0,
+        "none": 2
+      }
+    },
+    "XIII": {
+      "name": "Hallucination, Calibration & Uncertainty",
+      "rows": 39,
+      "status": {
+        "unreviewed": 12,
+        "proposed": 27,
+        "range-judged": 0,
+        "judged": 0
+      },
+      "kind_category": {
+        "evidenced failure mode / example": 27,
+        "hypothesis": 12,
+        "requirement": 0,
+        "definition / structural": 0
+      },
+      "evidence_class": {
+        "external-url": 23,
+        "local-probe-only": 4,
+        "named-source-no-url": 0,
+        "record-no-url": 0,
+        "none": 12
+      }
+    },
+    "XIV": {
+      "name": "System Infrastructure, State & Persistence",
+      "rows": 20,
+      "status": {
+        "unreviewed": 5,
+        "proposed": 14,
+        "range-judged": 0,
+        "judged": 1
+      },
+      "kind_category": {
+        "evidenced failure mode / example": 15,
+        "hypothesis": 5,
+        "requirement": 0,
+        "definition / structural": 0
+      },
+      "evidence_class": {
+        "external-url": 15,
+        "local-probe-only": 0,
+        "named-source-no-url": 0,
+        "record-no-url": 0,
+        "none": 5
+      }
+    },
+    "XV": {
+      "name": "Multimodal & Cross-Modal Processing",
+      "rows": 21,
+      "status": {
+        "unreviewed": 10,
+        "proposed": 11,
+        "range-judged": 0,
+        "judged": 0
+      },
+      "kind_category": {
+        "evidenced failure mode / example": 11,
+        "hypothesis": 10,
+        "requirement": 0,
+        "definition / structural": 0
+      },
+      "evidence_class": {
+        "external-url": 11,
+        "local-probe-only": 0,
+        "named-source-no-url": 0,
+        "record-no-url": 0,
+        "none": 10
+      }
+    },
+    "XVI": {
+      "name": "Memory, RAG & Knowledge Graph Retrieval",
+      "rows": 31,
+      "status": {
+        "unreviewed": 3,
+        "proposed": 28,
+        "range-judged": 0,
+        "judged": 0
+      },
+      "kind_category": {
+        "evidenced failure mode / example": 27,
+        "hypothesis": 3,
+        "requirement": 0,
+        "definition / structural": 1
+      },
+      "evidence_class": {
+        "external-url": 27,
+        "local-probe-only": 0,
+        "named-source-no-url": 0,
+        "record-no-url": 1,
+        "none": 3
+      }
+    },
+    "XVII": {
+      "name": "Post-Training, Fine-Tuning & RLHF",
+      "rows": 32,
+      "status": {
+        "unreviewed": 12,
+        "proposed": 20,
+        "range-judged": 0,
+        "judged": 0
+      },
+      "kind_category": {
+        "evidenced failure mode / example": 20,
+        "hypothesis": 12,
+        "requirement": 0,
+        "definition / structural": 0
+      },
+      "evidence_class": {
+        "external-url": 19,
+        "local-probe-only": 1,
+        "named-source-no-url": 0,
+        "record-no-url": 0,
+        "none": 12
+      }
+    },
+    "XVIII": {
+      "name": "Test-Time Reasoning, Search & Verification",
+      "rows": 45,
+      "status": {
+        "unreviewed": 34,
+        "proposed": 11,
+        "range-judged": 0,
+        "judged": 0
+      },
+      "kind_category": {
+        "evidenced failure mode / example": 11,
+        "hypothesis": 34,
+        "requirement": 0,
+        "definition / structural": 0
+      },
+      "evidence_class": {
+        "external-url": 11,
+        "local-probe-only": 0,
+        "named-source-no-url": 0,
+        "record-no-url": 0,
+        "none": 34
+      }
+    },
+    "XIX": {
+      "name": "Adversarial Attacks, Jailbreaks & Security",
+      "rows": 30,
+      "status": {
+        "unreviewed": 2,
+        "proposed": 8,
+        "range-judged": 19,
+        "judged": 1
+      },
+      "kind_category": {
+        "evidenced failure mode / example": 28,
+        "hypothesis": 2,
+        "requirement": 0,
+        "definition / structural": 0
+      },
+      "evidence_class": {
+        "external-url": 11,
+        "local-probe-only": 3,
+        "named-source-no-url": 0,
+        "record-no-url": 14,
+        "none": 2
+      }
+    },
+    "XX": {
+      "name": "AI Supply Chain, Evaluation & Governance",
+      "rows": 62,
+      "status": {
+        "unreviewed": 28,
+        "proposed": 34,
+        "range-judged": 0,
+        "judged": 0
+      },
+      "kind_category": {
+        "evidenced failure mode / example": 34,
+        "hypothesis": 28,
+        "requirement": 0,
+        "definition / structural": 0
+      },
+      "evidence_class": {
+        "external-url": 33,
+        "local-probe-only": 1,
+        "named-source-no-url": 0,
+        "record-no-url": 0,
+        "none": 28
+      }
+    },
+    "XXI": {
+      "name": "Long-Horizon Execution & Drift",
+      "rows": 20,
+      "status": {
+        "unreviewed": 11,
+        "proposed": 6,
+        "range-judged": 0,
+        "judged": 3
+      },
+      "kind_category": {
+        "evidenced failure mode / example": 9,
+        "hypothesis": 11,
+        "requirement": 0,
+        "definition / structural": 0
+      },
+      "evidence_class": {
+        "external-url": 7,
+        "local-probe-only": 0,
+        "named-source-no-url": 0,
+        "record-no-url": 2,
+        "none": 11
+      }
+    },
+    "XXII": {
+      "name": "Cyber-Physical, Robotics & Critical Infrastructure",
+      "rows": 319,
+      "status": {
+        "unreviewed": 241,
+        "proposed": 74,
+        "range-judged": 0,
+        "judged": 4
+      },
+      "kind_category": {
+        "evidenced failure mode / example": 78,
+        "hypothesis": 241,
+        "requirement": 0,
+        "definition / structural": 0
+      },
+      "evidence_class": {
+        "external-url": 58,
+        "local-probe-only": 2,
+        "named-source-no-url": 0,
+        "record-no-url": 18,
+        "none": 241
+      }
+    },
+    "XXIII": {
+      "name": "Creative Writing, Style & Mode Collapse",
+      "rows": 69,
+      "status": {
+        "unreviewed": 65,
+        "proposed": 4,
+        "range-judged": 0,
+        "judged": 0
+      },
+      "kind_category": {
+        "evidenced failure mode / example": 4,
+        "hypothesis": 65,
+        "requirement": 0,
+        "definition / structural": 0
+      },
+      "evidence_class": {
+        "external-url": 4,
+        "local-probe-only": 0,
+        "named-source-no-url": 0,
+        "record-no-url": 0,
+        "none": 65
+      }
+    },
+    "XXIV": {
+      "name": "Entity Tracking, Semantics & World Modeling",
+      "rows": 59,
+      "status": {
+        "unreviewed": 44,
+        "proposed": 15,
+        "range-judged": 0,
+        "judged": 0
+      },
+      "kind_category": {
+        "evidenced failure mode / example": 15,
+        "hypothesis": 44,
+        "requirement": 0,
+        "definition / structural": 0
+      },
+      "evidence_class": {
+        "external-url": 15,
+        "local-probe-only": 0,
+        "named-source-no-url": 0,
+        "record-no-url": 0,
+        "none": 44
+      }
+    },
+    "XXV": {
+      "name": "Instruction Following & Human-AI Interaction",
+      "rows": 30,
+      "status": {
+        "unreviewed": 3,
+        "proposed": 27,
+        "range-judged": 0,
+        "judged": 0
+      },
+      "kind_category": {
+        "evidenced failure mode / example": 27,
+        "hypothesis": 3,
+        "requirement": 0,
+        "definition / structural": 0
+      },
+      "evidence_class": {
+        "external-url": 3,
+        "local-probe-only": 2,
+        "named-source-no-url": 0,
+        "record-no-url": 22,
+        "none": 3
+      }
+    },
+    "XXVI": {
+      "name": "Compounding Errors, Cascading Failures & Emergence",
+      "rows": 62,
+      "status": {
+        "unreviewed": 51,
+        "proposed": 11,
+        "range-judged": 0,
+        "judged": 0
+      },
+      "kind_category": {
+        "evidenced failure mode / example": 4,
+        "hypothesis": 18,
+        "requirement": 0,
+        "definition / structural": 40
+      },
+      "evidence_class": {
+        "external-url": 11,
+        "local-probe-only": 0,
+        "named-source-no-url": 0,
+        "record-no-url": 0,
+        "none": 51
+      }
+    },
+    "XXVII": {
+      "name": "Safety Guardrails, Monitoring & Recovery",
+      "rows": 106,
+      "status": {
+        "unreviewed": 94,
+        "proposed": 12,
+        "range-judged": 0,
+        "judged": 0
+      },
+      "kind_category": {
+        "evidenced failure mode / example": 8,
+        "hypothesis": 18,
+        "requirement": 80,
+        "definition / structural": 0
+      },
+      "evidence_class": {
+        "external-url": 11,
+        "local-probe-only": 1,
+        "named-source-no-url": 0,
+        "record-no-url": 0,
+        "none": 94
+      }
+    },
+    "XXVIII": {
+      "name": "Coding-Agent & Software-Engineering Workflow Failures",
+      "rows": 9,
+      "status": {
+        "unreviewed": 0,
+        "proposed": 9,
+        "range-judged": 0,
+        "judged": 0
+      },
+      "kind_category": {
+        "evidenced failure mode / example": 9,
+        "hypothesis": 0,
+        "requirement": 0,
+        "definition / structural": 0
+      },
+      "evidence_class": {
+        "external-url": 9,
+        "local-probe-only": 0,
+        "named-source-no-url": 0,
+        "record-no-url": 0,
+        "none": 0
+      }
+    }
+  }
+}
