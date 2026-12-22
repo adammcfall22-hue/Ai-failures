@@ -158,5 +158,5 @@ Record which URLs you opened and when. If a source can't be opened or no longer 
 
 - It does not rank risks by severity, likelihood or cost; the catalog records no such scores.
 - It does not say how often any failure happens; most evidence establishes that a failure class exists or can be induced.
-- It does not cover the 963 `unreviewed` rows, which remain hypotheses until checked.
+- It does not cover the 718 `unreviewed` rows, which remain hypotheses until checked.
 - Probe results in section 3 come mostly from small local models and scripted scenarios written by the tester.
