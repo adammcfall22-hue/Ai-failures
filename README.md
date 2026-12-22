@@ -57,7 +57,7 @@ Totals: **122 requirements and definitions** (80 requirements + 42 definition/st
 
 ## What this is not
 
-- **Not a quick executive summary of top AI risks.** `catalog.csv` is dense and metadata-heavy by design: 1,238 rows across 23 columns, most of them taxonomy entries rather than documented incidents. For a scannable overview of the top evidence-backed risks, read [EXECUTIVE_SUMMARY.md](EXECUTIVE_SUMMARY.md) instead of the raw catalog.
+- **Not a quick executive summary of top AI risks.** `catalog.csv` is dense and metadata-heavy by design: 1,247 rows across 23 columns, most of them taxonomy entries rather than documented incidents. For a scannable overview of the top evidence-backed risks, read [EXECUTIVE_SUMMARY.md](EXECUTIVE_SUMMARY.md) instead of the raw catalog.
 - **Not standalone compliance or audit evidence.** No entry can be cited as compliance or audit proof on its own. Before relying on a row, follow its cited `source` URLs, check its `status` and the caveats in `epistemic` (including `WEAK:` evidence, non-AI analogies such as automated-driving, robotics or classical software incidents, and lawsuit or complaint allegations that are not findings of fact), and independently verify the underlying records. The audit-verification checklist is in [EXECUTIVE_SUMMARY.md](EXECUTIVE_SUMMARY.md#4-how-to-verify-a-row-for-audit-or-compliance-use).
 
 ## Ids and domains
