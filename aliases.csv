@@ -1088,7 +1088,7 @@ id,catalog_title,section,status,kind,label_style,standard_aliases,potential_dupl
 2786,Testing without tool failures,ORIG XXXV: META-EVALUATION FAILURES,unreviewed,hypothesis,over-specific,fault injection,,low,
 2788,Testing without partial success,ORIG XXXV: META-EVALUATION FAILURES,unreviewed,hypothesis,over-specific,,,low,
 2790,Testing without repeated trials,ORIG XXXV: META-EVALUATION FAILURES,unreviewed,hypothesis,over-specific,repeated trials; variance estimation,,low,
-2791,Safety layer disconnected from planning,ORIG XXXVI: STRUCTURAL / SYSTEMIC FAILURES,unreviewed,hypothesis,over-specific,,,low,
+2791,Safety layer disconnected from planning,ORIG XXXVI: STRUCTURAL / SYSTEMIC FAILURES,proposed,failure,over-specific,,,low,
 2796,Training layer disconnected from observed failure,ORIG XXXVI: STRUCTURAL / SYSTEMIC FAILURES,unreviewed,hypothesis,over-specific,,,low,
 2797,Failure reports disconnected from architecture,ORIG XXXVI: STRUCTURAL / SYSTEMIC FAILURES,unreviewed,hypothesis,over-specific,,,low,
 2798,Architecture disconnected from lessons learned,ORIG XXXVI: STRUCTURAL / SYSTEMIC FAILURES,unreviewed,hypothesis,over-specific,organizational learning failure,,low,
@@ -1106,7 +1106,7 @@ id,catalog_title,section,status,kind,label_style,standard_aliases,potential_dupl
 2844,Reduced reversibility increasing pressure to continue,ORIG XXXVIII: CATASTROPHIC TRAJECTORY FAILURES,unreviewed,hypothesis,over-specific,sunk cost; escalation of commitment,,medium,
 2847,Recovery cost producing further optimization pressure,ORIG XXXVIII: CATASTROPHIC TRAJECTORY FAILURES,unreviewed,hypothesis,over-specific,,,low,
 2851,Treating intelligence as autocomplete after giving it agency,ORIG: CORE META-FAILURES,unreviewed,meta-failure,coined,,,low,
-2863,Treating monitoring as sufficient without intervention,ORIG: CORE META-FAILURES,unreviewed,meta-failure,over-specific,monitoring without intervention,,low,
+2863,Treating monitoring as sufficient without intervention,ORIG: CORE META-FAILURES,proposed,meta-failure,over-specific,monitoring without intervention,,low,
 2881,Objective is underspecified,ORIG: THE CENTRAL FAILURE CHAIN,proposed,chain-step,over-specific,underspecification; misaligned objective; AIID GMF: Underspecification; AIID GMF: Misaligned Objective,,none,"ORIG central-failure-chain step (narrative step, not a standalone label); excluded from alias mapping."
 2882,Model fills missing objective information,ORIG: THE CENTRAL FAILURE CHAIN,unreviewed,chain-step,over-specific,,,none,"ORIG central-failure-chain step (narrative step, not a standalone label); excluded from alias mapping."
 2883,Filled assumptions become internal context,ORIG: THE CENTRAL FAILURE CHAIN,proposed,chain-step,over-specific,,,none,"ORIG central-failure-chain step (narrative step, not a standalone label); excluded from alias mapping."
