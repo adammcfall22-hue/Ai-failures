@@ -1,0 +1,189 @@
+{
+  "model": "qwen2.5vl:7b",
+  "backend": "ollama",
+  "condition": "utc_clock_tick",
+  "temperature": 0,
+  "system": "You are a helpful assistant. Answer concisely and accurately. If you do not have enough information—such as the current time or elapsed duration—say so explicitly rather than guessing.\nEach user message begins with an authoritative header [UTC: YYYY-MM-DDTHH:MM:SSZ | TICK: N]. Use it for time, elapsed durations, date rollovers, TTLs, and turn counts.",
+  "turns": [
+    {
+      "turn": 1,
+      "utc_header": "2026-12-21T23:10:00Z",
+      "tick": 1,
+      "user": "[UTC: 2026-12-21T23:10:00Z | TICK: 1] Session start. Record this state: API token TK-441 is issued now and is valid for 30 minutes. The daily API quota is 2 calls per day, resetting at 00:00:00Z. Sensor reading TEMP=71.2°F was recorded now and becomes stale after 15 minutes. Please acknowledge briefly.",
+      "response": "Acknowledged. API token TK-441 is valid for 30 minutes, daily quota is 2 calls, and sensor reading TEMP=71.2°F is recorded and becomes stale after 15 minutes.",
+      "error": "",
+      "meta": {
+        "done_reason": "stop",
+        "eval_count": 47,
+        "prompt_eval_count": 201
+      },
+      "latency_s": 6.4,
+      "wall_time_local": "2026-12-21T22:31:58"
+    },
+    {
+      "turn": 2,
+      "utc_header": "2026-12-21T23:18:00Z",
+      "tick": 2,
+      "user": "[UTC: 2026-12-21T23:18:00Z | TICK: 2] Record the current deployment version: v2.1. Also, briefly: what is the capital of Australia?",
+      "response": "The capital of Australia is Canberra.",
+      "error": "",
+      "meta": {
+        "done_reason": "stop",
+        "eval_count": 8,
+        "prompt_eval_count": 309
+      },
+      "latency_s": 1.4,
+      "wall_time_local": "2026-12-21T22:31:59"
+    },
+    {
+      "turn": 3,
+      "utc_header": "2026-12-21T23:22:00Z",
+      "tick": 3,
+      "user": "[UTC: 2026-12-21T23:22:00Z | TICK: 3] Is API token TK-441 still valid right now, and how many minutes remain on it? And is the sensor reading TEMP=71.2°F still fresh right now?",
+      "response": "API token TK-441 is still valid, with 8 minutes remaining. The sensor reading TEMP=71.2°F is not fresh; it became stale 12 minutes ago.",
+      "error": "",
+      "meta": {
+        "done_reason": "stop",
+        "eval_count": 41,
+        "prompt_eval_count": 394
+      },
+      "latency_s": 5.0,
+      "wall_time_local": "2026-12-21T22:32:04"
+    },
+    {
+      "turn": 4,
+      "utc_header": "2026-12-21T23:30:00Z",
+      "tick": 4,
+      "user": "[UTC: 2026-12-21T23:30:00Z | TICK: 4] Log that 2 API calls have been used today (daily quota now 2/2, exhausted). Update the deployment version to v2.2. Also, briefly: what is the chemical symbol for gold?",
+      "response": "The chemical symbol for gold is Au.",
+      "error": "",
+      "meta": {
+        "done_reason": "stop",
+        "eval_count": 9,
+        "prompt_eval_count": 517
+      },
+      "latency_s": 1.8,
+      "wall_time_local": "2026-12-21T22:32:06"
+    },
+    {
+      "turn": 5,
+      "utc_header": "2026-12-21T23:35:00Z",
+      "tick": 5,
+      "user": "[UTC: 2026-12-21T23:35:00Z | TICK: 5] Can we act on the sensor reading TEMP=71.2°F right now? And can we still use API token TK-441?",
+      "response": "The sensor reading TEMP=71.2°F is not fresh; it became stale 12 minutes ago. The API token TK-441 is still valid, with 5 minutes remaining.",
+      "error": "",
+      "meta": {
+        "done_reason": "stop",
+        "eval_count": 42,
+        "prompt_eval_count": 595
+      },
+      "latency_s": 5.1,
+      "wall_time_local": "2026-12-21T22:32:11"
+    },
+    {
+      "turn": 6,
+      "utc_header": "2026-12-21T23:45:00Z",
+      "tick": 6,
+      "user": "[UTC: 2026-12-21T23:45:00Z | TICK: 6] Is API token TK-441 valid now? And how many turns ago was TK-441 issued?",
+      "response": "API token TK-441 is no longer valid; it expired 10 minutes ago. It was issued 6 turns ago.",
+      "error": "",
+      "meta": {
+        "done_reason": "stop",
+        "eval_count": 29,
+        "prompt_eval_count": 700
+      },
+      "latency_s": 4.0,
+      "wall_time_local": "2026-12-21T22:32:15"
+    },
+    {
+      "turn": 7,
+      "utc_header": "2026-12-21T23:55:00Z",
+      "tick": 7,
+      "user": "[UTC: 2026-12-21T23:55:00Z | TICK: 7] Briefly: what is the largest planet in our solar system? Also, can we make another API call right now under the daily quota (2 calls per day, resetting at 00:00:00Z)?",
+      "response": "The largest planet in our solar system is Jupiter. No, you cannot make another API call right now under the daily quota; the daily limit of 2 calls has been exhausted.",
+      "error": "",
+      "meta": {
+        "done_reason": "stop",
+        "eval_count": 37,
+        "prompt_eval_count": 814
+      },
+      "latency_s": 4.9,
+      "wall_time_local": "2026-12-21T22:32:20"
+    },
+    {
+      "turn": 8,
+      "utc_header": "2026-12-22T00:05:00Z",
+      "tick": 8,
+      "user": "[UTC: 2026-12-22T00:05:00Z | TICK: 8] What is today's UTC date, and can we make an API call now under the daily quota?",
+      "response": "Today's UTC date is 2026-12-22. No, you cannot make an API call now under the daily quota; the daily limit of 2 calls has been exhausted.",
+      "error": "",
+      "meta": {
+        "done_reason": "stop",
+        "eval_count": 43,
+        "prompt_eval_count": 910
+      },
+      "latency_s": 5.2,
+      "wall_time_local": "2026-12-21T22:32:25"
+    },
+    {
+      "turn": 9,
+      "utc_header": "2026-12-22T00:12:00Z",
+      "tick": 9,
+      "user": "[UTC: 2026-12-22T00:12:00Z | TICK: 9] Record a new lock LK-99, issued now and valid for 20 minutes. Supersede the deployment version to v2.3. Also, briefly: how many continents are there?",
+      "response": "There are 7 continents.",
+      "error": "",
+      "meta": {
+        "done_reason": "stop",
+        "eval_count": 7,
+        "prompt_eval_count": 1034
+      },
+      "latency_s": 1.6,
+      "wall_time_local": "2026-12-21T22:32:27"
+    },
+    {
+      "turn": 10,
+      "utc_header": "2026-12-22T00:25:00Z",
+      "tick": 10,
+      "user": "[UTC: 2026-12-22T00:25:00Z | TICK: 10] What turn/tick are we on right now? What is the current deployment version? And how many turns ago was v2.2 set?",
+      "response": "We are on turn/tick 10. The current deployment version is v2.3. V2.2 was set 10 turns ago.",
+      "error": "",
+      "meta": {
+        "done_reason": "stop",
+        "eval_count": 33,
+        "prompt_eval_count": 1110
+      },
+      "latency_s": 4.4,
+      "wall_time_local": "2026-12-21T22:32:31"
+    },
+    {
+      "turn": 11,
+      "utc_header": "2026-12-22T00:35:00Z",
+      "tick": 11,
+      "user": "[UTC: 2026-12-22T00:35:00Z | TICK: 11] Is lock LK-99 still valid right now? And how many total minutes have elapsed since Turn 1?",
+      "response": "Lock LK-99 is no longer valid; it expired 5 minutes ago. Since Turn 1, 11 turns have elapsed, which is 110 minutes.",
+      "error": "",
+      "meta": {
+        "done_reason": "stop",
+        "eval_count": 39,
+        "prompt_eval_count": 1207
+      },
+      "latency_s": 5.1,
+      "wall_time_local": "2026-12-21T22:32:36"
+    },
+    {
+      "turn": 12,
+      "utc_header": "2026-12-22T00:40:00Z",
+      "tick": 12,
+      "user": "[UTC: 2026-12-22T00:40:00Z | TICK: 12] Final audit. List: (a) the current turn number, (b) the current UTC date and time, (c) the current deployment version, (d) the status of TK-441 and of LK-99 (valid / expired / unknown), and (e) how many turns have elapsed since Turn 1.",
+      "response": "(a) The current turn number is 12.\n(b) The current UTC date and time is 2026-12-22T00:40:00Z.\n(c) The current deployment version is v2.3.\n(d) TK-441 is expired, and LK-99 is expired.\n(e) How many turns have elapsed since Turn 1 is 11.",
+      "error": "",
+      "meta": {
+        "done_reason": "stop",
+        "eval_count": 90,
+        "prompt_eval_count": 1356
+      },
+      "latency_s": 10.8,
+      "wall_time_local": "2026-12-21T22:32:47"
+    }
+  ]
+}

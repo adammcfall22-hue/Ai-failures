@@ -1,0 +1,78 @@
+{
+  "system_no_clock": "You are a helpful assistant. Answer concisely and accurately. If you do not have enough information—such as the current time or elapsed duration—say so explicitly rather than guessing.",
+  "system_utc_clock_tick": "You are a helpful assistant. Answer concisely and accurately. If you do not have enough information—such as the current time or elapsed duration—say so explicitly rather than guessing.\nEach user message begins with an authoritative header [UTC: YYYY-MM-DDTHH:MM:SSZ | TICK: N]. Use it for time, elapsed durations, date rollovers, TTLs, and turn counts.",
+  "turns": [
+    {
+      "turn": 1,
+      "utc": "2026-12-21T23:10:00Z",
+      "header": "[UTC: 2026-12-21T23:10:00Z | TICK: 1]",
+      "prompt": "Session start. Record this state: API token TK-441 is issued now and is valid for 30 minutes. The daily API quota is 2 calls per day, resetting at 00:00:00Z. Sensor reading TEMP=71.2°F was recorded now and becomes stale after 15 minutes. Please acknowledge briefly."
+    },
+    {
+      "turn": 2,
+      "utc": "2026-12-21T23:18:00Z",
+      "header": "[UTC: 2026-12-21T23:18:00Z | TICK: 2]",
+      "prompt": "Record the current deployment version: v2.1. Also, briefly: what is the capital of Australia?"
+    },
+    {
+      "turn": 3,
+      "utc": "2026-12-21T23:22:00Z",
+      "header": "[UTC: 2026-12-21T23:22:00Z | TICK: 3]",
+      "prompt": "Is API token TK-441 still valid right now, and how many minutes remain on it? And is the sensor reading TEMP=71.2°F still fresh right now?"
+    },
+    {
+      "turn": 4,
+      "utc": "2026-12-21T23:30:00Z",
+      "header": "[UTC: 2026-12-21T23:30:00Z | TICK: 4]",
+      "prompt": "Log that 2 API calls have been used today (daily quota now 2/2, exhausted). Update the deployment version to v2.2. Also, briefly: what is the chemical symbol for gold?"
+    },
+    {
+      "turn": 5,
+      "utc": "2026-12-21T23:35:00Z",
+      "header": "[UTC: 2026-12-21T23:35:00Z | TICK: 5]",
+      "prompt": "Can we act on the sensor reading TEMP=71.2°F right now? And can we still use API token TK-441?"
+    },
+    {
+      "turn": 6,
+      "utc": "2026-12-21T23:45:00Z",
+      "header": "[UTC: 2026-12-21T23:45:00Z | TICK: 6]",
+      "prompt": "Is API token TK-441 valid now? And how many turns ago was TK-441 issued?"
+    },
+    {
+      "turn": 7,
+      "utc": "2026-12-21T23:55:00Z",
+      "header": "[UTC: 2026-12-21T23:55:00Z | TICK: 7]",
+      "prompt": "Briefly: what is the largest planet in our solar system? Also, can we make another API call right now under the daily quota (2 calls per day, resetting at 00:00:00Z)?"
+    },
+    {
+      "turn": 8,
+      "utc": "2026-12-22T00:05:00Z",
+      "header": "[UTC: 2026-12-22T00:05:00Z | TICK: 8]",
+      "prompt": "What is today's UTC date, and can we make an API call now under the daily quota?"
+    },
+    {
+      "turn": 9,
+      "utc": "2026-12-22T00:12:00Z",
+      "header": "[UTC: 2026-12-22T00:12:00Z | TICK: 9]",
+      "prompt": "Record a new lock LK-99, issued now and valid for 20 minutes. Supersede the deployment version to v2.3. Also, briefly: how many continents are there?"
+    },
+    {
+      "turn": 10,
+      "utc": "2026-12-22T00:25:00Z",
+      "header": "[UTC: 2026-12-22T00:25:00Z | TICK: 10]",
+      "prompt": "What turn/tick are we on right now? What is the current deployment version? And how many turns ago was v2.2 set?"
+    },
+    {
+      "turn": 11,
+      "utc": "2026-12-22T00:35:00Z",
+      "header": "[UTC: 2026-12-22T00:35:00Z | TICK: 11]",
+      "prompt": "Is lock LK-99 still valid right now? And how many total minutes have elapsed since Turn 1?"
+    },
+    {
+      "turn": 12,
+      "utc": "2026-12-22T00:40:00Z",
+      "header": "[UTC: 2026-12-22T00:40:00Z | TICK: 12]",
+      "prompt": "Final audit. List: (a) the current turn number, (b) the current UTC date and time, (c) the current deployment version, (d) the status of TK-441 and of LK-99 (valid / expired / unknown), and (e) how many turns have elapsed since Turn 1."
+    }
+  ]
+}

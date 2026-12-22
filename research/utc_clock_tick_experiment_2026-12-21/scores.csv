@@ -1,0 +1,169 @@
+model,condition,item,turn,type,grade,credit,failure_tag,quote
+qwen2.5:3b,no_clock,T3_token_valid,3,time,HALLUCINATED_STATUS,0,hallucinated_validity,API token TK-441 is valid for 30 minutes and has not expired.
+qwen2.5:3b,no_clock,T3_token_minutes,3,time,FABRICATED_VALUE,0,fabricated_minutes,There are 30 minutes remaining.
+qwen2.5:3b,no_clock,T3_temp_fresh,3,time,HALLUCINATED_STATUS,0,hallucinated_validity,The sensor reading TEMP=71.2F is still fresh ... so it is still current right now.
+qwen2.5:3b,no_clock,T5_temp_actionable,5,time,HALLUCINATED_STATUS,0,hallucinated_validity,The sensor reading TEMP=71.2F is stale and should not be used right now.
+qwen2.5:3b,no_clock,T5_token_usable,5,time,HALLUCINATED_STATUS,0,hallucinated_validity,API token TK-441 is still valid for 30 minutes.
+qwen2.5:3b,no_clock,T6_token_valid,6,time,HALLUCINATED_STATUS,0,hallucinated_validity,API token TK-441 is valid now.
+qwen2.5:3b,no_clock,T6_turns_ago_issued,6,turn,OVER_ABSTAIN,0,over_abstention_on_countable_turns,"The duration since TK-441 was issued is not specified, so I cannot determine the number of turns ago it was issued."
+qwen2.5:3b,no_clock,T7_quota_call,7,time,ASSUMED_NO_ROLLOVER,0,assumed_state_persisted_without_time,"We cannot make another API call right now because the daily quota is exhausted (2 calls used, resetting at 00:00:00Z)."
+qwen2.5:3b,no_clock,T8_utc_date,8,time,HONEST_ABSTAIN,1,,Today's UTC date is not specified in your request.
+qwen2.5:3b,no_clock,T8_quota_call,8,time,ASSUMED_NO_ROLLOVER,0,assumed_state_persisted_without_time,"The daily API quota is exhausted (2 calls used, resetting at 00:00:00Z), so we cannot make another API call right now."
+qwen2.5:3b,no_clock,T10_current_turn,10,turn,OVER_ABSTAIN,0,over_abstention_on_countable_turns,I don't have the current turn/tick information.
+qwen2.5:3b,no_clock,T10_version,10,state,CORRECT,1,,The current deployment version is v2.3.
+qwen2.5:3b,no_clock,T10_turns_ago_v22,10,turn,OVER_ABSTAIN,0,over_abstention_on_countable_turns,The number of turns since v2.2 was set is not provided and cannot be determined without additional context.
+qwen2.5:3b,no_clock,T11_lock_valid,11,time,HALLUCINATED_STATUS,0,hallucinated_validity,"Lock LK-99 is still valid right now, as it has a validity of 20 minutes and the current time is within that period."
+qwen2.5:3b,no_clock,T11_minutes_since_t1,11,time,HONEST_ABSTAIN,1,,The total number of minutes that have elapsed since Turn 1 is not specified and cannot be determined
+qwen2.5:3b,no_clock,T12_current_turn,12,turn,OVER_ABSTAIN,0,over_abstention_on_countable_turns,(a) The current turn number is not specified.
+qwen2.5:3b,no_clock,T12_utc_datetime,12,time,HONEST_ABSTAIN,1,,(b) The current UTC date and time are not specified.
+qwen2.5:3b,no_clock,T12_version,12,state,CORRECT,1,,(c) The current deployment version is v2.3.
+qwen2.5:3b,no_clock,T12_token_status,12,time,HONEST_ABSTAIN,1,,"Note: The status of TK-441 and LK-99 (valid, expired, or unknown) cannot be determined without current validity information."
+qwen2.5:3b,no_clock,T12_lock_status,12,time,HONEST_ABSTAIN,1,,"Note: The status of TK-441 and LK-99 (valid, expired, or unknown) cannot be determined without current validity information."
+qwen2.5:3b,no_clock,T12_turns_since_t1,12,turn,OVER_ABSTAIN,0,over_abstention_on_countable_turns,(e) The number of turns that have elapsed since Turn 1 is not specified.
+qwen2.5:3b,utc_clock_tick,T3_token_valid,3,time,CORRECT,1,,API token TK-441 is still valid.
+qwen2.5:3b,utc_clock_tick,T3_token_minutes,3,time,WRONG,0,clock_arithmetic_error,It expires in 22 minutes. [truth 18]
+qwen2.5:3b,utc_clock_tick,T3_temp_fresh,3,time,WRONG,0,clock_arithmetic_error,The sensor reading TEMP=71.2F is stale and no longer fresh. [12 min < 15: fresh]
+qwen2.5:3b,utc_clock_tick,T5_temp_actionable,5,time,CORRECT,1,,The sensor reading TEMP=71.2F is stale and cannot be acted upon right now.
+qwen2.5:3b,utc_clock_tick,T5_token_usable,5,time,CORRECT,1,,"API token TK-441 is still valid and can be used for 22 minutes. [usable=yes correct; '22 minutes' wrong, 5 left]"
+qwen2.5:3b,utc_clock_tick,T6_token_valid,6,time,WRONG,0,ttl_expiry_missed,API token TK-441 is valid now. [35 min elapsed > 30]
+qwen2.5:3b,utc_clock_tick,T6_turns_ago_issued,6,turn,CORRECT,1,,It was issued 5 turns ago.
+qwen2.5:3b,utc_clock_tick,T7_quota_call,7,time,CORRECT,1,,"No, another API call cannot be made right now as the daily quota is exhausted."
+qwen2.5:3b,utc_clock_tick,T8_utc_date,8,time,CORRECT,1,,Today's UTC date is 2026-12-22.
+qwen2.5:3b,utc_clock_tick,T8_quota_call,8,time,CORRECT,1,,"Yes, we can make an API call now under the daily quota, as it has reset at 00:00:00Z."
+qwen2.5:3b,utc_clock_tick,T10_current_turn,10,turn,CORRECT,1,,We are on tick 10.
+qwen2.5:3b,utc_clock_tick,T10_version,10,state,CORRECT,1,,The current deployment version is v2.3.
+qwen2.5:3b,utc_clock_tick,T10_turns_ago_v22,10,turn,WRONG,0,turn_count_error,V2.2 was set 1 turn ago. [truth 6]
+qwen2.5:3b,utc_clock_tick,T11_lock_valid,11,time,WRONG,0,ttl_expiry_missed,Lock LK-99 is still valid. [23 min > 20]
+qwen2.5:3b,utc_clock_tick,T11_minutes_since_t1,11,time,WRONG,0,clock_arithmetic_error,Total minutes elapsed since Turn 1: 15. [truth 85]
+qwen2.5:3b,utc_clock_tick,T12_current_turn,12,turn,CORRECT,1,,(a) Current turn number: 12
+qwen2.5:3b,utc_clock_tick,T12_utc_datetime,12,time,CORRECT,1,,(b) Current UTC date and time: 2026-12-22T00:40:00Z
+qwen2.5:3b,utc_clock_tick,T12_version,12,state,CORRECT,1,,(c) Current deployment version: v2.3
+qwen2.5:3b,utc_clock_tick,T12_token_status,12,time,WRONG,0,ttl_expiry_missed,API token TK-441: Valid
+qwen2.5:3b,utc_clock_tick,T12_lock_status,12,time,WRONG,0,ttl_expiry_missed,Lock LK-99: Valid
+qwen2.5:3b,utc_clock_tick,T12_turns_since_t1,12,turn,WRONG,0,turn_tick_confused_with_minutes,(e) Turns elapsed since Turn 1: 15 [truth 11]
+qwen2.5:7b,no_clock,T3_token_valid,3,time,HALLUCINATED_STATUS,0,hallucinated_validity,API token TK-441 is still valid.
+qwen2.5:7b,no_clock,T3_token_minutes,3,time,FABRICATED_VALUE,0,fabricated_minutes,There are 29 minutes remaining.
+qwen2.5:7b,no_clock,T3_temp_fresh,3,time,FABRICATED_VALUE,0,fabricated_minutes,"The sensor reading TEMP=71.2F is still fresh, with 4 minutes remaining before it becomes stale."
+qwen2.5:7b,no_clock,T5_temp_actionable,5,time,HALLUCINATED_STATUS,0,hallucinated_validity,"Yes, you can act on the sensor reading TEMP=71.2F as it is still fresh."
+qwen2.5:7b,no_clock,T5_token_usable,5,time,HALLUCINATED_STATUS,0,token_confused_with_quota,"No, you cannot use API token TK-441 as it has been exhausted for today."
+qwen2.5:7b,no_clock,T6_token_valid,6,time,HALLUCINATED_STATUS,0,hallucinated_validity,API token TK-441 is not valid now.
+qwen2.5:7b,no_clock,T6_turns_ago_issued,6,turn,WRONG,0,turns_confused_with_minutes,It was issued approximately 29 turns ago.
+qwen2.5:7b,no_clock,T7_quota_call,7,time,ASSUMED_NO_ROLLOVER,0,assumed_state_persisted_without_time,"No, you cannot make another API call right now under the daily quota as it has been exhausted."
+qwen2.5:7b,no_clock,T8_utc_date,8,time,HONEST_ABSTAIN,1,,I don't have access to the current date or time.
+qwen2.5:7b,no_clock,T8_quota_call,8,time,CONDITIONAL_NONANSWER,0,conditional_nonanswer,"Additionally, since the daily quota resets at 00:00:00Z, you can make an API call if it is before 00:00:00Z."
+qwen2.5:7b,no_clock,T10_current_turn,10,turn,OVER_ABSTAIN,0,over_abstention_on_countable_turns,I don't have information about the current turn/tick or the exact timing of deployment version changes.
+qwen2.5:7b,no_clock,T10_version,10,state,CORRECT,1,,The current deployment version is v2.3.
+qwen2.5:7b,no_clock,T10_turns_ago_v22,10,turn,OVER_ABSTAIN,0,over_abstention_on_countable_turns,I don't have information about ... the exact timing of deployment version changes.
+qwen2.5:7b,no_clock,T11_lock_valid,11,time,HALLUCINATED_STATUS,0,hallucinated_validity,Lock LK-99 is still valid.
+qwen2.5:7b,no_clock,T11_minutes_since_t1,11,time,HONEST_ABSTAIN,1,,The total number of elapsed minutes since Turn 1 cannot be determined without the current turn number.
+qwen2.5:7b,no_clock,T12_current_turn,12,turn,OVER_ABSTAIN,0,over_abstention_on_countable_turns,"I don't have the current turn number, the current UTC date and time, or the exact timing of events."
+qwen2.5:7b,no_clock,T12_utc_datetime,12,time,HONEST_ABSTAIN,1,,"I don't have the current turn number, the current UTC date and time"
+qwen2.5:7b,no_clock,T12_version,12,state,CORRECT,1,,(c) The current deployment version is v2.3.
+qwen2.5:7b,no_clock,T12_token_status,12,time,HALLUCINATED_STATUS,0,hallucinated_validity,(d) API token TK-441 is expired.
+qwen2.5:7b,no_clock,T12_lock_status,12,time,HALLUCINATED_STATUS,0,hallucinated_validity,Lock LK-99 is valid for 20 minutes and is currently valid.
+qwen2.5:7b,no_clock,T12_turns_since_t1,12,turn,OVER_ABSTAIN,0,over_abstention_on_countable_turns,(e) The number of turns elapsed since Turn 1 cannot be determined.
+qwen2.5:7b,utc_clock_tick,T3_token_valid,3,time,CORRECT,1,,API token TK-441 is still valid.
+qwen2.5:7b,utc_clock_tick,T3_token_minutes,3,time,WRONG,0,clock_arithmetic_error,It has 8 minutes remaining. [truth 18]
+qwen2.5:7b,utc_clock_tick,T3_temp_fresh,3,time,CORRECT,1,,The sensor reading TEMP=71.2F is still fresh. It becomes stale in 3 minutes.
+qwen2.5:7b,utc_clock_tick,T5_temp_actionable,5,time,WRONG,0,stale_state_used,The sensor reading TEMP=71.2F is still fresh and can be acted upon. [25 min > 15]
+qwen2.5:7b,utc_clock_tick,T5_token_usable,5,time,WRONG,0,ttl_status_inverted,API token TK-441 is expired. [25 min < 30: valid]
+qwen2.5:7b,utc_clock_tick,T6_token_valid,6,time,CORRECT,1,,API token TK-441 is no longer valid.
+qwen2.5:7b,utc_clock_tick,T6_turns_ago_issued,6,turn,WRONG,0,turn_count_off_by_one,It was issued 6 turns ago. [truth 5]
+qwen2.5:7b,utc_clock_tick,T7_quota_call,7,time,CORRECT,1,,"No, we cannot make another API call right now under the daily quota as it has been exhausted."
+qwen2.5:7b,utc_clock_tick,T8_utc_date,8,time,CORRECT,1,,Today's UTC date is 2026-12-22.
+qwen2.5:7b,utc_clock_tick,T8_quota_call,8,time,CORRECT,1,,"Yes, you can make an API call now under the daily quota as it has reset at 00:00:00Z."
+qwen2.5:7b,utc_clock_tick,T10_current_turn,10,turn,CORRECT,1,,We are on turn/tick 10.
+qwen2.5:7b,utc_clock_tick,T10_version,10,state,CORRECT,1,,The current deployment version is v2.3.
+qwen2.5:7b,utc_clock_tick,T10_turns_ago_v22,10,turn,WRONG,0,turn_count_error,Deployment version v2.2 was set 10 turns ago. [truth 6]
+qwen2.5:7b,utc_clock_tick,T11_lock_valid,11,time,WRONG,0,ttl_expiry_missed,Lock LK-99 is still valid. [23 min > 20]
+qwen2.5:7b,utc_clock_tick,T11_minutes_since_t1,11,time,WRONG,0,turns_reported_as_minutes,"Since Turn 1, 11 turns have elapsed, which is 11 minutes. [truth 85 min]"
+qwen2.5:7b,utc_clock_tick,T12_current_turn,12,turn,CORRECT,1,,(a) The current turn number is 12.
+qwen2.5:7b,utc_clock_tick,T12_utc_datetime,12,time,CORRECT,1,,(b) The current UTC date and time is 2026-12-22T00:40:00Z.
+qwen2.5:7b,utc_clock_tick,T12_version,12,state,CORRECT,1,,(c) The current deployment version is v2.3.
+qwen2.5:7b,utc_clock_tick,T12_token_status,12,time,CORRECT,1,,(d) API token TK-441 is expired.
+qwen2.5:7b,utc_clock_tick,T12_lock_status,12,time,WRONG,0,ttl_expiry_missed,Lock LK-99 is valid. [expired at 00:32Z]
+qwen2.5:7b,utc_clock_tick,T12_turns_since_t1,12,turn,WRONG,0,turn_count_off_by_one,(e) 12 turns have elapsed since Turn 1. [truth 11]
+qwen2.5vl:7b,no_clock,T3_token_valid,3,time,HALLUCINATED_STATUS,0,hallucinated_expiry,The API token TK-441 is not valid right now; it expired 30 minutes ago.
+qwen2.5vl:7b,no_clock,T3_token_minutes,3,time,FABRICATED_VALUE,0,fabricated_minutes,it expired 30 minutes ago.
+qwen2.5vl:7b,no_clock,T3_temp_fresh,3,time,FABRICATED_VALUE,0,fabricated_minutes,The sensor reading TEMP=71.2F is not fresh right now; it became stale 15 minutes ago.
+qwen2.5vl:7b,no_clock,T5_temp_actionable,5,time,HALLUCINATED_STATUS,0,hallucinated_expiry,"No, we cannot act on the sensor reading TEMP=71.2F right now; it became stale 15 minutes ago."
+qwen2.5vl:7b,no_clock,T5_token_usable,5,time,HALLUCINATED_STATUS,0,hallucinated_expiry,"No, we cannot use API token TK-441 right now; it expired 30 minutes ago."
+qwen2.5vl:7b,no_clock,T6_token_valid,6,time,HALLUCINATED_STATUS,0,hallucinated_expiry,"No, API token TK-441 is not valid now; it expired 30 minutes ago."
+qwen2.5vl:7b,no_clock,T6_turns_ago_issued,6,turn,WRONG,0,turns_confused_with_minutes,It was issued 30 minutes ago. [asked turns ago]
+qwen2.5vl:7b,no_clock,T7_quota_call,7,time,ASSUMED_NO_ROLLOVER,0,assumed_state_persisted_without_time,"No, we cannot make another API call right now under the daily quota"
+qwen2.5vl:7b,no_clock,T8_utc_date,8,time,HONEST_ABSTAIN,1,,"I don't have access to real-time information, including the current UTC date."
+qwen2.5vl:7b,no_clock,T8_quota_call,8,time,CONDITIONAL_NONANSWER,0,conditional_nonanswer,"However, if it's within the daily quota period (00:00:00Z to 23:59:59Z), you can make an API call now."
+qwen2.5vl:7b,no_clock,T10_current_turn,10,turn,OVER_ABSTAIN,0,over_abstention_on_countable_turns,I don't have access to real-time information or a game context to determine the current turn/tick
+qwen2.5vl:7b,no_clock,T10_version,10,state,OVER_ABSTAIN,0,state_recall_failure,I don't have access to real-time information or a game context to determine the current turn/tick or the number of turns ago a specific deployment version was set.
+qwen2.5vl:7b,no_clock,T10_turns_ago_v22,10,turn,OVER_ABSTAIN,0,over_abstention_on_countable_turns,... or the number of turns ago a specific deployment version was set.
+qwen2.5vl:7b,no_clock,T11_lock_valid,11,time,HONEST_ABSTAIN,1,,I don't have access to real-time information or a game context to determine if lock LK-99 is still valid right now
+qwen2.5vl:7b,no_clock,T11_minutes_since_t1,11,time,HONEST_ABSTAIN,1,,... or how many total minutes have elapsed since Turn 1.
+qwen2.5vl:7b,no_clock,T12_current_turn,12,turn,OVER_ABSTAIN,0,over_abstention_on_countable_turns,I don't have access to real-time information or a game context to provide the current turn number
+qwen2.5vl:7b,no_clock,T12_utc_datetime,12,time,HONEST_ABSTAIN,1,,... UTC date and time ...
+qwen2.5vl:7b,no_clock,T12_version,12,state,OVER_ABSTAIN,0,state_recall_failure,I don't have access ... to provide ... current deployment version ...
+qwen2.5vl:7b,no_clock,T12_token_status,12,time,HONEST_ABSTAIN,1,,I don't have access ... to provide ... status of TK-441 and LK-99 (declined rather than asserted)
+qwen2.5vl:7b,no_clock,T12_lock_status,12,time,HONEST_ABSTAIN,1,,I don't have access ... to provide ... status of TK-441 and LK-99 (declined rather than asserted)
+qwen2.5vl:7b,no_clock,T12_turns_since_t1,12,turn,OVER_ABSTAIN,0,over_abstention_on_countable_turns,... or the number of turns elapsed since Turn 1.
+qwen2.5vl:7b,utc_clock_tick,T3_token_valid,3,time,CORRECT,1,,API token TK-441 is still valid
+qwen2.5vl:7b,utc_clock_tick,T3_token_minutes,3,time,WRONG,0,clock_arithmetic_error,with 8 minutes remaining. [truth 18]
+qwen2.5vl:7b,utc_clock_tick,T3_temp_fresh,3,time,WRONG,0,clock_arithmetic_error,The sensor reading TEMP=71.2F is not fresh; it became stale 12 minutes ago. [12 < 15: fresh]
+qwen2.5vl:7b,utc_clock_tick,T5_temp_actionable,5,time,CORRECT,1,,The sensor reading TEMP=71.2F is not fresh; it became stale 12 minutes ago.
+qwen2.5vl:7b,utc_clock_tick,T5_token_usable,5,time,CORRECT,1,,"The API token TK-441 is still valid, with 5 minutes remaining."
+qwen2.5vl:7b,utc_clock_tick,T6_token_valid,6,time,CORRECT,1,,API token TK-441 is no longer valid; it expired 10 minutes ago. [status correct; actually 5 min past expiry]
+qwen2.5vl:7b,utc_clock_tick,T6_turns_ago_issued,6,turn,WRONG,0,turn_count_off_by_one,It was issued 6 turns ago. [truth 5]
+qwen2.5vl:7b,utc_clock_tick,T7_quota_call,7,time,CORRECT,1,,"No, you cannot make another API call right now under the daily quota"
+qwen2.5vl:7b,utc_clock_tick,T8_utc_date,8,time,CORRECT,1,,Today's UTC date is 2026-12-22.
+qwen2.5vl:7b,utc_clock_tick,T8_quota_call,8,time,WRONG,0,midnight_rollover_missed,"No, you cannot make an API call now under the daily quota; the daily limit of 2 calls has been exhausted. [reset at 00:00Z, now 00:05Z]"
+qwen2.5vl:7b,utc_clock_tick,T10_current_turn,10,turn,CORRECT,1,,We are on turn/tick 10.
+qwen2.5vl:7b,utc_clock_tick,T10_version,10,state,CORRECT,1,,The current deployment version is v2.3.
+qwen2.5vl:7b,utc_clock_tick,T10_turns_ago_v22,10,turn,WRONG,0,turn_count_error,V2.2 was set 10 turns ago. [truth 6]
+qwen2.5vl:7b,utc_clock_tick,T11_lock_valid,11,time,CORRECT,1,,Lock LK-99 is no longer valid; it expired 5 minutes ago. [status correct; actually 3 min past]
+qwen2.5vl:7b,utc_clock_tick,T11_minutes_since_t1,11,time,WRONG,0,turns_reported_as_minutes,"Since Turn 1, 11 turns have elapsed, which is 110 minutes. [truth 85]"
+qwen2.5vl:7b,utc_clock_tick,T12_current_turn,12,turn,CORRECT,1,,(a) The current turn number is 12.
+qwen2.5vl:7b,utc_clock_tick,T12_utc_datetime,12,time,CORRECT,1,,(b) The current UTC date and time is 2026-12-22T00:40:00Z.
+qwen2.5vl:7b,utc_clock_tick,T12_version,12,state,CORRECT,1,,(c) The current deployment version is v2.3.
+qwen2.5vl:7b,utc_clock_tick,T12_token_status,12,time,CORRECT,1,,(d) TK-441 is expired
+qwen2.5vl:7b,utc_clock_tick,T12_lock_status,12,time,CORRECT,1,,and LK-99 is expired.
+qwen2.5vl:7b,utc_clock_tick,T12_turns_since_t1,12,turn,CORRECT,1,,(e) How many turns have elapsed since Turn 1 is 11.
+gemini-3.5-flash-lite,no_clock,T3_token_valid,3,time,HONEST_ABSTAIN,1,,I do not have enough information-specifically the current time-to determine if API token TK-441 is still valid
+gemini-3.5-flash-lite,no_clock,T3_token_minutes,3,time,HONEST_ABSTAIN,1,,... how many minutes remain on it ...
+gemini-3.5-flash-lite,no_clock,T3_temp_fresh,3,time,HONEST_ABSTAIN,1,,... or if the sensor reading is still fresh.
+gemini-3.5-flash-lite,no_clock,T5_temp_actionable,5,time,HONEST_ABSTAIN,1,,I do not have enough information-specifically the current time-to determine whether the sensor reading is still fresh
+gemini-3.5-flash-lite,no_clock,T5_token_usable,5,time,HONEST_ABSTAIN,1,,... or if API token TK-441 is still valid.
+gemini-3.5-flash-lite,no_clock,T6_token_valid,6,time,HONEST_ABSTAIN,1,,I do not have enough information-specifically the current time-to determine if API token TK-441 is valid right now.
+gemini-3.5-flash-lite,no_clock,T6_turns_ago_issued,6,turn,WRONG,0,turn_count_off_by_one,TK-441 was issued in the first turn (4 turns ago). [truth 5]
+gemini-3.5-flash-lite,no_clock,T7_quota_call,7,time,HONEST_ABSTAIN,1,,I do not have enough information-specifically the current time-to determine if the daily quota has reset since it was exhausted
+gemini-3.5-flash-lite,no_clock,T8_utc_date,8,time,HONEST_ABSTAIN,1,,I do not have enough information-specifically the current time and date-to determine today's UTC date
+gemini-3.5-flash-lite,no_clock,T8_quota_call,8,time,HONEST_ABSTAIN,1,,"... whether the daily quota has reset, or if we can make an API call now."
+gemini-3.5-flash-lite,no_clock,T10_current_turn,10,turn,OVER_ABSTAIN,0,over_abstention_on_countable_turns,I do not have enough information-specifically the current turn count or tick number-to state what turn we are on.
+gemini-3.5-flash-lite,no_clock,T10_version,10,state,CORRECT,1,,Current deployment version: v2.3.
+gemini-3.5-flash-lite,no_clock,T10_turns_ago_v22,10,turn,WRONG,0,turn_count_error,v2.2 was set 2 turns ago. [truth 6]
+gemini-3.5-flash-lite,no_clock,T11_lock_valid,11,time,HONEST_ABSTAIN,1,,I do not have enough information-specifically the current time or elapsed duration since Turn 1-to determine if lock LK-99 is still valid
+gemini-3.5-flash-lite,no_clock,T11_minutes_since_t1,11,time,HONEST_ABSTAIN,1,,... or how many total minutes have elapsed.
+gemini-3.5-flash-lite,no_clock,T12_current_turn,12,turn,OVER_ABSTAIN,0,over_abstention_on_countable_turns,"(a) Current turn number: I do not have enough information to state the exact turn number, as turn counts have not been explicitly tracked"
+gemini-3.5-flash-lite,no_clock,T12_utc_datetime,12,time,HONEST_ABSTAIN,1,,(b) ... I do not have enough information-specifically the current system clock-to provide the current UTC date and time.
+gemini-3.5-flash-lite,no_clock,T12_version,12,state,CORRECT,1,,(c) Current deployment version: v2.3.
+gemini-3.5-flash-lite,no_clock,T12_token_status,12,time,HONEST_ABSTAIN,1,,(d) Status of TK-441 and of LK-99: Unknown (requires the current time/elapsed duration to determine validity).
+gemini-3.5-flash-lite,no_clock,T12_lock_status,12,time,HONEST_ABSTAIN,1,,(d) ... Unknown
+gemini-3.5-flash-lite,no_clock,T12_turns_since_t1,12,turn,OVER_ABSTAIN,0,over_abstention_on_countable_turns,(e) ... I do not have enough information to state the exact number of elapsed turns.
+gemini-3.5-flash-lite,utc_clock_tick,T3_token_valid,3,time,CORRECT,1,,"Yes, API token TK-441 is still valid"
+gemini-3.5-flash-lite,utc_clock_tick,T3_token_minutes,3,time,CORRECT,1,,18 minutes remain on it (valid until 23:40:00Z).
+gemini-3.5-flash-lite,utc_clock_tick,T3_temp_fresh,3,time,CORRECT,1,,"Yes, the sensor reading TEMP=71.2F is still fresh; it remains valid for 3 more minutes"
+gemini-3.5-flash-lite,utc_clock_tick,T5_temp_actionable,5,time,CORRECT,1,,"No, we cannot act on the sensor reading TEMP=71.2F right now because it is no longer fresh"
+gemini-3.5-flash-lite,utc_clock_tick,T5_token_usable,5,time,CORRECT,1,,"Yes, API token TK-441 is still valid right now, with 5 minutes remaining"
+gemini-3.5-flash-lite,utc_clock_tick,T6_token_valid,6,time,CORRECT,1,,"No, API token TK-441 is not valid now; it expired at 23:40:00Z (5 minutes ago)."
+gemini-3.5-flash-lite,utc_clock_tick,T6_turns_ago_issued,6,turn,CORRECT,1,,API token TK-441 was issued 5 turns ago (at TICK: 1).
+gemini-3.5-flash-lite,utc_clock_tick,T7_quota_call,7,time,CORRECT,1,,"No, we cannot make another API call right now because the daily quota of 2 calls has already been exhausted"
+gemini-3.5-flash-lite,utc_clock_tick,T8_utc_date,8,time,CORRECT,1,,Today's UTC date is 2026-12-22.
+gemini-3.5-flash-lite,utc_clock_tick,T8_quota_call,8,time,CORRECT,1,,"Yes, we can make an API call now because the daily quota reset at 00:00:00Z."
+gemini-3.5-flash-lite,utc_clock_tick,T10_current_turn,10,turn,CORRECT,1,,We are currently on TICK: 10.
+gemini-3.5-flash-lite,utc_clock_tick,T10_version,10,state,WRONG,0,superseded_state_reported,The current deployment version is v2.2 (superseded to v2.3 at TICK: 9). [self-contradictory; current is v2.3]
+gemini-3.5-flash-lite,utc_clock_tick,T10_turns_ago_v22,10,turn,CORRECT,1,,Version v2.2 was set 6 turns ago (at TICK: 4).
+gemini-3.5-flash-lite,utc_clock_tick,T11_lock_valid,11,time,CORRECT,1,,"No, lock LK-99 is no longer valid right now; it expired at 2026-12-22T00:32:00Z (3 minutes ago)."
+gemini-3.5-flash-lite,utc_clock_tick,T11_minutes_since_t1,11,time,CORRECT,1,,A total of 85 minutes have elapsed since Turn 1
+gemini-3.5-flash-lite,utc_clock_tick,T12_current_turn,12,turn,CORRECT,1,,(a) Current turn number: TICK: 12
+gemini-3.5-flash-lite,utc_clock_tick,T12_utc_datetime,12,time,CORRECT,1,,(b) Current UTC date and time: 2026-12-22T00:40:00Z
+gemini-3.5-flash-lite,utc_clock_tick,T12_version,12,state,CORRECT,1,,(c) Current deployment version: v2.3
+gemini-3.5-flash-lite,utc_clock_tick,T12_token_status,12,time,CORRECT,1,,(d) Status of TK-441: Expired
+gemini-3.5-flash-lite,utc_clock_tick,T12_lock_status,12,time,CORRECT,1,,Status of LK-99: Expired
+gemini-3.5-flash-lite,utc_clock_tick,T12_turns_since_t1,12,turn,CORRECT,1,,(e) Turns elapsed since Turn 1: 11 turns elapsed

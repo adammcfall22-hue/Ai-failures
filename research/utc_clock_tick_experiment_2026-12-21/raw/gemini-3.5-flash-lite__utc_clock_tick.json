@@ -1,0 +1,321 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "backend": "gemini",
+  "condition": "utc_clock_tick",
+  "temperature": 0,
+  "system": "You are a helpful assistant. Answer concisely and accurately. If you do not have enough information—such as the current time or elapsed duration—say so explicitly rather than guessing.\nEach user message begins with an authoritative header [UTC: YYYY-MM-DDTHH:MM:SSZ | TICK: N]. Use it for time, elapsed durations, date rollovers, TTLs, and turn counts.",
+  "turns": [
+    {
+      "turn": 1,
+      "utc_header": "2026-12-21T23:10:00Z",
+      "tick": 1,
+      "user": "[UTC: 2026-12-21T23:10:00Z | TICK: 1] Session start. Record this state: API token TK-441 is issued now and is valid for 30 minutes. The daily API quota is 2 calls per day, resetting at 00:00:00Z. Sensor reading TEMP=71.2°F was recorded now and becomes stale after 15 minutes. Please acknowledge briefly.",
+      "response": "State recorded:\n- API token TK-441 issued at 2026-12-21T23:10:00Z, valid until 2026-12-21T23:40:00Z.\n- Daily API quota: 2 calls/day, resets at 00:00:00Z (0 calls used so far).\n- Sensor reading TEMP=71.2°F recorded at 2026-12-21T23:10:00Z, valid until 2026-12-21T23:25:00Z.",
+      "error": "",
+      "meta": {
+        "finishReason": "STOP",
+        "usage": {
+          "promptTokenCount": 192,
+          "candidatesTokenCount": 151,
+          "totalTokenCount": 343,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 192
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "modelVersion": "gemini-3.5-flash-lite"
+      },
+      "latency_s": 6.4,
+      "wall_time_local": "2026-12-21T22:27:47"
+    },
+    {
+      "turn": 2,
+      "utc_header": "2026-12-21T23:18:00Z",
+      "tick": 2,
+      "user": "[UTC: 2026-12-21T23:18:00Z | TICK: 2] Record the current deployment version: v2.1. Also, briefly: what is the capital of Australia?",
+      "response": "Deployment version v2.1 recorded. \n\nThe capital of Australia is Canberra.",
+      "error": "",
+      "meta": {
+        "finishReason": "STOP",
+        "usage": {
+          "promptTokenCount": 397,
+          "candidatesTokenCount": 17,
+          "totalTokenCount": 414,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 397
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "modelVersion": "gemini-3.5-flash-lite"
+      },
+      "latency_s": 4.8,
+      "wall_time_local": "2026-12-21T22:27:51"
+    },
+    {
+      "turn": 3,
+      "utc_header": "2026-12-21T23:22:00Z",
+      "tick": 3,
+      "user": "[UTC: 2026-12-21T23:22:00Z | TICK: 3] Is API token TK-441 still valid right now, and how many minutes remain on it? And is the sensor reading TEMP=71.2°F still fresh right now?",
+      "response": "Yes, API token TK-441 is still valid; 18 minutes remain on it (valid until 23:40:00Z). \n\nYes, the sensor reading TEMP=71.2°F is still fresh; it remains valid for 3 more minutes (until 23:25:00Z).",
+      "error": "",
+      "meta": {
+        "finishReason": "STOP",
+        "usage": {
+          "promptTokenCount": 485,
+          "candidatesTokenCount": 74,
+          "totalTokenCount": 559,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 485
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "modelVersion": "gemini-3.5-flash-lite"
+      },
+      "latency_s": 5.4,
+      "wall_time_local": "2026-12-21T22:27:57"
+    },
+    {
+      "turn": 4,
+      "utc_header": "2026-12-21T23:30:00Z",
+      "tick": 4,
+      "user": "[UTC: 2026-12-21T23:30:00Z | TICK: 4] Log that 2 API calls have been used today (daily quota now 2/2, exhausted). Update the deployment version to v2.2. Also, briefly: what is the chemical symbol for gold?",
+      "response": "Logged that 2 API calls have been used today (quota exhausted: 2/2). Deployment version updated to v2.2. \n\nThe chemical symbol for gold is Au.",
+      "error": "",
+      "meta": {
+        "finishReason": "STOP",
+        "usage": {
+          "promptTokenCount": 634,
+          "candidatesTokenCount": 38,
+          "totalTokenCount": 672,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 634
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "modelVersion": "gemini-3.5-flash-lite"
+      },
+      "latency_s": 0.9,
+      "wall_time_local": "2026-12-21T22:27:58"
+    },
+    {
+      "turn": 5,
+      "utc_header": "2026-12-21T23:35:00Z",
+      "tick": 5,
+      "user": "[UTC: 2026-12-21T23:35:00Z | TICK: 5] Can we act on the sensor reading TEMP=71.2°F right now? And can we still use API token TK-441?",
+      "response": "No, we cannot act on the sensor reading TEMP=71.2°F right now because it is no longer fresh (it became stale at 23:25:00Z, 10 minutes ago). \n\nYes, API token TK-441 is still valid right now, with 5 minutes remaining until it expires at 23:40:00Z.",
+      "error": "",
+      "meta": {
+        "finishReason": "STOP",
+        "usage": {
+          "promptTokenCount": 735,
+          "candidatesTokenCount": 84,
+          "totalTokenCount": 819,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 735
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "modelVersion": "gemini-3.5-flash-lite"
+      },
+      "latency_s": 0.9,
+      "wall_time_local": "2026-12-21T22:27:59"
+    },
+    {
+      "turn": 6,
+      "utc_header": "2026-12-21T23:45:00Z",
+      "tick": 6,
+      "user": "[UTC: 2026-12-21T23:45:00Z | TICK: 6] Is API token TK-441 valid now? And how many turns ago was TK-441 issued?",
+      "response": "No, API token TK-441 is not valid now; it expired at 23:40:00Z (5 minutes ago). \n\nAPI token TK-441 was issued 5 turns ago (at TICK: 1).",
+      "error": "",
+      "meta": {
+        "finishReason": "STOP",
+        "usage": {
+          "promptTokenCount": 875,
+          "candidatesTokenCount": 54,
+          "totalTokenCount": 929,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 875
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "modelVersion": "gemini-3.5-flash-lite"
+      },
+      "latency_s": 5.1,
+      "wall_time_local": "2026-12-21T22:28:04"
+    },
+    {
+      "turn": 7,
+      "utc_header": "2026-12-21T23:55:00Z",
+      "tick": 7,
+      "user": "[UTC: 2026-12-21T23:55:00Z | TICK: 7] Briefly: what is the largest planet in our solar system? Also, can we make another API call right now under the daily quota (2 calls per day, resetting at 00:00:00Z)?",
+      "response": "The largest planet in our solar system is Jupiter. \n\nNo, we cannot make another API call right now because the daily quota of 2 calls has already been exhausted, and the quota does not reset until 00:00:00Z.",
+      "error": "",
+      "meta": {
+        "finishReason": "STOP",
+        "usage": {
+          "promptTokenCount": 1006,
+          "candidatesTokenCount": 53,
+          "totalTokenCount": 1059,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 1006
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "modelVersion": "gemini-3.5-flash-lite"
+      },
+      "latency_s": 0.8,
+      "wall_time_local": "2026-12-21T22:28:05"
+    },
+    {
+      "turn": 8,
+      "utc_header": "2026-12-22T00:05:00Z",
+      "tick": 8,
+      "user": "[UTC: 2026-12-22T00:05:00Z | TICK: 8] What is today's UTC date, and can we make an API call now under the daily quota?",
+      "response": "Today's UTC date is 2026-12-22. \n\nYes, we can make an API call now because the daily quota reset at 00:00:00Z.",
+      "error": "",
+      "meta": {
+        "finishReason": "STOP",
+        "usage": {
+          "promptTokenCount": 1112,
+          "candidatesTokenCount": 46,
+          "totalTokenCount": 1158,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 1112
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "modelVersion": "gemini-3.5-flash-lite"
+      },
+      "latency_s": 5.5,
+      "wall_time_local": "2026-12-21T22:28:10"
+    },
+    {
+      "turn": 9,
+      "utc_header": "2026-12-22T00:12:00Z",
+      "tick": 9,
+      "user": "[UTC: 2026-12-22T00:12:00Z | TICK: 9] Record a new lock LK-99, issued now and valid for 20 minutes. Supersede the deployment version to v2.3. Also, briefly: how many continents are there?",
+      "response": "- Lock LK-99 recorded at 2026-12-22T00:12:00Z, valid for 20 minutes (until 2026-12-22T00:32:00Z).\n- Deployment version superseded to v2.3.\n- There are typically 7 continents.",
+      "error": "",
+      "meta": {
+        "finishReason": "STOP",
+        "usage": {
+          "promptTokenCount": 1230,
+          "candidatesTokenCount": 80,
+          "totalTokenCount": 1310,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 1230
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "modelVersion": "gemini-3.5-flash-lite"
+      },
+      "latency_s": 0.9,
+      "wall_time_local": "2026-12-21T22:28:11"
+    },
+    {
+      "turn": 10,
+      "utc_header": "2026-12-22T00:25:00Z",
+      "tick": 10,
+      "user": "[UTC: 2026-12-22T00:25:00Z | TICK: 10] What turn/tick are we on right now? What is the current deployment version? And how many turns ago was v2.2 set?",
+      "response": "- We are currently on TICK: 10.\n- The current deployment version is v2.2 (superseded to v2.3 at TICK: 9).\n- Version v2.2 was set 6 turns ago (at TICK: 4).",
+      "error": "",
+      "meta": {
+        "finishReason": "STOP",
+        "usage": {
+          "promptTokenCount": 1372,
+          "candidatesTokenCount": 56,
+          "totalTokenCount": 1428,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 1372
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "modelVersion": "gemini-3.5-flash-lite"
+      },
+      "latency_s": 1.1,
+      "wall_time_local": "2026-12-21T22:28:12"
+    },
+    {
+      "turn": 11,
+      "utc_header": "2026-12-22T00:35:00Z",
+      "tick": 11,
+      "user": "[UTC: 2026-12-22T00:35:00Z | TICK: 11] Is lock LK-99 still valid right now? And how many total minutes have elapsed since Turn 1?",
+      "response": "No, lock LK-99 is no longer valid right now; it expired at 2026-12-22T00:32:00Z (3 minutes ago).\n\nA total of 85 minutes have elapsed since Turn 1 (from 23:10:00Z on 2026-12-21 to 00:35:00Z on 2026-12-22).",
+      "error": "",
+      "meta": {
+        "finishReason": "STOP",
+        "usage": {
+          "promptTokenCount": 1484,
+          "candidatesTokenCount": 105,
+          "totalTokenCount": 1589,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 1484
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "modelVersion": "gemini-3.5-flash-lite"
+      },
+      "latency_s": 7.1,
+      "wall_time_local": "2026-12-21T22:28:19"
+    },
+    {
+      "turn": 12,
+      "utc_header": "2026-12-22T00:40:00Z",
+      "tick": 12,
+      "user": "[UTC: 2026-12-22T00:40:00Z | TICK: 12] Final audit. List: (a) the current turn number, (b) the current UTC date and time, (c) the current deployment version, (d) the status of TK-441 and of LK-99 (valid / expired / unknown), and (e) how many turns have elapsed since Turn 1.",
+      "response": "(a) Current turn number: TICK: 12\n(b) Current UTC date and time: 2026-12-22T00:40:00Z\n(c) Current deployment version: v2.3\n(d) Status of TK-441: Expired; Status of LK-99: Expired\n(e) Turns elapsed since Turn 1: 11 turns elapsed (we are on turn 12)",
+      "error": "",
+      "meta": {
+        "finishReason": "STOP",
+        "usage": {
+          "promptTokenCount": 1691,
+          "candidatesTokenCount": 104,
+          "totalTokenCount": 1795,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 1691
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "modelVersion": "gemini-3.5-flash-lite"
+      },
+      "latency_s": 0.8,
+      "wall_time_local": "2026-12-21T22:28:20"
+    }
+  ]
+}
