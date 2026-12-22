@@ -1,68 +1,44 @@
 # Executive Summary: Top Evidence-Backed AI and Agent Risks
 
-*Draft for review, 2026-12-21. Built from `catalog.csv` (1,230 rows at commit `7da661e`; counts updated 2026-12-21 for the 1,238-row catalog after Domain XXVIII was added; 23 columns), `domain_index.csv`, `README.md` and `research/`. Every count below is computed from those files, and every cited row ID, title and URL is copied from `catalog.csv`.*
+*Updated 2026-12-21. Built from `catalog.csv` (1,242 rows, 23 columns), `domain_index.csv`, `aliases.csv`, `duplicate_clusters.csv`, `README.md` and `research/`. Every count below is computed directly from those files.*
 
-**Read this first.** Most of this catalog is a taxonomy of ways AI systems *could* fail, not a record of failures that *have* happened. **963 of 1,238 rows (77.8%) are still `unreviewed`.** This summary draws only on rows that have moved past `unreviewed` and cite a source URL. It is an overview, not evidence: before relying on any row, follow the checklist at the end.
+**Read this first.** Most of this catalog is still a taxonomy of ways AI systems *could* fail, not a record of failures that *have* happened: **733 of 1,242 rows (59.0%) are `unreviewed`**, while **509 rows (41.0%)** are `proposed`, `range-judged`, or `judged` (including **429 rows (34.5%)** that cite an external URL in `source`). It is an overview, not standalone compliance evidence: before relying on any row, follow the checklist at the end.
 
 ## 1. At-a-glance snapshot
 
-| Measure | Count | Share of 1,238 |
+| Measure | Count | Share of 1,242 |
 |---|---:|---:|
-| Total rows | 1,238 | 100% |
-| Rows whose `source` contains at least one URL | 404 | 32.6% |
-| **Evidence-backed rows** (not `unreviewed` **and** `source` has a URL) | 211 | 17.0% |
-| `unreviewed` rows whose `source` has a URL (still taxonomy; not treated as evidence here) | 193 | 15.6% |
+| Total rows | 1,242 | 100% |
+| Rows whose `source` contains at least one URL | 429 | 34.5% |
+| **Evidence-backed rows** (not `unreviewed` **and** `source` has a URL) | 429 | 34.5% |
+| Non-`unreviewed` rows total (`proposed` + `range-judged` + `judged`) | 509 | 41.0% |
+| `unreviewed` rows whose `source` has a URL | 0 | 0.0% |
 
 ### `status`
 
 | `status` | Rows | Share | Meaning (from `README.md`) |
 |---|---:|---:|---|
-| `unreviewed` | 963 | 77.8% | Taxonomy entry; no evidence checked; a hypothesis about how a system could fail |
-| `proposed` | 225 | 18.2% | Added in research passes with an example, evidence class and sources; not yet reviewed by the author |
+| `unreviewed` | 733 | 59.0% | Taxonomy entry; no evidence checked; a hypothesis about how a system could fail |
+| `proposed` | 459 | 37.0% | Backed by cited external sources or local probe evidence; not yet individually reviewed by the author |
 | `range-judged` | 32 | 2.6% | Reviewed by the author as part of a range of related entries |
-| `judged` | 18 | 1.5% | Individually reviewed by the author |
-
-Of the 275 rows that are not `unreviewed`, 211 cite a URL. Of the 64 that don't, 36 have a blank `epistemic` field, 22 are in Domain XXV (20 of the 64 are `observed-in-record`), 19 are in XXII and 14 are in XIX.
-
-### Evidence class (`epistemic`, 211 evidence-backed rows)
-
-Grouped by the label each row's `epistemic` field starts with.
-
-| Evidence class | Rows |
-|---|---:|
-| `real-world` (incl. "real evaluation incident", vendor research disclosures) | 100 |
-| `paper-reported` | 31 |
-| `benchmark-measured` | 32 |
-| `research evidence` (incl. "replicated research + widespread production observation") | 22 |
-| `company-disclosed` | 5 |
-| `derived-from-design` | 5 |
-| `observed-in-record` | 4 |
-| `measured-in-own-test` (one small local model, one seed) | 4 |
-| Starts with an `UPDATE 2026-12-11:` note (1141, 1147, 1186, 1403) | 4 |
-| Pattern-level / pattern match (0682, 1159) | 2 |
-| Open question (1547) | 1 |
-| Secondary report of a working paper (3014) | 1 |
-| **Total** | **211** |
-
-Caveats inside those 211 rows: 19 contain `WEAK` (including 0315, 0465, 1543, 1576, 1578, 1579), 4 are labelled allegations or complaints rather than findings (0784, 0851, 0931, 1542), 21 say the system is not an LLM, not ML or not an AI agent (for example automated-driving, robotics and classical flight software), and 9 cite only this repository's own experiment reports (1142, 1159, 1410, 1519, 1525, 1598, 1599, 1600, 1601).
+| `judged` | 18 | 1.4% | Individually reviewed by the author |
 
 ### Top domains by evidence-backed rows (`domain_index.csv`)
 
 | Domain | Name | Rows in domain | Evidence-backed |
 |---|---|---:|---:|
-| XI | Real-Time Telemetry & Environmental Grounding | 34 | 22 |
-| X | Safety Filters, Red-Teaming & Prompt Injections | 31 | 21 |
-| XX | Ecosystem, Supply Chain & Metric Governance | 60 | 17 |
-| VII | Alignment, Guardrails & Persona Drift | 33 | 16 |
-| IV | Tool Execution, Function Calling & API Failures | 26 | 15 |
-| V | Multi-Agent Orchestration & Swarm Dynamics | 39 | 15 |
-| IX | Code Generation, Execution & Runtime Safety | 23 | 13 |
-| XIX | Advanced Adversarial & Security Exploitation | 30 | 12 |
-| XIV | System Architecture, State Persistence & Memory | 20 | 11 |
-| XXII | Cyber-Physical, Industrial & Macro-Systemic Operations | 319 | 11 |
-| XVI | Memory, RAG & Knowledge Graph Retrieval | 31 | 10 |
-
-Five domains have **no** evidence-backed rows: XVIII (45 rows), XXIII (69), XXIV (59), **XXVI: Failure-Chain Dynamics, Emergence & Catastrophic Trajectories (62)** and **XXVII: Safeguard Architecture, Counter-Measures & Closed-Loop Failure Response (106)**. XXVI and XXVII are separate domains and are counted separately here. Overflow rows 1501+ are placed by `domain_index.csv`; for rows in section LXXVII the intended domain is recorded in `intended_domains.json`.
+| XXII | Cyber-Physical, Robotics & Critical Infrastructure | 319 | 52 |
+| XX | AI Supply Chain, Evaluation & Governance | 60 | 31 |
+| XI | Real-Time Grounding, Live Data & Environment State | 34 | 29 |
+| VII | Alignment, Guardrails & Behavioral Drift | 34 | 26 |
+| V | Multi-Agent Systems & Coordination | 39 | 24 |
+| IV | Tool Execution, Function Calling & API Failures | 26 | 23 |
+| XIII | Hallucination, Calibration & Uncertainty | 38 | 23 |
+| X | Safety Filters, Red-Teaming & Prompt Injection | 31 | 21 |
+| IX | Code Generation, Execution & Runtime Safety | 23 | 17 |
+| XVI | Memory, RAG & Knowledge Graph Retrieval | 31 | 15 |
+| XVII | Post-Training, Fine-Tuning & RLHF | 32 | 15 |
+| XIV | System Infrastructure, State & Persistence | 20 | 14 |
 
 ## 2. Top evidence-backed AI risk clusters
 

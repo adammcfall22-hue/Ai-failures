@@ -143,3 +143,6 @@ Ids follow the Master Domain Index (`master_domain_index.md`). Domain I is 0001â
 
 ## 2026-12-21 update (Duplicate cluster cross-links & 57 verified primary references)
 - Added `duplicate_clusters.csv` (61 audited clusters, 133 rows) and `research/crosslink_and_refs_2026-12-21/`, applied 178 bidirectional `related` links across 122 rows, and appended dated `UPDATE 2026-12-21:` notes from 57 live-verified primary references to 60 `unreviewed` rows (144 rows updated total; `status` and `result` untouched).
+
+## 2026-12-21 update (Status promotion & refreshed catalog stats)
+- Promoted 230 evidenced `unreviewed` rows (with verified external URLs or probe evidence) to `proposed` (`result` and all other columns untouched). `catalog.csv` (**1,242 rows**) is now **59.0% `unreviewed` (733)** and **41.0% evidenced/reviewed (509: 459 `proposed`, 32 `range-judged`, 18 `judged`; 429 with external URLs in `source`)**. Refreshed `EXECUTIVE_SUMMARY.md` accordingly.
