@@ -12,13 +12,13 @@ A catalog of AI, LLM and agent failure modes, organized by Adam McFall's Master 
 
 Most of this catalog is a **taxonomy**: named failure modes that have not yet been checked against evidence. A smaller set of rows is **evidence-backed**, meaning it cites real incidents, papers or benchmarks with source links. Use the `status`, `epistemic` and `source` columns to tell them apart, and don't treat an unreviewed row as a documented fact.
 
-As of this commit there are 1,251 rows. 458 of them cite at least one external (non-repo) source URL (all non-`unreviewed`), and 28 more are backed only by local repo probe runs.
+As of this commit there are 1,251 rows. 460 of them cite at least one external (non-repo) source URL (all non-`unreviewed`), and 28 more are backed only by local repo probe runs.
 
 ### `status`
 | Value | Rows | Meaning |
 |---|---|---|
-| `unreviewed` | 703 | A taxonomy entry with an id, section, title and description only. It was imported from the author's working lists. No evidence has been checked, and the description is a hypothesis about how a system *could* fail, not a claim that it has. |
-| `proposed` | 498 | Added or promoted during research passes—primarily backed by opened external source URLs (434 rows) or local repo probe runs (26 rows), alongside 38 earlier research/example entries without an external URL. Not yet individually reviewed by the author. |
+| `unreviewed` | 701 | A taxonomy entry with an id, section, title and description only. It was imported from the author's working lists. No evidence has been checked, and the description is a hypothesis about how a system *could* fail, not a claim that it has. |
+| `proposed` | 500 | Added or promoted during research passes—primarily backed by opened external source URLs (436 rows) or local repo probe runs (26 rows), alongside 38 earlier research/example entries without an external URL. Not yet individually reviewed by the author. |
 | `range-judged` | 32 | Reviewed by the author as part of a range of related entries. |
 | `judged` | 18 | Individually reviewed by the author. |
 
@@ -44,14 +44,14 @@ Some rows describe non-AI automation (for example the 2010 Flash Crash, Boeing's
 | Definition / structural | `chain-step` | 40 | One step in the author's central failure chain (`2881`–`2920`). `related` links the previous and next steps. |
 | Definition / structural | `open-question` | 1 | An open technical question, not a reported failure (`1547`). |
 | Definition / structural | `absence-consequence` | 1 | A consequence of an architectural absence, not a model failure (`1564`). |
-| Hypothesis | `hypothesis` | 591 | An unreviewed taxonomy failure hypothesis: a way a system *could* fail, with no outside evidence attached yet. All are `unreviewed`. |
+| Hypothesis | `hypothesis` | 589 | An unreviewed taxonomy failure hypothesis: a way a system *could* fail, with no outside evidence attached yet. All are `unreviewed`. |
 | Hypothesis | `meta-failure` | 2 | An unreviewed hypothesis about a failure in how failures are recognised or handled (`2851`, `2863`). |
-| Evidenced failure mode / example | `failure` | 536 | A failure mode with documented incidents, papers, reports or empirical probe examples (486 `proposed`, 32 `range-judged`, 18 `judged`). |
+| Evidenced failure mode / example | `failure` | 538 | A failure mode with documented incidents, papers, reports or empirical probe examples (488 `proposed`, 32 `range-judged`, 18 `judged`). |
 
-Totals: **122 requirements and definitions** (80 requirements + 42 definition/structural), **593 hypotheses** (591 + 2), and **536 evidenced failure modes / examples**. `kind` describes the entry type; `status` describes its review state. Filter on both.
+Totals: **122 requirements and definitions** (80 requirements + 42 definition/structural), **591 hypotheses** (589 + 2), and **538 evidenced failure modes / examples**. `kind` describes the entry type; `status` describes its review state. Filter on both.
 
 ### Other columns
-- `example`, `source`: the cited incident and its URLs, separated by ` ; `. `source` holds outside evidence only. It is empty on all 703 `unreviewed` rows, and where a row came from the author's original list, that provenance is recorded in `epistemic` as `Provenance: Consolidated AI Failure Catalog (original list), item <N>`.
+- `example`, `source`: the cited incident and its URLs, separated by ` ; `. `source` holds outside evidence only. It is empty on all 701 `unreviewed` rows, and where a row came from the author's original list, that provenance is recorded in `epistemic` as `Provenance: Consolidated AI Failure Catalog (original list), item <N>`.
 - `generator`, `locus`, `testable`, `target`, `probe`, `result`, `date`, `acceptance_test`: fields from the author's own experiments on a toy model ("Oto"). They are blank on most rows.
 - `structural_cause`, `correction_type`, `correction_mechanism`: an analysis of why the failure happens and what kind of fix addresses it.
 
@@ -180,4 +180,4 @@ Ids follow the Master Domain Index (`master_domain_index.md`). Domain I is 0001�
 
 ## 2026-12-21 update (Unreviewed-row review batch)
 - Promoted 15 evidenced `unreviewed` rows to `proposed` `failure` with verified external sources: `0157`, `1005`, `1086`, `1087`, `1089`, `1091`, `1092`, `1094`, `1096`, `1098`, `1103`, `1104`, `1105`, `1190`, `1327`. Kept `1095`, `1099`, `1102` and `1181` `unreviewed`; `1102` stays distinct from `0159`/`1410`. `1005` and `1396` are not exact copies and stay separate rows, with scope notes: `1005` is the general cache-invalidation category and `1396` the in-memory case (`1396` remains `unreviewed`).
-- Across **1,251** rows: **703 `unreviewed` (56.2%)**, **498 `proposed` (39.8%)**, **32 `range-judged` (2.6%)**, **18 `judged` (1.4%)**; **458 (36.6%)** cite an external non-repo URL.
+- Across **1,251** rows: **701 `unreviewed` (56.0%)**, **500 `proposed` (40.0%)**, **32 `range-judged` (2.6%)**, **18 `judged` (1.4%)**; **460 (36.8%)** cite an external non-repo URL.
