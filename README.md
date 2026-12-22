@@ -12,13 +12,13 @@ A catalog of AI, LLM and agent failure modes, organized by Adam McFall's Master 
 
 Most of this catalog is a **taxonomy**: named failure modes that have not yet been checked against evidence. A smaller set of rows is **evidence-backed**, meaning it cites real incidents, papers or benchmarks with source links. Use the `status`, `epistemic` and `source` columns to tell them apart, and don't treat an unreviewed row as a documented fact.
 
-As of this commit there are 1,247 rows. 439 of them cite at least one external (non-repo) source URL (all non-`unreviewed`), and 28 more are backed only by local repo probe runs.
+As of this commit there are 1,250 rows. 442 of them cite at least one external (non-repo) source URL (all non-`unreviewed`), and 28 more are backed only by local repo probe runs.
 
 ### `status`
 | Value | Rows | Meaning |
 |---|---|---|
 | `unreviewed` | 718 | A taxonomy entry with an id, section, title and description only. It was imported from the author's working lists. No evidence has been checked, and the description is a hypothesis about how a system *could* fail, not a claim that it has. |
-| `proposed` | 479 | Added or promoted during research passes—primarily backed by opened external source URLs (415 rows) or local repo probe runs (26 rows), alongside 38 earlier research/example entries without an external URL. Not yet individually reviewed by the author. |
+| `proposed` | 482 | Added or promoted during research passes—primarily backed by opened external source URLs (418 rows) or local repo probe runs (26 rows), alongside 38 earlier research/example entries without an external URL. Not yet individually reviewed by the author. |
 | `range-judged` | 32 | Reviewed by the author as part of a range of related entries. |
 | `judged` | 18 | Individually reviewed by the author. |
 
@@ -34,7 +34,7 @@ It names the evidence class first, followed by caveats such as a single source, 
 Some rows describe non-AI automation (for example the 2010 Flash Crash, Boeing's MCAS system, or spacecraft guidance software). They're included because they show the same structural failure, and their `epistemic` field says they aren't AI. Lawsuit-based rows are labelled as allegations, not findings of fact.
 
 ### `kind`
-`kind` says what type of entry a row is: a **requirement or definition**, a **hypothesis**, or an **evidenced failure mode / example**. Every one of the 1,247 rows now has a `kind`. The 300 existing values were kept as they were; the 947 blank ones were filled on 2026-12-21.
+`kind` says what type of entry a row is: a **requirement or definition**, a **hypothesis**, or an **evidenced failure mode / example**. Every one of the 1,250 rows now has a `kind`. The 300 existing values were kept as they were; the 947 blank ones were filled on 2026-12-21.
 
 | Category | `kind` | Rows | Meaning |
 |---|---|---|---|
@@ -46,9 +46,9 @@ Some rows describe non-AI automation (for example the 2010 Flash Crash, Boeing's
 | Definition / structural | `absence-consequence` | 1 | A consequence of an architectural absence, not a model failure (`1564`). |
 | Hypothesis | `hypothesis` | 606 | An unreviewed taxonomy failure hypothesis: a way a system *could* fail, with no outside evidence attached yet. All are `unreviewed`. |
 | Hypothesis | `meta-failure` | 2 | An unreviewed hypothesis about a failure in how failures are recognised or handled (`2851`, `2863`). |
-| Evidenced failure mode / example | `failure` | 517 | A failure mode with documented incidents, papers, reports or empirical probe examples (467 `proposed`, 32 `range-judged`, 18 `judged`). |
+| Evidenced failure mode / example | `failure` | 520 | A failure mode with documented incidents, papers, reports or empirical probe examples (470 `proposed`, 32 `range-judged`, 18 `judged`). |
 
-Totals: **122 requirements and definitions** (80 requirements + 42 definition/structural), **608 hypotheses** (606 + 2), and **517 evidenced failure modes / examples**. `kind` describes the entry type; `status` describes its review state. Filter on both.
+Totals: **122 requirements and definitions** (80 requirements + 42 definition/structural), **608 hypotheses** (606 + 2), and **520 evidenced failure modes / examples**. `kind` describes the entry type; `status` describes its review state. Filter on both.
 
 ### Other columns
 - `example`, `source`: the cited incident and its URLs, separated by ` ; `. `source` holds outside evidence only. It is empty on all 718 `unreviewed` rows, and where a row came from the author's original list, that provenance is recorded in `epistemic` as `Provenance: Consolidated AI Failure Catalog (original list), item <N>`.
@@ -57,7 +57,7 @@ Totals: **122 requirements and definitions** (80 requirements + 42 definition/st
 
 ## What this is not
 
-- **Not a quick executive summary of top AI risks.** `catalog.csv` is dense and metadata-heavy by design: 1,247 rows across 23 columns, most of them taxonomy entries rather than documented incidents. For a scannable overview of the top evidence-backed risks, read [EXECUTIVE_SUMMARY.md](EXECUTIVE_SUMMARY.md) instead of the raw catalog.
+- **Not a quick executive summary of top AI risks.** `catalog.csv` is dense and metadata-heavy by design: 1,250 rows across 23 columns, most of them taxonomy entries rather than documented incidents. For a scannable overview of the top evidence-backed risks, read [EXECUTIVE_SUMMARY.md](EXECUTIVE_SUMMARY.md) instead of the raw catalog.
 - **Not standalone compliance or audit evidence.** No entry can be cited as compliance or audit proof on its own. Before relying on a row, follow its cited `source` URLs, check its `status` and the caveats in `epistemic` (including `WEAK:` evidence, non-AI analogies such as automated-driving, robotics or classical software incidents, and lawsuit or complaint allegations that are not findings of fact), and independently verify the underlying records. The audit-verification checklist is in [EXECUTIVE_SUMMARY.md](EXECUTIVE_SUMMARY.md#4-how-to-verify-a-row-for-audit-or-compliance-use).
 
 ## Ids and domains
@@ -169,3 +169,7 @@ Ids follow the Master Domain Index (`master_domain_index.md`). Domain I is 0001�
 ## 2026-12-21 update (Catalog hygiene sweep & `kind` entry-type tagging)
 - Moved the original-list provenance out of `source` on the last 72 `proposed` rows into `epistemic` (**0 / 1,247** rows now cite the original list in `source`; 439 still cite external non-repo URLs), and made all 421 one-way `related` links symmetric.
 - Filled `kind` on all 1,247 rows so each entry is marked as a requirement or definition, a hypothesis, or an evidenced failure mode (see [`kind`](#kind) above and section 2.6 of [DOMAIN_BOUNDARIES.md](DOMAIN_BOUNDARIES.md)): 80 requirements, 42 definitions / structural, 608 hypotheses, 517 evidenced failure modes / examples. `status` and `result` were not changed.
+
+## 2026-12-21 update (Three externally backed gap rows `3025`–`3027`)
+- Appended 3 `proposed` `failure` rows backed only by live-verified external primary literature and standards: `3025` *Prompt Instructions Mistaken for Enforced Runtime Mechanisms* (Domain X), `3026` *Format-Compliance Theater (Structural Checklist Gaming)* (Domain XX), and `3027` *Self-Graded Reliability Metrics (Unverified Self-Evaluation)* (Domain XX). `result` is empty on all three; symmetric `related` links were added on 15 existing rows (only their `related` cells changed). Recorded the domains in `intended_domains.json`, rebuilt `domain_index.csv` (1,250 rows, 0 disagreements), and added the 3 rows to `aliases.csv`.
+- Across **1,250** rows: **718 `unreviewed` (57.4%)**, **482 `proposed` (38.6%)**, **32 `range-judged` (2.6%)**, **18 `judged` (1.4%)**; **442 (35.4%)** cite an external non-repo URL.

@@ -1246,3 +1246,6 @@ id,domain_numeral,domain_name,csv_section,section_matches_index,note
 3022,XIII,"Hallucination, Calibration & Uncertainty","XIII: HALLUCINATION, CALIBRATION & UNCERTAINTY",n/a,"assigned from intended_domains.json (overflow row, domain XIII range full)"
 3023,IV,"Tool Execution, Function Calling & API Failures","IV: TOOL EXECUTION, FUNCTION CALLING & API FAILURES",n/a,"assigned from intended_domains.json (overflow row, domain IV range full)"
 3024,XXVIII,Coding-Agent & Software-Engineering Workflow Failures,LXXVIII: CODING-AGENT & SOFTWARE-ENGINEERING WORKFLOW FAILURES (DOMAIN XXVIII),n/a,"assigned from intended_domains.json (new row, home domain XXVIII, no id range)"
+3025,X,"Safety Filters, Red-Teaming & Prompt Injection","X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTION",n/a,"assigned from intended_domains.json (overflow row, domain X range full)"
+3026,XX,"AI Supply Chain, Evaluation & Governance","L: AI SUPPLY CHAIN, EVALUATION & GOVERNANCE",n/a,"assigned from intended_domains.json (overflow row, domain XX range full)"
+3027,XX,"AI Supply Chain, Evaluation & Governance","L: AI SUPPLY CHAIN, EVALUATION & GOVERNANCE",n/a,"assigned from intended_domains.json (overflow row, domain XX range full)"
