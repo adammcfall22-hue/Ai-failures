@@ -1,25 +1,26 @@
 # Executive Summary: Top Evidence-Backed AI and Agent Risks
 
-*Updated 2026-12-21. Built from `catalog.csv` (1,242 rows, 23 columns), `domain_index.csv`, `aliases.csv`, `duplicate_clusters.csv`, `README.md` and `research/`. Every count below is computed directly from those files; external URL counts strictly exclude self-referential links to `adammcfall22-hue/Ai-failures`.*
+*Updated 2026-12-21. Built from `catalog.csv` (1,247 rows, 23 columns), `domain_index.csv`, `aliases.csv`, `duplicate_clusters.csv`, `README.md` and `research/`. Every count below is computed directly from those files; external URL counts strictly exclude self-referential links to `adammcfall22-hue/Ai-failures`.*
 
-**Read this first.** Most of this catalog is still a taxonomy of ways AI systems *could* fail, not a record of failures that *have* happened: **733 of 1,242 rows (59.0%) are `unreviewed`** (all 733 have an empty `source` column so author-list provenance is never mistaken for outside evidence), while **509 rows (41.0%)** are `proposed`, `range-judged`, or `judged` — including **417 rows (33.6%)** citing an external non-repo URL in `source` and **28 rows (2.3%)** backed only by local repo probe runs. It is an overview, not standalone compliance evidence: before relying on any row, follow the checklist at the end.
+**Read this first.** Most of this catalog is still a taxonomy of ways AI systems *could* fail, not a record of failures that *have* happened: **733 of 1,247 rows (58.8%) are `unreviewed`** (15 newly evidenced from `incidentdatabase.ai`/`failureindex.ai` awaiting promotion; 718 with an empty `source` column), while **514 rows (41.2%)** are `proposed`, `range-judged`, or `judged` — including **424 non-`unreviewed` rows (34.0%)** citing an external non-repo URL in `source` (439 / 35.2% including the 15 newly evidenced `unreviewed` rows) and **28 rows (2.2%)** backed only by local repo probe runs. It is an overview, not standalone compliance evidence: before relying on any row, follow the checklist at the end.
 
 ## 1. At-a-glance snapshot
 
-| Measure | Count | Share of 1,242 |
+| Measure | Count | Share of 1,247 |
 |---|---:|---:|
-| Total rows | 1,242 | 100% |
-| **External-evidence rows** (not `unreviewed` **and** `source` has an external non-repo URL) | 417 | 33.6% |
-| Local-probe-only rows (`source` cites only internal repo probe runs, no external URL) | 28 | 2.3% |
-| Non-`unreviewed` rows total (`proposed` + `range-judged` + `judged`) | 509 | 41.0% |
-| `unreviewed` rows with any `source` entry | 0 | 0.0% |
+| Total rows | 1,247 | 100% |
+| **External-evidence rows** (not `unreviewed` **and** `source` has an external non-repo URL) | 424 | 34.0% |
+| All rows with an external non-repo URL in `source` (incl. 15 newly evidenced `unreviewed`) | 439 | 35.2% |
+| Local-probe-only rows (`source` cites only internal repo probe runs, no external URL) | 28 | 2.2% |
+| Non-`unreviewed` rows total (`proposed` + `range-judged` + `judged`) | 514 | 41.2% |
+| `unreviewed` rows with external URLs awaiting author promotion | 15 | 1.2% |
 
 ### `status`
 
 | `status` | Rows | Share | Meaning (from `README.md`) |
 |---|---:|---:|---|
-| `unreviewed` | 733 | 59.0% | Taxonomy entry; no outside evidence checked (`source` empty; original-list provenance recorded in `epistemic`) |
-| `proposed` | 459 | 37.0% | Backed by cited external sources or local probe evidence; not yet individually reviewed by the author |
+| `unreviewed` | 733 | 58.8% | Taxonomy entry; 718 have no outside evidence yet (`source` empty) and 15 have newly added external database citations awaiting promotion |
+| `proposed` | 464 | 37.2% | Backed by cited external sources or local probe evidence; not yet individually reviewed by the author |
 | `range-judged` | 32 | 2.6% | Reviewed by the author as part of a range of related entries |
 | `judged` | 18 | 1.4% | Individually reviewed by the author |
 
@@ -27,19 +28,18 @@
 
 | Domain | Name | Rows in domain | External-URL evidence |
 |---|---|---:|---:|
-| XXII | Cyber-Physical, Robotics & Critical Infrastructure | 319 | 50 |
+| XXII | Cyber-Physical, Robotics & Critical Infrastructure | 319 | 51 |
 | XX | AI Supply Chain, Evaluation & Governance | 60 | 30 |
 | XI | Real-Time Grounding, Live Data & Environment State | 34 | 29 |
 | VII | Alignment, Guardrails & Behavioral Drift | 34 | 26 |
-| V | Multi-Agent Systems & Coordination | 39 | 24 |
-| IV | Tool Execution, Function Calling & API Failures | 26 | 22 |
-| XIII | Hallucination, Calibration & Uncertainty | 38 | 22 |
+| V | Multi-Agent Systems & Coordination | 39 | 25 |
+| XIII | Hallucination, Calibration & Uncertainty | 39 | 23 |
+| IV | Tool Execution, Function Calling & API Failures | 27 | 23 |
 | X | Safety Filters, Red-Teaming & Prompt Injection | 31 | 21 |
 | IX | Code Generation, Execution & Runtime Safety | 23 | 17 |
-| XVI | Memory, RAG & Knowledge Graph Retrieval | 31 | 15 |
 | XVII | Post-Training, Fine-Tuning & RLHF | 32 | 15 |
+| XVI | Memory, RAG & Knowledge Graph Retrieval | 31 | 15 |
 | XIV | System Infrastructure, State & Persistence | 20 | 14 |
-
 ## 2. Top evidence-backed AI risk clusters
 
 How to read the tables: **Row** is the `catalog.csv` id, **Title** is the row's exact `title`, and **Source** is one URL copied from that row's `source` column (rows often cite more). Titles are reproduced as stored, including their wording.

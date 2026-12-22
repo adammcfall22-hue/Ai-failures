@@ -1,0 +1,77 @@
+gmf_label,known_incidents,potential_incidents,total_classifications,mapped_catalog_ids
+Generalization Failure,68,24,92,0085;0316;2386
+Distributional Bias,39,25,64,1215;3020
+Lack of Transparency,42,10,52,3021
+Unsafe Exposure or Access,47,4,51,0692;1097;1532;3023
+Limited Dataset,20,26,46,3020
+Context Misidentification,31,14,45,
+Misinformation Generation Hazard,36,3,39,0923;0925
+Harmful Application,20,15,35,
+Incomplete Data Attribute Capture,13,20,33,2442;3020
+Misuse,11,15,26,0222;0227;0240
+Algorithmic Bias,16,9,25,0847;1215
+Unauthorized Data,13,10,23,1169;1325
+Lack of Safety Protocols,15,8,23,
+Dataset Imbalance,9,12,21,3020
+Overfitting,5,14,19,1164;1176;1298;1377;1619
+Misconfigured Threshold,3,15,18,3022
+Faulty or Inadequate Preprocessing,3,14,17,1110
+Underfitting,2,15,17,1136
+Inadequate Verification,13,3,16,
+Data or Labelling Noise,9,7,16,1114;2441
+Untested Deployment,6,9,15,
+Human Error,8,7,15,
+Software Bug,3,11,14,
+Privacy Concerns,11,2,13,
+Underspecification,4,9,13,2031;2442;2881
+Gaming Vulnerability,10,3,13,1164
+Inadequate Data Augmentation,6,6,12,
+Misaligned Objective,5,6,11,2881
+Hardware Failure,3,8,11,
+Latency Issues,4,6,10,
+Lack of Capability Control,6,4,10,
+Malicious Marketing,7,3,10,
+Misconfigured Aggregation,0,9,9,
+Lack of Explainability,7,2,9,3021
+Problematic Input,6,3,9,
+Task Mismatch,6,3,9,
+Distributional Artifacts,8,0,8,1110
+Security Vulnerability,5,2,7,0234;1162
+Adversarial Data,5,1,6,
+Problematic Features,4,2,6,
+Inappropriate Training Content,4,1,5,1325
+Covariate Shift,2,3,5,1120
+Domain Adaptation Deficit,3,2,5,1120;1298
+Concept Drift,1,3,4,1185
+System Manipulation,1,3,4,
+Inadequate Data Sampling,1,3,4,
+Hardcoding,1,3,4,
+Faulty Interface or Instructions,4,0,4,0227
+Inadequate Output Filtering,4,0,4,0459
+Robustness Failure,2,2,4,1115;2386
+Inadequate Anonymization,2,1,3,1339
+Lack of Adversarial Robustness,2,1,3,
+Tuning Issues,2,1,3,
+Inadequate Sequential Memory,0,3,3,
+Inadequate Provenance,3,0,3,1227
+Lack of Corrigibility,2,0,2,
+Miscoordination,1,1,2,0319
+Outdated Input,0,2,2,1550
+Lack of Interruptability,1,1,2,
+Limited Receptive Field,1,1,2,
+Input Sensitivity,1,0,1,
+Scaling Limitations,1,0,1,
+Black Swan Event,1,0,1,
+Lack of Authenticity Assurance,1,0,1,1227
+Overpersonalization,1,0,1,1217;1561
+Pose Estimation,1,0,1,
+Prompt Injection,1,0,1,0221;0235;0307;0460;0681;0696;1090;1100;1151;1158
+Limited User Access,0,1,1,
+Black Box,0,1,1,3021
+Deployment Misconfiguration,0,1,1,
+Misconfigured Prompt,0,1,1,
+Backup Failure,0,1,1,1529
+Outdated Ground Truth,1,0,1,1185;1550
+Multiagent Goal Divergence,1,0,1,0319
+Inadequate Regularization,0,1,1,
+Data Memorization,0,1,1,1169

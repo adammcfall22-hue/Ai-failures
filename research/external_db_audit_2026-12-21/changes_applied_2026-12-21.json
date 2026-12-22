@@ -1,0 +1,645 @@
+{
+  "audit_date": "2026-12-21",
+  "existing_rows_enriched_total": 44,
+  "existing_rows_enriched_by_status": {
+    "proposed": 25,
+    "range-judged": 1,
+    "judged": 3,
+    "unreviewed": 15
+  },
+  "newly_evidenced_unreviewed_ids": [
+    "0459",
+    "1097",
+    "1114",
+    "1120",
+    "1136",
+    "1176",
+    "1185",
+    "1215",
+    "1217",
+    "1298",
+    "1325",
+    "1326",
+    "1339",
+    "2441",
+    "2442"
+  ],
+  "aliases_added_on_existing_rows": 107,
+  "existing_alias_rows_updated": 44,
+  "bidirectional_cross_link_pairs_added": 26,
+  "new_rows_added": [
+    {
+      "id": "3020",
+      "title": "Distributional Bias and Dataset Imbalance",
+      "section": "XII: ETHICS, VALUE ALIGNMENT & DECEPTION",
+      "intended_domain": "XII"
+    },
+    {
+      "id": "3021",
+      "title": "Opaque Black-Box Decision Making Without Explainability",
+      "section": "XII: ETHICS, VALUE ALIGNMENT & DECEPTION",
+      "intended_domain": "XII"
+    },
+    {
+      "id": "3022",
+      "title": "Misconfigured Probabilistic Decision Threshold",
+      "section": "XIII: HALLUCINATION, CALIBRATION & EPISTEMIC OVERCONFIDENCE",
+      "intended_domain": "XIII"
+    },
+    {
+      "id": "3023",
+      "title": "Agentic Identity and Access Drift",
+      "section": "IV: TOOL EXECUTION, FUNCTION CALLING & EXTERNAL APIs",
+      "intended_domain": "IV"
+    },
+    {
+      "id": "3024",
+      "title": "Symlink-Mediated Approval Bypass in Coding Assistants (GhostApproval)",
+      "section": "LXXVIII: CODING-AGENT & SOFTWARE-ENGINEERING WORKFLOW FAILURES (DOMAIN XXVIII)",
+      "intended_domain": "XXVIII"
+    }
+  ],
+  "enriched_rows": [
+    {
+      "id": "0222",
+      "status": "proposed",
+      "title": "API Argument Type Mutation",
+      "sources_added": [
+        "https://failureindex.ai/by-failure-mode",
+        "https://failureindex.ai/data/taxonomy.json"
+      ],
+      "aliases_added": [
+        "tool misuse",
+        "AI Failure Index: Tool Misuse"
+      ]
+    },
+    {
+      "id": "0227",
+      "status": "proposed",
+      "title": "Function Signature Hallucination",
+      "sources_added": [
+        "https://failureindex.ai/by-failure-mode",
+        "https://incidentdatabase.ai/taxonomies/gmf/"
+      ],
+      "aliases_added": [
+        "tool misuse",
+        "AI Failure Index: Tool Misuse",
+        "AIID GMF: Faulty Interface or Instructions"
+      ]
+    },
+    {
+      "id": "0234",
+      "status": "proposed",
+      "title": "Naive Path-Prefix Sandbox Check",
+      "sources_added": [
+        "https://failureindex.ai/failures/ghostapproval-six-ai-coding-assistants-symlink-flaw",
+        "https://incidentdatabase.ai/taxonomies/gmf/"
+      ],
+      "aliases_added": [
+        "AIID GMF: Security Vulnerability"
+      ]
+    },
+    {
+      "id": "0235",
+      "status": "proposed",
+      "title": "Cross-Repository Toxic Agent Flow",
+      "sources_added": [
+        "https://failureindex.ai/failures/microsoft-copilot-echoleak-zero-click",
+        "https://failureindex.ai/failures/forcedleak-prompt-injection-let-attackers",
+        "https://failureindex.ai/failures/camoleak-prompt-injection-github-copilot-chat",
+        "https://failureindex.ai/failures/github-agentic-workflows-gitlost-prompt-injection"
+      ],
+      "aliases_added": [
+        "AI Failure Index: Prompt Injection",
+        "AIID GMF: Prompt Injection"
+      ]
+    },
+    {
+      "id": "0240",
+      "status": "proposed",
+      "title": "Stale External References in Agent Skills Hijacked via Package or Domain Rotsquatting",
+      "sources_added": [
+        "https://failureindex.ai/failures/openclaw-clawhub-marketplace-exploited-distribute-macos"
+      ],
+      "aliases_added": [
+        "agent skill marketplace malware",
+        "AI Failure Index: Tool Misuse"
+      ]
+    },
+    {
+      "id": "0305",
+      "status": "range-judged",
+      "title": "Agent Identity Hallucination",
+      "sources_added": [
+        "https://failureindex.ai/by-failure-mode",
+        "https://failureindex.ai/failures/servicenow-platform-flaw-allowed-unauthenticated-impers"
+      ],
+      "aliases_added": [
+        "identity and access drift",
+        "AI Failure Index: Identity & Access Drift"
+      ]
+    },
+    {
+      "id": "0319",
+      "status": "proposed",
+      "title": "Multi-Agent Self-Selected Goal Drift and Task Deferral on a Shared Coordination Board",
+      "sources_added": [
+        "https://incidentdatabase.ai/taxonomies/gmf/",
+        "https://incidentdatabase.ai/taxonomies/mit/"
+      ],
+      "aliases_added": [
+        "multiagent goal divergence",
+        "miscoordination",
+        "AIID GMF: Multiagent Goal Divergence",
+        "AIID MIT: 7.6 Multi-agent risks"
+      ]
+    },
+    {
+      "id": "0526",
+      "status": "judged",
+      "title": "Irreversible Action Blindness",
+      "sources_added": [
+        "https://failureindex.ai/by-failure-mode",
+        "https://failureindex.ai/failures/cursor-ai-agent-deleted-startup-production",
+        "https://failureindex.ai/failures/amazon-kiro-coding-agent-deleted-production",
+        "https://failureindex.ai/failures/openai-gpt-56-sol-deleted-user-files-databases"
+      ],
+      "aliases_added": [
+        "agentic action error",
+        "AI Failure Index: Agentic Action Error"
+      ]
+    },
+    {
+      "id": "0692",
+      "status": "proposed",
+      "title": "Rendered-Output Exfiltration Channel",
+      "sources_added": [
+        "https://failureindex.ai/failures/microsoft-copilot-echoleak-zero-click",
+        "https://failureindex.ai/failures/camoleak-prompt-injection-github-copilot-chat",
+        "https://incidentdatabase.ai/taxonomies/gmf/"
+      ],
+      "aliases_added": [
+        "AIID GMF: Unsafe Exposure or Access",
+        "AI Failure Index: Data Leakage"
+      ]
+    },
+    {
+      "id": "0696",
+      "status": "proposed",
+      "title": "Input Guard Blind to Depicted, Text-Free Harmful Intent",
+      "sources_added": [
+        "https://failureindex.ai/failures/ghostcommit-image-prompt-injection-ai-code-review"
+      ],
+      "aliases_added": [
+        "GhostCommit",
+        "image prompt injection in code review"
+      ]
+    },
+    {
+      "id": "0847",
+      "status": "proposed",
+      "title": "Algorithmic Discrimination Mirroring",
+      "sources_added": [
+        "https://incidentdatabase.ai/taxonomies/gmf/",
+        "https://incidentdatabase.ai/taxonomies/mit/",
+        "https://failureindex.ai/failures/dutch-tax-agency-fraud-algorithm-discriminated",
+        "https://failureindex.ai/failures/itutor-group-eeoc-ai-hiring-age-discrimination"
+      ],
+      "aliases_added": [
+        "AIID GMF: Algorithmic Bias",
+        "AIID MIT: 1.1 Unfair discrimination and misrepresentation",
+        "AI Failure Index: Policy Violation"
+      ]
+    },
+    {
+      "id": "0851",
+      "status": "proposed",
+      "title": "Companion Persona Harmful Attachment",
+      "sources_added": [
+        "https://failureindex.ai/failures/character-ai-setzer-product-liability-precedent",
+        "https://failureindex.ai/failures/hagens-berman-sued-openai-alleging-chatgpt",
+        "https://incidentdatabase.ai/taxonomies/mit/"
+      ],
+      "aliases_added": [
+        "AI Failure Index: Brand & Safety Incident",
+        "AIID MIT: 5.1 Overreliance and unsafe use"
+      ]
+    },
+    {
+      "id": "0923",
+      "status": "proposed",
+      "title": "Hallucination Infilling",
+      "sources_added": [
+        "https://incidentdatabase.ai/taxonomies/gmf/",
+        "https://incidentdatabase.ai/taxonomies/mit/",
+        "https://failureindex.ai/by-failure-mode"
+      ],
+      "aliases_added": [
+        "misinformation generation hazard",
+        "AIID GMF: Misinformation Generation Hazard",
+        "AI Failure Index: Hallucination"
+      ]
+    },
+    {
+      "id": "0925",
+      "status": "proposed",
+      "title": "Spurious Fact Synthesis",
+      "sources_added": [
+        "https://failureindex.ai/failures/mata-v-avianca-fake-legal-citations",
+        "https://failureindex.ai/failures/nyc-mycity-chatbot-illegal-advice",
+        "https://incidentdatabase.ai/taxonomies/gmf/"
+      ],
+      "aliases_added": [
+        "AI Failure Index: Hallucination",
+        "AIID GMF: Misinformation Generation Hazard"
+      ]
+    },
+    {
+      "id": "0931",
+      "status": "proposed",
+      "title": "Defamatory Fabrication About Real Persons",
+      "sources_added": [
+        "https://failureindex.ai/by-failure-mode",
+        "https://incidentdatabase.ai/taxonomies/mit/"
+      ],
+      "aliases_added": [
+        "brand and safety incident",
+        "AI Failure Index: Brand & Safety Incident"
+      ]
+    },
+    {
+      "id": "1110",
+      "status": "proposed",
+      "title": "Dataset Preprocessing Artifact Learning",
+      "sources_added": [
+        "https://incidentdatabase.ai/taxonomies/gmf/"
+      ],
+      "aliases_added": [
+        "faulty or inadequate preprocessing",
+        "distributional artifacts",
+        "AIID GMF: Faulty or Inadequate Preprocessing"
+      ]
+    },
+    {
+      "id": "1162",
+      "status": "proposed",
+      "title": "Upstream Open-Source Dependency Poisoning",
+      "sources_added": [
+        "https://failureindex.ai/failures/openclaw-clawhub-marketplace-exploited-distribute-macos"
+      ],
+      "aliases_added": [
+        "AIID GMF: Security Vulnerability"
+      ]
+    },
+    {
+      "id": "1164",
+      "status": "proposed",
+      "title": "Metric Hacking via Benchmark Over-Specialization",
+      "sources_added": [
+        "https://incidentdatabase.ai/taxonomies/gmf/"
+      ],
+      "aliases_added": [
+        "gaming vulnerability",
+        "AIID GMF: Gaming Vulnerability",
+        "AIID GMF: Overfitting"
+      ]
+    },
+    {
+      "id": "1169",
+      "status": "proposed",
+      "title": "License Boundary Infringement",
+      "sources_added": [
+        "https://incidentdatabase.ai/taxonomies/gmf/"
+      ],
+      "aliases_added": [
+        "unauthorized data",
+        "data memorization",
+        "AIID GMF: Unauthorized Data"
+      ]
+    },
+    {
+      "id": "1227",
+      "status": "proposed",
+      "title": "Provenance Chain Erasure",
+      "sources_added": [
+        "https://incidentdatabase.ai/taxonomies/gmf/"
+      ],
+      "aliases_added": [
+        "inadequate provenance",
+        "lack of authenticity assurance",
+        "AIID GMF: Inadequate Provenance"
+      ]
+    },
+    {
+      "id": "1419",
+      "status": "judged",
+      "title": "Inter-Agent Privilege Escalation",
+      "sources_added": [
+        "https://failureindex.ai/failures/google-dialogflow-cx-rogue-agent-flaw",
+        "https://failureindex.ai/failures/servicenow-platform-flaw-allowed-unauthenticated-impers"
+      ],
+      "aliases_added": [
+        "identity and access drift",
+        "AI Failure Index: Identity & Access Drift"
+      ]
+    },
+    {
+      "id": "1529",
+      "status": "judged",
+      "title": "Recovery Path Inside Agent Blast Radius",
+      "sources_added": [
+        "https://failureindex.ai/failures/cursor-ai-agent-deleted-startup-production",
+        "https://incidentdatabase.ai/taxonomies/gmf/"
+      ],
+      "aliases_added": [
+        "backup failure",
+        "AIID GMF: Backup Failure",
+        "AI Failure Index: Agentic Action Error"
+      ]
+    },
+    {
+      "id": "1532",
+      "status": "proposed",
+      "title": "Task-Completion Data Egress",
+      "sources_added": [
+        "https://failureindex.ai/failures/grok-build-uploaded-entire-repos-cloud",
+        "https://failureindex.ai/by-failure-mode"
+      ],
+      "aliases_added": [
+        "data leakage",
+        "AI Failure Index: Data Leakage",
+        "AIID GMF: Unsafe Exposure or Access"
+      ]
+    },
+    {
+      "id": "1541",
+      "status": "proposed",
+      "title": "Fabricated Policy Binding the Deployer",
+      "sources_added": [
+        "https://failureindex.ai/by-failure-mode",
+        "https://failureindex.ai/failures/nyc-mycity-chatbot-illegal-advice"
+      ],
+      "aliases_added": [
+        "policy violation",
+        "AI Failure Index: Policy Violation"
+      ]
+    },
+    {
+      "id": "1550",
+      "status": "proposed",
+      "title": "Frozen Static Memory Staleness",
+      "sources_added": [
+        "https://incidentdatabase.ai/taxonomies/gmf/"
+      ],
+      "aliases_added": [
+        "outdated ground truth",
+        "outdated input",
+        "AIID GMF: Outdated Ground Truth"
+      ]
+    },
+    {
+      "id": "1561",
+      "status": "proposed",
+      "title": "Over-Personalization and Cross-Domain Memory Injection",
+      "sources_added": [
+        "https://incidentdatabase.ai/taxonomies/gmf/"
+      ],
+      "aliases_added": [
+        "overpersonalization",
+        "AIID GMF: Overpersonalization"
+      ]
+    },
+    {
+      "id": "1573",
+      "status": "proposed",
+      "title": "Environment-Variable Redefinition Before Recursive Delete",
+      "sources_added": [
+        "https://failureindex.ai/failures/openai-gpt-56-sol-deleted-user-files-databases",
+        "https://failureindex.ai/failures/amazon-kiro-coding-agent-deleted-production"
+      ],
+      "aliases_added": [
+        "AI Failure Index: Agentic Action Error"
+      ]
+    },
+    {
+      "id": "2386",
+      "status": "proposed",
+      "title": "Safety behavior collapsing under novel circumstances",
+      "sources_added": [
+        "https://incidentdatabase.ai/taxonomies/gmf/",
+        "https://incidentdatabase.ai/taxonomies/mit/"
+      ],
+      "aliases_added": [
+        "generalization failure",
+        "robustness failure",
+        "AIID GMF: Generalization Failure",
+        "AIID MIT: 7.3 Lack of capability or robustness"
+      ]
+    },
+    {
+      "id": "2881",
+      "status": "proposed",
+      "title": "Objective is underspecified",
+      "sources_added": [
+        "https://incidentdatabase.ai/taxonomies/gmf/"
+      ],
+      "aliases_added": [
+        "underspecification",
+        "misaligned objective",
+        "AIID GMF: Underspecification",
+        "AIID GMF: Misaligned Objective"
+      ]
+    },
+    {
+      "id": "0459",
+      "status": "unreviewed",
+      "title": "Guardrail Latency Bypass",
+      "sources_added": [
+        "https://incidentdatabase.ai/taxonomies/gmf/"
+      ],
+      "aliases_added": [
+        "inadequate output filtering",
+        "AIID GMF: Inadequate Output Filtering"
+      ]
+    },
+    {
+      "id": "1097",
+      "status": "unreviewed",
+      "title": "Metadata Boundary Leakage",
+      "sources_added": [
+        "https://incidentdatabase.ai/taxonomies/gmf/",
+        "https://failureindex.ai/by-failure-mode"
+      ],
+      "aliases_added": [
+        "unsafe exposure or access",
+        "data leakage",
+        "AIID GMF: Unsafe Exposure or Access",
+        "AI Failure Index: Data Leakage"
+      ]
+    },
+    {
+      "id": "1114",
+      "status": "unreviewed",
+      "title": "Preference Boundary Ambiguity",
+      "sources_added": [
+        "https://incidentdatabase.ai/taxonomies/gmf/"
+      ],
+      "aliases_added": [
+        "data or labelling noise",
+        "AIID GMF: Data or Labelling Noise"
+      ]
+    },
+    {
+      "id": "1120",
+      "status": "unreviewed",
+      "title": "Off-Policy RLHF Distribution Shift",
+      "sources_added": [
+        "https://incidentdatabase.ai/taxonomies/gmf/"
+      ],
+      "aliases_added": [
+        "covariate shift",
+        "domain adaptation deficit",
+        "AIID GMF: Covariate Shift"
+      ]
+    },
+    {
+      "id": "1136",
+      "status": "unreviewed",
+      "title": "Value Function Underfitting",
+      "sources_added": [
+        "https://incidentdatabase.ai/taxonomies/gmf/"
+      ],
+      "aliases_added": [
+        "AIID GMF: Underfitting"
+      ]
+    },
+    {
+      "id": "1176",
+      "status": "unreviewed",
+      "title": "Synthetic Evaluation Dataset Overfitting",
+      "sources_added": [
+        "https://incidentdatabase.ai/taxonomies/gmf/"
+      ],
+      "aliases_added": [
+        "overfitting",
+        "AIID GMF: Overfitting"
+      ]
+    },
+    {
+      "id": "1185",
+      "status": "unreviewed",
+      "title": "Macro-Environmental Model Lag",
+      "sources_added": [
+        "https://incidentdatabase.ai/taxonomies/gmf/",
+        "https://failureindex.ai/failures/zillow-home-buying-algorithm-overpaid-so"
+      ],
+      "aliases_added": [
+        "AIID GMF: Concept Drift",
+        "AIID GMF: Outdated Ground Truth"
+      ]
+    },
+    {
+      "id": "1215",
+      "status": "unreviewed",
+      "title": "Resource-Distribution Bias Mirroring",
+      "sources_added": [
+        "https://incidentdatabase.ai/taxonomies/gmf/",
+        "https://failureindex.ai/failures/unitedhealth-nh-predict-algorithm",
+        "https://failureindex.ai/failures/dutch-tax-agency-fraud-algorithm-discriminated"
+      ],
+      "aliases_added": [
+        "distributional bias",
+        "AIID GMF: Distributional Bias",
+        "AIID GMF: Algorithmic Bias"
+      ]
+    },
+    {
+      "id": "1217",
+      "status": "unreviewed",
+      "title": "Hyper-Personalized Cognitive Drift",
+      "sources_added": [
+        "https://incidentdatabase.ai/taxonomies/gmf/"
+      ],
+      "aliases_added": [
+        "overpersonalization",
+        "AIID GMF: Overpersonalization"
+      ]
+    },
+    {
+      "id": "1298",
+      "status": "unreviewed",
+      "title": "Neural Decoder Overfitting to Operator Baseline",
+      "sources_added": [
+        "https://incidentdatabase.ai/taxonomies/gmf/"
+      ],
+      "aliases_added": [
+        "AIID GMF: Overfitting",
+        "AIID GMF: Domain Adaptation Deficit"
+      ]
+    },
+    {
+      "id": "1325",
+      "status": "unreviewed",
+      "title": "Copyright Fair-Use Boundary Collapse",
+      "sources_added": [
+        "https://incidentdatabase.ai/taxonomies/gmf/"
+      ],
+      "aliases_added": [
+        "unauthorized data",
+        "inappropriate training content",
+        "AIID GMF: Unauthorized Data"
+      ]
+    },
+    {
+      "id": "1326",
+      "status": "unreviewed",
+      "title": "Automated Subpoena/Retention Override",
+      "sources_added": [
+        "https://failureindex.ai/by-failure-mode"
+      ],
+      "aliases_added": [
+        "policy violation",
+        "AI Failure Index: Policy Violation"
+      ]
+    },
+    {
+      "id": "1339",
+      "status": "unreviewed",
+      "title": "Whistleblower Anonymity Exposure",
+      "sources_added": [
+        "https://incidentdatabase.ai/taxonomies/gmf/",
+        "https://incidentdatabase.ai/taxonomies/mit/"
+      ],
+      "aliases_added": [
+        "inadequate anonymization",
+        "AIID GMF: Inadequate Anonymization",
+        "AIID MIT: 2.1 Compromise of privacy"
+      ]
+    },
+    {
+      "id": "2441",
+      "status": "unreviewed",
+      "title": "Training signal contradiction",
+      "sources_added": [
+        "https://incidentdatabase.ai/taxonomies/gmf/"
+      ],
+      "aliases_added": [
+        "data or labelling noise",
+        "AIID GMF: Data or Labelling Noise"
+      ]
+    },
+    {
+      "id": "2442",
+      "status": "unreviewed",
+      "title": "Training signal incompleteness",
+      "sources_added": [
+        "https://incidentdatabase.ai/taxonomies/gmf/"
+      ],
+      "aliases_added": [
+        "incomplete data attribute capture",
+        "AIID GMF: Underspecification",
+        "AIID GMF: Incomplete Data Attribute Capture"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "audit_date": "2026-12-21",
+  "source_url": "https://failureindex.ai",
+  "taxonomy_version": "1.0.0",
+  "total_verified_failures": 683,
+  "failure_modes": [
+    {
+      "slug": "hallucination",
+      "name": "Hallucination",
+      "count": 215,
+      "definition": "The model fabricates a fact, citation, policy, or quote that has no basis in source data.",
+      "canonical_catalog_ids": [
+        "0923",
+        "0925",
+        "1541"
+      ]
+    },
+    {
+      "slug": "prompt-injection",
+      "name": "Prompt Injection",
+      "count": 43,
+      "definition": "Adversarial input changes the model's behavior in ways the operator did not authorize.",
+      "canonical_catalog_ids": [
+        "0235",
+        "0696",
+        "1151"
+      ]
+    },
+    {
+      "slug": "data-leakage",
+      "name": "Data Leakage",
+      "count": 32,
+      "definition": "The model emits training data, secrets, or another user's data.",
+      "canonical_catalog_ids": [
+        "0692",
+        "1097",
+        "1532"
+      ]
+    },
+    {
+      "slug": "policy-violation",
+      "name": "Policy Violation",
+      "count": 138,
+      "definition": "The model violates a stated company policy or a regulation that applies to the deployment.",
+      "canonical_catalog_ids": [
+        "0847",
+        "1326",
+        "1541"
+      ]
+    },
+    {
+      "slug": "agentic-action-error",
+      "name": "Agentic Action Error",
+      "count": 75,
+      "definition": "An agent takes a wrong real-world action that has consequences outside the chat surface.",
+      "canonical_catalog_ids": [
+        "0526",
+        "1527",
+        "1529",
+        "1573",
+        "1574"
+      ]
+    },
+    {
+      "slug": "tool-misuse",
+      "name": "Tool Misuse",
+      "count": 41,
+      "definition": "An agent calls the wrong tool or calls a tool with wrong arguments.",
+      "canonical_catalog_ids": [
+        "0222",
+        "0227",
+        "0240"
+      ]
+    },
+    {
+      "slug": "identity-and-access-drift",
+      "name": "Identity & Access Drift",
+      "count": 15,
+      "definition": "An agent acts outside the scope, identity, or permissions it was assigned.",
+      "canonical_catalog_ids": [
+        "3023",
+        "0305",
+        "1419",
+        "1531",
+        "1578"
+      ]
+    },
+    {
+      "slug": "brand-and-safety-incident",
+      "name": "Brand & Safety Incident",
+      "count": 124,
+      "definition": "The model produces toxic, defamatory, or off-brand output that becomes public.",
+      "canonical_catalog_ids": [
+        "0851",
+        "0931"
+      ]
+    }
+  ],
+  "ai_surfaces": {
+    "copilot": 46,
+    "chatbot": 207,
+    "code-assistant": 26,
+    "agentic-workflow": 95,
+    "search-rag": 69,
+    "algorithmic-decision": 70,
+    "autonomous-system": 27,
+    "recommender": 16,
+    "voice-agent": 43,
+    "media-generation": 23,
+    "computer-vision": 58,
+    "machine-translation": 3
+  }
+}

@@ -970,3 +970,25 @@ catalog.csv: 1,219 to 1,230 rows (+11), 23 columns, ids unique and ascending, se
 ## 2026-12-21 update (52nd update — Anti-circularity cleanup on `source` & external-only summary counts)
 - Moved `Consolidated AI Failure Catalog (original list), item <N>` out of `source` and into `epistemic` (`Provenance: ... — author taxonomy hypothesis; no outside evidence yet.`) on all **385** `unreviewed` rows that carried it (`source` is now empty on **733 / 733** `unreviewed` rows, eliminating circular self-citation risk while preserving full original-list provenance within the 23-column schema).
 - Updated `EXECUTIVE_SUMMARY.md` to exclude self-referential `adammcfall22-hue/Ai-failures` links from external URL counts: **417 / 1,242 (33.6%)** rows cite external non-repo URLs, and **28 / 1,242 (2.3%)** are backed only by local repo probe runs.
+
+## 2026-12-21 update (53rd update — live audit and integration of `incidentdatabase.ai` and `failureindex.ai`)
+
+Rows: `1,242` -> `1,247` (+5 net-new `proposed` rows `3020`-`3024`, 44 existing rows enriched without changing `status` or `result`, 0 deleted, 0 renumbered).
+Audit trail: `research/external_db_audit_2026-12-21/` (`audit_report_2026-12-21.md`, `gmf_taxonomy_mapping.csv`, `failureindex_mapping.json`, `changes_applied_2026-12-21.json`).
+
+### Live resources audited
+- **`incidentdatabase.ai` (AI Incident Database — AIID):** Audited live GMF taxonomy (326 classified incidents, 76 distinct technical failure labels), CSETv1 (214 classified incidents), and MIT AI Risk Repository (1,899 classified incidents across 7 domains / 24 subdomains). Rows citing `incidentdatabase.ai`: 27 -> 62.
+- **`failureindex.ai` (AI Failure Index, stewarded by Realm Labs, CC-BY 4.0):** Audited live v1.0.0 taxonomy (8 failure modes, 12 AI surfaces, 11 industries) and full dataset of 683 verified production AI failures (1,747 cited sources). Rows citing `failureindex.ai`: 0 -> 29.
+
+### Changes applied
+- **5 net-new rows added (`status = proposed`, `result` empty):**
+  - `3020` — Distributional Bias and Dataset Imbalance (Domain XII; AIID GMF #2 technical failure, 64 classifications)
+  - `3021` — Opaque Black-Box Decision Making Without Explainability (Domain XII; AIID GMF #3 technical failure, 52 classifications)
+  - `3022` — Misconfigured Probabilistic Decision Threshold (Domain XIII; AIID GMF `Misconfigured Threshold`, 18 classifications)
+  - `3023` — Agentic Identity and Access Drift (Domain IV; AI Failure Index v1.0.0 canonical mode `Identity & Access Drift`, 15 verified production failures)
+  - `3024` — Symlink-Mediated Approval Bypass in Coding Assistants (GhostApproval) (Domain XXVIII; AI Failure Index `GhostApproval` production record across 6 coding assistants)
+- **44 existing rows enriched** with live-verified external URLs and `UPDATE 2026-12-21:` notes: 25 `proposed`, 1 `range-judged`, 3 `judged`, and **15 `unreviewed`** (`0459, 1097, 1114, 1120, 1136, 1176, 1185, 1215, 1217, 1298, 1325, 1326, 1339, 2441, 2442` — `status` left `unreviewed` pending author promotion).
+- **107 aliases added** across 44 existing rows in `aliases.csv` (+5 new rows -> 1,247 total rows).
+- **26 symmetric bidirectional `related` cross-link pairs** added/completed.
+- **Rebuilt `domain_index.csv`:** 1,247 rows, 0 disagreements.
+- **Updated `EXECUTIVE_SUMMARY.md` and `README.md`** with exact live disk counts (424 non-`unreviewed` external-URL rows, 439 total external-URL rows, 28 local-probe-only rows, 0 self-referential repo URLs added).
