@@ -146,7 +146,7 @@ Takeaways:
 
 A catalog row is a pointer to evidence, not evidence itself. Before citing one:
 
-1. **Check `status`.** If it is `unreviewed`, the row is a taxonomy hypothesis; its `source`, when filled, points to the author's original list, not outside evidence. `proposed` rows have sources but have not been reviewed by the author.
+1. **Check `status`.** If it is `unreviewed`, the row is a taxonomy hypothesis; its `source` is empty (all 718 `unreviewed` rows have an empty `source`), and any original-list provenance is recorded in `epistemic`. Check `kind` too: `hypothesis` marks an unreviewed failure hypothesis, while `countermeasure`, `procedure-step` and `principle` mark requirements, not failures. `proposed` rows have sources but have not been reviewed by the author.
 2. **Read `epistemic` in full.** Note the evidence class and caveats: `WEAK:`, single-source or secondary accounts, vendor interest, "not replicated", allegations in lawsuits or complaints, and notes that the system is not an LLM, not ML or not an AI agent (analogies, not AI incidents). Also read any appended `UPDATE` notes.
 3. **Open every URL in `source`** (separated by ` ; `) and confirm it says what the row's `example` says, including figures, dates and scope. Treat links to this repository's own reports as own-experiment evidence.
 4. **Separate hypotheses from observed incidents.** A row shows that a failure class exists or can be induced; it does not show how often it happens, and a benchmark or paper result is not a deployed incident.

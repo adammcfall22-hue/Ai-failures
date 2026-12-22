@@ -32,17 +32,24 @@ It names the evidence class first, followed by caveats such as a single source, 
 Some rows describe non-AI automation (for example the 2010 Flash Crash, Boeing's MCAS system, or spacecraft guidance software). They're included because they show the same structural failure, and their `epistemic` field says they aren't AI. Lawsuit-based rows are labelled as allegations, not findings of fact.
 
 ### `kind`
-- `failure`: a failure mode.
-- `meta-failure`: a failure in how failures are recognised or handled.
-- `chain-step`: one step in a causal chain. `related` links the previous and next steps.
-- `countermeasure`: a mitigation.
-- `procedure-step`: one step in a procedure.
-- `principle`: a design principle.
-- `open-question`, `absence-consequence`: one-off entry types.
-- Blank: this field wasn't set when the row was imported.
+`kind` says what type of entry a row is: a **requirement or definition**, a **hypothesis**, or an **evidenced failure mode / example**. Every one of the 1,247 rows now has a `kind`. The 300 existing values were kept as they were; the 947 blank ones were filled on 2026-12-21.
+
+| Category | `kind` | Rows | Meaning |
+|---|---|---|---|
+| Requirement | `countermeasure` | 40 | A required mitigation or design invariant from the author's "required counter-architecture" (for example `2927` *Preserve unresolved contradictions*). |
+| Requirement | `procedure-step` | 35 | One step in the procedure the author says should exist before capability increases (`2961`–`2995`). |
+| Requirement | `principle` | 5 | A normative design principle (for example `2996` *Never treat absence of observed failure as proof of absence*). |
+| Definition / structural | `chain-step` | 40 | One step in the author's central failure chain (`2881`–`2920`). `related` links the previous and next steps. |
+| Definition / structural | `open-question` | 1 | An open technical question, not a reported failure (`1547`). |
+| Definition / structural | `absence-consequence` | 1 | A consequence of an architectural absence, not a model failure (`1564`). |
+| Hypothesis | `hypothesis` | 606 | An unreviewed taxonomy failure hypothesis: a way a system *could* fail, with no outside evidence attached yet. All are `unreviewed`. |
+| Hypothesis | `meta-failure` | 2 | An unreviewed hypothesis about a failure in how failures are recognised or handled (`2851`, `2863`). |
+| Evidenced failure mode / example | `failure` | 517 | A failure mode with documented incidents, papers, reports or empirical probe examples (467 `proposed`, 32 `range-judged`, 18 `judged`). |
+
+Totals: **122 requirements and definitions** (80 requirements + 42 definition/structural), **608 hypotheses** (606 + 2), and **517 evidenced failure modes / examples**. `kind` describes the entry type; `status` describes its review state. Filter on both.
 
 ### Other columns
-- `example`, `source`: the cited incident and its URLs, separated by ` ; `. For `unreviewed` rows, `source` points to the author's original list, not to outside evidence.
+- `example`, `source`: the cited incident and its URLs, separated by ` ; `. `source` holds outside evidence only. It is empty on all 718 `unreviewed` rows, and where a row came from the author's original list, that provenance is recorded in `epistemic` as `Provenance: Consolidated AI Failure Catalog (original list), item <N>`.
 - `generator`, `locus`, `testable`, `target`, `probe`, `result`, `date`, `acceptance_test`: fields from the author's own experiments on a toy model ("Oto"). They are blank on most rows.
 - `structural_cause`, `correction_type`, `correction_mechanism`: an analysis of why the failure happens and what kind of fix addresses it.
 
@@ -156,3 +163,7 @@ Ids follow the Master Domain Index (`master_domain_index.md`). Domain I is 0001�
 
 ## 2026-12-21 update (Promote 15 AIID/Failure Index-evidenced rows)
 - Promoted the 15 `unreviewed` rows newly evidenced from `incidentdatabase.ai` and `failureindex.ai` (`0459`, `1097`, `1114`, `1120`, `1136`, `1176`, `1185`, `1215`, `1217`, `1298`, `1325`, `1326`, `1339`, `2441`, `2442`) to `proposed`. Across **1,247** rows: **718 `unreviewed` (57.6%, all with empty `source`)**, **479 `proposed` (38.4%)**, **32 `range-judged` (2.6%)**, **18 `judged` (1.4%)** — **529 non-`unreviewed` (42.4%)**, including **439 (35.2%)** with external non-repo URLs.
+
+## 2026-12-21 update (Catalog hygiene sweep & `kind` entry-type tagging)
+- Moved the original-list provenance out of `source` on the last 72 `proposed` rows into `epistemic` (**0 / 1,247** rows now cite the original list in `source`; 439 still cite external non-repo URLs), and made all 421 one-way `related` links symmetric.
+- Filled `kind` on all 1,247 rows so each entry is marked as a requirement or definition, a hypothesis, or an evidenced failure mode (see [`kind`](#kind) above and section 2.6 of [DOMAIN_BOUNDARIES.md](DOMAIN_BOUNDARIES.md)): 80 requirements, 42 definitions / structural, 608 hypotheses, 517 evidenced failure modes / examples. `status` and `result` were not changed.

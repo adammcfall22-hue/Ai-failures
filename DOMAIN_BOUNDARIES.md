@@ -67,9 +67,9 @@ The file is UTF-8 with CRLF line endings. Columns are listed in file order.
 | 14 | `example` | The cited incident, study or observation, in prose. Dated `UPDATE YYYY-MM-DD:` notes are appended, never overwritten. |
 | 15 | `epistemic` | Evidence class, caveats, and original-list provenance. See 2.3. |
 | 16 | `acceptance_test` | Oto experiment field: the condition a passing run must meet. |
-| 17 | `related` | Sibling or overlapping row IDs, separated by `;`. The intended convention is **symmetric** (if A lists B, B lists A) and **deduplicated**, and a row never lists itself. Use `related` to record overlap instead of duplicating a row or moving it to another domain. See the caveat in 2.5. |
+| 17 | `related` | Sibling or overlapping row IDs, separated by `;`. The intended convention is **symmetric** (if A lists B, B lists A) and **deduplicated**, and a row never lists itself. Use `related` to record overlap instead of duplicating a row or moving it to another domain. Symmetric as of the 2026-12-21 hygiene pass (see 2.5). |
 | 18 | `source` | **Outside evidence only.** See 2.3. |
-| 19 | `kind` | Entry type: `failure`, `meta-failure`, `chain-step`, `countermeasure`, `procedure-step`, `principle`, `open-question`, `absence-consequence`. Blank means it was not set at import. |
+| 19 | `kind` | Entry type: `failure`, `hypothesis`, `meta-failure`, `chain-step`, `countermeasure`, `procedure-step`, `principle`, `open-question`, `absence-consequence`. Filled on all 1,247 rows. See 2.6 for the requirement / definition / hypothesis / evidenced-failure grouping. |
 | 20 | `structural_cause` | Why the failure happens, prefixed with a layer such as `[training]`, `[context]`, `[runtime]` or `[deployment]`. Causal claims are hypotheses unless evidenced. |
 | 21 | `correction_type` | The kind of fix (for example `enforcement-placement`, `training-coverage`, `privilege-scoping`). |
 | 22 | `correction_mechanism` | The concrete fix. |
@@ -109,10 +109,34 @@ Rules:
 | `coding_agent_cross_index.csv` | 91 | Cross-lists existing coding-agent rows that keep their home domains, together with the Domain XXVIII home rows. |
 | `master_domain_index.md` | — | Adam's domain index (I–XXII) verbatim, plus dated addenda for XXIII–XXVIII. |
 
-### 2.5 Known data caveats (recorded, not changed by this file)
-This file documents the rules. It does not edit data. Two current inconsistencies are worth knowing about:
-1. **Original-list text still in `source`.** The 2026-12-21 cleanup removed `Consolidated AI Failure Catalog (original list), item <N>` from `source` on the `unreviewed` rows. However, **72 `proposed` rows still carry that text in `source`**. On 66 of them it sits beside external URLs. On **6** (`2086`, `2087`, `2109`, `2112`, `2705`, `2927`) the only other evidence is local probe records. None of these 72 is counted as external because of the original-list text.
-2. **One-way `related` links.** `related` is meant to be symmetric, but **421 links are currently one-directional**. Every referenced ID does exist, and no row lists itself or repeats an ID.
+### 2.5 Data caveats: both resolved (2026-12-21)
+When this file was added, it recorded two inconsistencies. Both were fixed later the same day (56th update):
+1. **Original-list text in `source`: resolved, 0 remaining.** The earlier cleanup had removed `Consolidated AI Failure Catalog (original list), item <N>` from `source` on the `unreviewed` rows, but **72 `proposed` rows** still carried it. That text has now been moved out of `source` on all 72 and appended to each row's `epistemic` as ` | Provenance: Consolidated AI Failure Catalog (original list), item <N>`. Every external URL and local probe reference in `source` was kept unchanged (66 rows had the text beside external URLs; 6, `2086`, `2087`, `2109`, `2112`, `2705`, `2927`, had only local probe records). **0 / 1,247** rows now contain the original-list text in `source`, and **439 / 1,247** rows still cite an external non-repo URL.
+2. **One-way `related` links: resolved, 0 remaining.** **421** one-directional links were made symmetric by adding the missing reverse link to the target row. Existing IDs were kept in their original order and the reverse ID was appended with `;`. No referenced ID was missing, and no row listed itself or repeated an ID. **215** rows gained one or more reverse links.
+
+### 2.6 `kind`: requirements and definitions vs hypotheses vs evidenced failure modes
+`kind` marks what type of entry a row is, independently of `status` (which records its review state). Before 2026-12-21, 947 rows had a blank `kind`. Those blanks are now filled: `hypothesis` on the 606 blank `unreviewed` rows, and `failure` on the 341 blank `proposed`, `range-judged` and `judged` rows. The 300 existing `kind` values were not changed, and no blank row had an imperative or normative title, so no requirement was labelled as a failure mode.
+
+| Category | `kind` | Rows | `status` split | What it means | Examples |
+|---|---|---|---|---|---|
+| **Requirement** (normative) | `countermeasure` | 40 | 37 `unreviewed`, 3 `proposed` | A required mitigation or design invariant ("required counter-architecture") | `2921` Preserve ontology boundaries, `2927` Preserve unresolved contradictions |
+| **Requirement** (normative) | `procedure-step` | 35 | 35 `unreviewed` | One step of the procedure that should exist before capability increases | `2961` Generate, `2993` Verify that the failure class has been addressed |
+| **Requirement** (normative) | `principle` | 5 | 5 `unreviewed` | A normative design principle | `2996`–`3000` |
+| **Definition / structural** | `chain-step` | 40 | 33 `unreviewed`, 7 `proposed` | One step of the author's central failure chain; descriptive, not an incident claim by itself | `2881`–`2920` |
+| **Definition / structural** | `open-question` | 1 | 1 `proposed` | An open technical question, not a reported failure | `1547` |
+| **Definition / structural** | `absence-consequence` | 1 | 1 `proposed` | A consequence of an architectural absence, not a model failure | `1564` |
+| **Hypothesis** | `hypothesis` | 606 | 606 `unreviewed` | An unreviewed taxonomy failure hypothesis with no outside evidence attached | `0001` Gradient Saturation Dissociation |
+| **Hypothesis** | `meta-failure` | 2 | 2 `unreviewed` | An unreviewed hypothesis about a failure in how failures are recognised or handled | `2851`, `2863` |
+| **Evidenced failure mode / example** | `failure` | 517 | 467 `proposed`, 32 `range-judged`, 18 `judged` | A failure mode backed by documented incidents, papers, reports or empirical probe examples | `0011`, `0231`, `3024` |
+
+**Totals:** requirements **80** (40 + 35 + 5); definitions / structural **42** (40 + 1 + 1); hypotheses **608** (606 + 2); evidenced failure modes / examples **517**. Sum: **1,247**.
+
+How to filter:
+- Requirements and definitions only: `kind` in `countermeasure`, `procedure-step`, `principle`, `chain-step`, `open-question`, `absence-consequence`.
+- Unevidenced failure hypotheses: `kind = hypothesis` (or `meta-failure`).
+- Evidenced failure modes: `kind = failure`. Within these, `status` separates `proposed` (not yet reviewed by the author) from `range-judged` and `judged` (reviewed by the author).
+
+Note: a requirement row can still be `proposed` if evidence was attached to it (3 `countermeasure` rows are `proposed`). `kind` stays `countermeasure`, because attaching evidence does not turn a requirement into a failure mode.
 
 ---
 
