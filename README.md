@@ -4,6 +4,8 @@
 
 A catalog of AI, LLM and agent failure modes, organized by Adam McFall's Master Domain Index.
 
+**Domain definitions and crosswalk:** [DOMAIN_BOUNDARIES.md](DOMAIN_BOUNDARIES.md) gives the definitions of all 23 `catalog.csv` columns and `status` values, the `source`/`epistemic` anti-circularity rule, tie-breaker rules for picking one domain, inclusion and exclusion boundaries for all 28 domains (I-XXVIII, with XXVI and XXVII kept separate), and a crosswalk to OWASP, MITRE ATLAS, NIST AI RMF, AIID and the AI Failure Index.
+
 ## How much to trust a row
 
 Most of this catalog is a **taxonomy**: named failure modes that have not yet been checked against evidence. A smaller set of rows is **evidence-backed**, meaning it cites real incidents, papers or benchmarks with source links. Use the `status`, `epistemic` and `source` columns to tell them apart, and don't treat an unreviewed row as a documented fact.
