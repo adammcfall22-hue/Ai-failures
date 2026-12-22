@@ -140,3 +140,6 @@ Ids follow the Master Domain Index (`master_domain_index.md`). Domain I is 0001â
 ## 2026-12-21 update (`aliases.csv` sidecar & standardized domain names)
 - Added `aliases.csv` at repo root (1,242 rows) and `research/alias_audit_2026-12-21/` mapping coined/over-specific titles to standard literature and practitioner names (856/1,242 rows mapped; 61 near-duplicate clusters surfaced).
 - Standardized domain names across `master_domain_index.md`, `added_domains.json`, `catalog.csv` (`section` headers only), and `domain_index.csv` (1,242 rows, 0 disagreements).
+
+## 2026-12-21 update (Duplicate cluster cross-links & 57 verified primary references)
+- Added `duplicate_clusters.csv` (61 audited clusters, 133 rows) and `research/crosslink_and_refs_2026-12-21/`, applied 178 bidirectional `related` links across 122 rows, and appended dated `UPDATE 2026-12-21:` notes from 57 live-verified primary references to 60 `unreviewed` rows (144 rows updated total; `status` and `result` untouched).

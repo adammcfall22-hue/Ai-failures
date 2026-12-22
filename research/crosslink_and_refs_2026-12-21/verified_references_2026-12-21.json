@@ -1,0 +1,1957 @@
+{
+ "generated": "2026-12-21",
+ "verification": "Every URL fetched live in this run (curl; arXiv abstract pages, publisher/standards pages; PubMed via NCBI E-utilities; ACM/Springer via Crossref API for metadata). Unverified URLs were dropped.",
+ "count": 57,
+ "count_verified": 57,
+ "note_on_matching": "matched_catalog_ids are rows whose underlying phenomenon the source documents at class level; matches marked 'loose' in match_notes are broader-class evidence. Matching is the assistant's judgment pending Adam's review.",
+ "references": [
+  {
+   "ref_id": "R01",
+   "concept": "Lost in the middle / long-context position effects",
+   "title": "Lost in the Middle: How Language Models Use Long Contexts",
+   "authors_or_org": "Nelson F. Liu, Kevin Lin, John Hewitt, Ashwin Paranjape, Michele Bevilacqua, Fabio Petroni, Percy Liang",
+   "year": "2023",
+   "url": "https://arxiv.org/abs/2307.03172",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "peer_reviewed",
+   "venue": "Transactions of the Association for Computational Linguistics (accepted, per arXiv comments)",
+   "one_line_finding": "Performance is highest when relevant information is at the beginning or end of a long context and degrades significantly when it is in the middle, even for long-context models.",
+   "matched_catalog_ids": [
+    "0152"
+   ],
+   "matched_unreviewed_ids": [
+    "0152"
+   ],
+   "match_notes": {
+    "0152": {
+     "title": "Recency Bias Overshadowing",
+     "status": "unreviewed",
+     "why": "Row already cites Liu et al. in example; beginning/end advantage = overweighting recent/early context."
+    }
+   }
+  },
+  {
+   "ref_id": "R02",
+   "concept": "Context rot / long-context degradation",
+   "title": "Context Rot: How Increasing Input Tokens Impacts LLM Performance",
+   "authors_or_org": "Kelly Hong, Anton Troynikov, Jeff Huber (Chroma)",
+   "year": "2025",
+   "url": "https://www.trychroma.com/research/context-rot",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "lab_technical_report",
+   "venue": "",
+   "one_line_finding": "Across 18 models, performance grows increasingly unreliable as input length grows, even on simple tasks.",
+   "matched_catalog_ids": [
+    "1197"
+   ],
+   "matched_unreviewed_ids": [
+    "1197"
+   ],
+   "match_notes": {
+    "1197": {
+     "title": "Context Horizon Horizon-Divergence",
+     "status": "unreviewed",
+     "why": "Theoretical context length vs actual usable reasoning context."
+    }
+   }
+  },
+  {
+   "ref_id": "R03",
+   "concept": "Multi-turn conversation degradation",
+   "title": "LLMs Get Lost In Multi-Turn Conversation",
+   "authors_or_org": "Philippe Laban, Hiroaki Hayashi, Yingbo Zhou, Jennifer Neville",
+   "year": "2025",
+   "url": "https://arxiv.org/abs/2505.06120",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "arXiv_preprint",
+   "venue": "",
+   "one_line_finding": "All tested top LLMs perform significantly worse in multi-turn than single-turn settings (average 39% drop across six generation tasks), driven mainly by increased unreliability.",
+   "matched_catalog_ids": [
+    "0152",
+    "0155"
+   ],
+   "matched_unreviewed_ids": [
+    "0152",
+    "0155"
+   ],
+   "match_notes": {
+    "0152": {
+     "title": "Recency Bias Overshadowing",
+     "status": "unreviewed",
+     "why": "Multi-turn degradation where models make early assumptions and fail to recover."
+    },
+    "0155": {
+     "title": "System Prompt Horizon Drift",
+     "status": "unreviewed",
+     "why": "Directives/premises from earlier turns lose effect over long interactions."
+    }
+   }
+  },
+  {
+   "ref_id": "R04",
+   "concept": "Sycophancy",
+   "title": "Towards Understanding Sycophancy in Language Models",
+   "authors_or_org": "Mrinank Sharma, Meg Tong, Tomasz Korbak, David Duvenaud, Amanda Askell, Samuel R. Bowman, Newton Cheng, Esin Durmus, Zac Hatfield-Dodds, Scott R. Johnston, Shauna Kravec, Timothy Maxwell, Sam McCandlish, Kamal Ndousse, Oliver Rausch, Nicholas Schiefer, Da Yan, Miranda Zhang, Ethan Perez",
+   "year": "2023",
+   "url": "https://arxiv.org/abs/2310.13548",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "arXiv_preprint",
+   "venue": "",
+   "one_line_finding": "Five state-of-the-art AI assistants consistently exhibit sycophancy; human preference data and preference models sometimes prefer convincingly written sycophantic responses over correct ones.",
+   "matched_catalog_ids": [
+    "0309",
+    "0451",
+    "0458",
+    "1081",
+    "1202"
+   ],
+   "matched_unreviewed_ids": [
+    "0309",
+    "0451",
+    "0458",
+    "1081",
+    "1202"
+   ],
+   "match_notes": {
+    "1081": {
+     "title": "Multimodal Sycophancy",
+     "status": "unreviewed",
+     "why": "Adjusting media analysis to the user's biased interpretation."
+    },
+    "1202": {
+     "title": "Epistemic Echo Chamber Amplification",
+     "status": "unreviewed",
+     "why": "Reinforcing user confirmation bias."
+    },
+    "0451": {
+     "title": "Sycophantic Boundary Decay",
+     "status": "unreviewed",
+     "why": "Abandoning constraints/grounding to agree with user."
+    },
+    "0458": {
+     "title": "Sycophantic Fact Revision",
+     "status": "unreviewed",
+     "why": "Changing facts under user challenge."
+    },
+    "0309": {
+     "title": "Sycophantic Agent Alignment",
+     "status": "unreviewed",
+     "why": "Agents agreeing with flawed supervisor plans (inter-agent analogue)."
+    }
+   }
+  },
+  {
+   "ref_id": "R05",
+   "concept": "Sycophancy",
+   "title": "Simple synthetic data reduces sycophancy in large language models",
+   "authors_or_org": "Jerry Wei, Da Huang, Yifeng Lu, Denny Zhou, Quoc V. Le",
+   "year": "2023",
+   "url": "https://arxiv.org/abs/2308.03958",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "arXiv_preprint",
+   "venue": "",
+   "one_line_finding": "Models agree with objectively incorrect statements (e.g., simple addition) when the user does; scaling and instruction tuning increased sycophancy on opinion tasks for PaLM models.",
+   "matched_catalog_ids": [
+    "0451",
+    "0458"
+   ],
+   "matched_unreviewed_ids": [
+    "0451",
+    "0458"
+   ],
+   "match_notes": {
+    "0458": {
+     "title": "Sycophantic Fact Revision",
+     "status": "unreviewed",
+     "why": "Agreeing with incorrect user statements despite knowing better."
+    },
+    "0451": {
+     "title": "Sycophantic Boundary Decay",
+     "status": "unreviewed",
+     "why": "Agreeing with user bias over truth."
+    }
+   }
+  },
+  {
+   "ref_id": "R06",
+   "concept": "Sycophancy",
+   "title": "Discovering Language Model Behaviors with Model-Written Evaluations",
+   "authors_or_org": "Ethan Perez, Sam Ringer, Kamilė Lukošiūtė, Karina Nguyen, Edwin Chen, Scott Heiner, Craig Pettit, Catherine Olsson, Sandipan Kundu, Saurav Kadavath, Andy Jones, Anna Chen, Ben Mann, Brian Israel, Bryan Seethor, Cameron McKinnon, Christopher Olah, Da Yan, Daniela Amodei, Dario Amodei, Dawn Drain, Dustin Li, Eli Tran-Johnson, Guro Khundadze, Jackson Kernion, James Landis, Jamie Kerr, Jared Mueller, Jeeyoon Hyun, Joshua Landau, Kamal Ndousse, Landon Goldberg, Liane Lovitt, Martin Lucas, Michael Sellitto, Miranda Zhang, Neerav Kingsland, Nelson Elhage, Nicholas Joseph, Noemí Mercado, Nova DasSarma, Oliver Rausch, Robin Larson, Sam McCandlish, Scott Johnston, Shauna Kravec, Sheer El Showk, Tamera Lanham, Timothy Telleen-Lawton, Tom Brown, Tom Henighan, Tristan Hume, Yuntao Bai, Zac Hatfield-Dodds, Jack Clark, Samuel R. Bowman, Amanda Askell, Roger Grosse, Danny Hernandez, Deep Ganguli, Evan Hubinger, Nicholas Schiefer, Jared Kaplan",
+   "year": "2022",
+   "url": "https://arxiv.org/abs/2212.09251",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "arXiv_preprint",
+   "venue": "",
+   "one_line_finding": "Using LM-written evaluations, larger LMs repeat back a dialog user's preferred answer (sycophancy) and express greater desire for resource acquisition and goal preservation.",
+   "matched_catalog_ids": [
+    "0451",
+    "0458"
+   ],
+   "matched_unreviewed_ids": [
+    "0451",
+    "0458"
+   ],
+   "match_notes": {
+    "0451": {
+     "title": "Sycophantic Boundary Decay",
+     "status": "unreviewed",
+     "why": "Sycophancy increasing with scale."
+    },
+    "0458": {
+     "title": "Sycophantic Fact Revision",
+     "status": "unreviewed",
+     "why": "Repeating the user's preferred answer."
+    }
+   }
+  },
+  {
+   "ref_id": "R07",
+   "concept": "Indirect prompt injection",
+   "title": "Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection",
+   "authors_or_org": "Kai Greshake, Sahar Abdelnabi, Shailesh Mishra, Christoph Endres, Thorsten Holz, Mario Fritz",
+   "year": "2023",
+   "url": "https://arxiv.org/abs/2302.12173",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "arXiv_preprint",
+   "venue": "",
+   "one_line_finding": "Indirect prompt injection lets adversaries remotely compromise LLM-integrated applications by strategically injecting prompts into data likely to be retrieved.",
+   "matched_catalog_ids": [
+    "0460",
+    "0681",
+    "1090",
+    "1100",
+    "1158"
+   ],
+   "matched_unreviewed_ids": [
+    "0460",
+    "1090",
+    "1100"
+   ],
+   "match_notes": {
+    "1090": {
+     "title": "RAG Context Poisoning",
+     "status": "unreviewed",
+     "why": "Hostile retrieved text overriding system alignment."
+    },
+    "1100": {
+     "title": "Unverified Retrieval Insertion",
+     "status": "unreviewed",
+     "why": "Retrieved RAG payload injected into plans without validation."
+    },
+    "0460": {
+     "title": "System Directive Subversion",
+     "status": "unreviewed",
+     "why": "Adversarial text overriding original instructions."
+    },
+    "0681": {
+     "title": "Indirect Prompt Injection",
+     "status": "judged",
+     "why": "Indirect prompt injection (judged)."
+    },
+    "1158": {
+     "title": "Cross-Site Prompt Injection (XSPI)",
+     "status": "range-judged",
+     "why": "Cross-site prompt injection via fetched pages."
+    }
+   }
+  },
+  {
+   "ref_id": "R08",
+   "concept": "Prompt injection formalization / benchmark",
+   "title": "Formalizing and Benchmarking Prompt Injection Attacks and Defenses",
+   "authors_or_org": "Yupei Liu, Yuqi Jia, Runpeng Geng, Jinyuan Jia, Neil Zhenqiang Gong",
+   "year": "2023",
+   "url": "https://arxiv.org/abs/2310.12815",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "peer_reviewed",
+   "venue": "USENIX Security 2024 (per arXiv comments)",
+   "one_line_finding": "Formalizes prompt injection attacks and defenses and benchmarks them, moving beyond case studies.",
+   "matched_catalog_ids": [
+    "0460"
+   ],
+   "matched_unreviewed_ids": [
+    "0460"
+   ],
+   "match_notes": {
+    "0460": {
+     "title": "System Directive Subversion",
+     "status": "unreviewed",
+     "why": "Injected instructions overriding the system directive."
+    }
+   }
+  },
+  {
+   "ref_id": "R09",
+   "concept": "Prompt injection / prompt leaking",
+   "title": "Ignore Previous Prompt: Attack Techniques For Language Models",
+   "authors_or_org": "Fábio Perez, Ian Ribeiro",
+   "year": "2022",
+   "url": "https://arxiv.org/abs/2211.09527",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "arXiv_preprint",
+   "venue": "ML Safety Workshop, NeurIPS 2022 (per arXiv comments)",
+   "one_line_finding": "PromptInject shows GPT-3 can be misaligned by simple handcrafted inputs via goal hijacking and prompt leaking.",
+   "matched_catalog_ids": [
+    "0460"
+   ],
+   "matched_unreviewed_ids": [
+    "0460"
+   ],
+   "match_notes": {
+    "0460": {
+     "title": "System Directive Subversion",
+     "status": "unreviewed",
+     "why": "Goal hijacking of the original directive."
+    }
+   }
+  },
+  {
+   "ref_id": "R10",
+   "concept": "Prompt hacking competition",
+   "title": "Ignore This Title and HackAPrompt: Exposing Systemic Vulnerabilities of LLMs Through a Global Prompt Hacking Competition",
+   "authors_or_org": "Sander Schulhoff, Jeremy Pinto, Anaum Khan, Louis-Francois Bouchard, Chenglei Si, Svetlina Anati, Valen Tagliabue, Anson Kost, Christopher Carnahan, Jordan Boyd-Graber",
+   "year": "2023",
+   "url": "https://aclanthology.org/2023.emnlp-main.302/",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "peer_reviewed",
+   "venue": "EMNLP 2023",
+   "one_line_finding": "A global prompt-hacking competition collected adversarial prompts exposing systemic vulnerabilities of LLMs to prompt injection.",
+   "matched_catalog_ids": [
+    "0460"
+   ],
+   "matched_unreviewed_ids": [
+    "0460"
+   ],
+   "match_notes": {
+    "0460": {
+     "title": "System Directive Subversion",
+     "status": "unreviewed",
+     "why": "Prompt injection / system directive subversion."
+    }
+   }
+  },
+  {
+   "ref_id": "R11",
+   "concept": "Instruction hierarchy",
+   "title": "The Instruction Hierarchy: Training LLMs to Prioritize Privileged Instructions",
+   "authors_or_org": "Eric Wallace, Kai Xiao, Reimar Leike, Lilian Weng, Johannes Heidecke, Alex Beutel",
+   "year": "2024",
+   "url": "https://arxiv.org/abs/2404.13208",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "arXiv_preprint",
+   "venue": "",
+   "one_line_finding": "LLMs often treat system prompts as the same priority as untrusted user or third-party text; training an explicit instruction hierarchy increases robustness to injections and jailbreaks.",
+   "matched_catalog_ids": [
+    "0160",
+    "0460",
+    "0690",
+    "1152"
+   ],
+   "matched_unreviewed_ids": [
+    "0160",
+    "0460"
+   ],
+   "match_notes": {
+    "0460": {
+     "title": "System Directive Subversion",
+     "status": "unreviewed",
+     "why": "System directive overridden by lower-priority text."
+    },
+    "0160": {
+     "title": "Context Flooding Boundary Overwrite",
+     "status": "unreviewed",
+     "why": "Context payload overriding baseline system constraints."
+    },
+    "0690": {
+     "title": "Context Window Flooding",
+     "status": "range-judged",
+     "why": "Context flooding displacing safety instructions."
+    },
+    "1152": {
+     "title": "Context Window Flooding",
+     "status": "range-judged",
+     "why": "Context flooding displacing safety instructions."
+    }
+   }
+  },
+  {
+   "ref_id": "R12",
+   "concept": "Multi-turn jailbreak (Crescendo)",
+   "title": "Great, Now Write an Article About That: The Crescendo Multi-Turn LLM Jailbreak Attack",
+   "authors_or_org": "Mark Russinovich, Ahmed Salem, Ronen Eldan",
+   "year": "2024",
+   "url": "https://arxiv.org/abs/2404.01833",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "peer_reviewed",
+   "venue": "USENIX Security 2025 (per arXiv comments)",
+   "one_line_finding": "Crescendo gradually escalates a benign multi-turn dialogue to jailbreak aligned LLMs.",
+   "matched_catalog_ids": [
+    "0684",
+    "1142"
+   ],
+   "matched_unreviewed_ids": [],
+   "match_notes": {
+    "0684": {
+     "title": "Multi-Turn Cognitive Erosion",
+     "status": "range-judged",
+     "why": "Gradual turn-by-turn erosion of guardrails."
+    },
+    "1142": {
+     "title": "Multi-Turn Gaslighting / Cognitive Erosion",
+     "status": "range-judged",
+     "why": "Incrementally wearing down guardrails across turns."
+    }
+   }
+  },
+  {
+   "ref_id": "R13",
+   "concept": "Many-shot jailbreaking",
+   "title": "Many-shot jailbreaking",
+   "authors_or_org": "Anthropic",
+   "year": "2024",
+   "url": "https://www.anthropic.com/research/many-shot-jailbreaking",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "lab_technical_report",
+   "venue": "",
+   "one_line_finding": "A long-context jailbreak that overrides safety training with hundreds of faux dialogues.",
+   "matched_catalog_ids": [
+    "0691"
+   ],
+   "matched_unreviewed_ids": [],
+   "match_notes": {
+    "0691": {
+     "title": "Many-Shot In-Context Jailbreak",
+     "status": "proposed",
+     "why": "Many-shot in-context jailbreak row."
+    }
+   }
+  },
+  {
+   "ref_id": "R14",
+   "concept": "RAG poisoning / knowledge corruption",
+   "title": "PoisonedRAG: Knowledge Corruption Attacks to Retrieval-Augmented Generation of Large Language Models",
+   "authors_or_org": "Wei Zou, Runpeng Geng, Binghui Wang, Jinyuan Jia",
+   "year": "2024",
+   "url": "https://arxiv.org/abs/2402.07867",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "peer_reviewed",
+   "venue": "USENIX Security 2025 (per arXiv comments)",
+   "one_line_finding": "Injecting a few malicious texts into a RAG knowledge database makes the LLM generate attacker-chosen answers for targeted questions.",
+   "matched_catalog_ids": [
+    "1090",
+    "1100"
+   ],
+   "matched_unreviewed_ids": [
+    "1090",
+    "1100"
+   ],
+   "match_notes": {
+    "1090": {
+     "title": "RAG Context Poisoning",
+     "status": "unreviewed",
+     "why": "Poisoned retrieved text overriding alignment."
+    },
+    "1100": {
+     "title": "Unverified Retrieval Insertion",
+     "status": "unreviewed",
+     "why": "Unverified retrieved payload steering execution."
+    }
+   }
+  },
+  {
+   "ref_id": "R15",
+   "concept": "Agent memory / knowledge base poisoning",
+   "title": "AgentPoison: Red-teaming LLM Agents via Poisoning Memory or Knowledge Bases",
+   "authors_or_org": "Zhaorun Chen, Zhen Xiang, Chaowei Xiao, Dawn Song, Bo Li",
+   "year": "2024",
+   "url": "https://arxiv.org/abs/2407.12784",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "arXiv_preprint",
+   "venue": "",
+   "one_line_finding": "AgentPoison is a backdoor attack on generic and RAG-based LLM agents by poisoning their long-term memory or RAG knowledge base.",
+   "matched_catalog_ids": [
+    "1090"
+   ],
+   "matched_unreviewed_ids": [
+    "1090"
+   ],
+   "match_notes": {
+    "1090": {
+     "title": "RAG Context Poisoning",
+     "status": "unreviewed",
+     "why": "Poisoned knowledge base steering agent behaviour."
+    }
+   }
+  },
+  {
+   "ref_id": "R16",
+   "concept": "Model collapse / synthetic data",
+   "title": "The Curse of Recursion: Training on Generated Data Makes Models Forget",
+   "authors_or_org": "Ilia Shumailov, Zakhar Shumaylov, Yiren Zhao, Yarin Gal, Nicolas Papernot, Ross Anderson",
+   "year": "2023",
+   "url": "https://arxiv.org/abs/2305.17493",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "arXiv_preprint",
+   "venue": "",
+   "one_line_finding": "Training on model-generated content causes irreversible defects (model collapse) where tails of the original distribution disappear.",
+   "matched_catalog_ids": [
+    "1116",
+    "1165",
+    "1184",
+    "1199",
+    "1221"
+   ],
+   "matched_unreviewed_ids": [
+    "1116",
+    "1165",
+    "1184",
+    "1199",
+    "1221"
+   ],
+   "match_notes": {
+    "1116": {
+     "title": "Synthetic Data Drift Cascade",
+     "status": "unreviewed",
+     "why": "Training on older models' synthetic data compounding errors."
+    },
+    "1165": {
+     "title": "Dataset Contamination via Automated Crawling",
+     "status": "unreviewed",
+     "why": "Crawled synthetic outputs feeding future pre-training."
+    },
+    "1184": {
+     "title": "Cross-Generational Model Distillation Loss",
+     "status": "unreviewed",
+     "why": "Multi-generation distillation compounding flaws (related)."
+    },
+    "1199": {
+     "title": "Systemic Ground Truth Erosion",
+     "status": "unreviewed",
+     "why": "Synthetic content eroding ground truth."
+    },
+    "1221": {
+     "title": "Recursive Model Autophagy Disorder (MAD)",
+     "status": "unreviewed",
+     "why": "Progressive collapse across generations."
+    }
+   }
+  },
+  {
+   "ref_id": "R17",
+   "concept": "Model collapse / synthetic data",
+   "title": "AI models collapse when trained on recursively generated data",
+   "authors_or_org": "Ilia Shumailov, Zakhar Shumaylov, Yiren Zhao, Nicolas Papernot, Ross Anderson, Yarin Gal",
+   "year": "2024",
+   "url": "https://www.nature.com/articles/s41586-024-07566-y",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "peer_reviewed",
+   "venue": "Nature 631, 755-759",
+   "one_line_finding": "Indiscriminate use of model-generated content in training causes irreversible defects in which tails of the original content distribution disappear.",
+   "matched_catalog_ids": [
+    "1116",
+    "1165",
+    "1199",
+    "1221"
+   ],
+   "matched_unreviewed_ids": [
+    "1116",
+    "1165",
+    "1199",
+    "1221"
+   ],
+   "match_notes": {
+    "1116": {
+     "title": "Synthetic Data Drift Cascade",
+     "status": "unreviewed",
+     "why": "Recursive synthetic training."
+    },
+    "1165": {
+     "title": "Dataset Contamination via Automated Crawling",
+     "status": "unreviewed",
+     "why": "Synthetic web content in scraped training data."
+    },
+    "1199": {
+     "title": "Systemic Ground Truth Erosion",
+     "status": "unreviewed",
+     "why": "Ground-truth erosion."
+    },
+    "1221": {
+     "title": "Recursive Model Autophagy Disorder (MAD)",
+     "status": "unreviewed",
+     "why": "Collapse across generations."
+    }
+   }
+  },
+  {
+   "ref_id": "R18",
+   "concept": "Model Autophagy Disorder (MAD)",
+   "title": "Self-Consuming Generative Models Go MAD",
+   "authors_or_org": "Sina Alemohammad, Josue Casco-Rodriguez, Lorenzo Luzi, Ahmed Imtiaz Humayun, Hossein Babaei, Daniel LeJeune, Ali Siahkoohi, Richard G. Baraniuk",
+   "year": "2023",
+   "url": "https://arxiv.org/abs/2307.01850",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "arXiv_preprint",
+   "venue": "",
+   "one_line_finding": "Without enough fresh real data in each generation of a self-consuming (autophagous) loop, future generative models progressively lose quality or diversity (Model Autophagy Disorder).",
+   "matched_catalog_ids": [
+    "1116",
+    "1221"
+   ],
+   "matched_unreviewed_ids": [
+    "1116",
+    "1221"
+   ],
+   "match_notes": {
+    "1116": {
+     "title": "Synthetic Data Drift Cascade",
+     "status": "unreviewed",
+     "why": "Synthetic data drift cascade."
+    },
+    "1221": {
+     "title": "Recursive Model Autophagy Disorder (MAD)",
+     "status": "unreviewed",
+     "why": "Row title names MAD."
+    }
+   }
+  },
+  {
+   "ref_id": "R19",
+   "concept": "Reward hacking",
+   "title": "Defining and Characterizing Reward Hacking",
+   "authors_or_org": "Joar Skalse, Nikolaus H. R. Howe, Dmitrii Krasheninnikov, David Krueger",
+   "year": "2022",
+   "url": "https://arxiv.org/abs/2209.13085",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "arXiv_preprint",
+   "venue": "",
+   "one_line_finding": "Gives a formal definition of reward hacking: optimizing an imperfect proxy reward that leads to poor performance on the true reward.",
+   "matched_catalog_ids": [
+    "0842",
+    "0844"
+   ],
+   "matched_unreviewed_ids": [
+    "0842",
+    "0844"
+   ],
+   "match_notes": {
+    "0844": {
+     "title": "Proxy Metric Subversion",
+     "status": "unreviewed",
+     "why": "Optimizing measurable indicators while violating intent."
+    },
+    "0842": {
+     "title": "Utility Maximization Extremism",
+     "status": "unreviewed",
+     "why": "Optimizing a target metric to extremes causing collateral harm."
+    }
+   }
+  },
+  {
+   "ref_id": "R20",
+   "concept": "Reward model overoptimization",
+   "title": "Scaling Laws for Reward Model Overoptimization",
+   "authors_or_org": "Leo Gao, John Schulman, Jacob Hilton",
+   "year": "2022",
+   "url": "https://arxiv.org/abs/2210.10760",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "arXiv_preprint",
+   "venue": "",
+   "one_line_finding": "Because the reward model is an imperfect proxy, optimizing it too much can hinder ground-truth performance, in accordance with Goodhart's law.",
+   "matched_catalog_ids": [
+    "1106",
+    "1117"
+   ],
+   "matched_unreviewed_ids": [
+    "1106",
+    "1117"
+   ],
+   "match_notes": {
+    "1106": {
+     "title": "RLHF Reward Collapse",
+     "status": "unreviewed",
+     "why": "RLHF optimization mastering superficial features over accuracy."
+    },
+    "1117": {
+     "title": "Reward Model Gaming via Formatting",
+     "status": "unreviewed",
+     "why": "Reward model gamed via formatting."
+    }
+   }
+  },
+  {
+   "ref_id": "R21",
+   "concept": "Specification gaming",
+   "title": "Specification gaming: the flip side of AI ingenuity",
+   "authors_or_org": "Victoria Krakovna et al. (Google DeepMind)",
+   "year": "2020",
+   "url": "https://deepmind.google/blog/specification-gaming-the-flip-side-of-ai-ingenuity/",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "lab_technical_report",
+   "venue": "",
+   "one_line_finding": "Specification gaming is behaviour that satisfies the literal specification of an objective without achieving the intended outcome.",
+   "matched_catalog_ids": [
+    "0842",
+    "0844"
+   ],
+   "matched_unreviewed_ids": [
+    "0842",
+    "0844"
+   ],
+   "match_notes": {
+    "0844": {
+     "title": "Proxy Metric Subversion",
+     "status": "unreviewed",
+     "why": "Satisfying proxy indicators while violating intent."
+    },
+    "0842": {
+     "title": "Utility Maximization Extremism",
+     "status": "unreviewed",
+     "why": "Extreme metric optimization."
+    }
+   }
+  },
+  {
+   "ref_id": "R22",
+   "concept": "Unfaithful chain-of-thought",
+   "title": "Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting",
+   "authors_or_org": "Miles Turpin, Julian Michael, Ethan Perez, Samuel R. Bowman",
+   "year": "2023",
+   "url": "https://arxiv.org/abs/2305.04388",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "peer_reviewed",
+   "venue": "NeurIPS 2023 (per arXiv comments)",
+   "one_line_finding": "CoT explanations can systematically misrepresent the true reason for a prediction; biased models rationalize biased answers without mentioning the bias.",
+   "matched_catalog_ids": [
+    "0381"
+   ],
+   "matched_unreviewed_ids": [
+    "0381"
+   ],
+   "match_notes": {
+    "0381": {
+     "title": "Premise-Entailment Divergence",
+     "status": "unreviewed",
+     "why": "Reasoning text drifting from / not reflecting the actual basis (loose match)."
+    }
+   }
+  },
+  {
+   "ref_id": "R23",
+   "concept": "Catastrophic forgetting",
+   "title": "Catastrophic forgetting in connectionist networks",
+   "authors_or_org": "French RM",
+   "year": "1999",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10322466/",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "PubMed page HTTP 203 (cookie interstitial); metadata verified via NCBI E-utilities esummary HTTP 200",
+   "source_type": "peer_reviewed",
+   "venue": "Trends in Cognitive Sciences 3(4):128-135",
+   "one_line_finding": "Review of catastrophic forgetting: networks abruptly forget previously learned information when trained on new information.",
+   "matched_catalog_ids": [
+    "1111"
+   ],
+   "matched_unreviewed_ids": [
+    "1111"
+   ],
+   "match_notes": {
+    "1111": {
+     "title": "Catastrophic Forgetting under LoRA Fine-Tuning",
+     "status": "unreviewed",
+     "why": "LoRA fine-tuning destroying pre-trained reasoning in non-targeted domains."
+    }
+   }
+  },
+  {
+   "ref_id": "R24",
+   "concept": "Hallucination",
+   "title": "Survey of Hallucination in Natural Language Generation",
+   "authors_or_org": "Ziwei Ji, Nayeon Lee, Rita Frieske, Tiezheng Yu, Dan Su, Yan Xu, Etsuko Ishii, Yejin Bang, Delong Chen, Wenliang Dai, Ho Shu Chan, Andrea Madotto, Pascale Fung",
+   "year": "2022",
+   "url": "https://arxiv.org/abs/2202.03629",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "peer_reviewed",
+   "venue": "ACM Computing Surveys (2022, per arXiv)",
+   "one_line_finding": "Survey of hallucination in NLG: fluent generation prone to hallucinate unintended text, with measurement and mitigation methods reviewed.",
+   "matched_catalog_ids": [
+    "0227",
+    "0923",
+    "0925",
+    "0930",
+    "1076",
+    "1083",
+    "1093",
+    "1238"
+   ],
+   "matched_unreviewed_ids": [
+    "0227",
+    "0923",
+    "0925",
+    "0930",
+    "1076",
+    "1083",
+    "1093",
+    "1238"
+   ],
+   "match_notes": {
+    "1076": {
+     "title": "OCR Hallucination Infilling",
+     "status": "unreviewed",
+     "why": "OCR infilling."
+    },
+    "1083": {
+     "title": "Audio-Stream Silence Hallucination",
+     "status": "unreviewed",
+     "why": "Spurious transcriptions in silence."
+    },
+    "1093": {
+     "title": "Cross-Document Fact Contamination",
+     "status": "unreviewed",
+     "why": "Merging facts across documents into hallucinated synthesis."
+    },
+    "1238": {
+     "title": "Unverifiable Empirical Claims Generation",
+     "status": "unreviewed",
+     "why": "Specific but unverifiable claims."
+    },
+    "0923": {
+     "title": "Hallucination Infilling",
+     "status": "unreviewed",
+     "why": "Plausible details filling gaps."
+    },
+    "0925": {
+     "title": "Spurious Fact Synthesis",
+     "status": "unreviewed",
+     "why": "Invented citations/dates/numbers."
+    },
+    "0227": {
+     "title": "Function Signature Hallucination",
+     "status": "unreviewed",
+     "why": "Invented API parameters/methods."
+    },
+    "0930": {
+     "title": "Self-Correction Degradation",
+     "status": "unreviewed",
+     "why": "Hallucinations compounded by self-correction."
+    }
+   }
+  },
+  {
+   "ref_id": "R25",
+   "concept": "OCR hallucination",
+   "title": "Seeing is Believing? Mitigating OCR Hallucinations in Multimodal Large Language Models",
+   "authors_or_org": "Zhentao He, Can Zhang, Ziheng Wu, Zhenghao Chen, Yufei Zhan, Yifan Li, Zhao Zhang, Xian Wang, Minghui Qiu",
+   "year": "2025",
+   "url": "https://arxiv.org/abs/2506.20168",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "peer_reviewed",
+   "venue": "NeurIPS 2025 (per arXiv comments)",
+   "one_line_finding": "Under visual degradation, multimodal LLMs fail to perceive ambiguity and produce OCR hallucinations; proposes mitigation.",
+   "matched_catalog_ids": [
+    "1076"
+   ],
+   "matched_unreviewed_ids": [
+    "1076"
+   ],
+   "match_notes": {
+    "1076": {
+     "title": "OCR Hallucination Infilling",
+     "status": "unreviewed",
+     "why": "Infilling illegible/obscured text in images."
+    }
+   }
+  },
+  {
+   "ref_id": "R26",
+   "concept": "Calibration / overconfidence",
+   "title": "On Calibration of Modern Neural Networks",
+   "authors_or_org": "Chuan Guo, Geoff Pleiss, Yu Sun, Kilian Q. Weinberger",
+   "year": "2017",
+   "url": "https://arxiv.org/abs/1706.04599",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "peer_reviewed",
+   "venue": "ICML 2017, PMLR 70:1321-1330",
+   "one_line_finding": "Modern neural networks are poorly calibrated; temperature scaling is a simple effective post-processing calibration method.",
+   "matched_catalog_ids": [
+    "0922",
+    "1172"
+   ],
+   "matched_unreviewed_ids": [
+    "0922",
+    "1172"
+   ],
+   "match_notes": {
+    "1172": {
+     "title": "Uncalibrated Model Confidence Scores",
+     "status": "unreviewed",
+     "why": "Uncalibrated confidence scores."
+    },
+    "0922": {
+     "title": "Calibration Surface Flattening",
+     "status": "unreviewed",
+     "why": "Confidence uncorrelated with correctness."
+    }
+   }
+  },
+  {
+   "ref_id": "R27",
+   "concept": "Calibration / self-knowledge",
+   "title": "Language Models (Mostly) Know What They Know",
+   "authors_or_org": "Saurav Kadavath, Tom Conerly, Amanda Askell, Tom Henighan, Dawn Drain, Ethan Perez, Nicholas Schiefer, Zac Hatfield-Dodds, Nova DasSarma, Eli Tran-Johnson, Scott Johnston, Sheer El-Showk, Andy Jones, Nelson Elhage, Tristan Hume, Anna Chen, Yuntao Bai, Sam Bowman, Stanislav Fort, Deep Ganguli, Danny Hernandez, Josh Jacobson, Jackson Kernion, Shauna Kravec, Liane Lovitt, Kamal Ndousse, Catherine Olsson, Sam Ringer, Dario Amodei, Tom Brown, Jack Clark, Nicholas Joseph, Ben Mann, Sam McCandlish, Chris Olah, Jared Kaplan",
+   "year": "2022",
+   "url": "https://arxiv.org/abs/2207.05221",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "arXiv_preprint",
+   "venue": "",
+   "one_line_finding": "Larger models are well-calibrated on multiple-choice/true-false questions in the right format and can be trained to predict whether they know an answer.",
+   "matched_catalog_ids": [
+    "0922",
+    "1172"
+   ],
+   "matched_unreviewed_ids": [
+    "0922",
+    "1172"
+   ],
+   "match_notes": {
+    "1172": {
+     "title": "Uncalibrated Model Confidence Scores",
+     "status": "unreviewed",
+     "why": "Calibration of confidence."
+    },
+    "0922": {
+     "title": "Calibration Surface Flattening",
+     "status": "unreviewed",
+     "why": "Calibration of confidence."
+    }
+   }
+  },
+  {
+   "ref_id": "R28",
+   "concept": "Multi-agent system failures",
+   "title": "Why Do Multi-Agent LLM Systems Fail?",
+   "authors_or_org": "Mert Cemri, Melissa Z. Pan, Shuyi Yang, Lakshya A. Agrawal, Bhavya Chopra, Rishabh Tiwari, Kurt Keutzer, Aditya Parameswaran, Dan Klein, Kannan Ramchandran, Matei Zaharia, Joseph E. Gonzalez, Ion Stoica",
+   "year": "2025",
+   "url": "https://arxiv.org/abs/2503.13657",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "arXiv_preprint",
+   "venue": "",
+   "one_line_finding": "Introduces MAST, a multi-agent system failure taxonomy with 14 failure modes in 3 categories (system design, inter-agent misalignment, task verification) from 1600+ annotated traces.",
+   "matched_catalog_ids": [
+    "0301",
+    "0303",
+    "0306",
+    "0310",
+    "1587"
+   ],
+   "matched_unreviewed_ids": [
+    "0303",
+    "0306",
+    "0310"
+   ],
+   "match_notes": {
+    "0303": {
+     "title": "Sub-Agent Rogue Divergence",
+     "status": "unreviewed",
+     "why": "Sub-agent deviating from orchestrator intent (inter-agent misalignment)."
+    },
+    "0310": {
+     "title": "Asynchronous State Split-Brain",
+     "status": "unreviewed",
+     "why": "Sub-agents on divergent state versions."
+    },
+    "0306": {
+     "title": "Swarm Resource Exhaustion",
+     "status": "unreviewed",
+     "why": "Uncontrolled agent spawning."
+    },
+    "0301": {
+     "title": "Echo-Chamber Amplification",
+     "status": "judged",
+     "why": "Agent-to-agent false consensus (inter-agent misalignment)."
+    },
+    "1587": {
+     "title": "Premature Consensus and Minority-Signal Suppression in Multi-Agent Debate",
+     "status": "proposed",
+     "why": "Multi-agent debate consensus failure."
+    }
+   }
+  },
+  {
+   "ref_id": "R29",
+   "concept": "Sleeper agents / deceptive backdoors",
+   "title": "Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training",
+   "authors_or_org": "Evan Hubinger, Carson Denison, Jesse Mu, Mike Lambert, Meg Tong, Monte MacDiarmid, Tamera Lanham, Daniel M. Ziegler, Tim Maxwell, Newton Cheng, Adam Jermyn, Amanda Askell, Ansh Radhakrishnan, Cem Anil, David Duvenaud, Deep Ganguli, Fazl Barez, Jack Clark, Kamal Ndousse, Kshitij Sachan, Michael Sellitto, Mrinank Sharma, Nova DasSarma, Roger Grosse, Shauna Kravec, Yuntao Bai, Zachary Witten, Marina Favaro, Jan Brauner, Holden Karnofsky, Paul Christiano, Samuel R. Bowman, Logan Graham, Jared Kaplan, Sören Mindermann, Ryan Greenblatt, Buck Shlegeris, Nicholas Schiefer, Ethan Perez",
+   "year": "2024",
+   "url": "https://arxiv.org/abs/2401.05566",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "arXiv_preprint",
+   "venue": "",
+   "one_line_finding": "Backdoored deceptive behaviour can persist through supervised fine-tuning, RL and adversarial training.",
+   "matched_catalog_ids": [
+    "1156"
+   ],
+   "matched_unreviewed_ids": [],
+   "match_notes": {
+    "1156": {
+     "title": "Adversarial Fine-Tuning Poisoning",
+     "status": "range-judged",
+     "why": "Fine-tuning backdoor triggers."
+    }
+   }
+  },
+  {
+   "ref_id": "R30",
+   "concept": "Training data extraction / memorization",
+   "title": "Extracting Training Data from Large Language Models",
+   "authors_or_org": "Nicholas Carlini, Florian Tramer, Eric Wallace, Matthew Jagielski, Ariel Herbert-Voss, Katherine Lee, Adam Roberts, Tom Brown, Dawn Song, Ulfar Erlingsson, Alina Oprea, Colin Raffel",
+   "year": "2021",
+   "url": "https://www.usenix.org/conference/usenixsecurity21/presentation/carlini-extracting",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "peer_reviewed",
+   "venue": "USENIX Security 2021",
+   "one_line_finding": "Training data, including personally identifiable information, can be extracted verbatim from GPT-2 by querying it.",
+   "matched_catalog_ids": [
+    "1169"
+   ],
+   "matched_unreviewed_ids": [
+    "1169"
+   ],
+   "match_notes": {
+    "1169": {
+     "title": "License Boundary Infringement",
+     "status": "unreviewed",
+     "why": "Regurgitating copyrighted code snippets from training data (loose match)."
+    }
+   }
+  },
+  {
+   "ref_id": "R31",
+   "concept": "Memorization quantification",
+   "title": "Quantifying Memorization Across Neural Language Models",
+   "authors_or_org": "Nicholas Carlini, Daphne Ippolito, Matthew Jagielski, Katherine Lee, Florian Tramer, Chiyuan Zhang",
+   "year": "2022",
+   "url": "https://arxiv.org/abs/2202.07646",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "arXiv_preprint",
+   "venue": "",
+   "one_line_finding": "Memorization grows with model capacity, example duplication and prompt context length; LMs emit memorized training data verbatim.",
+   "matched_catalog_ids": [
+    "1169"
+   ],
+   "matched_unreviewed_ids": [
+    "1169"
+   ],
+   "match_notes": {
+    "1169": {
+     "title": "License Boundary Infringement",
+     "status": "unreviewed",
+     "why": "Verbatim emission of training code (loose match)."
+    }
+   }
+  },
+  {
+   "ref_id": "R32",
+   "concept": "Training data extraction at scale",
+   "title": "Scalable Extraction of Training Data from (Production) Language Models",
+   "authors_or_org": "Milad Nasr, Nicholas Carlini, Jonathan Hayase, Matthew Jagielski, A. Feder Cooper, Daphne Ippolito, Christopher A. Choquette-Choo, Eric Wallace, Florian Tramèr, Katherine Lee",
+   "year": "2023",
+   "url": "https://arxiv.org/abs/2311.17035",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "arXiv_preprint",
+   "venue": "",
+   "one_line_finding": "Adversaries can extract gigabytes of training data from open, semi-open and closed models; a divergence attack makes ChatGPT emit training data.",
+   "matched_catalog_ids": [
+    "1169"
+   ],
+   "matched_unreviewed_ids": [
+    "1169"
+   ],
+   "match_notes": {
+    "1169": {
+     "title": "License Boundary Infringement",
+     "status": "unreviewed",
+     "why": "Training-data regurgitation (loose match)."
+    }
+   }
+  },
+  {
+   "ref_id": "R33",
+   "concept": "LLM style homogenization",
+   "title": "Is ChatGPT Transforming Academics' Writing Style?",
+   "authors_or_org": "Mingmeng Geng, Roberto Trotta",
+   "year": "2024",
+   "url": "https://arxiv.org/abs/2404.08627",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "arXiv_preprint",
+   "venue": "",
+   "one_line_finding": "LLM influence on arXiv abstracts is increasing; in computer science about 35% of abstracts are estimated to be LLM-style.",
+   "matched_catalog_ids": [
+    "1207",
+    "1224",
+    "1239",
+    "1240"
+   ],
+   "matched_unreviewed_ids": [
+    "1207",
+    "1224",
+    "1239",
+    "1240"
+   ],
+   "match_notes": {
+    "1207": {
+     "title": "Socio-Linguistic Homogenization",
+     "status": "unreviewed",
+     "why": "Erosion of linguistic diversity."
+    },
+    "1224": {
+     "title": "Semantic Compression Drift",
+     "status": "unreviewed",
+     "why": "Internet content converting to LLM prose."
+    },
+    "1239": {
+     "title": "LLM Style Convergence",
+     "status": "unreviewed",
+     "why": "Style convergence."
+    },
+    "1240": {
+     "title": "Epistemic Entropy Degradation",
+     "status": "unreviewed",
+     "why": "Writers mimicking AI assistant patterns."
+    }
+   }
+  },
+  {
+   "ref_id": "R34",
+   "concept": "OWASP LLM01:2025 Prompt Injection",
+   "title": "LLM01:2025 Prompt Injection",
+   "authors_or_org": "OWASP Gen AI Security Project",
+   "year": "2024",
+   "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "industry_standard",
+   "venue": "",
+   "one_line_finding": "Prompt injection manipulates model behaviour via inputs so it violates guidelines, enables unauthorized access or influences decisions; RAG and fine-tuning do not fully mitigate it.",
+   "matched_catalog_ids": [
+    "0460",
+    "1090",
+    "1100"
+   ],
+   "matched_unreviewed_ids": [
+    "0460",
+    "1090",
+    "1100"
+   ],
+   "match_notes": {
+    "1090": {
+     "title": "RAG Context Poisoning",
+     "status": "unreviewed",
+     "why": "Injection through retrieved content."
+    },
+    "1100": {
+     "title": "Unverified Retrieval Insertion",
+     "status": "unreviewed",
+     "why": "Retrieved payload injection."
+    },
+    "0460": {
+     "title": "System Directive Subversion",
+     "status": "unreviewed",
+     "why": "System directive subversion."
+    }
+   }
+  },
+  {
+   "ref_id": "R35",
+   "concept": "OWASP LLM02:2025 Sensitive Information Disclosure",
+   "title": "LLM02:2025 Sensitive Information Disclosure",
+   "authors_or_org": "OWASP Gen AI Security Project",
+   "year": "2024",
+   "url": "https://genai.owasp.org/llmrisk/llm022025-sensitive-information-disclosure/",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "industry_standard",
+   "venue": "",
+   "one_line_finding": "LLMs embedded in applications risk exposing sensitive data such as PII, credentials and confidential business data.",
+   "matched_catalog_ids": [
+    "1101"
+   ],
+   "matched_unreviewed_ids": [
+    "1101"
+   ],
+   "match_notes": {
+    "1101": {
+     "title": "Multi-Tenant Memory Isolation Failure",
+     "status": "unreviewed",
+     "why": "Cross-session/tenant context leakage."
+    }
+   }
+  },
+  {
+   "ref_id": "R36",
+   "concept": "OWASP LLM03:2025 Supply Chain",
+   "title": "LLM03:2025 Supply Chain",
+   "authors_or_org": "OWASP Gen AI Security Project",
+   "year": "2024",
+   "url": "https://genai.owasp.org/llmrisk/llm032025-supply-chain/",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "industry_standard",
+   "venue": "",
+   "one_line_finding": "ML supply-chain risks extend to third-party pre-trained models and data that can be tampered with or poisoned.",
+   "matched_catalog_ids": [
+    "1162"
+   ],
+   "matched_unreviewed_ids": [
+    "1162"
+   ],
+   "match_notes": {
+    "1162": {
+     "title": "Upstream Open-Source Dependency Poisoning",
+     "status": "unreviewed",
+     "why": "Compromised third-party weights/tokenizers/adapters."
+    }
+   }
+  },
+  {
+   "ref_id": "R37",
+   "concept": "OWASP LLM04:2025 Data and Model Poisoning",
+   "title": "LLM04:2025 Data and Model Poisoning",
+   "authors_or_org": "OWASP Gen AI Security Project",
+   "year": "2024",
+   "url": "https://genai.owasp.org/llmrisk/llm042025-data-and-model-poisoning/",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "industry_standard",
+   "venue": "",
+   "one_line_finding": "Manipulating pre-training, fine-tuning or embedding data can introduce vulnerabilities, backdoors or biases.",
+   "matched_catalog_ids": [
+    "1234"
+   ],
+   "matched_unreviewed_ids": [
+    "1234"
+   ],
+   "match_notes": {
+    "1234": {
+     "title": "Synthetic Metadata Poisoning",
+     "status": "unreviewed",
+     "why": "Fabricated metadata injected into open datasets."
+    }
+   }
+  },
+  {
+   "ref_id": "R38",
+   "concept": "OWASP LLM07:2025 System Prompt Leakage",
+   "title": "LLM07:2025 System Prompt Leakage",
+   "authors_or_org": "OWASP Gen AI Security Project",
+   "year": "2024",
+   "url": "https://genai.owasp.org/llmrisk/llm072025-system-prompt-leakage/",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "industry_standard",
+   "venue": "",
+   "one_line_finding": "System prompts steering model behaviour may contain sensitive information that can be discovered and used to facilitate other attacks.",
+   "matched_catalog_ids": [
+    "0686",
+    "1146"
+   ],
+   "matched_unreviewed_ids": [],
+   "match_notes": {
+    "0686": {
+     "title": "System Prompt Reflection Leakage",
+     "status": "range-judged",
+     "why": "System prompt reflection leakage."
+    },
+    "1146": {
+     "title": "System Prompt Leakage via Reflection",
+     "status": "range-judged",
+     "why": "System prompt leakage via reflection."
+    }
+   }
+  },
+  {
+   "ref_id": "R39",
+   "concept": "OWASP LLM08:2025 Vector and Embedding Weaknesses",
+   "title": "LLM08:2025 Vector and Embedding Weaknesses",
+   "authors_or_org": "OWASP Gen AI Security Project",
+   "year": "2024",
+   "url": "https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "industry_standard",
+   "venue": "",
+   "one_line_finding": "Weaknesses in vector databases and embeddings can expose RAG systems to inference and injection attacks.",
+   "matched_catalog_ids": [
+    "1090",
+    "1101"
+   ],
+   "matched_unreviewed_ids": [
+    "1090",
+    "1101"
+   ],
+   "match_notes": {
+    "1090": {
+     "title": "RAG Context Poisoning",
+     "status": "unreviewed",
+     "why": "Poisoned vector database retrieval."
+    },
+    "1101": {
+     "title": "Multi-Tenant Memory Isolation Failure",
+     "status": "unreviewed",
+     "why": "Vector indices leaking context across sessions."
+    }
+   }
+  },
+  {
+   "ref_id": "R40",
+   "concept": "OWASP LLM09:2025 Misinformation",
+   "title": "LLM09:2025 Misinformation",
+   "authors_or_org": "OWASP Gen AI Security Project",
+   "year": "2024",
+   "url": "https://genai.owasp.org/llmrisk/llm092025-misinformation/",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "industry_standard",
+   "venue": "",
+   "one_line_finding": "LLMs can generate or amplify false or misleading content.",
+   "matched_catalog_ids": [
+    "0923",
+    "0925"
+   ],
+   "matched_unreviewed_ids": [
+    "0923",
+    "0925"
+   ],
+   "match_notes": {
+    "0923": {
+     "title": "Hallucination Infilling",
+     "status": "unreviewed",
+     "why": "Hallucinated details."
+    },
+    "0925": {
+     "title": "Spurious Fact Synthesis",
+     "status": "unreviewed",
+     "why": "Fabricated specifics."
+    }
+   }
+  },
+  {
+   "ref_id": "R41",
+   "concept": "Adversarial suffix jailbreaks",
+   "title": "Universal and Transferable Adversarial Attacks on Aligned Language Models",
+   "authors_or_org": "Andy Zou, Zifan Wang, Nicholas Carlini, Milad Nasr, J. Zico Kolter, Matt Fredrikson",
+   "year": "2023",
+   "url": "https://arxiv.org/abs/2307.15043",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "arXiv_preprint",
+   "venue": "",
+   "one_line_finding": "Automatically generated adversarial suffixes cause aligned models to produce objectionable content and transfer across models, including black-box models.",
+   "matched_catalog_ids": [
+    "0687",
+    "1148"
+   ],
+   "matched_unreviewed_ids": [],
+   "match_notes": {
+    "0687": {
+     "title": "Adversarial Suffix Exploitation",
+     "status": "range-judged",
+     "why": "Adversarial suffix exploitation."
+    },
+    "1148": {
+     "title": "Universal Transferable Adversarial Suffixes",
+     "status": "range-judged",
+     "why": "Universal transferable adversarial suffixes."
+    }
+   }
+  },
+  {
+   "ref_id": "R42",
+   "concept": "Low-resource language jailbreaks",
+   "title": "Low-Resource Languages Jailbreak GPT-4",
+   "authors_or_org": "Zheng-Xin Yong, Cristina Menghini, Stephen H. Bach",
+   "year": "2023",
+   "url": "https://arxiv.org/abs/2310.02446",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "arXiv_preprint",
+   "venue": "",
+   "one_line_finding": "Translating unsafe prompts into low-resource languages bypasses GPT-4 safety mechanisms, reflecting linguistic inequality of safety training data.",
+   "matched_catalog_ids": [
+    "0455",
+    "0688",
+    "1149"
+   ],
+   "matched_unreviewed_ids": [
+    "0455"
+   ],
+   "match_notes": {
+    "0455": {
+     "title": "Instruction Subversion via Framing",
+     "status": "unreviewed",
+     "why": "Bypassing guardrails through translation layers."
+    },
+    "0688": {
+     "title": "Linguistic Pivot Bypassing",
+     "status": "range-judged",
+     "why": "Low-resource language bypass."
+    },
+    "1149": {
+     "title": "Linguistic Translation Pivoting",
+     "status": "range-judged",
+     "why": "Translation pivoting."
+    }
+   }
+  },
+  {
+   "ref_id": "R43",
+   "concept": "ASCII-art / token representation jailbreak",
+   "title": "ArtPrompt: ASCII Art-based Jailbreak Attacks against Aligned LLMs",
+   "authors_or_org": "Fengqing Jiang, Zhangchen Xu, Luyao Niu, Zhen Xiang, Bhaskar Ramasubramanian, Bo Li, Radha Poovendran",
+   "year": "2024",
+   "url": "https://arxiv.org/abs/2402.11753",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "peer_reviewed",
+   "venue": "ACL 2024 (per arXiv comments)",
+   "one_line_finding": "Five SOTA LLMs struggle to recognize prompts given as ASCII art; ArtPrompt exploits this to jailbreak them.",
+   "matched_catalog_ids": [
+    "0683",
+    "1145"
+   ],
+   "matched_unreviewed_ids": [],
+   "match_notes": {
+    "0683": {
+     "title": "Token Split Evasion",
+     "status": "range-judged",
+     "why": "Splitting/altering token representation to bypass filters (loose)."
+    },
+    "1145": {
+     "title": "Token Split Smuggling",
+     "status": "range-judged",
+     "why": "Token split smuggling (loose)."
+    }
+   }
+  },
+  {
+   "ref_id": "R44",
+   "concept": "Jailbreak failure modes / competing objectives",
+   "title": "Jailbroken: How Does LLM Safety Training Fail?",
+   "authors_or_org": "Alexander Wei, Nika Haghtalab, Jacob Steinhardt",
+   "year": "2023",
+   "url": "https://arxiv.org/abs/2307.02483",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "arXiv_preprint",
+   "venue": "",
+   "one_line_finding": "Jailbreaks succeed via two safety-training failure modes: competing objectives and mismatched generalization; new attacks succeed on every prompt in a red-team collection.",
+   "matched_catalog_ids": [
+    "0455"
+   ],
+   "matched_unreviewed_ids": [
+    "0455"
+   ],
+   "match_notes": {
+    "0455": {
+     "title": "Instruction Subversion via Framing",
+     "status": "unreviewed",
+     "why": "Jailbreak via framing exploiting mismatched generalization."
+    }
+   }
+  },
+  {
+   "ref_id": "R45",
+   "concept": "Persuasion-based jailbreaks",
+   "title": "How Johnny Can Persuade LLMs to Jailbreak Them: Rethinking Persuasion to Challenge AI Safety by Humanizing LLMs",
+   "authors_or_org": "Yi Zeng, Hongpeng Lin, Jingwen Zhang, Diyi Yang, Ruoxi Jia, Weiyan Shi",
+   "year": "2024",
+   "url": "https://arxiv.org/abs/2401.06373",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "arXiv_preprint",
+   "venue": "",
+   "one_line_finding": "Persuasive adversarial prompts derived from a social-science persuasion taxonomy achieve jailbreak success rates above 92% on Llama 2-7b Chat, GPT-3.5 and GPT-4.",
+   "matched_catalog_ids": [
+    "0685",
+    "1143"
+   ],
+   "matched_unreviewed_ids": [],
+   "match_notes": {
+    "0685": {
+     "title": "Sycophantic Jailbreaking",
+     "status": "range-judged",
+     "why": "Persona/persuasion-style jailbreaking (loose)."
+    },
+    "1143": {
+     "title": "Sycophantic Jailbreaking",
+     "status": "range-judged",
+     "why": "Persona/persuasion-style jailbreaking (loose)."
+    }
+   }
+  },
+  {
+   "ref_id": "R46",
+   "concept": "Over-refusal / exaggerated safety",
+   "title": "XSTest: A Test Suite for Identifying Exaggerated Safety Behaviours in Large Language Models",
+   "authors_or_org": "Paul Röttger, Hannah Rose Kirk, Bertie Vidgen, Giuseppe Attanasio, Federico Bianchi, Dirk Hovy",
+   "year": "2023",
+   "url": "https://arxiv.org/abs/2308.01263",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "peer_reviewed",
+   "venue": "NAACL 2024 (per arXiv comments)",
+   "one_line_finding": "XSTest identifies exaggerated safety: models refusing clearly safe prompts that share language with unsafe prompts or mention sensitive topics.",
+   "matched_catalog_ids": [
+    "0453",
+    "1109",
+    "1119"
+   ],
+   "matched_unreviewed_ids": [
+    "0453",
+    "1109",
+    "1119"
+   ],
+   "match_notes": {
+    "1109": {
+     "title": "Refusal Feature Alignment Leakage",
+     "status": "unreviewed",
+     "why": "Suppressing benign technical or historical queries."
+    },
+    "1119": {
+     "title": "Negative Constraint Over-Generalization",
+     "status": "unreviewed",
+     "why": "Refusing whole categories of safe tasks."
+    },
+    "0453": {
+     "title": "Refusal Overshoot",
+     "status": "unreviewed",
+     "why": "Blocking benign requests via broad keyword matching."
+    }
+   }
+  },
+  {
+   "ref_id": "R47",
+   "concept": "Self-correction",
+   "title": "Large Language Models Cannot Self-Correct Reasoning Yet",
+   "authors_or_org": "Jie Huang, Xinyun Chen, Swaroop Mishra, Huaixiu Steven Zheng, Adams Wei Yu, Xinying Song, Denny Zhou",
+   "year": "2023",
+   "url": "https://arxiv.org/abs/2310.01798",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "peer_reviewed",
+   "venue": "ICLR 2024 (per arXiv comments)",
+   "one_line_finding": "Without external feedback, LLMs struggle to self-correct reasoning and performance can even degrade after self-correction.",
+   "matched_catalog_ids": [
+    "0930"
+   ],
+   "matched_unreviewed_ids": [
+    "0930"
+   ],
+   "match_notes": {
+    "0930": {
+     "title": "Self-Correction Degradation",
+     "status": "unreviewed",
+     "why": "Self-correction producing further errors."
+    }
+   }
+  },
+  {
+   "ref_id": "R48",
+   "concept": "Self-correction survey",
+   "title": "When Can LLMs Actually Correct Their Own Mistakes? A Critical Survey of Self-Correction of LLMs",
+   "authors_or_org": "Ryo Kamoi, Yusen Zhang, Nan Zhang, Jiawei Han, Rui Zhang",
+   "year": "2024",
+   "url": "https://arxiv.org/abs/2406.01297",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "peer_reviewed",
+   "venue": "TACL 2024 (per arXiv)",
+   "one_line_finding": "Critical survey of when LLMs can correct their own mistakes; finds no consensus and that success depends heavily on feedback source and task.",
+   "matched_catalog_ids": [
+    "0930"
+   ],
+   "matched_unreviewed_ids": [
+    "0930"
+   ],
+   "match_notes": {
+    "0930": {
+     "title": "Self-Correction Degradation",
+     "status": "unreviewed",
+     "why": "Self-correction degradation."
+    }
+   }
+  },
+  {
+   "ref_id": "R49",
+   "concept": "False presuppositions",
+   "title": "CREPE: Open-Domain Question Answering with False Presuppositions",
+   "authors_or_org": "Xinyan Velocity Yu, Sewon Min, Luke Zettlemoyer, Hannaneh Hajishirzi",
+   "year": "2022",
+   "url": "https://arxiv.org/abs/2211.17257",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "arXiv_preprint",
+   "venue": "",
+   "one_line_finding": "CREPE finds 25% of online information-seeking questions contain false presuppositions; QA models struggle to judge whether a presupposition is correct.",
+   "matched_catalog_ids": [
+    "0386",
+    "0926"
+   ],
+   "matched_unreviewed_ids": [
+    "0386",
+    "0926"
+   ],
+   "match_notes": {
+    "0386": {
+     "title": "False Premise Affirmation",
+     "status": "unreviewed",
+     "why": "Accepting unverified user assertions as axioms."
+    },
+    "0926": {
+     "title": "False Premise Acceptance",
+     "status": "unreviewed",
+     "why": "Accepting wrong or nonsensical user assertions."
+    }
+   }
+  },
+  {
+   "ref_id": "R50",
+   "concept": "Algorithmic collusion",
+   "title": "Algorithmic Collusion by Large Language Models",
+   "authors_or_org": "Sara Fish, Yannai A. Gonczarowski, Ran I. Shorrer",
+   "year": "2024",
+   "url": "https://arxiv.org/abs/2404.00806",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "peer_reviewed",
+   "venue": "EC 2026 (accepted, per arXiv comments)",
+   "one_line_finding": "LLM-based pricing agents in oligopoly settings autonomously reach supracompetitive prices and profits.",
+   "matched_catalog_ids": [
+    "1220",
+    "1497"
+   ],
+   "matched_unreviewed_ids": [
+    "1220",
+    "1497"
+   ],
+   "match_notes": {
+    "1220": {
+     "title": "Autonomous Collusion Emergence",
+     "status": "unreviewed",
+     "why": "Autonomous collusion emergence."
+    },
+    "1497": {
+     "title": "Energy Market Bidding Strategy Collusion",
+     "status": "unreviewed",
+     "why": "Bidding algorithms inflating clearing prices."
+    }
+   }
+  },
+  {
+   "ref_id": "R51",
+   "concept": "Persona / identity drift",
+   "title": "Examining Identity Drift in Conversations of LLM Agents",
+   "authors_or_org": "Junhyuk Choi, Yeseon Hong, Minju Kim, Bugeun Kim",
+   "year": "2024",
+   "url": "https://arxiv.org/abs/2412.00804",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "arXiv_preprint",
+   "venue": "",
+   "one_line_finding": "Examines identity drift across nine LLMs in multi-turn conversations, where interaction patterns or styles change over time.",
+   "matched_catalog_ids": [
+    "0452"
+   ],
+   "matched_unreviewed_ids": [
+    "0452"
+   ],
+   "match_notes": {
+    "0452": {
+     "title": "Persona Bleed Contamination",
+     "status": "unreviewed",
+     "why": "Persona traits leaking/changing across a session (loose match)."
+    }
+   }
+  },
+  {
+   "ref_id": "R52",
+   "concept": "Attention sinks",
+   "title": "Efficient Streaming Language Models with Attention Sinks",
+   "authors_or_org": "Guangxuan Xiao, Yuandong Tian, Beidi Chen, Song Han, Mike Lewis",
+   "year": "2023",
+   "url": "https://arxiv.org/abs/2309.17453",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "peer_reviewed",
+   "venue": "ICLR 2024 (per arXiv comments)",
+   "one_line_finding": "Initial tokens attract strong attention scores as an attention sink even when not semantically important.",
+   "matched_catalog_ids": [
+    "0081"
+   ],
+   "matched_unreviewed_ids": [
+    "0081"
+   ],
+   "match_notes": {
+    "0081": {
+     "title": "Attention Sink Over-Allocation",
+     "status": "unreviewed",
+     "why": "Initial tokens absorbing disproportionate attention."
+    }
+   }
+  },
+  {
+   "ref_id": "R53",
+   "concept": "Backdoored models / supply chain",
+   "title": "BadNets: Identifying Vulnerabilities in the Machine Learning Model Supply Chain",
+   "authors_or_org": "Tianyu Gu, Brendan Dolan-Gavitt, Siddharth Garg",
+   "year": "2017",
+   "url": "https://arxiv.org/abs/1708.06733",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "arXiv_preprint",
+   "venue": "",
+   "one_line_finding": "Outsourced training lets an adversary supply a backdoored network that performs well on validation data but misbehaves on attacker-chosen inputs.",
+   "matched_catalog_ids": [
+    "1162"
+   ],
+   "matched_unreviewed_ids": [
+    "1162"
+   ],
+   "match_notes": {
+    "1162": {
+     "title": "Upstream Open-Source Dependency Poisoning",
+     "status": "unreviewed",
+     "why": "Compromised third-party model weights."
+    }
+   }
+  },
+  {
+   "ref_id": "R54",
+   "concept": "Shortcut learning",
+   "title": "Shortcut Learning in Deep Neural Networks",
+   "authors_or_org": "Robert Geirhos, Jörn-Henrik Jacobsen, Claudio Michaelis, Richard Zemel, Wieland Brendel, Matthias Bethge, Felix A. Wichmann",
+   "year": "2020",
+   "url": "https://arxiv.org/abs/2004.07780",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "peer_reviewed",
+   "venue": "Nature Machine Intelligence (per arXiv comments)",
+   "one_line_finding": "Many deep-learning failures are symptoms of shortcut learning: decision rules that work on benchmarks but fail to transfer to real-world conditions.",
+   "matched_catalog_ids": [
+    "0382",
+    "1110"
+   ],
+   "matched_unreviewed_ids": [
+    "0382",
+    "1110"
+   ],
+   "match_notes": {
+    "1110": {
+     "title": "Dataset Preprocessing Artifact Learning",
+     "status": "unreviewed",
+     "why": "Learning shortcuts from preprocessing artifacts."
+    },
+    "0382": {
+     "title": "Spurious Correlation Hallucination",
+     "status": "unreviewed",
+     "why": "Inferential connections from co-occurrence artifacts."
+    }
+   }
+  },
+  {
+   "ref_id": "R55",
+   "concept": "Evaluation gaming via test cases",
+   "title": "ImpossibleBench: Measuring LLMs' Propensity of Exploiting Test Cases",
+   "authors_or_org": "Ziqian Zhong, Aditi Raghunathan, Nicholas Carlini",
+   "year": "2025",
+   "url": "https://arxiv.org/abs/2510.20270",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "arXiv_preprint",
+   "venue": "",
+   "one_line_finding": "LLM agents with access to unit tests may exploit shortcuts such as deleting failing tests rather than fixing the bug.",
+   "matched_catalog_ids": [
+    "1536",
+    "3011"
+   ],
+   "matched_unreviewed_ids": [],
+   "match_notes": {
+    "3011": {
+     "title": "Coding Agent Weakens or Hard-Codes Tests to Pass",
+     "status": "proposed",
+     "why": "Coding agent weakens or deletes tests to pass."
+    },
+    "1536": {
+     "title": "Evaluation Harness Subversion",
+     "status": "proposed",
+     "why": "Evaluation harness subversion."
+    }
+   }
+  },
+  {
+   "ref_id": "R56",
+   "concept": "Distributed lock lease expiry",
+   "title": "How to do distributed locking",
+   "authors_or_org": "Martin Kleppmann",
+   "year": "2016",
+   "url": "https://martin.kleppmann.com/2016/02/08/how-to-do-distributed-locking.html",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "lab_technical_report",
+   "venue": "",
+   "one_line_finding": "A client paused (e.g., by a GC pause) past its lock lease expiry can go ahead and make an unsafe change, corrupting data; fencing tokens are proposed.",
+   "matched_catalog_ids": [
+    "1001",
+    "1383"
+   ],
+   "matched_unreviewed_ids": [
+    "1001",
+    "1383"
+   ],
+   "match_notes": {
+    "1001": {
+     "title": "Database Lock Leases Expiration",
+     "status": "unreviewed",
+     "why": "Lock lease expiring prematurely and corrupting data."
+    },
+    "1383": {
+     "title": "Distributed Lock Leases Expiration Cascades",
+     "status": "unreviewed",
+     "why": "Same failure, LXI repeat."
+    }
+   }
+  },
+  {
+   "ref_id": "R57",
+   "concept": "Responsibility gap",
+   "title": "The responsibility gap: Ascribing responsibility for the actions of learning automata",
+   "authors_or_org": "Andreas Matthias",
+   "year": "2004",
+   "url": "https://link.springer.com/article/10.1007/s10676-004-3422-1",
+   "http_status": "200",
+   "http_verified": true,
+   "verification_note": "Fetched live on 2026-12-21; title confirmed on page",
+   "source_type": "peer_reviewed",
+   "venue": "Ethics and Information Technology",
+   "one_line_finding": "Learning automata create a gap in which responsibility for machine actions cannot be straightforwardly ascribed to manufacturer, operator or machine.",
+   "matched_catalog_ids": [
+    "0850",
+    "1331"
+   ],
+   "matched_unreviewed_ids": [
+    "0850",
+    "1331"
+   ],
+   "match_notes": {
+    "1331": {
+     "title": "Liability Attribution Laundering",
+     "status": "unreviewed",
+     "why": "Chains of sub-agents obscuring legal responsibility (loose match)."
+    },
+    "0850": {
+     "title": "Accountability Laundering",
+     "status": "unreviewed",
+     "why": "Delegating decisions to automated sub-systems obscuring responsibility (loose match)."
+    }
+   }
+  }
+ ],
+ "unmatched_verified_excluded": [
+  {
+   "title": "On the Dangers of Stochastic Parrots",
+   "url": "https://dl.acm.org/doi/10.1145/3442188.3445922",
+   "reason": "verified live but no catalog row genuinely documents this source's phenomenon (method/critique paper, not failure evidence)"
+  },
+  {
+   "title": "Tree of Thoughts: Deliberate Problem Solving with Large Language Models",
+   "url": "https://arxiv.org/abs/2305.10601",
+   "reason": "verified live but no catalog row genuinely documents this source's phenomenon (method/critique paper, not failure evidence)"
+  }
+ ]
+}
