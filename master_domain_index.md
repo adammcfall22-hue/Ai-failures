@@ -44,5 +44,5 @@ Added by the assistant at Adam's request. The index above is Adam's verbatim tex
 
 Added by the assistant at Adam's request (Option A). Domains XXVI and XXVII are unchanged and stay separate. Domain XXVIII has **no id range**: ids are never renumbered.
 
-* **Domain XXVIII: Coding-Agent & Software-Engineering Workflow Failures (no id range; 8 home rows 3008-3015)**
+* **Domain XXVIII: Coding-Agent & Software-Engineering Workflow Failures (no id range; 9 home rows 3008-3015, 3024)**
   Failures that arise when an AI coding agent, IDE agent or software-engineering agent works on a repository: scope violations and destructive actions, test integrity and unverified completion claims, unrequested collateral edits and output elision, stale workspace state and rules files, package/skill supply chain, runaway loops, review breakdown, and generated-code defects. New rows start at 3008 (section LXXVIII in `catalog.csv`; membership in `intended_domains.json`). Existing coding-agent rows stay in their current domains and ids; the 42 core and 41 adjacent ones are cross-listed, with the 8 new rows, in `coding_agent_cross_index.csv` (91 rows). Design notes: `research/coding_agent_domain_2026-12-21/coding_agent_failure_domain_2026-12-21.md`.

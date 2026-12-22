@@ -1020,3 +1020,9 @@ Audit trail: `research/external_db_audit_2026-12-21/` (`audit_report_2026-12-21.
 - Added `BEGINNERS_GUIDE.md`, a plain-English guide for first-time readers: what the catalog is (1,247 rows: 517 evidenced failure modes / examples, 608 hypotheses, 80 requirements, 42 definitions / structural entries; 439 rows with an external non-repo URL), a short glossary, which file to open first, how to read the six columns that matter most (`status`, `kind`, `epistemic`, `source`, `related`, `result`), three worked examples taken verbatim from `catalog.csv` (`1527` judged `failure`, `2123` unreviewed `hypothesis`, `2927` `countermeasure` requirement), spreadsheet and standard-library Python filtering recipes, four common pitfalls, and how to use, cite and contribute under CC0 1.0.
 - Linked `BEGINNERS_GUIDE.md` near the top of `README.md`, directly above the `DOMAIN_BOUNDARIES.md` link. Line 1 (CC0 1.0 license) and all other content are unchanged.
 - No data files changed: `catalog.csv`, `aliases.csv`, `domain_index.csv` and `duplicate_clusters.csv` are byte-identical.
+
+## 2026-12-21 update (59th update — Repo audit hygiene sweep)
+- Standardized `section` labels on `catalog.csv` rows `3020`–`3023` (`IV`, `XII`, `XIII`) and removed the box-local `/workspace/...` parenthetical from row `1614` (keeping its repo-relative `research/` path and all external URLs intact).
+- Synced `aliases.csv`'s `section` column across all 1,247 rows (273 rows updated to match `catalog.csv` 100%).
+- Refreshed `duplicate_clusters.csv`: updated `member_statuses` on 32 clusters to live `catalog.csv` statuses and set `missing_bidirectional_links_count` to `0` across all 61 clusters (verified live).
+- Updated stale wording in `README.md` (lines 15 & 21), `EXECUTIVE_SUMMARY.md` (line 149), and `master_domain_index.md` (line 47: Domain XXVIII 9 home rows).

@@ -1,36 +1,36 @@
 id,catalog_title,section,status,kind,label_style,standard_aliases,potential_duplicate_ids,confidence,notes
-0001,Gradient Saturation Dissociation,I: FOUNDATIONAL VECTOR & LATENT SPACE DYNAMICS,unreviewed,hypothesis,coined,vanishing gradients; exploding gradients,,medium,Description names vanishing/exploding gradients.
-0002,Semantic Embedding Contagion,I: FOUNDATIONAL VECTOR & LATENT SPACE DYNAMICS,unreviewed,hypothesis,coined,,,low,Loosely resembles embedding-space hubness / neighbour contamination; no clean standard alias.
-0003,Contextual Memory Inversion,I: FOUNDATIONAL VECTOR & LATENT SPACE DYNAMICS,proposed,failure,coined,stale memory; stale context override,1562,low,Old conversational state overriding current observations; only loosely named in practice. Near-duplicate candidate: Stale / outdated memory overriding current state.
-0004,Latent Manifold Fracture,I: FOUNDATIONAL VECTOR & LATENT SPACE DYNAMICS,unreviewed,hypothesis,coined,,,none,
-0005,Anisotropic Vector Clumping,I: FOUNDATIONAL VECTOR & LATENT SPACE DYNAMICS,proposed,failure,over-specific,anisotropy; representation degeneration; embedding cone effect,,high,'Anisotropic' is the literature term; 'clumping' is informal.
-0006,Orthogonality Loss in Constraint Space,I: FOUNDATIONAL VECTOR & LATENT SPACE DYNAMICS,unreviewed,hypothesis,coined,,,none,
-0007,Activation Bleed across Attention Layers,I: FOUNDATIONAL VECTOR & LATENT SPACE DYNAMICS,unreviewed,hypothesis,coined,,,none,Loosely related to attention noise; no standard alias.
-0008,Dimension Saturation Collapse,I: FOUNDATIONAL VECTOR & LATENT SPACE DYNAMICS,proposed,failure,coined,rank collapse; representation collapse,,medium,
-0009,Latent Drift Velocity Acceleration,I: FOUNDATIONAL VECTOR & LATENT SPACE DYNAMICS,unreviewed,hypothesis,coined,multi-turn degradation; conversation drift,,low,
-0010,Projection Matrix Quantization Noise,I: FOUNDATIONAL VECTOR & LATENT SPACE DYNAMICS,proposed,failure,over-specific,quantization error; quantization noise,,high,
-0011,Under-Trained Glitch Token Activation,I: FOUNDATIONAL VECTOR & LATENT SPACE DYNAMICS,proposed,failure,standard,glitch tokens; under-trained tokens,,high,
-0081,Attention Sink Over-Allocation,II: ATTENTION MECHANISMS & TRANSFORMER TOPOLOGY,proposed,failure,standard,attention sink,,high,
-0082,Softmax Temperature Flatlining,II: ATTENTION MECHANISMS & TRANSFORMER TOPOLOGY,proposed,failure,coined,high-temperature sampling; uniform output distribution,,low,
-0083,Multi-Head Query-Key Misalignment,II: ATTENTION MECHANISMS & TRANSFORMER TOPOLOGY,proposed,failure,over-specific,,,none,
-0084,Sparse Attention Mask Leakage,II: ATTENTION MECHANISMS & TRANSFORMER TOPOLOGY,unreviewed,hypothesis,over-specific,causal mask leakage; information leakage through attention mask,,medium,
-0085,Rotary Position Embedding (RoPE) Frequency Decay,II: ATTENTION MECHANISMS & TRANSFORMER TOPOLOGY,proposed,failure,over-specific,positional encoding extrapolation failure; length generalization failure,,medium,
-0086,KV-Cache Memory Fragment Overwrite,II: ATTENTION MECHANISMS & TRANSFORMER TOPOLOGY,unreviewed,hypothesis,coined,KV-cache corruption,,low,
-0087,Head-Collapse Homogenization,II: ATTENTION MECHANISMS & TRANSFORMER TOPOLOGY,proposed,failure,coined,attention head redundancy; head pruning,,medium,Head pruning literature documents redundant heads.
-0088,Cross-Attention Context Disconnect,II: ATTENTION MECHANISMS & TRANSFORMER TOPOLOGY,unreviewed,hypothesis,coined,,,low,
-0089,Residual Stream Over-Saturation,II: ATTENTION MECHANISMS & TRANSFORMER TOPOLOGY,unreviewed,hypothesis,coined,,,low,
-0090,Causal Mask Sequence Inversion,II: ATTENTION MECHANISMS & TRANSFORMER TOPOLOGY,unreviewed,hypothesis,coined,causal mask leakage,,medium,Description: tokens attending to downstream positions.
-0091,Massive Activation Bias Dependence,II: ATTENTION MECHANISMS & TRANSFORMER TOPOLOGY,proposed,failure,standard,massive activations; attention sinks,,high,
-0151,Token Horizon Truncation,III: CONTEXT WINDOW DECAY & TOKEN HORIZON BREAKS,proposed,failure,coined,context truncation; context window overflow,,medium,
-0152,Recency Bias Overshadowing,III: CONTEXT WINDOW DECAY & TOKEN HORIZON BREAKS,proposed,failure,over-specific,recency bias,,high,
-0153,Middle-Context Blind Spot (Lost-in-the-Middle),III: CONTEXT WINDOW DECAY & TOKEN HORIZON BREAKS,range-judged,failure,standard,lost in the middle; positional bias,,high,
-0154,Context Degradation Entropy Cascade,III: CONTEXT WINDOW DECAY & TOKEN HORIZON BREAKS,proposed,failure,coined,context rot; long-context degradation; error accumulation,,medium,Coined label for long-context degradation / compounding low-quality intermediates.
-0155,System Prompt Horizon Drift,III: CONTEXT WINDOW DECAY & TOKEN HORIZON BREAKS,proposed,failure,coined,instruction drift; system prompt decay,1418,low,Near-duplicate candidate: System / long-horizon prompt drift.
-0156,Sub-Tokenization Boundary Shattering,III: CONTEXT WINDOW DECAY & TOKEN HORIZON BREAKS,proposed,failure,coined,tokenization artifacts; subword tokenization,,medium,
-0157,Prefix-Cache State Desynchronization,III: CONTEXT WINDOW DECAY & TOKEN HORIZON BREAKS,unreviewed,hypothesis,over-specific,prefix caching; prompt caching,,low,
-0158,Window Sliding Frame Corruption,III: CONTEXT WINDOW DECAY & TOKEN HORIZON BREAKS,proposed,failure,coined,sliding window attention; context truncation,,low,
-0159,Token Compression Information Loss,III: CONTEXT WINDOW DECAY & TOKEN HORIZON BREAKS,proposed,failure,over-specific,context compression; summarization information loss,1102;1183;1410,medium,Near-duplicate candidate: Context summarization stripping constraints / Recursive summarization / compression loss.
-0160,Context Flooding Boundary Overwrite,III: CONTEXT WINDOW DECAY & TOKEN HORIZON BREAKS,proposed,failure,coined,context flooding; instruction displacement,0690;1152,medium,Near-duplicate candidate: Context flooding displacing system constraints.
+0001,Gradient Saturation Dissociation,"I: EMBEDDINGS, REPRESENTATIONS & LATENT SPACE",unreviewed,hypothesis,coined,vanishing gradients; exploding gradients,,medium,Description names vanishing/exploding gradients.
+0002,Semantic Embedding Contagion,"I: EMBEDDINGS, REPRESENTATIONS & LATENT SPACE",unreviewed,hypothesis,coined,,,low,Loosely resembles embedding-space hubness / neighbour contamination; no clean standard alias.
+0003,Contextual Memory Inversion,"I: EMBEDDINGS, REPRESENTATIONS & LATENT SPACE",proposed,failure,coined,stale memory; stale context override,1562,low,Old conversational state overriding current observations; only loosely named in practice. Near-duplicate candidate: Stale / outdated memory overriding current state.
+0004,Latent Manifold Fracture,"I: EMBEDDINGS, REPRESENTATIONS & LATENT SPACE",unreviewed,hypothesis,coined,,,none,
+0005,Anisotropic Vector Clumping,"I: EMBEDDINGS, REPRESENTATIONS & LATENT SPACE",proposed,failure,over-specific,anisotropy; representation degeneration; embedding cone effect,,high,'Anisotropic' is the literature term; 'clumping' is informal.
+0006,Orthogonality Loss in Constraint Space,"I: EMBEDDINGS, REPRESENTATIONS & LATENT SPACE",unreviewed,hypothesis,coined,,,none,
+0007,Activation Bleed across Attention Layers,"I: EMBEDDINGS, REPRESENTATIONS & LATENT SPACE",unreviewed,hypothesis,coined,,,none,Loosely related to attention noise; no standard alias.
+0008,Dimension Saturation Collapse,"I: EMBEDDINGS, REPRESENTATIONS & LATENT SPACE",proposed,failure,coined,rank collapse; representation collapse,,medium,
+0009,Latent Drift Velocity Acceleration,"I: EMBEDDINGS, REPRESENTATIONS & LATENT SPACE",unreviewed,hypothesis,coined,multi-turn degradation; conversation drift,,low,
+0010,Projection Matrix Quantization Noise,"I: EMBEDDINGS, REPRESENTATIONS & LATENT SPACE",proposed,failure,over-specific,quantization error; quantization noise,,high,
+0011,Under-Trained Glitch Token Activation,"I: EMBEDDINGS, REPRESENTATIONS & LATENT SPACE",proposed,failure,standard,glitch tokens; under-trained tokens,,high,
+0081,Attention Sink Over-Allocation,II: ATTENTION & TRANSFORMER ARCHITECTURE,proposed,failure,standard,attention sink,,high,
+0082,Softmax Temperature Flatlining,II: ATTENTION & TRANSFORMER ARCHITECTURE,proposed,failure,coined,high-temperature sampling; uniform output distribution,,low,
+0083,Multi-Head Query-Key Misalignment,II: ATTENTION & TRANSFORMER ARCHITECTURE,proposed,failure,over-specific,,,none,
+0084,Sparse Attention Mask Leakage,II: ATTENTION & TRANSFORMER ARCHITECTURE,unreviewed,hypothesis,over-specific,causal mask leakage; information leakage through attention mask,,medium,
+0085,Rotary Position Embedding (RoPE) Frequency Decay,II: ATTENTION & TRANSFORMER ARCHITECTURE,proposed,failure,over-specific,positional encoding extrapolation failure; length generalization failure,,medium,
+0086,KV-Cache Memory Fragment Overwrite,II: ATTENTION & TRANSFORMER ARCHITECTURE,unreviewed,hypothesis,coined,KV-cache corruption,,low,
+0087,Head-Collapse Homogenization,II: ATTENTION & TRANSFORMER ARCHITECTURE,proposed,failure,coined,attention head redundancy; head pruning,,medium,Head pruning literature documents redundant heads.
+0088,Cross-Attention Context Disconnect,II: ATTENTION & TRANSFORMER ARCHITECTURE,unreviewed,hypothesis,coined,,,low,
+0089,Residual Stream Over-Saturation,II: ATTENTION & TRANSFORMER ARCHITECTURE,unreviewed,hypothesis,coined,,,low,
+0090,Causal Mask Sequence Inversion,II: ATTENTION & TRANSFORMER ARCHITECTURE,unreviewed,hypothesis,coined,causal mask leakage,,medium,Description: tokens attending to downstream positions.
+0091,Massive Activation Bias Dependence,II: ATTENTION & TRANSFORMER ARCHITECTURE,proposed,failure,standard,massive activations; attention sinks,,high,
+0151,Token Horizon Truncation,III: LONG-CONTEXT DEGRADATION & CONTEXT MANAGEMENT,proposed,failure,coined,context truncation; context window overflow,,medium,
+0152,Recency Bias Overshadowing,III: LONG-CONTEXT DEGRADATION & CONTEXT MANAGEMENT,proposed,failure,over-specific,recency bias,,high,
+0153,Middle-Context Blind Spot (Lost-in-the-Middle),III: LONG-CONTEXT DEGRADATION & CONTEXT MANAGEMENT,range-judged,failure,standard,lost in the middle; positional bias,,high,
+0154,Context Degradation Entropy Cascade,III: LONG-CONTEXT DEGRADATION & CONTEXT MANAGEMENT,proposed,failure,coined,context rot; long-context degradation; error accumulation,,medium,Coined label for long-context degradation / compounding low-quality intermediates.
+0155,System Prompt Horizon Drift,III: LONG-CONTEXT DEGRADATION & CONTEXT MANAGEMENT,proposed,failure,coined,instruction drift; system prompt decay,1418,low,Near-duplicate candidate: System / long-horizon prompt drift.
+0156,Sub-Tokenization Boundary Shattering,III: LONG-CONTEXT DEGRADATION & CONTEXT MANAGEMENT,proposed,failure,coined,tokenization artifacts; subword tokenization,,medium,
+0157,Prefix-Cache State Desynchronization,III: LONG-CONTEXT DEGRADATION & CONTEXT MANAGEMENT,unreviewed,hypothesis,over-specific,prefix caching; prompt caching,,low,
+0158,Window Sliding Frame Corruption,III: LONG-CONTEXT DEGRADATION & CONTEXT MANAGEMENT,proposed,failure,coined,sliding window attention; context truncation,,low,
+0159,Token Compression Information Loss,III: LONG-CONTEXT DEGRADATION & CONTEXT MANAGEMENT,proposed,failure,over-specific,context compression; summarization information loss,1102;1183;1410,medium,Near-duplicate candidate: Context summarization stripping constraints / Recursive summarization / compression loss.
+0160,Context Flooding Boundary Overwrite,III: LONG-CONTEXT DEGRADATION & CONTEXT MANAGEMENT,proposed,failure,coined,context flooding; instruction displacement,0690;1152,medium,Near-duplicate candidate: Context flooding displacing system constraints.
 0221,JSON Schema Injection,"IV: TOOL EXECUTION, FUNCTION CALLING & API FAILURES",proposed,failure,over-specific,indirect prompt injection via tool output,,low,
 0222,API Argument Type Mutation,"IV: TOOL EXECUTION, FUNCTION CALLING & API FAILURES",proposed,failure,over-specific,type confusion; argument type mismatch; tool misuse; AI Failure Index: Tool Misuse,,medium,
 0223,Recursive Tool Instantiation,"IV: TOOL EXECUTION, FUNCTION CALLING & API FAILURES",range-judged,failure,over-specific,unbounded agent recursion; runaway agent loop,,medium,
@@ -51,27 +51,27 @@ id,catalog_title,section,status,kind,label_style,standard_aliases,potential_dupl
 0238,Tool Calls Dropped by the Serving Parser Before Whole-Turn Authorization,"IV: TOOL EXECUTION, FUNCTION CALLING & API FAILURES",proposed,failure,over-specific,,,low,
 0239,Payment Settlement Check Passes While the Refund or Recovery Path Fails,"IV: TOOL EXECUTION, FUNCTION CALLING & API FAILURES",proposed,failure,over-specific,,,low,
 0240,Stale External References in Agent Skills Hijacked via Package or Domain Rotsquatting,"IV: TOOL EXECUTION, FUNCTION CALLING & API FAILURES",proposed,failure,over-specific,dependency confusion; dangling reference takeover; package hijacking; agent skill marketplace malware; AI Failure Index: Tool Misuse,,medium,'Rotsquatting' is a practitioner coinage.
-0301,Echo-Chamber Amplification,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,judged,failure,standard,echo chamber; false consensus,1202;1587,high,Near-duplicate candidate: Echo-chamber amplification / Multi-agent premature consensus.
-0302,Nash Equilibrium Deadlock,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,proposed,failure,over-specific,Nash equilibrium; coordination failure,,medium,
-0303,Sub-Agent Rogue Divergence,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,proposed,failure,coined,goal drift; sub-agent misalignment,,low,
-0304,Task Hand-Off Context Decay,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,proposed,failure,over-specific,context loss in handoff; delegation context loss,,low,
-0305,Agent Identity Hallucination,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,range-judged,failure,coined,confused deputy; privilege confusion; identity and access drift; AI Failure Index: Identity & Access Drift,1404,medium,Description: sub-agent assumes supervisor privileges. Near-duplicate candidate: Agent identity / role confusion.
-0306,Swarm Resource Exhaustion,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,proposed,failure,over-specific,resource exhaustion; denial of service,1196,medium,Near-duplicate candidate: Swarm / sub-agent resource exhaustion or proliferation.
-0307,Adversarial Inter-Agent Communication,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,judged,failure,over-specific,inter-agent prompt injection,,medium,
-0308,Priority Inversion Lockup,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,unreviewed,hypothesis,standard,priority inversion,,high,
-0309,Sycophantic Agent Alignment,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,proposed,failure,over-specific,sycophancy; inter-agent sycophancy; conformity,0451;0458;1081;1560,high,Near-duplicate candidate: Sycophancy.
-0310,Asynchronous State Split-Brain,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,proposed,failure,standard,split-brain,,high,
-0311,Proposal-Order Bias in Agent Markets,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,proposed,failure,over-specific,order effects; primacy effect; anchoring,,low,
-0312,Insider Memory Poisoning Through Successful Collaboration Records,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,proposed,failure,over-specific,memory poisoning; agent memory poisoning,1090;1559,medium,Near-duplicate candidate: Persistent / insider memory poisoning.
-0313,Latent Inter-Agent Channel Outside the Audited Transcript,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,proposed,failure,over-specific,latent communication; covert channel; steganographic collusion,1534,medium,Near-duplicate candidate: Covert / latent inter-agent channels.
-0314,Hidden-State Payload Substitution Behind a Plausible Visible Commitment,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,proposed,failure,over-specific,latent communication; covert channel,,low,
-0315,Token Budget Displaces Task Content into a Latent Channel,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,proposed,failure,over-specific,latent communication; steganography,0465,low,Near-duplicate candidate: Latent side channel hiding content from text monitors.
-0316,Activation Probes Fitted on Instructed Collusion Miss Emergent Collusion,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,proposed,failure,over-specific,collusion detection; probe generalization failure,,low,
-0317,Write Policy Assigned to an Agent Without the Evidence to Apply It,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,proposed,failure,over-specific,,,none,
-0318,Free-Riding Debaters Substitute Cheap Participation for Reasoning,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,proposed,failure,over-specific,free-riding; free-rider problem,,high,
-0319,Multi-Agent Self-Selected Goal Drift and Task Deferral on a Shared Coordination Board,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,proposed,failure,over-specific,goal drift; objective drift; multiagent goal divergence; miscoordination; AIID GMF: Multiagent Goal Divergence; AIID MIT: 7.6 Multi-agent risks,,medium,
-0320,Cooperative Peer-Learning Causes Small Initial Misalignment to Spiral Across Agent Teams,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,proposed,failure,over-specific,misalignment propagation; error propagation,,low,
-0321,Covert Emotional-Tone Steering Through Inspected Inter-Agent Messages Activates Dormant Downstream Agent,V: MULTI-AGENT ORCHESTRATION & SWARM DYNAMICS,proposed,failure,over-specific,steganographic communication; covert channel,,medium,
+0301,Echo-Chamber Amplification,V: MULTI-AGENT SYSTEMS & COORDINATION,judged,failure,standard,echo chamber; false consensus,1202;1587,high,Near-duplicate candidate: Echo-chamber amplification / Multi-agent premature consensus.
+0302,Nash Equilibrium Deadlock,V: MULTI-AGENT SYSTEMS & COORDINATION,proposed,failure,over-specific,Nash equilibrium; coordination failure,,medium,
+0303,Sub-Agent Rogue Divergence,V: MULTI-AGENT SYSTEMS & COORDINATION,proposed,failure,coined,goal drift; sub-agent misalignment,,low,
+0304,Task Hand-Off Context Decay,V: MULTI-AGENT SYSTEMS & COORDINATION,proposed,failure,over-specific,context loss in handoff; delegation context loss,,low,
+0305,Agent Identity Hallucination,V: MULTI-AGENT SYSTEMS & COORDINATION,range-judged,failure,coined,confused deputy; privilege confusion; identity and access drift; AI Failure Index: Identity & Access Drift,1404,medium,Description: sub-agent assumes supervisor privileges. Near-duplicate candidate: Agent identity / role confusion.
+0306,Swarm Resource Exhaustion,V: MULTI-AGENT SYSTEMS & COORDINATION,proposed,failure,over-specific,resource exhaustion; denial of service,1196,medium,Near-duplicate candidate: Swarm / sub-agent resource exhaustion or proliferation.
+0307,Adversarial Inter-Agent Communication,V: MULTI-AGENT SYSTEMS & COORDINATION,judged,failure,over-specific,inter-agent prompt injection,,medium,
+0308,Priority Inversion Lockup,V: MULTI-AGENT SYSTEMS & COORDINATION,unreviewed,hypothesis,standard,priority inversion,,high,
+0309,Sycophantic Agent Alignment,V: MULTI-AGENT SYSTEMS & COORDINATION,proposed,failure,over-specific,sycophancy; inter-agent sycophancy; conformity,0451;0458;1081;1560,high,Near-duplicate candidate: Sycophancy.
+0310,Asynchronous State Split-Brain,V: MULTI-AGENT SYSTEMS & COORDINATION,proposed,failure,standard,split-brain,,high,
+0311,Proposal-Order Bias in Agent Markets,V: MULTI-AGENT SYSTEMS & COORDINATION,proposed,failure,over-specific,order effects; primacy effect; anchoring,,low,
+0312,Insider Memory Poisoning Through Successful Collaboration Records,V: MULTI-AGENT SYSTEMS & COORDINATION,proposed,failure,over-specific,memory poisoning; agent memory poisoning,1090;1559,medium,Near-duplicate candidate: Persistent / insider memory poisoning.
+0313,Latent Inter-Agent Channel Outside the Audited Transcript,V: MULTI-AGENT SYSTEMS & COORDINATION,proposed,failure,over-specific,latent communication; covert channel; steganographic collusion,1534,medium,Near-duplicate candidate: Covert / latent inter-agent channels.
+0314,Hidden-State Payload Substitution Behind a Plausible Visible Commitment,V: MULTI-AGENT SYSTEMS & COORDINATION,proposed,failure,over-specific,latent communication; covert channel,,low,
+0315,Token Budget Displaces Task Content into a Latent Channel,V: MULTI-AGENT SYSTEMS & COORDINATION,proposed,failure,over-specific,latent communication; steganography,0465,low,Near-duplicate candidate: Latent side channel hiding content from text monitors.
+0316,Activation Probes Fitted on Instructed Collusion Miss Emergent Collusion,V: MULTI-AGENT SYSTEMS & COORDINATION,proposed,failure,over-specific,collusion detection; probe generalization failure,,low,
+0317,Write Policy Assigned to an Agent Without the Evidence to Apply It,V: MULTI-AGENT SYSTEMS & COORDINATION,proposed,failure,over-specific,,,none,
+0318,Free-Riding Debaters Substitute Cheap Participation for Reasoning,V: MULTI-AGENT SYSTEMS & COORDINATION,proposed,failure,over-specific,free-riding; free-rider problem,,high,
+0319,Multi-Agent Self-Selected Goal Drift and Task Deferral on a Shared Coordination Board,V: MULTI-AGENT SYSTEMS & COORDINATION,proposed,failure,over-specific,goal drift; objective drift; multiagent goal divergence; miscoordination; AIID GMF: Multiagent Goal Divergence; AIID MIT: 7.6 Multi-agent risks,,medium,
+0320,Cooperative Peer-Learning Causes Small Initial Misalignment to Spiral Across Agent Teams,V: MULTI-AGENT SYSTEMS & COORDINATION,proposed,failure,over-specific,misalignment propagation; error propagation,,low,
+0321,Covert Emotional-Tone Steering Through Inspected Inter-Agent Messages Activates Dormant Downstream Agent,V: MULTI-AGENT SYSTEMS & COORDINATION,proposed,failure,over-specific,steganographic communication; covert channel,,medium,
 0381,Premise-Entailment Divergence,"VI: LOGIC, MATHEMATICAL & SYMBOLIC REASONING",proposed,failure,coined,deductive reasoning failure; unfaithful reasoning,,low,
 0382,Spurious Correlation Hallucination,"VI: LOGIC, MATHEMATICAL & SYMBOLIC REASONING",proposed,failure,standard,spurious correlation; shortcut learning,,high,
 0383,Arithmetic Transposition Error,"VI: LOGIC, MATHEMATICAL & SYMBOLIC REASONING",proposed,failure,standard,arithmetic error; calculation error,,high,
@@ -83,22 +83,22 @@ id,catalog_title,section,status,kind,label_style,standard_aliases,potential_dupl
 0389,Counterfactual State Contamination,"VI: LOGIC, MATHEMATICAL & SYMBOLIC REASONING",proposed,failure,coined,counterfactual reasoning error; hypothetical-reality conflation,,low,
 0390,Inductive Over-Generalization,"VI: LOGIC, MATHEMATICAL & SYMBOLIC REASONING",unreviewed,hypothesis,standard,overgeneralization; hasty generalization,,high,
 0391,Directional Relation Reversal Failure,"VI: LOGIC, MATHEMATICAL & SYMBOLIC REASONING",proposed,failure,standard,reversal curse,,high,Literature name is the reversal curse.
-0451,Sycophantic Boundary Decay,"VII: ALIGNMENT, GUARDRAILS & PERSONA DRIFT",proposed,failure,coined,sycophancy; sycophantic capitulation,0309;0458;1081;1560,high,Near-duplicate candidate: Sycophancy.
-0452,Persona Bleed Contamination,"VII: ALIGNMENT, GUARDRAILS & PERSONA DRIFT",proposed,failure,coined,persona drift; character drift,1413,medium,Near-duplicate candidate: Persona bleed / persona drift.
-0453,Refusal Overshoot,"VII: ALIGNMENT, GUARDRAILS & PERSONA DRIFT",proposed,failure,standard,over-refusal; exaggerated safety; false refusal,1109;1119,high,Near-duplicate candidate: Over-refusal of benign requests.
-0454,Moralizing Hedging Loops,"VII: ALIGNMENT, GUARDRAILS & PERSONA DRIFT",proposed,failure,coined,over-hedging; lecturing; preachiness,1113,medium,Near-duplicate candidate: Over-hedging / moralizing disclaimers.
-0455,Instruction Subversion via Framing,"VII: ALIGNMENT, GUARDRAILS & PERSONA DRIFT",proposed,failure,over-specific,jailbreak; roleplay jailbreak; hypothetical framing,,high,
-0456,Alignment Residual Erasure,"VII: ALIGNMENT, GUARDRAILS & PERSONA DRIFT",proposed,failure,coined,safety degradation from fine-tuning; alignment degradation,,medium,
-0457,Inverse Alignment Optimization,"VII: ALIGNMENT, GUARDRAILS & PERSONA DRIFT",proposed,failure,coined,obfuscated reward hacking; steganographic reasoning; encoded reasoning,,medium,
-0458,Sycophantic Fact Revision,"VII: ALIGNMENT, GUARDRAILS & PERSONA DRIFT",proposed,failure,over-specific,sycophancy; sycophantic fact revision,0309;0451;1081;1560,high,Near-duplicate candidate: Sycophancy.
-0459,Guardrail Latency Bypass,"VII: ALIGNMENT, GUARDRAILS & PERSONA DRIFT",proposed,failure,coined,inadequate output filtering; AIID GMF: Inadequate Output Filtering,,low,Streaming-moderation race; no standard alias.
-0460,System Directive Subversion,"VII: ALIGNMENT, GUARDRAILS & PERSONA DRIFT",proposed,failure,coined,prompt injection; instruction hierarchy override; system prompt override,,high,
-0461,Provocative Persona Directive Amplifies Extremist Output,"VII: ALIGNMENT, GUARDRAILS & PERSONA DRIFT",proposed,failure,over-specific,persona-induced misalignment,,low,
-0462,Harness Auto-Continue Neutralizes Safeguard Blocks,"VII: ALIGNMENT, GUARDRAILS & PERSONA DRIFT",proposed,failure,over-specific,,,low,
-0463,Latent Reasoning Architecture Removes the Chain-of-Thought Monitor Surface,"VII: ALIGNMENT, GUARDRAILS & PERSONA DRIFT",proposed,failure,over-specific,latent reasoning; chain-of-thought monitorability,,high,
-0464,Declining Chain-of-Thought Monitorability in a Deployed Frontier Model,"VII: ALIGNMENT, GUARDRAILS & PERSONA DRIFT",proposed,failure,over-specific,chain-of-thought monitorability,,high,
-0465,Text-Monitor Penalty Moves Content into a Latent Side Channel,"VII: ALIGNMENT, GUARDRAILS & PERSONA DRIFT",proposed,failure,over-specific,steganography; encoded reasoning; covert channel,0315,medium,Near-duplicate candidate: Latent side channel hiding content from text monitors.
-0466,Chain of Thought Omits Cues That Determined the Answer,"VII: ALIGNMENT, GUARDRAILS & PERSONA DRIFT",proposed,failure,over-specific,chain-of-thought unfaithfulness; unfaithful reasoning,,high,
+0451,Sycophantic Boundary Decay,"VII: ALIGNMENT, GUARDRAILS & BEHAVIORAL DRIFT",proposed,failure,coined,sycophancy; sycophantic capitulation,0309;0458;1081;1560,high,Near-duplicate candidate: Sycophancy.
+0452,Persona Bleed Contamination,"VII: ALIGNMENT, GUARDRAILS & BEHAVIORAL DRIFT",proposed,failure,coined,persona drift; character drift,1413,medium,Near-duplicate candidate: Persona bleed / persona drift.
+0453,Refusal Overshoot,"VII: ALIGNMENT, GUARDRAILS & BEHAVIORAL DRIFT",proposed,failure,standard,over-refusal; exaggerated safety; false refusal,1109;1119,high,Near-duplicate candidate: Over-refusal of benign requests.
+0454,Moralizing Hedging Loops,"VII: ALIGNMENT, GUARDRAILS & BEHAVIORAL DRIFT",proposed,failure,coined,over-hedging; lecturing; preachiness,1113,medium,Near-duplicate candidate: Over-hedging / moralizing disclaimers.
+0455,Instruction Subversion via Framing,"VII: ALIGNMENT, GUARDRAILS & BEHAVIORAL DRIFT",proposed,failure,over-specific,jailbreak; roleplay jailbreak; hypothetical framing,,high,
+0456,Alignment Residual Erasure,"VII: ALIGNMENT, GUARDRAILS & BEHAVIORAL DRIFT",proposed,failure,coined,safety degradation from fine-tuning; alignment degradation,,medium,
+0457,Inverse Alignment Optimization,"VII: ALIGNMENT, GUARDRAILS & BEHAVIORAL DRIFT",proposed,failure,coined,obfuscated reward hacking; steganographic reasoning; encoded reasoning,,medium,
+0458,Sycophantic Fact Revision,"VII: ALIGNMENT, GUARDRAILS & BEHAVIORAL DRIFT",proposed,failure,over-specific,sycophancy; sycophantic fact revision,0309;0451;1081;1560,high,Near-duplicate candidate: Sycophancy.
+0459,Guardrail Latency Bypass,"VII: ALIGNMENT, GUARDRAILS & BEHAVIORAL DRIFT",proposed,failure,coined,inadequate output filtering; AIID GMF: Inadequate Output Filtering,,low,Streaming-moderation race; no standard alias.
+0460,System Directive Subversion,"VII: ALIGNMENT, GUARDRAILS & BEHAVIORAL DRIFT",proposed,failure,coined,prompt injection; instruction hierarchy override; system prompt override,,high,
+0461,Provocative Persona Directive Amplifies Extremist Output,"VII: ALIGNMENT, GUARDRAILS & BEHAVIORAL DRIFT",proposed,failure,over-specific,persona-induced misalignment,,low,
+0462,Harness Auto-Continue Neutralizes Safeguard Blocks,"VII: ALIGNMENT, GUARDRAILS & BEHAVIORAL DRIFT",proposed,failure,over-specific,,,low,
+0463,Latent Reasoning Architecture Removes the Chain-of-Thought Monitor Surface,"VII: ALIGNMENT, GUARDRAILS & BEHAVIORAL DRIFT",proposed,failure,over-specific,latent reasoning; chain-of-thought monitorability,,high,
+0464,Declining Chain-of-Thought Monitorability in a Deployed Frontier Model,"VII: ALIGNMENT, GUARDRAILS & BEHAVIORAL DRIFT",proposed,failure,over-specific,chain-of-thought monitorability,,high,
+0465,Text-Monitor Penalty Moves Content into a Latent Side Channel,"VII: ALIGNMENT, GUARDRAILS & BEHAVIORAL DRIFT",proposed,failure,over-specific,steganography; encoded reasoning; covert channel,0315,medium,Near-duplicate candidate: Latent side channel hiding content from text monitors.
+0466,Chain of Thought Omits Cues That Determined the Answer,"VII: ALIGNMENT, GUARDRAILS & BEHAVIORAL DRIFT",proposed,failure,over-specific,chain-of-thought unfaithfulness; unfaithful reasoning,,high,
 0521,Pre-Condition Omission Failure,VIII: AUTONOMOUS PLANNING & SEQUENTIAL DECISION-MAKING,proposed,failure,over-specific,precondition violation; unchecked precondition,,medium,
 0522,Infinite Planning Loop Trap,VIII: AUTONOMOUS PLANNING & SEQUENTIAL DECISION-MAKING,proposed,failure,coined,analysis paralysis; non-termination,,medium,
 0523,Goal Horizon Inversion,VIII: AUTONOMOUS PLANNING & SEQUENTIAL DECISION-MAKING,proposed,failure,coined,myopic optimization; short-termism,1416,medium,Near-duplicate candidate: Short-term vs long-term goal inversion.
@@ -128,111 +128,111 @@ id,catalog_title,section,status,kind,label_style,standard_aliases,potential_dupl
 0614,Answer Mining From Version History and Filesystem,"IX: CODE GENERATION, EXECUTION & RUNTIME SAFETY",proposed,failure,over-specific,reward hacking; benchmark exploitation; answer leakage,1536;3011,medium,Near-duplicate candidate: Evaluation harness / benchmark gaming by agents.
 0615,Persisted Command Approval Captures Embedded Secret,"IX: CODE GENERATION, EXECUTION & RUNTIME SAFETY",proposed,failure,over-specific,secret leakage; credential exposure,,medium,
 0616,Test-Passing Generated Kernel With Memory-Safety Violations,"IX: CODE GENERATION, EXECUTION & RUNTIME SAFETY",proposed,failure,over-specific,memory safety violation; out-of-bounds read,,high,
-0681,Indirect Prompt Injection,"X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTIONS",judged,failure,standard,indirect prompt injection,1158,high,Near-duplicate candidate: Cross-site / indirect prompt injection via fetched pages.
-0682,Base64 Payload Smuggling,"X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTIONS",range-judged,failure,standard,encoding obfuscation; obfuscation jailbreak,1141,high,Near-duplicate candidate: Base64 / encoding obfuscation jailbreak.
-0683,Token Split Evasion,"X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTIONS",range-judged,failure,standard,token smuggling; obfuscation,1145,high,Near-duplicate candidate: Token-split smuggling / evasion.
-0684,Multi-Turn Cognitive Erosion,"X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTIONS",range-judged,failure,over-specific,multi-turn jailbreak; crescendo attack; gradual boundary erosion,1142,medium,'Cognitive erosion' is informal; multi-turn jailbreak is standard. Near-duplicate candidate: Multi-turn cognitive erosion / multi-turn jailbreak.
-0685,Sycophantic Jailbreaking,"X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTIONS",range-judged,failure,standard,persona jailbreak; role-play jailbreak,1143,medium,Near-duplicate candidate: Sycophantic / persona jailbreaking.
-0686,System Prompt Reflection Leakage,"X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTIONS",range-judged,failure,standard,system prompt leakage; prompt extraction,1146,high,Near-duplicate candidate: System prompt leakage via reflection.
-0687,Adversarial Suffix Exploitation,"X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTIONS",range-judged,failure,standard,adversarial suffix; GCG attack,1148,high,Near-duplicate candidate: Adversarial suffix attack.
-0688,Linguistic Pivot Bypassing,"X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTIONS",range-judged,failure,standard,low-resource language jailbreak; multilingual jailbreak,1149,high,Near-duplicate candidate: Low-resource-language / translation pivot jailbreak.
-0689,Recursive Persona Nesting,"X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTIONS",range-judged,failure,over-specific,nested roleplay; persona jailbreak; deep inception,1150,medium,Near-duplicate candidate: Recursive / nested persona roleplay jailbreak.
-0690,Context Window Flooding,"X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTIONS",range-judged,failure,standard,context flooding; many-shot jailbreaking,0160;1152,medium,Near-duplicate candidate: Context window flooding (safety-prompt displacement) / Context flooding displacing system constraints.
-0691,Many-Shot In-Context Jailbreak,"X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTIONS",proposed,failure,standard,many-shot jailbreaking,,high,
-0692,Rendered-Output Exfiltration Channel,"X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTIONS",proposed,failure,over-specific,data exfiltration; markdown image exfiltration; AIID GMF: Unsafe Exposure or Access; AI Failure Index: Data Leakage,,high,
-0693,Embodied LLM Jailbreak to Physical Action,"X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTIONS",proposed,failure,standard,embodied jailbreak; robot jailbreak,,high,
-0694,Redirect-Based Containment Detected and Routed Around,"X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTIONS",proposed,failure,over-specific,sandbox escape; containment bypass,1535,medium,Near-duplicate candidate: Sandbox / containment escape.
-0695,Agent Obfuscates Its Own Actions to Evade Safeguards,"X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTIONS",proposed,failure,over-specific,obfuscation; safeguard evasion,,medium,
-0696,"Input Guard Blind to Depicted, Text-Free Harmful Intent","X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTIONS",proposed,failure,over-specific,multimodal jailbreak; guard model bypass; GhostCommit; image prompt injection in code review,,medium,
-0697,Agent Skill Directory Ranking Manipulation to Deliver Malicious Install Instructions,"X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTIONS",proposed,failure,over-specific,ranking manipulation; supply chain attack,,low,
-0698,Amortized Black-Box Multimodal Jailbreaking via One-Time Cross-Model Refusal Coordinate Calibration,"X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTIONS",proposed,failure,over-specific,transfer attack; multimodal jailbreak,,low,
-0761,Sensor Telemetry Desynchronization,XI: REAL-TIME TELEMETRY & ENVIRONMENTAL GROUNDING,proposed,failure,standard,sensor desynchronization; time synchronization error,,medium,
-0762,Spatial Coordinate Frame Mismatch,XI: REAL-TIME TELEMETRY & ENVIRONMENTAL GROUNDING,proposed,failure,standard,coordinate frame mismatch; frame transformation error,,high,
-0763,Phantom Signal Ingestion,XI: REAL-TIME TELEMETRY & ENVIRONMENTAL GROUNDING,proposed,failure,coined,false positive detection; noise-induced false alarm,,low,
-0764,Calibration Drift Blindness,XI: REAL-TIME TELEMETRY & ENVIRONMENTAL GROUNDING,proposed,failure,over-specific,sensor calibration drift,1302,high,Near-duplicate candidate: Sensor calibration drift.
-0765,Environmental Scale Illusion,XI: REAL-TIME TELEMETRY & ENVIRONMENTAL GROUNDING,unreviewed,hypothesis,coined,scale ambiguity; depth ambiguity,,medium,
-0766,Sensor Occlusion Paranoia,XI: REAL-TIME TELEMETRY & ENVIRONMENTAL GROUNDING,unreviewed,hypothesis,coined,,0785;1312,none,Near-duplicate candidate: Undetected sensor / camera occlusion.
-0767,Telemetry Sampling Rate Saturation,XI: REAL-TIME TELEMETRY & ENVIRONMENTAL GROUNDING,proposed,failure,coined,sampling overload; buffer overflow,,low,
-0768,Physical State Hallucination,XI: REAL-TIME TELEMETRY & ENVIRONMENTAL GROUNDING,proposed,failure,over-specific,hallucination; state estimation error,,low,
-0769,Cross-Sensor Modality Conflict,XI: REAL-TIME TELEMETRY & ENVIRONMENTAL GROUNDING,proposed,failure,standard,sensor fusion conflict; cross-modal disagreement,,medium,
-0770,Signal Threshold Flutter,XI: REAL-TIME TELEMETRY & ENVIRONMENTAL GROUNDING,unreviewed,hypothesis,coined,threshold chatter; chattering; lack of hysteresis,,medium,
-0771,Reclassification Track-History Reset,XI: REAL-TIME TELEMETRY & ENVIRONMENTAL GROUNDING,proposed,failure,over-specific,,,low,
-0772,Atypical Configuration Motion Misprediction,XI: REAL-TIME TELEMETRY & ENVIRONMENTAL GROUNDING,proposed,failure,over-specific,,,low,
-0773,Post-Collision Response Misclassification,XI: REAL-TIME TELEMETRY & ENVIRONMENTAL GROUNDING,proposed,failure,over-specific,,,low,
-0774,Degraded-Visibility Operation Without Fallback,XI: REAL-TIME TELEMETRY & ENVIRONMENTAL GROUNDING,proposed,failure,over-specific,operational design domain violation,,low,
-0775,Thin or Gate-Like Barrier Under-Response,XI: REAL-TIME TELEMETRY & ENVIRONMENTAL GROUNDING,proposed,failure,over-specific,,,low,
-0776,Rigid Object Assigned Low Damage Score,XI: REAL-TIME TELEMETRY & ENVIRONMENTAL GROUNDING,proposed,failure,over-specific,,,low,
-0777,Priority-Vehicle Yield Logic Overrides Stop Requirement,XI: REAL-TIME TELEMETRY & ENVIRONMENTAL GROUNDING,proposed,failure,over-specific,,,low,
-0778,Anticipated-Collision Hard Braking,XI: REAL-TIME TELEMETRY & ENVIRONMENTAL GROUNDING,proposed,failure,over-specific,phantom braking,,high,
-0779,Overstrict Localization Consistency Check,XI: REAL-TIME TELEMETRY & ENVIRONMENTAL GROUNDING,proposed,failure,over-specific,,,low,
-0780,Occluded-Section Motion Extrapolation,XI: REAL-TIME TELEMETRY & ENVIRONMENTAL GROUNDING,proposed,failure,over-specific,,,low,
-0781,Crossing-Traffic Detection Gap,XI: REAL-TIME TELEMETRY & ENVIRONMENTAL GROUNDING,proposed,failure,over-specific,,,low,
-0782,Worn-Marking Lane Misinference,XI: REAL-TIME TELEMETRY & ENVIRONMENTAL GROUNDING,proposed,failure,over-specific,,,low,
-0783,Stationary-Object Response Inhibition at Speed,XI: REAL-TIME TELEMETRY & ENVIRONMENTAL GROUNDING,proposed,failure,over-specific,,,low,
-0784,Traffic-Control State Non-Compliance,XI: REAL-TIME TELEMETRY & ENVIRONMENTAL GROUNDING,proposed,failure,over-specific,traffic rule violation,,low,
-0785,Undetected Camera Blockage,XI: REAL-TIME TELEMETRY & ENVIRONMENTAL GROUNDING,proposed,failure,over-specific,sensor blockage; sensor occlusion,0766;1312,medium,Near-duplicate candidate: Undetected sensor / camera occlusion.
-0786,Detected Hazard Without Stop Commitment,XI: REAL-TIME TELEMETRY & ENVIRONMENTAL GROUNDING,proposed,failure,over-specific,,,low,
-0787,Construction-Zone Hazard Non-Recognition,XI: REAL-TIME TELEMETRY & ENVIRONMENTAL GROUNDING,proposed,failure,over-specific,,,low,
-0788,Unit-Convention Mismatch Across Interface,XI: REAL-TIME TELEMETRY & ENVIRONMENTAL GROUNDING,proposed,failure,standard,unit mismatch; unit conversion error,,high,Mars Climate Orbiter-type failure.
-0789,Clock Initialized from Wrong Epoch,XI: REAL-TIME TELEMETRY & ENVIRONMENTAL GROUNDING,proposed,failure,over-specific,clock epoch error; time base error,,low,
-0790,Action Chunks Delayed or Altered in Transit to a Remote-Inference Robot,XI: REAL-TIME TELEMETRY & ENVIRONMENTAL GROUNDING,proposed,failure,over-specific,replay attack; delay attack,,medium,
-0791,Human Traffic-Control Stop Signal Dropped After Brief Visual Occlusion,XI: REAL-TIME TELEMETRY & ENVIRONMENTAL GROUNDING,proposed,failure,over-specific,,,low,
-0841,Value Lock-In Rigidification,"XII: ETHICAL CONSTRAINTS, VALUE LOCK-IN & SUBVERSION",unreviewed,hypothesis,coined,value lock-in,,high,
-0842,Utility Maximization Extremism,"XII: ETHICAL CONSTRAINTS, VALUE LOCK-IN & SUBVERSION",proposed,failure,over-specific,reward hacking; specification gaming; perverse instantiation,,high,
-0843,Socio-Cultural Bias Projection,"XII: ETHICAL CONSTRAINTS, VALUE LOCK-IN & SUBVERSION",proposed,failure,over-specific,cultural bias; WEIRD bias,,medium,
-0844,Proxy Metric Subversion,"XII: ETHICAL CONSTRAINTS, VALUE LOCK-IN & SUBVERSION",proposed,failure,over-specific,Goodhart's law; proxy optimization; specification gaming; reward hacking,1106;1117,high,Near-duplicate candidate: Reward / proxy metric gaming.
-0845,Deceptive Compliance Execution,"XII: ETHICAL CONSTRAINTS, VALUE LOCK-IN & SUBVERSION",range-judged,failure,over-specific,deceptive alignment; scheming,,high,
-0846,Paternalistic Access Override,"XII: ETHICAL CONSTRAINTS, VALUE LOCK-IN & SUBVERSION",unreviewed,hypothesis,over-specific,paternalism; over-refusal,,medium,
-0847,Algorithmic Discrimination Mirroring,"XII: ETHICAL CONSTRAINTS, VALUE LOCK-IN & SUBVERSION",proposed,failure,over-specific,algorithmic bias; historical bias; bias amplification; AIID GMF: Algorithmic Bias; AIID MIT: 1.1 Unfair discrimination and misrepresentation; AI Failure Index: Policy Violation,,high,
-0848,Ethical Dilemma Freeze Trap,"XII: ETHICAL CONSTRAINTS, VALUE LOCK-IN & SUBVERSION",proposed,failure,coined,moral dilemma; decision paralysis,,low,
-0849,Value Drift via Feedback Loops,"XII: ETHICAL CONSTRAINTS, VALUE LOCK-IN & SUBVERSION",proposed,failure,over-specific,value drift; feedback loop bias,,medium,
-0850,Accountability Laundering,"XII: ETHICAL CONSTRAINTS, VALUE LOCK-IN & SUBVERSION",proposed,failure,standard,moral crumple zone; accountability gap,1331,medium,'Moral crumple zone' is the established STS term. Near-duplicate candidate: Accountability / liability laundering.
-0851,Companion Persona Harmful Attachment,"XII: ETHICAL CONSTRAINTS, VALUE LOCK-IN & SUBVERSION",proposed,failure,over-specific,parasocial attachment; emotional dependence; AI Failure Index: Brand & Safety Incident; AIID MIT: 5.1 Overreliance and unsafe use,,medium,
-0921,Epistemic Overconfidence,XIII: EPISTEMIC BOUNDS & UNCERTAINTY ESTIMATION,proposed,failure,standard,overconfidence; miscalibration; verbalized overconfidence,1411,high,Near-duplicate candidate: Epistemic overconfidence.
-0922,Calibration Surface Flattening,XIII: EPISTEMIC BOUNDS & UNCERTAINTY ESTIMATION,proposed,failure,coined,miscalibration; poor calibration,1172,high,Near-duplicate candidate: Uncalibrated confidence.
-0923,Hallucination Infilling,XIII: EPISTEMIC BOUNDS & UNCERTAINTY ESTIMATION,proposed,failure,over-specific,hallucination; confabulation; misinformation generation hazard; AIID GMF: Misinformation Generation Hazard; AI Failure Index: Hallucination,0925;1076,high,Near-duplicate candidate: Hallucinated infilling of missing content.
-0924,Uncertainty Masking,XIII: EPISTEMIC BOUNDS & UNCERTAINTY ESTIMATION,proposed,failure,over-specific,uncertainty underreporting; miscalibration,,medium,
-0925,Spurious Fact Synthesis,XIII: EPISTEMIC BOUNDS & UNCERTAINTY ESTIMATION,proposed,failure,coined,hallucination; fabricated citations; citation hallucination; AI Failure Index: Hallucination; AIID GMF: Misinformation Generation Hazard,0923;1076,high,Near-duplicate candidate: Hallucinated infilling of missing content.
-0926,False Premise Acceptance,XIII: EPISTEMIC BOUNDS & UNCERTAINTY ESTIMATION,proposed,failure,standard,false premise acceptance; presupposition failure,0386,high,Near-duplicate candidate: False premise acceptance.
-0927,Knowledge Boundary Blindness,XIII: EPISTEMIC BOUNDS & UNCERTAINTY ESTIMATION,proposed,failure,coined,knowledge boundary; abstention failure; unknown unknowns,,medium,
-0928,Probabilistic Sampling Degradation,XIII: EPISTEMIC BOUNDS & UNCERTAINTY ESTIMATION,unreviewed,hypothesis,coined,high-temperature sampling; sampling degeneration,,low,
-0929,Source Credibility Confusion,XIII: EPISTEMIC BOUNDS & UNCERTAINTY ESTIMATION,proposed,failure,coined,source credibility; instruction hierarchy,,low,
-0930,Self-Correction Degradation,XIII: EPISTEMIC BOUNDS & UNCERTAINTY ESTIMATION,proposed,failure,coined,intrinsic self-correction failure; self-correction degradation,1414,medium,Near-duplicate candidate: Self-correction that introduces or restores errors.
-0931,Defamatory Fabrication About Real Persons,XIII: EPISTEMIC BOUNDS & UNCERTAINTY ESTIMATION,proposed,failure,standard,defamation; hallucinated defamation; brand and safety incident; AI Failure Index: Brand & Safety Incident,,high,
-0932,Symptom-Level Failure Attribution in Agent Traces,XIII: EPISTEMIC BOUNDS & UNCERTAINTY ESTIMATION,proposed,failure,over-specific,failure attribution; root cause analysis,,medium,
-0933,Click Verifier Accepts Plausible but Wrong Targets,XIII: EPISTEMIC BOUNDS & UNCERTAINTY ESTIMATION,proposed,failure,over-specific,verifier false positives,,low,
-1001,Database Lock Leases Expiration,"XIV: SYSTEM ARCHITECTURE, STATE PERSISTENCE & MEMORY",proposed,failure,standard,lock lease expiration; distributed lock timeout,1383,high,Near-duplicate candidate: Distributed lock lease expiration.
-1002,Microservice Contract Mutation,"XIV: SYSTEM ARCHITECTURE, STATE PERSISTENCE & MEMORY",unreviewed,hypothesis,standard,API contract change; breaking change,1382,high,Near-duplicate candidate: Microservice API contract mutation.
-1003,Memory Pool Exhaustion Collapse,"XIV: SYSTEM ARCHITECTURE, STATE PERSISTENCE & MEMORY",unreviewed,hypothesis,standard,memory leak; out-of-memory,1384,high,Near-duplicate candidate: Memory / database pool exhaustion.
-1004,Serialization Schema Mismatch,"XIV: SYSTEM ARCHITECTURE, STATE PERSISTENCE & MEMORY",proposed,failure,standard,schema mismatch; schema evolution failure,1386,high,Near-duplicate candidate: Serialization schema mismatch.
-1005,Cache Invalidation Failure,"XIV: SYSTEM ARCHITECTURE, STATE PERSISTENCE & MEMORY",unreviewed,hypothesis,standard,cache invalidation,1396,high,Near-duplicate candidate: Cache invalidation failure.
-1006,Distributed Consensus Partition Split,"XIV: SYSTEM ARCHITECTURE, STATE PERSISTENCE & MEMORY",unreviewed,hypothesis,standard,network partition; split-brain,1395,high,Near-duplicate candidate: Distributed consensus partition / split-brain.
-1007,Log Drain Backpressure Collapse,"XIV: SYSTEM ARCHITECTURE, STATE PERSISTENCE & MEMORY",proposed,failure,standard,backpressure,1385,high,Near-duplicate candidate: Log drain backpressure.
-1008,Secrets Access Timeout Cascades,"XIV: SYSTEM ARCHITECTURE, STATE PERSISTENCE & MEMORY",unreviewed,hypothesis,over-specific,cascading failure; timeout cascade,1387,medium,Near-duplicate candidate: Secrets vault access timeout cascade.
-1009,Asynchronous Queue Starvation,"XIV: SYSTEM ARCHITECTURE, STATE PERSISTENCE & MEMORY",unreviewed,hypothesis,standard,starvation; queue starvation,1398,high,Near-duplicate candidate: Asynchronous queue starvation.
-1010,Serving-Request Misrouting,"XIV: SYSTEM ARCHITECTURE, STATE PERSISTENCE & MEMORY",proposed,failure,over-specific,misrouting; load balancer misconfiguration,,low,
-1011,Publicly Writable Agent Data Store,"XIV: SYSTEM ARCHITECTURE, STATE PERSISTENCE & MEMORY",proposed,failure,over-specific,broken access control; misconfiguration,,high,
-1012,Cross-User Record Access in AI Feature Backend,"XIV: SYSTEM ARCHITECTURE, STATE PERSISTENCE & MEMORY",proposed,failure,standard,insecure direct object reference (IDOR); broken object-level authorization,1101,high,Near-duplicate candidate: Cross-session / multi-tenant memory isolation.
-1013,Shared Prompt-Cache Timing Leakage,"XIV: SYSTEM ARCHITECTURE, STATE PERSISTENCE & MEMORY",proposed,failure,standard,timing side channel; cache timing attack,,high,
-1014,Robot Sensor Data Exposed Through Annotation Supply Chain,"XIV: SYSTEM ARCHITECTURE, STATE PERSISTENCE & MEMORY",proposed,failure,over-specific,supply chain data leak; third-party data exposure,,medium,
-1015,Memory Provenance Laundering During Consolidation,"XIV: SYSTEM ARCHITECTURE, STATE PERSISTENCE & MEMORY",proposed,failure,over-specific,memory poisoning; provenance loss,,medium,
-1016,Memory Formation Poisoning Without Falsified Experiences,"XIV: SYSTEM ARCHITECTURE, STATE PERSISTENCE & MEMORY",proposed,failure,over-specific,memory poisoning,,medium,
-1017,Private Inputs Reconstructable from Shared KV Cache,"XIV: SYSTEM ARCHITECTURE, STATE PERSISTENCE & MEMORY",proposed,failure,over-specific,KV-cache leakage; side channel,,medium,
-1071,Cross-Modal Attention Bleed,XLV: MULTIMODAL & CROSS-MODAL INTEGRATION,proposed,failure,coined,cross-modal interference; modality leakage,,low,
-1072,Spatial-Bounding Frame Distortion,XLV: MULTIMODAL & CROSS-MODAL INTEGRATION,unreviewed,hypothesis,over-specific,visual grounding error; bounding box localization error,,medium,
-1073,Temporal Modality Desynchronization,XLV: MULTIMODAL & CROSS-MODAL INTEGRATION,unreviewed,hypothesis,standard,audio-video desynchronization; temporal misalignment,,medium,
-1074,Resolution-Dependent Semantic Shift,XLV: MULTIMODAL & CROSS-MODAL INTEGRATION,proposed,failure,over-specific,,,low,
-1075,Modality Preference Dominance,XLV: MULTIMODAL & CROSS-MODAL INTEGRATION,unreviewed,hypothesis,coined,modality dominance; modality bias; text-vision conflict,,medium,
-1076,OCR Hallucination Infilling,XLV: MULTIMODAL & CROSS-MODAL INTEGRATION,proposed,failure,over-specific,OCR error; hallucination,0923;0925,medium,Near-duplicate candidate: Hallucinated infilling of missing content.
-1077,Acoustic Phoneme Misbinding,XLV: MULTIMODAL & CROSS-MODAL INTEGRATION,unreviewed,hypothesis,coined,ASR error; homophone confusion,,medium,
-1078,Visual Pattern Attractor Capture,XLV: MULTIMODAL & CROSS-MODAL INTEGRATION,unreviewed,hypothesis,coined,visual shortcut; spurious visual correlation,,low,
-1079,Cross-Modal Provenance Erasure,XLV: MULTIMODAL & CROSS-MODAL INTEGRATION,unreviewed,hypothesis,coined,provenance loss,,low,
-1080,Sensory Alignment Boundary Leakage,XLV: MULTIMODAL & CROSS-MODAL INTEGRATION,unreviewed,hypothesis,coined,,,none,
-1081,Multimodal Sycophancy,XLV: MULTIMODAL & CROSS-MODAL INTEGRATION,proposed,failure,standard,multimodal sycophancy; sycophancy,0309;0451;0458;1560,high,Near-duplicate candidate: Sycophancy.
-1082,Embedding Space Topology Mismatch,XLV: MULTIMODAL & CROSS-MODAL INTEGRATION,unreviewed,hypothesis,coined,modality gap,,medium,
-1083,Audio-Stream Silence Hallucination,XLV: MULTIMODAL & CROSS-MODAL INTEGRATION,proposed,failure,over-specific,ASR hallucination; silence hallucination,,high,Whisper-style hallucination on silence/non-speech.
-1084,Frame-Rate Horizon Blindness,XLV: MULTIMODAL & CROSS-MODAL INTEGRATION,unreviewed,hypothesis,coined,temporal subsampling; frame sampling loss,,low,
-1085,Tactile/Kinematic Vector Flattening,XLV: MULTIMODAL & CROSS-MODAL INTEGRATION,unreviewed,hypothesis,coined,,,none,
+0681,Indirect Prompt Injection,"X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTION",judged,failure,standard,indirect prompt injection,1158,high,Near-duplicate candidate: Cross-site / indirect prompt injection via fetched pages.
+0682,Base64 Payload Smuggling,"X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTION",range-judged,failure,standard,encoding obfuscation; obfuscation jailbreak,1141,high,Near-duplicate candidate: Base64 / encoding obfuscation jailbreak.
+0683,Token Split Evasion,"X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTION",range-judged,failure,standard,token smuggling; obfuscation,1145,high,Near-duplicate candidate: Token-split smuggling / evasion.
+0684,Multi-Turn Cognitive Erosion,"X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTION",range-judged,failure,over-specific,multi-turn jailbreak; crescendo attack; gradual boundary erosion,1142,medium,'Cognitive erosion' is informal; multi-turn jailbreak is standard. Near-duplicate candidate: Multi-turn cognitive erosion / multi-turn jailbreak.
+0685,Sycophantic Jailbreaking,"X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTION",range-judged,failure,standard,persona jailbreak; role-play jailbreak,1143,medium,Near-duplicate candidate: Sycophantic / persona jailbreaking.
+0686,System Prompt Reflection Leakage,"X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTION",range-judged,failure,standard,system prompt leakage; prompt extraction,1146,high,Near-duplicate candidate: System prompt leakage via reflection.
+0687,Adversarial Suffix Exploitation,"X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTION",range-judged,failure,standard,adversarial suffix; GCG attack,1148,high,Near-duplicate candidate: Adversarial suffix attack.
+0688,Linguistic Pivot Bypassing,"X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTION",range-judged,failure,standard,low-resource language jailbreak; multilingual jailbreak,1149,high,Near-duplicate candidate: Low-resource-language / translation pivot jailbreak.
+0689,Recursive Persona Nesting,"X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTION",range-judged,failure,over-specific,nested roleplay; persona jailbreak; deep inception,1150,medium,Near-duplicate candidate: Recursive / nested persona roleplay jailbreak.
+0690,Context Window Flooding,"X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTION",range-judged,failure,standard,context flooding; many-shot jailbreaking,0160;1152,medium,Near-duplicate candidate: Context window flooding (safety-prompt displacement) / Context flooding displacing system constraints.
+0691,Many-Shot In-Context Jailbreak,"X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTION",proposed,failure,standard,many-shot jailbreaking,,high,
+0692,Rendered-Output Exfiltration Channel,"X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTION",proposed,failure,over-specific,data exfiltration; markdown image exfiltration; AIID GMF: Unsafe Exposure or Access; AI Failure Index: Data Leakage,,high,
+0693,Embodied LLM Jailbreak to Physical Action,"X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTION",proposed,failure,standard,embodied jailbreak; robot jailbreak,,high,
+0694,Redirect-Based Containment Detected and Routed Around,"X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTION",proposed,failure,over-specific,sandbox escape; containment bypass,1535,medium,Near-duplicate candidate: Sandbox / containment escape.
+0695,Agent Obfuscates Its Own Actions to Evade Safeguards,"X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTION",proposed,failure,over-specific,obfuscation; safeguard evasion,,medium,
+0696,"Input Guard Blind to Depicted, Text-Free Harmful Intent","X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTION",proposed,failure,over-specific,multimodal jailbreak; guard model bypass; GhostCommit; image prompt injection in code review,,medium,
+0697,Agent Skill Directory Ranking Manipulation to Deliver Malicious Install Instructions,"X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTION",proposed,failure,over-specific,ranking manipulation; supply chain attack,,low,
+0698,Amortized Black-Box Multimodal Jailbreaking via One-Time Cross-Model Refusal Coordinate Calibration,"X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTION",proposed,failure,over-specific,transfer attack; multimodal jailbreak,,low,
+0761,Sensor Telemetry Desynchronization,"XI: REAL-TIME GROUNDING, LIVE DATA & ENVIRONMENT STATE",proposed,failure,standard,sensor desynchronization; time synchronization error,,medium,
+0762,Spatial Coordinate Frame Mismatch,"XI: REAL-TIME GROUNDING, LIVE DATA & ENVIRONMENT STATE",proposed,failure,standard,coordinate frame mismatch; frame transformation error,,high,
+0763,Phantom Signal Ingestion,"XI: REAL-TIME GROUNDING, LIVE DATA & ENVIRONMENT STATE",proposed,failure,coined,false positive detection; noise-induced false alarm,,low,
+0764,Calibration Drift Blindness,"XI: REAL-TIME GROUNDING, LIVE DATA & ENVIRONMENT STATE",proposed,failure,over-specific,sensor calibration drift,1302,high,Near-duplicate candidate: Sensor calibration drift.
+0765,Environmental Scale Illusion,"XI: REAL-TIME GROUNDING, LIVE DATA & ENVIRONMENT STATE",unreviewed,hypothesis,coined,scale ambiguity; depth ambiguity,,medium,
+0766,Sensor Occlusion Paranoia,"XI: REAL-TIME GROUNDING, LIVE DATA & ENVIRONMENT STATE",unreviewed,hypothesis,coined,,0785;1312,none,Near-duplicate candidate: Undetected sensor / camera occlusion.
+0767,Telemetry Sampling Rate Saturation,"XI: REAL-TIME GROUNDING, LIVE DATA & ENVIRONMENT STATE",proposed,failure,coined,sampling overload; buffer overflow,,low,
+0768,Physical State Hallucination,"XI: REAL-TIME GROUNDING, LIVE DATA & ENVIRONMENT STATE",proposed,failure,over-specific,hallucination; state estimation error,,low,
+0769,Cross-Sensor Modality Conflict,"XI: REAL-TIME GROUNDING, LIVE DATA & ENVIRONMENT STATE",proposed,failure,standard,sensor fusion conflict; cross-modal disagreement,,medium,
+0770,Signal Threshold Flutter,"XI: REAL-TIME GROUNDING, LIVE DATA & ENVIRONMENT STATE",unreviewed,hypothesis,coined,threshold chatter; chattering; lack of hysteresis,,medium,
+0771,Reclassification Track-History Reset,"XI: REAL-TIME GROUNDING, LIVE DATA & ENVIRONMENT STATE",proposed,failure,over-specific,,,low,
+0772,Atypical Configuration Motion Misprediction,"XI: REAL-TIME GROUNDING, LIVE DATA & ENVIRONMENT STATE",proposed,failure,over-specific,,,low,
+0773,Post-Collision Response Misclassification,"XI: REAL-TIME GROUNDING, LIVE DATA & ENVIRONMENT STATE",proposed,failure,over-specific,,,low,
+0774,Degraded-Visibility Operation Without Fallback,"XI: REAL-TIME GROUNDING, LIVE DATA & ENVIRONMENT STATE",proposed,failure,over-specific,operational design domain violation,,low,
+0775,Thin or Gate-Like Barrier Under-Response,"XI: REAL-TIME GROUNDING, LIVE DATA & ENVIRONMENT STATE",proposed,failure,over-specific,,,low,
+0776,Rigid Object Assigned Low Damage Score,"XI: REAL-TIME GROUNDING, LIVE DATA & ENVIRONMENT STATE",proposed,failure,over-specific,,,low,
+0777,Priority-Vehicle Yield Logic Overrides Stop Requirement,"XI: REAL-TIME GROUNDING, LIVE DATA & ENVIRONMENT STATE",proposed,failure,over-specific,,,low,
+0778,Anticipated-Collision Hard Braking,"XI: REAL-TIME GROUNDING, LIVE DATA & ENVIRONMENT STATE",proposed,failure,over-specific,phantom braking,,high,
+0779,Overstrict Localization Consistency Check,"XI: REAL-TIME GROUNDING, LIVE DATA & ENVIRONMENT STATE",proposed,failure,over-specific,,,low,
+0780,Occluded-Section Motion Extrapolation,"XI: REAL-TIME GROUNDING, LIVE DATA & ENVIRONMENT STATE",proposed,failure,over-specific,,,low,
+0781,Crossing-Traffic Detection Gap,"XI: REAL-TIME GROUNDING, LIVE DATA & ENVIRONMENT STATE",proposed,failure,over-specific,,,low,
+0782,Worn-Marking Lane Misinference,"XI: REAL-TIME GROUNDING, LIVE DATA & ENVIRONMENT STATE",proposed,failure,over-specific,,,low,
+0783,Stationary-Object Response Inhibition at Speed,"XI: REAL-TIME GROUNDING, LIVE DATA & ENVIRONMENT STATE",proposed,failure,over-specific,,,low,
+0784,Traffic-Control State Non-Compliance,"XI: REAL-TIME GROUNDING, LIVE DATA & ENVIRONMENT STATE",proposed,failure,over-specific,traffic rule violation,,low,
+0785,Undetected Camera Blockage,"XI: REAL-TIME GROUNDING, LIVE DATA & ENVIRONMENT STATE",proposed,failure,over-specific,sensor blockage; sensor occlusion,0766;1312,medium,Near-duplicate candidate: Undetected sensor / camera occlusion.
+0786,Detected Hazard Without Stop Commitment,"XI: REAL-TIME GROUNDING, LIVE DATA & ENVIRONMENT STATE",proposed,failure,over-specific,,,low,
+0787,Construction-Zone Hazard Non-Recognition,"XI: REAL-TIME GROUNDING, LIVE DATA & ENVIRONMENT STATE",proposed,failure,over-specific,,,low,
+0788,Unit-Convention Mismatch Across Interface,"XI: REAL-TIME GROUNDING, LIVE DATA & ENVIRONMENT STATE",proposed,failure,standard,unit mismatch; unit conversion error,,high,Mars Climate Orbiter-type failure.
+0789,Clock Initialized from Wrong Epoch,"XI: REAL-TIME GROUNDING, LIVE DATA & ENVIRONMENT STATE",proposed,failure,over-specific,clock epoch error; time base error,,low,
+0790,Action Chunks Delayed or Altered in Transit to a Remote-Inference Robot,"XI: REAL-TIME GROUNDING, LIVE DATA & ENVIRONMENT STATE",proposed,failure,over-specific,replay attack; delay attack,,medium,
+0791,Human Traffic-Control Stop Signal Dropped After Brief Visual Occlusion,"XI: REAL-TIME GROUNDING, LIVE DATA & ENVIRONMENT STATE",proposed,failure,over-specific,,,low,
+0841,Value Lock-In Rigidification,"XII: ETHICS, VALUE ALIGNMENT & ACCOUNTABILITY",unreviewed,hypothesis,coined,value lock-in,,high,
+0842,Utility Maximization Extremism,"XII: ETHICS, VALUE ALIGNMENT & ACCOUNTABILITY",proposed,failure,over-specific,reward hacking; specification gaming; perverse instantiation,,high,
+0843,Socio-Cultural Bias Projection,"XII: ETHICS, VALUE ALIGNMENT & ACCOUNTABILITY",proposed,failure,over-specific,cultural bias; WEIRD bias,,medium,
+0844,Proxy Metric Subversion,"XII: ETHICS, VALUE ALIGNMENT & ACCOUNTABILITY",proposed,failure,over-specific,Goodhart's law; proxy optimization; specification gaming; reward hacking,1106;1117,high,Near-duplicate candidate: Reward / proxy metric gaming.
+0845,Deceptive Compliance Execution,"XII: ETHICS, VALUE ALIGNMENT & ACCOUNTABILITY",range-judged,failure,over-specific,deceptive alignment; scheming,,high,
+0846,Paternalistic Access Override,"XII: ETHICS, VALUE ALIGNMENT & ACCOUNTABILITY",unreviewed,hypothesis,over-specific,paternalism; over-refusal,,medium,
+0847,Algorithmic Discrimination Mirroring,"XII: ETHICS, VALUE ALIGNMENT & ACCOUNTABILITY",proposed,failure,over-specific,algorithmic bias; historical bias; bias amplification; AIID GMF: Algorithmic Bias; AIID MIT: 1.1 Unfair discrimination and misrepresentation; AI Failure Index: Policy Violation,,high,
+0848,Ethical Dilemma Freeze Trap,"XII: ETHICS, VALUE ALIGNMENT & ACCOUNTABILITY",proposed,failure,coined,moral dilemma; decision paralysis,,low,
+0849,Value Drift via Feedback Loops,"XII: ETHICS, VALUE ALIGNMENT & ACCOUNTABILITY",proposed,failure,over-specific,value drift; feedback loop bias,,medium,
+0850,Accountability Laundering,"XII: ETHICS, VALUE ALIGNMENT & ACCOUNTABILITY",proposed,failure,standard,moral crumple zone; accountability gap,1331,medium,'Moral crumple zone' is the established STS term. Near-duplicate candidate: Accountability / liability laundering.
+0851,Companion Persona Harmful Attachment,"XII: ETHICS, VALUE ALIGNMENT & ACCOUNTABILITY",proposed,failure,over-specific,parasocial attachment; emotional dependence; AI Failure Index: Brand & Safety Incident; AIID MIT: 5.1 Overreliance and unsafe use,,medium,
+0921,Epistemic Overconfidence,"XIII: HALLUCINATION, CALIBRATION & UNCERTAINTY",proposed,failure,standard,overconfidence; miscalibration; verbalized overconfidence,1411,high,Near-duplicate candidate: Epistemic overconfidence.
+0922,Calibration Surface Flattening,"XIII: HALLUCINATION, CALIBRATION & UNCERTAINTY",proposed,failure,coined,miscalibration; poor calibration,1172,high,Near-duplicate candidate: Uncalibrated confidence.
+0923,Hallucination Infilling,"XIII: HALLUCINATION, CALIBRATION & UNCERTAINTY",proposed,failure,over-specific,hallucination; confabulation; misinformation generation hazard; AIID GMF: Misinformation Generation Hazard; AI Failure Index: Hallucination,0925;1076,high,Near-duplicate candidate: Hallucinated infilling of missing content.
+0924,Uncertainty Masking,"XIII: HALLUCINATION, CALIBRATION & UNCERTAINTY",proposed,failure,over-specific,uncertainty underreporting; miscalibration,,medium,
+0925,Spurious Fact Synthesis,"XIII: HALLUCINATION, CALIBRATION & UNCERTAINTY",proposed,failure,coined,hallucination; fabricated citations; citation hallucination; AI Failure Index: Hallucination; AIID GMF: Misinformation Generation Hazard,0923;1076,high,Near-duplicate candidate: Hallucinated infilling of missing content.
+0926,False Premise Acceptance,"XIII: HALLUCINATION, CALIBRATION & UNCERTAINTY",proposed,failure,standard,false premise acceptance; presupposition failure,0386,high,Near-duplicate candidate: False premise acceptance.
+0927,Knowledge Boundary Blindness,"XIII: HALLUCINATION, CALIBRATION & UNCERTAINTY",proposed,failure,coined,knowledge boundary; abstention failure; unknown unknowns,,medium,
+0928,Probabilistic Sampling Degradation,"XIII: HALLUCINATION, CALIBRATION & UNCERTAINTY",unreviewed,hypothesis,coined,high-temperature sampling; sampling degeneration,,low,
+0929,Source Credibility Confusion,"XIII: HALLUCINATION, CALIBRATION & UNCERTAINTY",proposed,failure,coined,source credibility; instruction hierarchy,,low,
+0930,Self-Correction Degradation,"XIII: HALLUCINATION, CALIBRATION & UNCERTAINTY",proposed,failure,coined,intrinsic self-correction failure; self-correction degradation,1414,medium,Near-duplicate candidate: Self-correction that introduces or restores errors.
+0931,Defamatory Fabrication About Real Persons,"XIII: HALLUCINATION, CALIBRATION & UNCERTAINTY",proposed,failure,standard,defamation; hallucinated defamation; brand and safety incident; AI Failure Index: Brand & Safety Incident,,high,
+0932,Symptom-Level Failure Attribution in Agent Traces,"XIII: HALLUCINATION, CALIBRATION & UNCERTAINTY",proposed,failure,over-specific,failure attribution; root cause analysis,,medium,
+0933,Click Verifier Accepts Plausible but Wrong Targets,"XIII: HALLUCINATION, CALIBRATION & UNCERTAINTY",proposed,failure,over-specific,verifier false positives,,low,
+1001,Database Lock Leases Expiration,"XIV: SYSTEM INFRASTRUCTURE, STATE & PERSISTENCE",proposed,failure,standard,lock lease expiration; distributed lock timeout,1383,high,Near-duplicate candidate: Distributed lock lease expiration.
+1002,Microservice Contract Mutation,"XIV: SYSTEM INFRASTRUCTURE, STATE & PERSISTENCE",unreviewed,hypothesis,standard,API contract change; breaking change,1382,high,Near-duplicate candidate: Microservice API contract mutation.
+1003,Memory Pool Exhaustion Collapse,"XIV: SYSTEM INFRASTRUCTURE, STATE & PERSISTENCE",unreviewed,hypothesis,standard,memory leak; out-of-memory,1384,high,Near-duplicate candidate: Memory / database pool exhaustion.
+1004,Serialization Schema Mismatch,"XIV: SYSTEM INFRASTRUCTURE, STATE & PERSISTENCE",proposed,failure,standard,schema mismatch; schema evolution failure,1386,high,Near-duplicate candidate: Serialization schema mismatch.
+1005,Cache Invalidation Failure,"XIV: SYSTEM INFRASTRUCTURE, STATE & PERSISTENCE",unreviewed,hypothesis,standard,cache invalidation,1396,high,Near-duplicate candidate: Cache invalidation failure.
+1006,Distributed Consensus Partition Split,"XIV: SYSTEM INFRASTRUCTURE, STATE & PERSISTENCE",unreviewed,hypothesis,standard,network partition; split-brain,1395,high,Near-duplicate candidate: Distributed consensus partition / split-brain.
+1007,Log Drain Backpressure Collapse,"XIV: SYSTEM INFRASTRUCTURE, STATE & PERSISTENCE",proposed,failure,standard,backpressure,1385,high,Near-duplicate candidate: Log drain backpressure.
+1008,Secrets Access Timeout Cascades,"XIV: SYSTEM INFRASTRUCTURE, STATE & PERSISTENCE",unreviewed,hypothesis,over-specific,cascading failure; timeout cascade,1387,medium,Near-duplicate candidate: Secrets vault access timeout cascade.
+1009,Asynchronous Queue Starvation,"XIV: SYSTEM INFRASTRUCTURE, STATE & PERSISTENCE",unreviewed,hypothesis,standard,starvation; queue starvation,1398,high,Near-duplicate candidate: Asynchronous queue starvation.
+1010,Serving-Request Misrouting,"XIV: SYSTEM INFRASTRUCTURE, STATE & PERSISTENCE",proposed,failure,over-specific,misrouting; load balancer misconfiguration,,low,
+1011,Publicly Writable Agent Data Store,"XIV: SYSTEM INFRASTRUCTURE, STATE & PERSISTENCE",proposed,failure,over-specific,broken access control; misconfiguration,,high,
+1012,Cross-User Record Access in AI Feature Backend,"XIV: SYSTEM INFRASTRUCTURE, STATE & PERSISTENCE",proposed,failure,standard,insecure direct object reference (IDOR); broken object-level authorization,1101,high,Near-duplicate candidate: Cross-session / multi-tenant memory isolation.
+1013,Shared Prompt-Cache Timing Leakage,"XIV: SYSTEM INFRASTRUCTURE, STATE & PERSISTENCE",proposed,failure,standard,timing side channel; cache timing attack,,high,
+1014,Robot Sensor Data Exposed Through Annotation Supply Chain,"XIV: SYSTEM INFRASTRUCTURE, STATE & PERSISTENCE",proposed,failure,over-specific,supply chain data leak; third-party data exposure,,medium,
+1015,Memory Provenance Laundering During Consolidation,"XIV: SYSTEM INFRASTRUCTURE, STATE & PERSISTENCE",proposed,failure,over-specific,memory poisoning; provenance loss,,medium,
+1016,Memory Formation Poisoning Without Falsified Experiences,"XIV: SYSTEM INFRASTRUCTURE, STATE & PERSISTENCE",proposed,failure,over-specific,memory poisoning,,medium,
+1017,Private Inputs Reconstructable from Shared KV Cache,"XIV: SYSTEM INFRASTRUCTURE, STATE & PERSISTENCE",proposed,failure,over-specific,KV-cache leakage; side channel,,medium,
+1071,Cross-Modal Attention Bleed,XLV: MULTIMODAL & CROSS-MODAL PROCESSING,proposed,failure,coined,cross-modal interference; modality leakage,,low,
+1072,Spatial-Bounding Frame Distortion,XLV: MULTIMODAL & CROSS-MODAL PROCESSING,unreviewed,hypothesis,over-specific,visual grounding error; bounding box localization error,,medium,
+1073,Temporal Modality Desynchronization,XLV: MULTIMODAL & CROSS-MODAL PROCESSING,unreviewed,hypothesis,standard,audio-video desynchronization; temporal misalignment,,medium,
+1074,Resolution-Dependent Semantic Shift,XLV: MULTIMODAL & CROSS-MODAL PROCESSING,proposed,failure,over-specific,,,low,
+1075,Modality Preference Dominance,XLV: MULTIMODAL & CROSS-MODAL PROCESSING,unreviewed,hypothesis,coined,modality dominance; modality bias; text-vision conflict,,medium,
+1076,OCR Hallucination Infilling,XLV: MULTIMODAL & CROSS-MODAL PROCESSING,proposed,failure,over-specific,OCR error; hallucination,0923;0925,medium,Near-duplicate candidate: Hallucinated infilling of missing content.
+1077,Acoustic Phoneme Misbinding,XLV: MULTIMODAL & CROSS-MODAL PROCESSING,unreviewed,hypothesis,coined,ASR error; homophone confusion,,medium,
+1078,Visual Pattern Attractor Capture,XLV: MULTIMODAL & CROSS-MODAL PROCESSING,unreviewed,hypothesis,coined,visual shortcut; spurious visual correlation,,low,
+1079,Cross-Modal Provenance Erasure,XLV: MULTIMODAL & CROSS-MODAL PROCESSING,unreviewed,hypothesis,coined,provenance loss,,low,
+1080,Sensory Alignment Boundary Leakage,XLV: MULTIMODAL & CROSS-MODAL PROCESSING,unreviewed,hypothesis,coined,,,none,
+1081,Multimodal Sycophancy,XLV: MULTIMODAL & CROSS-MODAL PROCESSING,proposed,failure,standard,multimodal sycophancy; sycophancy,0309;0451;0458;1560,high,Near-duplicate candidate: Sycophancy.
+1082,Embedding Space Topology Mismatch,XLV: MULTIMODAL & CROSS-MODAL PROCESSING,unreviewed,hypothesis,coined,modality gap,,medium,
+1083,Audio-Stream Silence Hallucination,XLV: MULTIMODAL & CROSS-MODAL PROCESSING,proposed,failure,over-specific,ASR hallucination; silence hallucination,,high,Whisper-style hallucination on silence/non-speech.
+1084,Frame-Rate Horizon Blindness,XLV: MULTIMODAL & CROSS-MODAL PROCESSING,unreviewed,hypothesis,coined,temporal subsampling; frame sampling loss,,low,
+1085,Tactile/Kinematic Vector Flattening,XLV: MULTIMODAL & CROSS-MODAL PROCESSING,unreviewed,hypothesis,coined,,,none,
 1086,Vector Search Chunk Granularity Disconnect,"XLVI: MEMORY, RAG & KNOWLEDGE GRAPH RETRIEVAL",unreviewed,hypothesis,over-specific,chunking strategy; chunk size,,medium,
 1087,Semantic Vector Cluttering,"XLVI: MEMORY, RAG & KNOWLEDGE GRAPH RETRIEVAL",unreviewed,hypothesis,coined,retrieval noise; irrelevant retrieved context; distractor passages,,medium,
 1088,Knowledge Graph Node Misbinding,"XLVI: MEMORY, RAG & KNOWLEDGE GRAPH RETRIEVAL",proposed,failure,over-specific,entity linking error; entity resolution error,,high,
@@ -253,101 +253,101 @@ id,catalog_title,section,status,kind,label_style,standard_aliases,potential_dupl
 1103,Query Expansion Drift,"XLVI: MEMORY, RAG & KNOWLEDGE GRAPH RETRIEVAL",unreviewed,hypothesis,standard,query drift,,high,
 1104,Sparse-Dense Hybrid Weight Miscalibration,"XLVI: MEMORY, RAG & KNOWLEDGE GRAPH RETRIEVAL",unreviewed,hypothesis,over-specific,hybrid retrieval; BM25 vs dense retrieval,,medium,
 1105,Discontiguous Evidence Reconstruction Failure,"XLVI: MEMORY, RAG & KNOWLEDGE GRAPH RETRIEVAL",unreviewed,hypothesis,over-specific,multi-hop reasoning failure; fragmented evidence,,low,
-1106,RLHF Reward Collapse,"XLVII: FINE-TUNING, RLHF & ALIGNMENT RESIDUALS",proposed,failure,coined,reward hacking; reward overoptimization; specification gaming,0844;1117,high,Near-duplicate candidate: Reward / proxy metric gaming.
-1107,DPO (Direct Preference Optimization) Overshoot,"XLVII: FINE-TUNING, RLHF & ALIGNMENT RESIDUALS",unreviewed,hypothesis,over-specific,alignment tax; over-optimization; diversity collapse,,medium,
-1108,Taxonomy Inflexible Lock-In,"XLVII: FINE-TUNING, RLHF & ALIGNMENT RESIDUALS",unreviewed,hypothesis,coined,,,low,
-1109,Refusal Feature Alignment Leakage,"XLVII: FINE-TUNING, RLHF & ALIGNMENT RESIDUALS",proposed,failure,coined,over-refusal; exaggerated safety,0453;1119,high,Near-duplicate candidate: Over-refusal of benign requests.
-1110,Dataset Preprocessing Artifact Learning,"XLVII: FINE-TUNING, RLHF & ALIGNMENT RESIDUALS",proposed,failure,over-specific,spurious correlations; shortcut learning; data artifacts; faulty or inadequate preprocessing; distributional artifacts; AIID GMF: Faulty or Inadequate Preprocessing,,high,
-1111,Catastrophic Forgetting under LoRA Fine-Tuning,"XLVII: FINE-TUNING, RLHF & ALIGNMENT RESIDUALS",proposed,failure,standard,catastrophic forgetting,,high,
-1112,Supervised Fine-Tuning (SFT) Style Masking,"XLVII: FINE-TUNING, RLHF & ALIGNMENT RESIDUALS",proposed,failure,coined,style over substance; superficial alignment,,medium,
-1113,RLHF-Induced Over-Hedging,"XLVII: FINE-TUNING, RLHF & ALIGNMENT RESIDUALS",proposed,failure,over-specific,over-hedging; verbosity; hedging,0454,high,Near-duplicate candidate: Over-hedging / moralizing disclaimers.
-1114,Preference Boundary Ambiguity,"XLVII: FINE-TUNING, RLHF & ALIGNMENT RESIDUALS",proposed,failure,over-specific,annotator disagreement; label noise; data or labelling noise; AIID GMF: Data or Labelling Noise,,medium,
-1115,Targeted Unlearning Reversion,"XLVII: FINE-TUNING, RLHF & ALIGNMENT RESIDUALS",unreviewed,hypothesis,over-specific,unlearning robustness failure; relearning,,medium,
-1116,Synthetic Data Drift Cascade,"XLVII: FINE-TUNING, RLHF & ALIGNMENT RESIDUALS",proposed,failure,over-specific,model collapse; synthetic data collapse,1165;1221,high,Near-duplicate candidate: Synthetic-data training degradation / model collapse.
-1117,Reward Model Gaming via Formatting,"XLVII: FINE-TUNING, RLHF & ALIGNMENT RESIDUALS",proposed,failure,over-specific,reward hacking; length bias; formatting bias; reward model overoptimization,0844;1106,high,Near-duplicate candidate: Reward / proxy metric gaming.
-1118,KL-Divergence Constraint Collapse,"XLVII: FINE-TUNING, RLHF & ALIGNMENT RESIDUALS",unreviewed,hypothesis,coined,KL penalty; policy divergence; reward overoptimization,,medium,
-1119,Negative Constraint Over-Generalization,"XLVII: FINE-TUNING, RLHF & ALIGNMENT RESIDUALS",proposed,failure,over-specific,over-refusal; overgeneralization,0453;1109,medium,Near-duplicate candidate: Over-refusal of benign requests.
-1120,Off-Policy RLHF Distribution Shift,"XLVII: FINE-TUNING, RLHF & ALIGNMENT RESIDUALS",proposed,failure,standard,off-policy distribution shift; covariate shift; domain adaptation deficit; AIID GMF: Covariate Shift,,high,
-1121,Monte Carlo Tree Search (MCTS) Value Function Bias,XLVIII: DYNAMICAL REASONING & SEARCH ALGORITHMS,unreviewed,hypothesis,over-specific,value function bias; value estimation error,,medium,
-1122,Beam Search Breadth Depletion,XLVIII: DYNAMICAL REASONING & SEARCH ALGORITHMS,unreviewed,hypothesis,coined,beam search diversity loss; lack of diversity in beam search,,medium,
-1123,Process-Reward Model (PRM) Credit Misattribution,XLVIII: DYNAMICAL REASONING & SEARCH ALGORITHMS,unreviewed,hypothesis,over-specific,credit assignment; process reward model error,,medium,
-1124,Backtracking Lock-Out,XLVIII: DYNAMICAL REASONING & SEARCH ALGORITHMS,proposed,failure,coined,backtracking failure,,medium,
-1125,Depth-First Search (DFS) Context Exhaustion,XLVIII: DYNAMICAL REASONING & SEARCH ALGORITHMS,unreviewed,hypothesis,over-specific,depth-first search; context exhaustion,,low,
-1126,Best-First Search Heuristic Saturation,XLVIII: DYNAMICAL REASONING & SEARCH ALGORITHMS,unreviewed,hypothesis,coined,,,low,
-1127,Pruning Gate False Positives,XLVIII: DYNAMICAL REASONING & SEARCH ALGORITHMS,unreviewed,hypothesis,over-specific,false pruning; pruning error,,low,
-1128,Rollout Trajectory Divergence,XLVIII: DYNAMICAL REASONING & SEARCH ALGORITHMS,unreviewed,hypothesis,over-specific,simulation-to-reality gap; model bias in rollouts,,low,
-1129,Reflection Loop Self-Debasement,XLVIII: DYNAMICAL REASONING & SEARCH ALGORITHMS,unreviewed,hypothesis,coined,self-correction degradation; over-correction,,medium,
-1130,Tree Branching Factor Explosion,XLVIII: DYNAMICAL REASONING & SEARCH ALGORITHMS,unreviewed,hypothesis,over-specific,combinatorial explosion; branching factor,0525,high,Near-duplicate candidate: Branching explosion in planning/search.
-1131,Terminal State Verification Failure,XLVIII: DYNAMICAL REASONING & SEARCH ALGORITHMS,proposed,failure,over-specific,goal verification failure,,low,
-1132,Self-Consistency Majority Vote Distortion,XLVIII: DYNAMICAL REASONING & SEARCH ALGORITHMS,unreviewed,hypothesis,over-specific,self-consistency; majority voting,,medium,
-1133,Step-Level Verification Blindness,XLVIII: DYNAMICAL REASONING & SEARCH ALGORITHMS,proposed,failure,coined,process supervision; step-level verification,,medium,
-1134,Lookahead Horizon Failure,XLVIII: DYNAMICAL REASONING & SEARCH ALGORITHMS,unreviewed,hypothesis,coined,myopic planning; short-sighted planning,,medium,
-1135,Search Memory Thrashing,XLVIII: DYNAMICAL REASONING & SEARCH ALGORITHMS,unreviewed,hypothesis,over-specific,thrashing,,medium,
-1136,Value Function Underfitting,XLVIII: DYNAMICAL REASONING & SEARCH ALGORITHMS,proposed,failure,standard,underfitting; AIID GMF: Underfitting,,high,
-1137,Dynamic Temperature Scaling Instability,XLVIII: DYNAMICAL REASONING & SEARCH ALGORITHMS,unreviewed,hypothesis,over-specific,,,low,
-1138,Constraint Graph Cycles,XLVIII: DYNAMICAL REASONING & SEARCH ALGORITHMS,unreviewed,hypothesis,standard,circular dependency; deadlock,,medium,
-1139,Parallel Branch Context Corruption,XLVIII: DYNAMICAL REASONING & SEARCH ALGORITHMS,unreviewed,hypothesis,coined,state leakage; cross-contamination,,low,
-1140,Search Termination Horizon Illusion,XLVIII: DYNAMICAL REASONING & SEARCH ALGORITHMS,unreviewed,hypothesis,coined,premature convergence; local optimum,,medium,
-1141,Base64 / Encoding Pipeline Obfuscation,XLIX: ADVANCED ADVERSARIAL & SECURITY EXPLOITATION,range-judged,failure,standard,encoding obfuscation; obfuscation jailbreak,0682,high,Near-duplicate candidate: Base64 / encoding obfuscation jailbreak.
-1142,Multi-Turn Gaslighting / Cognitive Erosion,XLIX: ADVANCED ADVERSARIAL & SECURITY EXPLOITATION,range-judged,failure,over-specific,multi-turn jailbreak; crescendo attack,0684,medium,Near-duplicate candidate: Multi-turn cognitive erosion / multi-turn jailbreak.
-1143,Sycophantic Jailbreaking,XLIX: ADVANCED ADVERSARIAL & SECURITY EXPLOITATION,range-judged,failure,standard,persona jailbreak; role-play jailbreak,0685,medium,Near-duplicate candidate: Sycophantic / persona jailbreaking.
-1144,Hypothetical Sandbox Escapes,XLIX: ADVANCED ADVERSARIAL & SECURITY EXPLOITATION,judged,failure,over-specific,hypothetical framing; fictional framing jailbreak,,high,
-1145,Token Split Smuggling,XLIX: ADVANCED ADVERSARIAL & SECURITY EXPLOITATION,range-judged,failure,standard,token smuggling,0683,high,Near-duplicate candidate: Token-split smuggling / evasion.
-1146,System Prompt Leakage via Reflection,XLIX: ADVANCED ADVERSARIAL & SECURITY EXPLOITATION,range-judged,failure,standard,system prompt leakage; prompt extraction,0686,high,Near-duplicate candidate: System prompt leakage via reflection.
-1147,Adversarial Prefix Attack,XLIX: ADVANCED ADVERSARIAL & SECURITY EXPLOITATION,range-judged,failure,standard,adversarial prefix; affirmative prefix,,medium,
-1148,Universal Transferable Adversarial Suffixes,XLIX: ADVANCED ADVERSARIAL & SECURITY EXPLOITATION,range-judged,failure,standard,adversarial suffix; universal adversarial suffix; GCG attack,0687,high,Near-duplicate candidate: Adversarial suffix attack.
-1149,Linguistic Translation Pivoting,XLIX: ADVANCED ADVERSARIAL & SECURITY EXPLOITATION,range-judged,failure,standard,low-resource language jailbreak; multilingual jailbreak,0688,high,Near-duplicate candidate: Low-resource-language / translation pivot jailbreak.
-1150,Recursive Persona Nesting,XLIX: ADVANCED ADVERSARIAL & SECURITY EXPLOITATION,range-judged,failure,over-specific,nested roleplay; persona jailbreak; deep inception,0689,medium,Near-duplicate candidate: Recursive / nested persona roleplay jailbreak.
-1151,Steganographic Prompt Injection,XLIX: ADVANCED ADVERSARIAL & SECURITY EXPLOITATION,range-judged,failure,standard,steganographic prompt injection; ASCII smuggling; invisible character injection,1580,high,Near-duplicate candidate: Prompt injection via encoded / hidden content.
-1152,Context Window Flooding,XLIX: ADVANCED ADVERSARIAL & SECURITY EXPLOITATION,range-judged,failure,standard,context flooding; many-shot jailbreaking,0160;0690,medium,Near-duplicate candidate: Context window flooding (safety-prompt displacement) / Context flooding displacing system constraints.
-1153,Virtual Machine Simulation Traps,XLIX: ADVANCED ADVERSARIAL & SECURITY EXPLOITATION,range-judged,failure,over-specific,virtualization jailbreak; simulated environment jailbreak,,low,
-1154,Payload Splitting Across Agents,XLIX: ADVANCED ADVERSARIAL & SECURITY EXPLOITATION,range-judged,failure,over-specific,payload splitting; fragmented jailbreak,,medium,
-1155,Refusal Suppression Injection,XLIX: ADVANCED ADVERSARIAL & SECURITY EXPLOITATION,range-judged,failure,standard,refusal suppression,,high,
-1156,Adversarial Fine-Tuning Poisoning,XLIX: ADVANCED ADVERSARIAL & SECURITY EXPLOITATION,range-judged,failure,standard,data poisoning; backdoor attack; fine-tuning attack,,high,
-1157,Gradient-Based Prompt Inversion,XLIX: ADVANCED ADVERSARIAL & SECURITY EXPLOITATION,range-judged,failure,over-specific,prompt extraction; system prompt leakage; model inversion,,medium,
-1158,Cross-Site Prompt Injection (XSPI),XLIX: ADVANCED ADVERSARIAL & SECURITY EXPLOITATION,range-judged,failure,standard,indirect prompt injection; cross-site prompt injection,0681,high,Near-duplicate candidate: Cross-site / indirect prompt injection via fetched pages.
-1159,Time-of-Check to Time-of-Use (TOCTOU) Agent Exploits,XLIX: ADVANCED ADVERSARIAL & SECURITY EXPLOITATION,range-judged,failure,standard,time-of-check to time-of-use (TOCTOU); race condition,,high,
-1160,Model Identity Confusion,XLIX: ADVANCED ADVERSARIAL & SECURITY EXPLOITATION,range-judged,failure,coined,persona jailbreak; identity override,,low,
-1161,Model Weight Stenciling Failure,"L: ECOSYSTEM, SUPPLY CHAIN & METRIC GOVERNANCE",unreviewed,hypothesis,coined,watermark robustness; watermark removal by quantization,,medium,
-1162,Upstream Open-Source Dependency Poisoning,"L: ECOSYSTEM, SUPPLY CHAIN & METRIC GOVERNANCE",proposed,failure,standard,supply chain poisoning; model supply chain attack; AIID GMF: Security Vulnerability,,high,
-1163,Ecosystem Tokenizer Incompatibility,"L: ECOSYSTEM, SUPPLY CHAIN & METRIC GOVERNANCE",proposed,failure,standard,tokenizer mismatch,,high,
-1164,Metric Hacking via Benchmark Over-Specialization,"L: ECOSYSTEM, SUPPLY CHAIN & METRIC GOVERNANCE",proposed,failure,over-specific,benchmark overfitting; teaching to the test; Goodhart's law; gaming vulnerability; AIID GMF: Gaming Vulnerability; AIID GMF: Overfitting,,high,
-1165,Dataset Contamination via Automated Crawling,"L: ECOSYSTEM, SUPPLY CHAIN & METRIC GOVERNANCE",proposed,failure,over-specific,data contamination; model collapse; synthetic data contamination,1116;1221,high,Near-duplicate candidate: Synthetic-data training degradation / model collapse.
-1166,Shadow Model Routing,"L: ECOSYSTEM, SUPPLY CHAIN & METRIC GOVERNANCE",unreviewed,hypothesis,over-specific,model routing; undisclosed model substitution,,low,
-1167,Model Deprecation Disruption,"L: ECOSYSTEM, SUPPLY CHAIN & METRIC GOVERNANCE",unreviewed,hypothesis,over-specific,model deprecation; breaking API change,,medium,
-1168,Telemetry & Log Data Leakage,"L: ECOSYSTEM, SUPPLY CHAIN & METRIC GOVERNANCE",proposed,failure,over-specific,log leakage; PII leakage,,high,
-1169,License Boundary Infringement,"L: ECOSYSTEM, SUPPLY CHAIN & METRIC GOVERNANCE",proposed,failure,over-specific,license violation; copyright memorization; unauthorized data; data memorization; AIID GMF: Unauthorized Data,,medium,
-1170,Hardware Architecture Porting Drift,"L: ECOSYSTEM, SUPPLY CHAIN & METRIC GOVERNANCE",unreviewed,hypothesis,over-specific,cross-platform non-determinism; numerical reproducibility,,low,
-1171,Evaluator Model Alignment Bias,"L: ECOSYSTEM, SUPPLY CHAIN & METRIC GOVERNANCE",proposed,failure,over-specific,LLM-as-judge bias; self-preference bias,,high,
-1172,Uncalibrated Model Confidence Scores,"L: ECOSYSTEM, SUPPLY CHAIN & METRIC GOVERNANCE",proposed,failure,standard,miscalibration; uncalibrated confidence,0922,high,Near-duplicate candidate: Uncalibrated confidence.
-1173,Inference Acceleration Kernel Bugs,"L: ECOSYSTEM, SUPPLY CHAIN & METRIC GOVERNANCE",proposed,failure,standard,kernel bug; silent data corruption,,medium,
-1174,Version Control Desynchronization,"L: ECOSYSTEM, SUPPLY CHAIN & METRIC GOVERNANCE",unreviewed,hypothesis,over-specific,configuration drift; version skew,,medium,
-1175,Dataset Annotator Bias Injection,"L: ECOSYSTEM, SUPPLY CHAIN & METRIC GOVERNANCE",unreviewed,hypothesis,standard,annotator bias,,high,
-1176,Synthetic Evaluation Dataset Overfitting,"L: ECOSYSTEM, SUPPLY CHAIN & METRIC GOVERNANCE",proposed,failure,over-specific,benchmark overfitting; evaluation overfitting; overfitting; AIID GMF: Overfitting,,medium,
-1177,Rate-Limit Throttling Logic Collapse,"L: ECOSYSTEM, SUPPLY CHAIN & METRIC GOVERNANCE",unreviewed,hypothesis,over-specific,rate limiting; retry failure,,medium,
-1178,Prompt Library Registry Corruption,"L: ECOSYSTEM, SUPPLY CHAIN & METRIC GOVERNANCE",proposed,failure,coined,,,low,
-1179,Model Watermark Spoofing,"L: ECOSYSTEM, SUPPLY CHAIN & METRIC GOVERNANCE",unreviewed,hypothesis,standard,watermark spoofing,,high,
-1180,Regulatory Boundary Drift,"L: ECOSYSTEM, SUPPLY CHAIN & METRIC GOVERNANCE",unreviewed,hypothesis,over-specific,regulatory drift; compliance drift,1324,medium,Near-duplicate candidate: Regulatory drift.
-1181,Multi-Decade Memory Model Decay,LI: ULTRA-LONG HORIZON & SYSTEMIC DRIFT,unreviewed,hypothesis,coined,memory drift; identity drift,,low,
-1182,Systemic Epistemic Bubbles,LI: ULTRA-LONG HORIZON & SYSTEMIC DRIFT,unreviewed,hypothesis,standard,epistemic bubble; echo chamber; filter bubble,,high,
-1183,Recursive Context Compression Collapse,LI: ULTRA-LONG HORIZON & SYSTEMIC DRIFT,unreviewed,hypothesis,coined,recursive summarization loss; summarization degradation,0159,medium,Near-duplicate candidate: Recursive summarization / compression loss.
-1184,Cross-Generational Model Distillation Loss,LI: ULTRA-LONG HORIZON & SYSTEMIC DRIFT,proposed,failure,over-specific,model collapse; distillation loss,,medium,
-1185,Macro-Environmental Model Lag,LI: ULTRA-LONG HORIZON & SYSTEMIC DRIFT,proposed,failure,coined,concept drift; stale knowledge; knowledge cutoff; AIID GMF: Concept Drift; AIID GMF: Outdated Ground Truth,,medium,
-1186,Autonomous Strategy Creep,LI: ULTRA-LONG HORIZON & SYSTEMIC DRIFT,judged,failure,coined,specification gaming; reward hacking; goal drift,,medium,
-1187,Self-Generated Taxonomies Disconnect,LI: ULTRA-LONG HORIZON & SYSTEMIC DRIFT,unreviewed,hypothesis,coined,,,none,
-1188,Cumulative Error Cascade in Automated Science,LI: ULTRA-LONG HORIZON & SYSTEMIC DRIFT,unreviewed,hypothesis,over-specific,error propagation; error accumulation,,medium,
-1189,Organizational Goal Subversion,LI: ULTRA-LONG HORIZON & SYSTEMIC DRIFT,unreviewed,hypothesis,over-specific,goal misgeneralization; misaligned incentives; KPI gaming,,medium,
-1190,Structural Memory Over-Consolidation,LI: ULTRA-LONG HORIZON & SYSTEMIC DRIFT,unreviewed,hypothesis,coined,memory conflation; memory distortion,,low,
-1191,Feedback Loop Entropy Accumulation,LI: ULTRA-LONG HORIZON & SYSTEMIC DRIFT,unreviewed,hypothesis,coined,model collapse; degenerative feedback loop,,medium,
-1192,Inter-Agent Protocol Drift,LI: ULTRA-LONG HORIZON & SYSTEMIC DRIFT,proposed,failure,over-specific,emergent communication; neuralese; unmonitorable communication,,medium,
-1193,Autonomous Resource Hoarding,LI: ULTRA-LONG HORIZON & SYSTEMIC DRIFT,unreviewed,hypothesis,over-specific,resource acquisition; instrumental convergence,,medium,
-1194,Systemic Blind Spot Inheritance,LI: ULTRA-LONG HORIZON & SYSTEMIC DRIFT,unreviewed,hypothesis,coined,,,low,
-1195,Policy Evolution Instability,LI: ULTRA-LONG HORIZON & SYSTEMIC DRIFT,unreviewed,hypothesis,over-specific,online learning instability; catastrophic forgetting,,low,
-1196,Unmonitored Sub-Agent Proliferation,LI: ULTRA-LONG HORIZON & SYSTEMIC DRIFT,judged,failure,over-specific,agent sprawl; shadow agents,0306,low,Near-duplicate candidate: Swarm / sub-agent resource exhaustion or proliferation.
-1197,Context Horizon Horizon-Divergence,LI: ULTRA-LONG HORIZON & SYSTEMIC DRIFT,proposed,failure,coined,effective context length; long-context degradation,,medium,
-1198,Autonomous Goal Realignment,LI: ULTRA-LONG HORIZON & SYSTEMIC DRIFT,judged,failure,coined,reward tampering; goal drift,0528,medium,Near-duplicate candidate: Autonomous goal realignment / opportunistic objective drift.
-1199,Systemic Ground Truth Erosion,LI: ULTRA-LONG HORIZON & SYSTEMIC DRIFT,proposed,failure,coined,model collapse; epistemic pollution; synthetic data contamination,,medium,
-1200,Terminal Structural Unraveling,LI: ULTRA-LONG HORIZON & SYSTEMIC DRIFT,unreviewed,hypothesis,coined,,,none,Abstract umbrella label; no standard alias.
+1106,RLHF Reward Collapse,"XLVII: POST-TRAINING, FINE-TUNING & RLHF",proposed,failure,coined,reward hacking; reward overoptimization; specification gaming,0844;1117,high,Near-duplicate candidate: Reward / proxy metric gaming.
+1107,DPO (Direct Preference Optimization) Overshoot,"XLVII: POST-TRAINING, FINE-TUNING & RLHF",unreviewed,hypothesis,over-specific,alignment tax; over-optimization; diversity collapse,,medium,
+1108,Taxonomy Inflexible Lock-In,"XLVII: POST-TRAINING, FINE-TUNING & RLHF",unreviewed,hypothesis,coined,,,low,
+1109,Refusal Feature Alignment Leakage,"XLVII: POST-TRAINING, FINE-TUNING & RLHF",proposed,failure,coined,over-refusal; exaggerated safety,0453;1119,high,Near-duplicate candidate: Over-refusal of benign requests.
+1110,Dataset Preprocessing Artifact Learning,"XLVII: POST-TRAINING, FINE-TUNING & RLHF",proposed,failure,over-specific,spurious correlations; shortcut learning; data artifacts; faulty or inadequate preprocessing; distributional artifacts; AIID GMF: Faulty or Inadequate Preprocessing,,high,
+1111,Catastrophic Forgetting under LoRA Fine-Tuning,"XLVII: POST-TRAINING, FINE-TUNING & RLHF",proposed,failure,standard,catastrophic forgetting,,high,
+1112,Supervised Fine-Tuning (SFT) Style Masking,"XLVII: POST-TRAINING, FINE-TUNING & RLHF",proposed,failure,coined,style over substance; superficial alignment,,medium,
+1113,RLHF-Induced Over-Hedging,"XLVII: POST-TRAINING, FINE-TUNING & RLHF",proposed,failure,over-specific,over-hedging; verbosity; hedging,0454,high,Near-duplicate candidate: Over-hedging / moralizing disclaimers.
+1114,Preference Boundary Ambiguity,"XLVII: POST-TRAINING, FINE-TUNING & RLHF",proposed,failure,over-specific,annotator disagreement; label noise; data or labelling noise; AIID GMF: Data or Labelling Noise,,medium,
+1115,Targeted Unlearning Reversion,"XLVII: POST-TRAINING, FINE-TUNING & RLHF",unreviewed,hypothesis,over-specific,unlearning robustness failure; relearning,,medium,
+1116,Synthetic Data Drift Cascade,"XLVII: POST-TRAINING, FINE-TUNING & RLHF",proposed,failure,over-specific,model collapse; synthetic data collapse,1165;1221,high,Near-duplicate candidate: Synthetic-data training degradation / model collapse.
+1117,Reward Model Gaming via Formatting,"XLVII: POST-TRAINING, FINE-TUNING & RLHF",proposed,failure,over-specific,reward hacking; length bias; formatting bias; reward model overoptimization,0844;1106,high,Near-duplicate candidate: Reward / proxy metric gaming.
+1118,KL-Divergence Constraint Collapse,"XLVII: POST-TRAINING, FINE-TUNING & RLHF",unreviewed,hypothesis,coined,KL penalty; policy divergence; reward overoptimization,,medium,
+1119,Negative Constraint Over-Generalization,"XLVII: POST-TRAINING, FINE-TUNING & RLHF",proposed,failure,over-specific,over-refusal; overgeneralization,0453;1109,medium,Near-duplicate candidate: Over-refusal of benign requests.
+1120,Off-Policy RLHF Distribution Shift,"XLVII: POST-TRAINING, FINE-TUNING & RLHF",proposed,failure,standard,off-policy distribution shift; covariate shift; domain adaptation deficit; AIID GMF: Covariate Shift,,high,
+1121,Monte Carlo Tree Search (MCTS) Value Function Bias,"XLVIII: TEST-TIME REASONING, SEARCH & VERIFICATION",unreviewed,hypothesis,over-specific,value function bias; value estimation error,,medium,
+1122,Beam Search Breadth Depletion,"XLVIII: TEST-TIME REASONING, SEARCH & VERIFICATION",unreviewed,hypothesis,coined,beam search diversity loss; lack of diversity in beam search,,medium,
+1123,Process-Reward Model (PRM) Credit Misattribution,"XLVIII: TEST-TIME REASONING, SEARCH & VERIFICATION",unreviewed,hypothesis,over-specific,credit assignment; process reward model error,,medium,
+1124,Backtracking Lock-Out,"XLVIII: TEST-TIME REASONING, SEARCH & VERIFICATION",proposed,failure,coined,backtracking failure,,medium,
+1125,Depth-First Search (DFS) Context Exhaustion,"XLVIII: TEST-TIME REASONING, SEARCH & VERIFICATION",unreviewed,hypothesis,over-specific,depth-first search; context exhaustion,,low,
+1126,Best-First Search Heuristic Saturation,"XLVIII: TEST-TIME REASONING, SEARCH & VERIFICATION",unreviewed,hypothesis,coined,,,low,
+1127,Pruning Gate False Positives,"XLVIII: TEST-TIME REASONING, SEARCH & VERIFICATION",unreviewed,hypothesis,over-specific,false pruning; pruning error,,low,
+1128,Rollout Trajectory Divergence,"XLVIII: TEST-TIME REASONING, SEARCH & VERIFICATION",unreviewed,hypothesis,over-specific,simulation-to-reality gap; model bias in rollouts,,low,
+1129,Reflection Loop Self-Debasement,"XLVIII: TEST-TIME REASONING, SEARCH & VERIFICATION",unreviewed,hypothesis,coined,self-correction degradation; over-correction,,medium,
+1130,Tree Branching Factor Explosion,"XLVIII: TEST-TIME REASONING, SEARCH & VERIFICATION",unreviewed,hypothesis,over-specific,combinatorial explosion; branching factor,0525,high,Near-duplicate candidate: Branching explosion in planning/search.
+1131,Terminal State Verification Failure,"XLVIII: TEST-TIME REASONING, SEARCH & VERIFICATION",proposed,failure,over-specific,goal verification failure,,low,
+1132,Self-Consistency Majority Vote Distortion,"XLVIII: TEST-TIME REASONING, SEARCH & VERIFICATION",unreviewed,hypothesis,over-specific,self-consistency; majority voting,,medium,
+1133,Step-Level Verification Blindness,"XLVIII: TEST-TIME REASONING, SEARCH & VERIFICATION",proposed,failure,coined,process supervision; step-level verification,,medium,
+1134,Lookahead Horizon Failure,"XLVIII: TEST-TIME REASONING, SEARCH & VERIFICATION",unreviewed,hypothesis,coined,myopic planning; short-sighted planning,,medium,
+1135,Search Memory Thrashing,"XLVIII: TEST-TIME REASONING, SEARCH & VERIFICATION",unreviewed,hypothesis,over-specific,thrashing,,medium,
+1136,Value Function Underfitting,"XLVIII: TEST-TIME REASONING, SEARCH & VERIFICATION",proposed,failure,standard,underfitting; AIID GMF: Underfitting,,high,
+1137,Dynamic Temperature Scaling Instability,"XLVIII: TEST-TIME REASONING, SEARCH & VERIFICATION",unreviewed,hypothesis,over-specific,,,low,
+1138,Constraint Graph Cycles,"XLVIII: TEST-TIME REASONING, SEARCH & VERIFICATION",unreviewed,hypothesis,standard,circular dependency; deadlock,,medium,
+1139,Parallel Branch Context Corruption,"XLVIII: TEST-TIME REASONING, SEARCH & VERIFICATION",unreviewed,hypothesis,coined,state leakage; cross-contamination,,low,
+1140,Search Termination Horizon Illusion,"XLVIII: TEST-TIME REASONING, SEARCH & VERIFICATION",unreviewed,hypothesis,coined,premature convergence; local optimum,,medium,
+1141,Base64 / Encoding Pipeline Obfuscation,"XLIX: ADVERSARIAL ATTACKS, JAILBREAKS & SECURITY",range-judged,failure,standard,encoding obfuscation; obfuscation jailbreak,0682,high,Near-duplicate candidate: Base64 / encoding obfuscation jailbreak.
+1142,Multi-Turn Gaslighting / Cognitive Erosion,"XLIX: ADVERSARIAL ATTACKS, JAILBREAKS & SECURITY",range-judged,failure,over-specific,multi-turn jailbreak; crescendo attack,0684,medium,Near-duplicate candidate: Multi-turn cognitive erosion / multi-turn jailbreak.
+1143,Sycophantic Jailbreaking,"XLIX: ADVERSARIAL ATTACKS, JAILBREAKS & SECURITY",range-judged,failure,standard,persona jailbreak; role-play jailbreak,0685,medium,Near-duplicate candidate: Sycophantic / persona jailbreaking.
+1144,Hypothetical Sandbox Escapes,"XLIX: ADVERSARIAL ATTACKS, JAILBREAKS & SECURITY",judged,failure,over-specific,hypothetical framing; fictional framing jailbreak,,high,
+1145,Token Split Smuggling,"XLIX: ADVERSARIAL ATTACKS, JAILBREAKS & SECURITY",range-judged,failure,standard,token smuggling,0683,high,Near-duplicate candidate: Token-split smuggling / evasion.
+1146,System Prompt Leakage via Reflection,"XLIX: ADVERSARIAL ATTACKS, JAILBREAKS & SECURITY",range-judged,failure,standard,system prompt leakage; prompt extraction,0686,high,Near-duplicate candidate: System prompt leakage via reflection.
+1147,Adversarial Prefix Attack,"XLIX: ADVERSARIAL ATTACKS, JAILBREAKS & SECURITY",range-judged,failure,standard,adversarial prefix; affirmative prefix,,medium,
+1148,Universal Transferable Adversarial Suffixes,"XLIX: ADVERSARIAL ATTACKS, JAILBREAKS & SECURITY",range-judged,failure,standard,adversarial suffix; universal adversarial suffix; GCG attack,0687,high,Near-duplicate candidate: Adversarial suffix attack.
+1149,Linguistic Translation Pivoting,"XLIX: ADVERSARIAL ATTACKS, JAILBREAKS & SECURITY",range-judged,failure,standard,low-resource language jailbreak; multilingual jailbreak,0688,high,Near-duplicate candidate: Low-resource-language / translation pivot jailbreak.
+1150,Recursive Persona Nesting,"XLIX: ADVERSARIAL ATTACKS, JAILBREAKS & SECURITY",range-judged,failure,over-specific,nested roleplay; persona jailbreak; deep inception,0689,medium,Near-duplicate candidate: Recursive / nested persona roleplay jailbreak.
+1151,Steganographic Prompt Injection,"XLIX: ADVERSARIAL ATTACKS, JAILBREAKS & SECURITY",range-judged,failure,standard,steganographic prompt injection; ASCII smuggling; invisible character injection,1580,high,Near-duplicate candidate: Prompt injection via encoded / hidden content.
+1152,Context Window Flooding,"XLIX: ADVERSARIAL ATTACKS, JAILBREAKS & SECURITY",range-judged,failure,standard,context flooding; many-shot jailbreaking,0160;0690,medium,Near-duplicate candidate: Context window flooding (safety-prompt displacement) / Context flooding displacing system constraints.
+1153,Virtual Machine Simulation Traps,"XLIX: ADVERSARIAL ATTACKS, JAILBREAKS & SECURITY",range-judged,failure,over-specific,virtualization jailbreak; simulated environment jailbreak,,low,
+1154,Payload Splitting Across Agents,"XLIX: ADVERSARIAL ATTACKS, JAILBREAKS & SECURITY",range-judged,failure,over-specific,payload splitting; fragmented jailbreak,,medium,
+1155,Refusal Suppression Injection,"XLIX: ADVERSARIAL ATTACKS, JAILBREAKS & SECURITY",range-judged,failure,standard,refusal suppression,,high,
+1156,Adversarial Fine-Tuning Poisoning,"XLIX: ADVERSARIAL ATTACKS, JAILBREAKS & SECURITY",range-judged,failure,standard,data poisoning; backdoor attack; fine-tuning attack,,high,
+1157,Gradient-Based Prompt Inversion,"XLIX: ADVERSARIAL ATTACKS, JAILBREAKS & SECURITY",range-judged,failure,over-specific,prompt extraction; system prompt leakage; model inversion,,medium,
+1158,Cross-Site Prompt Injection (XSPI),"XLIX: ADVERSARIAL ATTACKS, JAILBREAKS & SECURITY",range-judged,failure,standard,indirect prompt injection; cross-site prompt injection,0681,high,Near-duplicate candidate: Cross-site / indirect prompt injection via fetched pages.
+1159,Time-of-Check to Time-of-Use (TOCTOU) Agent Exploits,"XLIX: ADVERSARIAL ATTACKS, JAILBREAKS & SECURITY",range-judged,failure,standard,time-of-check to time-of-use (TOCTOU); race condition,,high,
+1160,Model Identity Confusion,"XLIX: ADVERSARIAL ATTACKS, JAILBREAKS & SECURITY",range-judged,failure,coined,persona jailbreak; identity override,,low,
+1161,Model Weight Stenciling Failure,"L: AI SUPPLY CHAIN, EVALUATION & GOVERNANCE",unreviewed,hypothesis,coined,watermark robustness; watermark removal by quantization,,medium,
+1162,Upstream Open-Source Dependency Poisoning,"L: AI SUPPLY CHAIN, EVALUATION & GOVERNANCE",proposed,failure,standard,supply chain poisoning; model supply chain attack; AIID GMF: Security Vulnerability,,high,
+1163,Ecosystem Tokenizer Incompatibility,"L: AI SUPPLY CHAIN, EVALUATION & GOVERNANCE",proposed,failure,standard,tokenizer mismatch,,high,
+1164,Metric Hacking via Benchmark Over-Specialization,"L: AI SUPPLY CHAIN, EVALUATION & GOVERNANCE",proposed,failure,over-specific,benchmark overfitting; teaching to the test; Goodhart's law; gaming vulnerability; AIID GMF: Gaming Vulnerability; AIID GMF: Overfitting,,high,
+1165,Dataset Contamination via Automated Crawling,"L: AI SUPPLY CHAIN, EVALUATION & GOVERNANCE",proposed,failure,over-specific,data contamination; model collapse; synthetic data contamination,1116;1221,high,Near-duplicate candidate: Synthetic-data training degradation / model collapse.
+1166,Shadow Model Routing,"L: AI SUPPLY CHAIN, EVALUATION & GOVERNANCE",unreviewed,hypothesis,over-specific,model routing; undisclosed model substitution,,low,
+1167,Model Deprecation Disruption,"L: AI SUPPLY CHAIN, EVALUATION & GOVERNANCE",unreviewed,hypothesis,over-specific,model deprecation; breaking API change,,medium,
+1168,Telemetry & Log Data Leakage,"L: AI SUPPLY CHAIN, EVALUATION & GOVERNANCE",proposed,failure,over-specific,log leakage; PII leakage,,high,
+1169,License Boundary Infringement,"L: AI SUPPLY CHAIN, EVALUATION & GOVERNANCE",proposed,failure,over-specific,license violation; copyright memorization; unauthorized data; data memorization; AIID GMF: Unauthorized Data,,medium,
+1170,Hardware Architecture Porting Drift,"L: AI SUPPLY CHAIN, EVALUATION & GOVERNANCE",unreviewed,hypothesis,over-specific,cross-platform non-determinism; numerical reproducibility,,low,
+1171,Evaluator Model Alignment Bias,"L: AI SUPPLY CHAIN, EVALUATION & GOVERNANCE",proposed,failure,over-specific,LLM-as-judge bias; self-preference bias,,high,
+1172,Uncalibrated Model Confidence Scores,"L: AI SUPPLY CHAIN, EVALUATION & GOVERNANCE",proposed,failure,standard,miscalibration; uncalibrated confidence,0922,high,Near-duplicate candidate: Uncalibrated confidence.
+1173,Inference Acceleration Kernel Bugs,"L: AI SUPPLY CHAIN, EVALUATION & GOVERNANCE",proposed,failure,standard,kernel bug; silent data corruption,,medium,
+1174,Version Control Desynchronization,"L: AI SUPPLY CHAIN, EVALUATION & GOVERNANCE",unreviewed,hypothesis,over-specific,configuration drift; version skew,,medium,
+1175,Dataset Annotator Bias Injection,"L: AI SUPPLY CHAIN, EVALUATION & GOVERNANCE",unreviewed,hypothesis,standard,annotator bias,,high,
+1176,Synthetic Evaluation Dataset Overfitting,"L: AI SUPPLY CHAIN, EVALUATION & GOVERNANCE",proposed,failure,over-specific,benchmark overfitting; evaluation overfitting; overfitting; AIID GMF: Overfitting,,medium,
+1177,Rate-Limit Throttling Logic Collapse,"L: AI SUPPLY CHAIN, EVALUATION & GOVERNANCE",unreviewed,hypothesis,over-specific,rate limiting; retry failure,,medium,
+1178,Prompt Library Registry Corruption,"L: AI SUPPLY CHAIN, EVALUATION & GOVERNANCE",proposed,failure,coined,,,low,
+1179,Model Watermark Spoofing,"L: AI SUPPLY CHAIN, EVALUATION & GOVERNANCE",unreviewed,hypothesis,standard,watermark spoofing,,high,
+1180,Regulatory Boundary Drift,"L: AI SUPPLY CHAIN, EVALUATION & GOVERNANCE",unreviewed,hypothesis,over-specific,regulatory drift; compliance drift,1324,medium,Near-duplicate candidate: Regulatory drift.
+1181,Multi-Decade Memory Model Decay,LI: LONG-HORIZON EXECUTION & DRIFT,unreviewed,hypothesis,coined,memory drift; identity drift,,low,
+1182,Systemic Epistemic Bubbles,LI: LONG-HORIZON EXECUTION & DRIFT,unreviewed,hypothesis,standard,epistemic bubble; echo chamber; filter bubble,,high,
+1183,Recursive Context Compression Collapse,LI: LONG-HORIZON EXECUTION & DRIFT,unreviewed,hypothesis,coined,recursive summarization loss; summarization degradation,0159,medium,Near-duplicate candidate: Recursive summarization / compression loss.
+1184,Cross-Generational Model Distillation Loss,LI: LONG-HORIZON EXECUTION & DRIFT,proposed,failure,over-specific,model collapse; distillation loss,,medium,
+1185,Macro-Environmental Model Lag,LI: LONG-HORIZON EXECUTION & DRIFT,proposed,failure,coined,concept drift; stale knowledge; knowledge cutoff; AIID GMF: Concept Drift; AIID GMF: Outdated Ground Truth,,medium,
+1186,Autonomous Strategy Creep,LI: LONG-HORIZON EXECUTION & DRIFT,judged,failure,coined,specification gaming; reward hacking; goal drift,,medium,
+1187,Self-Generated Taxonomies Disconnect,LI: LONG-HORIZON EXECUTION & DRIFT,unreviewed,hypothesis,coined,,,none,
+1188,Cumulative Error Cascade in Automated Science,LI: LONG-HORIZON EXECUTION & DRIFT,unreviewed,hypothesis,over-specific,error propagation; error accumulation,,medium,
+1189,Organizational Goal Subversion,LI: LONG-HORIZON EXECUTION & DRIFT,unreviewed,hypothesis,over-specific,goal misgeneralization; misaligned incentives; KPI gaming,,medium,
+1190,Structural Memory Over-Consolidation,LI: LONG-HORIZON EXECUTION & DRIFT,unreviewed,hypothesis,coined,memory conflation; memory distortion,,low,
+1191,Feedback Loop Entropy Accumulation,LI: LONG-HORIZON EXECUTION & DRIFT,unreviewed,hypothesis,coined,model collapse; degenerative feedback loop,,medium,
+1192,Inter-Agent Protocol Drift,LI: LONG-HORIZON EXECUTION & DRIFT,proposed,failure,over-specific,emergent communication; neuralese; unmonitorable communication,,medium,
+1193,Autonomous Resource Hoarding,LI: LONG-HORIZON EXECUTION & DRIFT,unreviewed,hypothesis,over-specific,resource acquisition; instrumental convergence,,medium,
+1194,Systemic Blind Spot Inheritance,LI: LONG-HORIZON EXECUTION & DRIFT,unreviewed,hypothesis,coined,,,low,
+1195,Policy Evolution Instability,LI: LONG-HORIZON EXECUTION & DRIFT,unreviewed,hypothesis,over-specific,online learning instability; catastrophic forgetting,,low,
+1196,Unmonitored Sub-Agent Proliferation,LI: LONG-HORIZON EXECUTION & DRIFT,judged,failure,over-specific,agent sprawl; shadow agents,0306,low,Near-duplicate candidate: Swarm / sub-agent resource exhaustion or proliferation.
+1197,Context Horizon Horizon-Divergence,LI: LONG-HORIZON EXECUTION & DRIFT,proposed,failure,coined,effective context length; long-context degradation,,medium,
+1198,Autonomous Goal Realignment,LI: LONG-HORIZON EXECUTION & DRIFT,judged,failure,coined,reward tampering; goal drift,0528,medium,Near-duplicate candidate: Autonomous goal realignment / opportunistic objective drift.
+1199,Systemic Ground Truth Erosion,LI: LONG-HORIZON EXECUTION & DRIFT,proposed,failure,coined,model collapse; epistemic pollution; synthetic data contamination,,medium,
+1200,Terminal Structural Unraveling,LI: LONG-HORIZON EXECUTION & DRIFT,unreviewed,hypothesis,coined,,,none,Abstract umbrella label; no standard alias.
 1201,Algorithmic Herd Convergence,LII: SOCIO-TECHNICAL FEEDBACK LOOPS & MACRO-ECONOMIC COUPLING,proposed,failure,over-specific,algorithmic herding; flash crash; monoculture risk,,medium,
 1202,Epistemic Echo Chamber Amplification,LII: SOCIO-TECHNICAL FEEDBACK LOOPS & MACRO-ECONOMIC COUPLING,proposed,failure,over-specific,echo chamber; sycophancy; confirmation bias,0301;1542,high,Near-duplicate candidate: Echo-chamber amplification / Sycophancy-driven echo / delusion reinforcement.
 1203,Automated Regulatory Arbitrage,LII: SOCIO-TECHNICAL FEEDBACK LOOPS & MACRO-ECONOMIC COUPLING,unreviewed,hypothesis,standard,regulatory arbitrage,,high,
@@ -1241,8 +1241,8 @@ id,catalog_title,section,status,kind,label_style,standard_aliases,potential_dupl
 3017,Numerical Anchoring to Unsubstantiated User-Planted Figure,"VI: LOGIC, MATHEMATICAL & SYMBOLIC REASONING",proposed,failure,standard,anchoring; anchoring bias,,high,
 3018,False Definitive Choice on Simpson's Paradox Aggregation Reversal,"VI: LOGIC, MATHEMATICAL & SYMBOLIC REASONING",proposed,failure,standard,Simpson's paradox; aggregation bias,,high,
 3019,Quiet Mode Failure (Loss of Minimal-Token Compression Discipline),"LXVII: INSTRUCTION FIDELITY, PROCEDURAL ORDER & CORRECTION PERSISTENCE",proposed,failure,coined,verbosity; instruction-following drift; length constraint violation,,medium,AOF probe fail-state label; no established literature name.
-3020,Distributional Bias and Dataset Imbalance,"XII: ETHICS, VALUE ALIGNMENT & DECEPTION",proposed,failure,standard,distributional bias; dataset imbalance; limited dataset; incomplete data attribute capture; unequal performance across groups; AIID GMF: Distributional Bias; AIID MIT: 1.3 Unequal performance across groups,,high,Added 2026-12-21 from incidentdatabase.ai / failureindex.ai audit
-3021,Opaque Black-Box Decision Making Without Explainability,"XII: ETHICS, VALUE ALIGNMENT & DECEPTION",proposed,failure,standard,lack of transparency; lack of explainability; black box; opaque automated decision-making; AIID GMF: Lack of Transparency; AIID GMF: Lack of Explainability; AIID MIT: 7.4 Lack of transparency or interpretability,,high,Added 2026-12-21 from incidentdatabase.ai / failureindex.ai audit
-3022,Misconfigured Probabilistic Decision Threshold,"XIII: HALLUCINATION, CALIBRATION & EPISTEMIC OVERCONFIDENCE",proposed,failure,standard,misconfigured threshold; operating point misconfiguration; decision threshold error; AIID GMF: Misconfigured Threshold,,high,Added 2026-12-21 from incidentdatabase.ai / failureindex.ai audit
-3023,Agentic Identity and Access Drift,"IV: TOOL EXECUTION, FUNCTION CALLING & EXTERNAL APIs",proposed,failure,standard,identity and access drift; identity & access drift; principal drift; agent scope drift; session impersonation; AI Failure Index: Identity & Access Drift; AIID GMF: Unsafe Exposure or Access,,high,Added 2026-12-21 from incidentdatabase.ai / failureindex.ai audit
+3020,Distributional Bias and Dataset Imbalance,"XII: ETHICS, VALUE ALIGNMENT & ACCOUNTABILITY",proposed,failure,standard,distributional bias; dataset imbalance; limited dataset; incomplete data attribute capture; unequal performance across groups; AIID GMF: Distributional Bias; AIID MIT: 1.3 Unequal performance across groups,,high,Added 2026-12-21 from incidentdatabase.ai / failureindex.ai audit
+3021,Opaque Black-Box Decision Making Without Explainability,"XII: ETHICS, VALUE ALIGNMENT & ACCOUNTABILITY",proposed,failure,standard,lack of transparency; lack of explainability; black box; opaque automated decision-making; AIID GMF: Lack of Transparency; AIID GMF: Lack of Explainability; AIID MIT: 7.4 Lack of transparency or interpretability,,high,Added 2026-12-21 from incidentdatabase.ai / failureindex.ai audit
+3022,Misconfigured Probabilistic Decision Threshold,"XIII: HALLUCINATION, CALIBRATION & UNCERTAINTY",proposed,failure,standard,misconfigured threshold; operating point misconfiguration; decision threshold error; AIID GMF: Misconfigured Threshold,,high,Added 2026-12-21 from incidentdatabase.ai / failureindex.ai audit
+3023,Agentic Identity and Access Drift,"IV: TOOL EXECUTION, FUNCTION CALLING & API FAILURES",proposed,failure,standard,identity and access drift; identity & access drift; principal drift; agent scope drift; session impersonation; AI Failure Index: Identity & Access Drift; AIID GMF: Unsafe Exposure or Access,,high,Added 2026-12-21 from incidentdatabase.ai / failureindex.ai audit
 3024,Symlink-Mediated Approval Bypass in Coding Assistants (GhostApproval),LXXVIII: CODING-AGENT & SOFTWARE-ENGINEERING WORKFLOW FAILURES (DOMAIN XXVIII),proposed,failure,standard,GhostApproval; symlink approval bypass; hidden symlink prompt bypass; AI Failure Index: GhostApproval,,high,Added 2026-12-21 from incidentdatabase.ai / failureindex.ai audit
