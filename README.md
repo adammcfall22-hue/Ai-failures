@@ -13,8 +13,8 @@ As of this commit there are 1,247 rows. 439 of them cite at least one external (
 ### `status`
 | Value | Rows | Meaning |
 |---|---|---|
-| `unreviewed` | 733 | A taxonomy entry with an id, section, title and description only. It was imported from the author's working lists. No evidence has been checked, and the description is a hypothesis about how a system *could* fail, not a claim that it has. |
-| `proposed` | 464 | Added during research passes, with an example, an evidence class and source URLs that were opened and read (or, where a site blocks automated fetches, explicitly flagged as snippet-only in `epistemic` alongside opened primary sources). It hasn't yet been reviewed by the author. |
+| `unreviewed` | 718 | A taxonomy entry with an id, section, title and description only. It was imported from the author's working lists. No evidence has been checked, and the description is a hypothesis about how a system *could* fail, not a claim that it has. |
+| `proposed` | 479 | Added during research passes, with an example, an evidence class and source URLs that were opened and read (or, where a site blocks automated fetches, explicitly flagged as snippet-only in `epistemic` alongside opened primary sources). It hasn't yet been reviewed by the author. |
 | `range-judged` | 32 | Reviewed by the author as part of a range of related entries. |
 | `judged` | 18 | Individually reviewed by the author. |
 
@@ -151,3 +151,6 @@ Ids follow the Master Domain Index (`master_domain_index.md`). Domain I is 0001â
 
 ## 2026-12-21 update (Anti-circularity cleanup on `source`)
 - Moved `Consolidated AI Failure Catalog (original list), item <N>` out of `source` into `epistemic` on all 385 `unreviewed` rows so `source` is strictly reserved for outside evidence (**0 / 733** `unreviewed` rows now populate `source`). Updated `EXECUTIVE_SUMMARY.md` to distinguish **417 (33.6%)** external non-repo URL rows from **28 (2.3%)** local-probe-only rows.
+
+## 2026-12-21 update (Promote 15 AIID/Failure Index-evidenced rows)
+- Promoted the 15 `unreviewed` rows newly evidenced from `incidentdatabase.ai` and `failureindex.ai` (`0459`, `1097`, `1114`, `1120`, `1136`, `1176`, `1185`, `1215`, `1217`, `1298`, `1325`, `1326`, `1339`, `2441`, `2442`) to `proposed`. Across **1,247** rows: **718 `unreviewed` (57.6%, all with empty `source`)**, **479 `proposed` (38.4%)**, **32 `range-judged` (2.6%)**, **18 `judged` (1.4%)** â€” **529 non-`unreviewed` (42.4%)**, including **439 (35.2%)** with external non-repo URLs.

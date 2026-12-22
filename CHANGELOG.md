@@ -992,3 +992,7 @@ Audit trail: `research/external_db_audit_2026-12-21/` (`audit_report_2026-12-21.
 - **26 symmetric bidirectional `related` cross-link pairs** added/completed.
 - **Rebuilt `domain_index.csv`:** 1,247 rows, 0 disagreements.
 - **Updated `EXECUTIVE_SUMMARY.md` and `README.md`** with exact live disk counts (424 non-`unreviewed` external-URL rows, 439 total external-URL rows, 28 local-probe-only rows, 0 self-referential repo URLs added).
+
+## 2026-12-21 update (54th update — Promote 15 AIID/Failure Index-evidenced `unreviewed` rows to `proposed`)
+- At Adam's direction, promoted the 15 `unreviewed` rows newly evidenced from `incidentdatabase.ai` and `failureindex.ai` (`0459`, `1097`, `1114`, `1120`, `1136`, `1176`, `1185`, `1215`, `1217`, `1298`, `1325`, `1326`, `1339`, `2441`, `2442`) to `status = proposed` (all other columns and `result` untouched; validated 1,247 rows, 23 columns, CRLF).
+- Refreshed `EXECUTIVE_SUMMARY.md` and `README.md`: **718 `unreviewed` (57.6%, 0 with any `source`)**, **479 `proposed` (38.4%)**, **32 `range-judged` (2.6%)**, **18 `judged` (1.4%)** — **529 non-`unreviewed` (42.4%)**, including **439 (35.2%)** citing external non-repo URLs.
