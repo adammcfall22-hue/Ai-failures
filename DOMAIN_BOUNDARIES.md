@@ -78,8 +78,8 @@ The file is UTF-8 with CRLF line endings. Columns are listed in file order.
 ### 2.2 `status`
 | Value | Rows | Share | Criteria |
 |---|---|---|---|
-| `unreviewed` | 699 | 55.9% | A taxonomy entry (ID, section, title, description) imported from the author's working lists. No outside evidence has been attached to it as a checked source. It is a hypothesis about how a system *could* fail, not a claim that it has. All 699 currently have an empty `source`. |
-| `proposed` | 502 | 40.1% | Has outside evidence: a verified external URL or an empirical probe record, with an evidence class in `epistemic`. It has **not** been reviewed by the author. |
+| `unreviewed` | 695 | 55.6% | A taxonomy entry (ID, section, title, description) imported from the author's working lists. No outside evidence has been attached to it as a checked source. It is a hypothesis about how a system *could* fail, not a claim that it has. All 699 currently have an empty `source`. |
+| `proposed` | 506 | 40.4% | Has outside evidence: a verified external URL or an empirical probe record, with an evidence class in `epistemic`. It has **not** been reviewed by the author. |
 | `range-judged` | 32 | 2.6% | Reviewed by the author as part of a range of related entries. |
 | `judged` | 18 | 1.4% | Reviewed individually by the author. |
 
@@ -95,7 +95,7 @@ Rules:
 - **`epistemic` holds the rest:** the evidence class (`real-world`, `paper-reported` / `research evidence`, `benchmark-measured`, `company-disclosed`, `observed-in-record`, `derived-from-design`), caveats (`WEAK:`, single source, secondary account, non-AI analogy, allegations), and the original-list provenance, written as `Provenance: Consolidated AI Failure Catalog (original list), item <N> — author taxonomy hypothesis; no outside evidence yet.`
 
 **Current coverage (live):**
-- **462 / 1,251 rows (36.9%)** cite at least one external non-repo URL in `source`.
+- **466 / 1,251 rows (37.3%)** cite at least one external non-repo URL in `source`.
 - **32 more rows** have a non-empty `source` but no external URL. These are local probe records, repo-only links, or citations without a URL.
 
 ### 2.4 Sidecar files
@@ -125,11 +125,11 @@ When this file was added, it recorded two inconsistencies. Both were fixed later
 | **Definition / structural** | `chain-step` | 40 | 33 `unreviewed`, 7 `proposed` | One step of the author's central failure chain; descriptive, not an incident claim by itself | `2881`–`2920` |
 | **Definition / structural** | `open-question` | 1 | 1 `proposed` | An open technical question, not a reported failure | `1547` |
 | **Definition / structural** | `absence-consequence` | 1 | 1 `proposed` | A consequence of an architectural absence, not a model failure | `1564` |
-| **Hypothesis** | `hypothesis` | 588 | 588 `unreviewed` | An unreviewed taxonomy failure hypothesis with no outside evidence attached | `0001` Gradient Saturation Dissociation |
+| **Hypothesis** | `hypothesis` | 584 | 584 `unreviewed` | An unreviewed taxonomy failure hypothesis with no outside evidence attached | `0001` Gradient Saturation Dissociation |
 | **Hypothesis** | `meta-failure` | 2 | 1 `unreviewed`, 1 `proposed` | An unreviewed hypothesis about a failure in how failures are recognised or handled | `2851`, `2863` |
-| **Evidenced failure mode / example** | `failure` | 539 | 489 `proposed`, 32 `range-judged`, 18 `judged` | A failure mode backed by documented incidents, papers, reports or empirical probe examples | `0011`, `0231`, `3024` |
+| **Evidenced failure mode / example** | `failure` | 543 | 493 `proposed`, 32 `range-judged`, 18 `judged` | A failure mode backed by documented incidents, papers, reports or empirical probe examples | `0011`, `0231`, `3024` |
 
-**Totals:** requirements **80** (40 + 35 + 5); definitions / structural **42** (40 + 1 + 1); hypotheses **590** (588 + 2); evidenced failure modes / examples **539**. Sum: **1,251**.
+**Totals:** requirements **80** (40 + 35 + 5); definitions / structural **42** (40 + 1 + 1); hypotheses **586** (584 + 2); evidenced failure modes / examples **543**. Sum: **1,251**.
 
 How to filter:
 - Requirements and definitions only: `kind` in `countermeasure`, `procedure-step`, `principle`, `chain-step`, `open-question`, `absence-consequence`.
@@ -182,12 +182,12 @@ Each row has exactly **one** home domain. When a failure touches two domains, ap
 | XXI | Long-Horizon Execution & Drift | 20 | 7 (35.0%) | 0 | 11 |
 | XXII | Cyber-Physical, Robotics & Critical Infrastructure | 319 | 58 (18.2%) | 2 | 241 |
 | XXIII | Creative Writing, Style & Mode Collapse | 69 | 4 (5.8%) | 0 | 65 |
-| XXIV | Entity Tracking, Semantics & World Modeling | 59 | 11 (18.6%) | 0 | 48 |
+| XXIV | Entity Tracking, Semantics & World Modeling | 59 | 15 (25.4%) | 0 | 44 |
 | XXV | Instruction Following & Human-AI Interaction | 30 | 3 (10.0%) | 2 | 3 |
 | XXVI | Compounding Errors, Cascading Failures & Emergence | 62 | 11 (17.7%) | 0 | 51 |
 | XXVII | Safety Guardrails, Monitoring & Recovery | 106 | 11 (10.4%) | 1 | 94 |
 | XXVIII | Coding-Agent & Software-Engineering Workflow Failures | 9 | 9 (100.0%) | 0 | 0 |
-| **Total** | | **1,251** | **462 (36.9%)** | **32** | **699** |
+| **Total** | | **1,251** | **466 (37.3%)** | **32** | **695** |
 
 ---
 
@@ -445,7 +445,7 @@ Each row has exactly **one** home domain. When a failure touches two domains, ap
   - Fabricated facts presented as true → **XIII**
   - Style homogenization at ecosystem scale → **XXII** (`1239`)
 
-### Domain XXIV: Entity Tracking, Semantics & World Modeling — 59 rows (11 with external URLs)
+### Domain XXIV: Entity Tracking, Semantics & World Modeling — 59 rows (15 with external URLs)
 - **Scope:** Confusing reality, model and narrative levels; losing, inverting or leaking entities, relations and attributes; word-meaning and concept drift; scale and resolution confusion.
 - **Belongs here:** level conflation; relation inversion; polysemy collapse; scale confusion.
   - `2002` Model--narrative conflation
