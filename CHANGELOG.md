@@ -966,3 +966,7 @@ catalog.csv: 1,219 to 1,230 rows (+11), 23 columns, ids unique and ascending, se
 - At Adam's direction, promoted all 230 `unreviewed` `catalog.csv` rows carrying verified external URLs or local probe/UPDATE evidence to `status = proposed` (all other columns, text, IDs, and `result` untouched; `catalog.csv` validated: 1,242 rows, 23 columns, CRLF).
 - Updated `status` breakdown across 1,242 rows: `unreviewed` **733 (59.0%)**, `proposed` **459 (37.0%)**, `range-judged` **32 (2.6%)**, `judged` **18 (1.4%)** — **509 non-`unreviewed` rows (41.0%)**, including **429 (34.5%)** with external URLs in `source`.
 - Refreshed `EXECUTIVE_SUMMARY.md` snapshot tables and standardized top-domain counts to match the live 1,242-row catalog.
+
+## 2026-12-21 update (52nd update — Anti-circularity cleanup on `source` & external-only summary counts)
+- Moved `Consolidated AI Failure Catalog (original list), item <N>` out of `source` and into `epistemic` (`Provenance: ... — author taxonomy hypothesis; no outside evidence yet.`) on all **385** `unreviewed` rows that carried it (`source` is now empty on **733 / 733** `unreviewed` rows, eliminating circular self-citation risk while preserving full original-list provenance within the 23-column schema).
+- Updated `EXECUTIVE_SUMMARY.md` to exclude self-referential `adammcfall22-hue/Ai-failures` links from external URL counts: **417 / 1,242 (33.6%)** rows cite external non-repo URLs, and **28 / 1,242 (2.3%)** are backed only by local repo probe runs.

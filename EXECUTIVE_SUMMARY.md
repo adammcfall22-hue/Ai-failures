@@ -1,39 +1,39 @@
 # Executive Summary: Top Evidence-Backed AI and Agent Risks
 
-*Updated 2026-12-21. Built from `catalog.csv` (1,242 rows, 23 columns), `domain_index.csv`, `aliases.csv`, `duplicate_clusters.csv`, `README.md` and `research/`. Every count below is computed directly from those files.*
+*Updated 2026-12-21. Built from `catalog.csv` (1,242 rows, 23 columns), `domain_index.csv`, `aliases.csv`, `duplicate_clusters.csv`, `README.md` and `research/`. Every count below is computed directly from those files; external URL counts strictly exclude self-referential links to `adammcfall22-hue/Ai-failures`.*
 
-**Read this first.** Most of this catalog is still a taxonomy of ways AI systems *could* fail, not a record of failures that *have* happened: **733 of 1,242 rows (59.0%) are `unreviewed`**, while **509 rows (41.0%)** are `proposed`, `range-judged`, or `judged` (including **429 rows (34.5%)** that cite an external URL in `source`). It is an overview, not standalone compliance evidence: before relying on any row, follow the checklist at the end.
+**Read this first.** Most of this catalog is still a taxonomy of ways AI systems *could* fail, not a record of failures that *have* happened: **733 of 1,242 rows (59.0%) are `unreviewed`** (all 733 have an empty `source` column so author-list provenance is never mistaken for outside evidence), while **509 rows (41.0%)** are `proposed`, `range-judged`, or `judged` — including **417 rows (33.6%)** citing an external non-repo URL in `source` and **28 rows (2.3%)** backed only by local repo probe runs. It is an overview, not standalone compliance evidence: before relying on any row, follow the checklist at the end.
 
 ## 1. At-a-glance snapshot
 
 | Measure | Count | Share of 1,242 |
 |---|---:|---:|
 | Total rows | 1,242 | 100% |
-| Rows whose `source` contains at least one URL | 429 | 34.5% |
-| **Evidence-backed rows** (not `unreviewed` **and** `source` has a URL) | 429 | 34.5% |
+| **External-evidence rows** (not `unreviewed` **and** `source` has an external non-repo URL) | 417 | 33.6% |
+| Local-probe-only rows (`source` cites only internal repo probe runs, no external URL) | 28 | 2.3% |
 | Non-`unreviewed` rows total (`proposed` + `range-judged` + `judged`) | 509 | 41.0% |
-| `unreviewed` rows whose `source` has a URL | 0 | 0.0% |
+| `unreviewed` rows with any `source` entry | 0 | 0.0% |
 
 ### `status`
 
 | `status` | Rows | Share | Meaning (from `README.md`) |
 |---|---:|---:|---|
-| `unreviewed` | 733 | 59.0% | Taxonomy entry; no evidence checked; a hypothesis about how a system could fail |
+| `unreviewed` | 733 | 59.0% | Taxonomy entry; no outside evidence checked (`source` empty; original-list provenance recorded in `epistemic`) |
 | `proposed` | 459 | 37.0% | Backed by cited external sources or local probe evidence; not yet individually reviewed by the author |
 | `range-judged` | 32 | 2.6% | Reviewed by the author as part of a range of related entries |
 | `judged` | 18 | 1.4% | Individually reviewed by the author |
 
-### Top domains by evidence-backed rows (`domain_index.csv`)
+### Top domains by external-evidence rows (`domain_index.csv`)
 
-| Domain | Name | Rows in domain | Evidence-backed |
+| Domain | Name | Rows in domain | External-URL evidence |
 |---|---|---:|---:|
-| XXII | Cyber-Physical, Robotics & Critical Infrastructure | 319 | 52 |
-| XX | AI Supply Chain, Evaluation & Governance | 60 | 31 |
+| XXII | Cyber-Physical, Robotics & Critical Infrastructure | 319 | 50 |
+| XX | AI Supply Chain, Evaluation & Governance | 60 | 30 |
 | XI | Real-Time Grounding, Live Data & Environment State | 34 | 29 |
 | VII | Alignment, Guardrails & Behavioral Drift | 34 | 26 |
 | V | Multi-Agent Systems & Coordination | 39 | 24 |
-| IV | Tool Execution, Function Calling & API Failures | 26 | 23 |
-| XIII | Hallucination, Calibration & Uncertainty | 38 | 23 |
+| IV | Tool Execution, Function Calling & API Failures | 26 | 22 |
+| XIII | Hallucination, Calibration & Uncertainty | 38 | 22 |
 | X | Safety Filters, Red-Teaming & Prompt Injection | 31 | 21 |
 | IX | Code Generation, Execution & Runtime Safety | 23 | 17 |
 | XVI | Memory, RAG & Knowledge Graph Retrieval | 31 | 15 |

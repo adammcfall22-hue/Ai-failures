@@ -146,3 +146,6 @@ Ids follow the Master Domain Index (`master_domain_index.md`). Domain I is 0001â
 
 ## 2026-12-21 update (Status promotion & refreshed catalog stats)
 - Promoted 230 evidenced `unreviewed` rows (with verified external URLs or probe evidence) to `proposed` (`result` and all other columns untouched). `catalog.csv` (**1,242 rows**) is now **59.0% `unreviewed` (733)** and **41.0% evidenced/reviewed (509: 459 `proposed`, 32 `range-judged`, 18 `judged`; 429 with external URLs in `source`)**. Refreshed `EXECUTIVE_SUMMARY.md` accordingly.
+
+## 2026-12-21 update (Anti-circularity cleanup on `source`)
+- Moved `Consolidated AI Failure Catalog (original list), item <N>` out of `source` into `epistemic` on all 385 `unreviewed` rows so `source` is strictly reserved for outside evidence (**0 / 733** `unreviewed` rows now populate `source`). Updated `EXECUTIVE_SUMMARY.md` to distinguish **417 (33.6%)** external non-repo URL rows from **28 (2.3%)** local-probe-only rows.
