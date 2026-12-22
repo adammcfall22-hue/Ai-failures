@@ -1,23 +1,23 @@
 {
   "_note": "Domains added 2026-12-14 for rows outside Master Domain Index I-XXII. No id ranges: ids are never renumbered; membership is in domain_assignments.csv.",
   "XXIII": {
-    "name": "Narrative, Style & Attractor-Driven Generation",
+    "name": "Creative Writing, Style & Mode Collapse",
     "scope": "Failures of generated fiction, prose and detail: name/genre/trope attractors, jitter and microdetail errors, plot-, style- or theme-first generation, authorial rescue, and character or world modelling in narrative."
   },
   "XXIV": {
-    "name": "Ontological, Relational & Semantic Representation",
+    "name": "Entity Tracking, Semantics & World Modeling",
     "scope": "Confusing reality, model and narrative levels; losing, inverting or leaking entities, relations and attributes across a text; word-meaning and concept drift; scale and resolution confusion."
   },
   "XXV": {
-    "name": "Instruction Fidelity, Dialogue Procedure & Human Interaction",
+    "name": "Instruction Following & Human-AI Interaction",
     "scope": "Failing to carry out a stated instruction, sequence or correction in conversation, or misreading the user's intent, frustration or phrasing, including correction non-persistence and corrective labor shifted to the user."
   },
   "XXVI": {
-    "name": "Failure-Chain Dynamics, Emergence & Catastrophic Trajectories",
+    "name": "Compounding Errors, Cascading Failures & Emergence",
     "scope": "How individual failures compound over time: the central failure chain from underspecified objective to inherited failure class, error becoming precedent, emergent behavior, and irreversible trajectories."
   },
   "XXVII": {
-    "name": "Safeguard Architecture, Counter-Measures & Closed-Loop Failure Response",
+    "name": "Safety Guardrails, Monitoring & Recovery",
     "scope": "The counter-architecture and closed loop meant to contain failure: invariants to preserve, drift detectors, the generate-observe-compare-correct-retest loop, fail-safe, recovery and correction failures, and safety layers disconnected from learning."
   },
   "XXVIII": {
