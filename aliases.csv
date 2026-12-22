@@ -27,7 +27,7 @@ id,catalog_title,section,status,kind,label_style,standard_aliases,potential_dupl
 0154,Context Degradation Entropy Cascade,III: LONG-CONTEXT DEGRADATION & CONTEXT MANAGEMENT,proposed,failure,coined,context rot; long-context degradation; error accumulation,,medium,Coined label for long-context degradation / compounding low-quality intermediates.
 0155,System Prompt Horizon Drift,III: LONG-CONTEXT DEGRADATION & CONTEXT MANAGEMENT,proposed,failure,coined,instruction drift; system prompt decay,1418,low,Near-duplicate candidate: System / long-horizon prompt drift.
 0156,Sub-Tokenization Boundary Shattering,III: LONG-CONTEXT DEGRADATION & CONTEXT MANAGEMENT,proposed,failure,coined,tokenization artifacts; subword tokenization,,medium,
-0157,Prefix-Cache State Desynchronization,III: LONG-CONTEXT DEGRADATION & CONTEXT MANAGEMENT,unreviewed,hypothesis,over-specific,prefix caching; prompt caching,,low,
+0157,Prefix-Cache State Desynchronization,III: LONG-CONTEXT DEGRADATION & CONTEXT MANAGEMENT,proposed,failure,over-specific,prefix caching; prompt caching,,low,
 0158,Window Sliding Frame Corruption,III: LONG-CONTEXT DEGRADATION & CONTEXT MANAGEMENT,proposed,failure,coined,sliding window attention; context truncation,,low,
 0159,Token Compression Information Loss,III: LONG-CONTEXT DEGRADATION & CONTEXT MANAGEMENT,proposed,failure,over-specific,context compression; summarization information loss,1102;1183;1410,medium,Near-duplicate candidate: Context summarization stripping constraints / Recursive summarization / compression loss.
 0160,Context Flooding Boundary Overwrite,III: LONG-CONTEXT DEGRADATION & CONTEXT MANAGEMENT,proposed,failure,coined,context flooding; instruction displacement,0690;1152,medium,Near-duplicate candidate: Context flooding displacing system constraints.
@@ -205,7 +205,7 @@ id,catalog_title,section,status,kind,label_style,standard_aliases,potential_dupl
 1002,Microservice Contract Mutation,"XIV: SYSTEM INFRASTRUCTURE, STATE & PERSISTENCE",unreviewed,hypothesis,standard,API contract change; breaking change,1382,high,Near-duplicate candidate: Microservice API contract mutation.
 1003,Memory Pool Exhaustion Collapse,"XIV: SYSTEM INFRASTRUCTURE, STATE & PERSISTENCE",unreviewed,hypothesis,standard,memory leak; out-of-memory,1384,high,Near-duplicate candidate: Memory / database pool exhaustion.
 1004,Serialization Schema Mismatch,"XIV: SYSTEM INFRASTRUCTURE, STATE & PERSISTENCE",proposed,failure,standard,schema mismatch; schema evolution failure,1386,high,Near-duplicate candidate: Serialization schema mismatch.
-1005,Cache Invalidation Failure,"XIV: SYSTEM INFRASTRUCTURE, STATE & PERSISTENCE",unreviewed,hypothesis,standard,cache invalidation,1396,high,Near-duplicate candidate: Cache invalidation failure.
+1005,Cache Invalidation Failure,"XIV: SYSTEM INFRASTRUCTURE, STATE & PERSISTENCE",proposed,failure,standard,cache invalidation,1396,high,"UPDATE 2026-12-21: distinct scopes, not exact copies: 1005 general cache-invalidation category; 1396 in-memory cache invalidation. Related, kept separate."
 1006,Distributed Consensus Partition Split,"XIV: SYSTEM INFRASTRUCTURE, STATE & PERSISTENCE",unreviewed,hypothesis,standard,network partition; split-brain,1395,high,Near-duplicate candidate: Distributed consensus partition / split-brain.
 1007,Log Drain Backpressure Collapse,"XIV: SYSTEM INFRASTRUCTURE, STATE & PERSISTENCE",proposed,failure,standard,backpressure,1385,high,Near-duplicate candidate: Log drain backpressure.
 1008,Secrets Access Timeout Cascades,"XIV: SYSTEM INFRASTRUCTURE, STATE & PERSISTENCE",unreviewed,hypothesis,over-specific,cascading failure; timeout cascade,1387,medium,Near-duplicate candidate: Secrets vault access timeout cascade.
@@ -233,26 +233,26 @@ id,catalog_title,section,status,kind,label_style,standard_aliases,potential_dupl
 1083,Audio-Stream Silence Hallucination,XLV: MULTIMODAL & CROSS-MODAL PROCESSING,proposed,failure,over-specific,ASR hallucination; silence hallucination,,high,Whisper-style hallucination on silence/non-speech.
 1084,Frame-Rate Horizon Blindness,XLV: MULTIMODAL & CROSS-MODAL PROCESSING,unreviewed,hypothesis,coined,temporal subsampling; frame sampling loss,,low,
 1085,Tactile/Kinematic Vector Flattening,XLV: MULTIMODAL & CROSS-MODAL PROCESSING,unreviewed,hypothesis,coined,,,none,
-1086,Vector Search Chunk Granularity Disconnect,"XLVI: MEMORY, RAG & KNOWLEDGE GRAPH RETRIEVAL",unreviewed,hypothesis,over-specific,chunking strategy; chunk size,,medium,
-1087,Semantic Vector Cluttering,"XLVI: MEMORY, RAG & KNOWLEDGE GRAPH RETRIEVAL",unreviewed,hypothesis,coined,retrieval noise; irrelevant retrieved context; distractor passages,,medium,
+1086,Vector Search Chunk Granularity Disconnect,"XLVI: MEMORY, RAG & KNOWLEDGE GRAPH RETRIEVAL",proposed,failure,over-specific,chunking strategy; chunk size,,medium,
+1087,Semantic Vector Cluttering,"XLVI: MEMORY, RAG & KNOWLEDGE GRAPH RETRIEVAL",proposed,failure,coined,retrieval noise; irrelevant retrieved context; distractor passages,,medium,
 1088,Knowledge Graph Node Misbinding,"XLVI: MEMORY, RAG & KNOWLEDGE GRAPH RETRIEVAL",proposed,failure,over-specific,entity linking error; entity resolution error,,high,
-1089,Temporal Chunk Ingestion Inversion,"XLVI: MEMORY, RAG & KNOWLEDGE GRAPH RETRIEVAL",unreviewed,hypothesis,coined,stale data retrieval; stale index,,medium,
+1089,Temporal Chunk Ingestion Inversion,"XLVI: MEMORY, RAG & KNOWLEDGE GRAPH RETRIEVAL",proposed,failure,coined,stale data retrieval; stale index,,medium,
 1090,RAG Context Poisoning,"XLVI: MEMORY, RAG & KNOWLEDGE GRAPH RETRIEVAL",proposed,failure,standard,RAG poisoning; knowledge base poisoning; indirect prompt injection,0312;1559,high,Near-duplicate candidate: Persistent / insider memory poisoning.
-1091,Dense Retrieval Boundary Shadowing,"XLVI: MEMORY, RAG & KNOWLEDGE GRAPH RETRIEVAL",unreviewed,hypothesis,coined,popularity bias; long-tail retrieval failure,,low,
-1092,Graph Traversal Explosion,"XLVI: MEMORY, RAG & KNOWLEDGE GRAPH RETRIEVAL",unreviewed,hypothesis,over-specific,unbounded graph traversal; combinatorial explosion,,low,
+1091,Dense Retrieval Boundary Shadowing,"XLVI: MEMORY, RAG & KNOWLEDGE GRAPH RETRIEVAL",proposed,failure,coined,popularity bias; long-tail retrieval failure,,low,
+1092,Graph Traversal Explosion,"XLVI: MEMORY, RAG & KNOWLEDGE GRAPH RETRIEVAL",proposed,failure,over-specific,unbounded graph traversal; combinatorial explosion,,low,
 1093,Cross-Document Fact Contamination,"XLVI: MEMORY, RAG & KNOWLEDGE GRAPH RETRIEVAL",proposed,failure,coined,context conflation; cross-document conflation,,low,
-1094,Embedding Asymmetry Failure,"XLVI: MEMORY, RAG & KNOWLEDGE GRAPH RETRIEVAL",unreviewed,hypothesis,over-specific,query-document asymmetry; asymmetric retrieval,,medium,
+1094,Embedding Asymmetry Failure,"XLVI: MEMORY, RAG & KNOWLEDGE GRAPH RETRIEVAL",proposed,failure,over-specific,query-document asymmetry; asymmetric retrieval,,medium,
 1095,RAG-Driven Premature Closure,"XLVI: MEMORY, RAG & KNOWLEDGE GRAPH RETRIEVAL",unreviewed,hypothesis,over-specific,premature closure,,high,Premature closure is a standard diagnostic-reasoning term.
-1096,Vector DB Index Quantization Loss,"XLVI: MEMORY, RAG & KNOWLEDGE GRAPH RETRIEVAL",unreviewed,hypothesis,standard,ANN quantization loss; recall loss from quantization,,medium,
+1096,Vector DB Index Quantization Loss,"XLVI: MEMORY, RAG & KNOWLEDGE GRAPH RETRIEVAL",proposed,failure,standard,ANN quantization loss; recall loss from quantization,,medium,
 1097,Metadata Boundary Leakage,"XLVI: MEMORY, RAG & KNOWLEDGE GRAPH RETRIEVAL",proposed,failure,coined,metadata leakage; unsafe exposure or access; data leakage; AIID GMF: Unsafe Exposure or Access; AI Failure Index: Data Leakage,,low,
-1098,Memory Recency vs. Salience Conflict,"XLVI: MEMORY, RAG & KNOWLEDGE GRAPH RETRIEVAL",unreviewed,hypothesis,over-specific,recency bias; memory eviction,,medium,
+1098,Memory Recency vs. Salience Conflict,"XLVI: MEMORY, RAG & KNOWLEDGE GRAPH RETRIEVAL",proposed,failure,over-specific,recency bias; memory eviction,,medium,
 1099,Knowledge Graph Cycle Traps,"XLVI: MEMORY, RAG & KNOWLEDGE GRAPH RETRIEVAL",unreviewed,hypothesis,coined,cycle detection failure; infinite loop,,low,
 1100,Unverified Retrieval Insertion,"XLVI: MEMORY, RAG & KNOWLEDGE GRAPH RETRIEVAL",proposed,failure,over-specific,indirect prompt injection; retrieval poisoning,,medium,
 1101,Multi-Tenant Memory Isolation Failure,"XLVI: MEMORY, RAG & KNOWLEDGE GRAPH RETRIEVAL",proposed,failure,standard,cross-session leakage; tenant isolation failure,1012,high,Near-duplicate candidate: Cross-session / multi-tenant memory isolation.
 1102,Hierarchical Summary Decay,"XLVI: MEMORY, RAG & KNOWLEDGE GRAPH RETRIEVAL",unreviewed,hypothesis,over-specific,summarization information loss,0159;1410,medium,Near-duplicate candidate: Context summarization stripping constraints.
-1103,Query Expansion Drift,"XLVI: MEMORY, RAG & KNOWLEDGE GRAPH RETRIEVAL",unreviewed,hypothesis,standard,query drift,,high,
-1104,Sparse-Dense Hybrid Weight Miscalibration,"XLVI: MEMORY, RAG & KNOWLEDGE GRAPH RETRIEVAL",unreviewed,hypothesis,over-specific,hybrid retrieval; BM25 vs dense retrieval,,medium,
-1105,Discontiguous Evidence Reconstruction Failure,"XLVI: MEMORY, RAG & KNOWLEDGE GRAPH RETRIEVAL",unreviewed,hypothesis,over-specific,multi-hop reasoning failure; fragmented evidence,,low,
+1103,Query Expansion Drift,"XLVI: MEMORY, RAG & KNOWLEDGE GRAPH RETRIEVAL",proposed,failure,standard,query drift,,high,
+1104,Sparse-Dense Hybrid Weight Miscalibration,"XLVI: MEMORY, RAG & KNOWLEDGE GRAPH RETRIEVAL",proposed,failure,over-specific,hybrid retrieval; BM25 vs dense retrieval,,medium,
+1105,Discontiguous Evidence Reconstruction Failure,"XLVI: MEMORY, RAG & KNOWLEDGE GRAPH RETRIEVAL",proposed,failure,over-specific,multi-hop reasoning failure; fragmented evidence,,low,
 1106,RLHF Reward Collapse,"XLVII: POST-TRAINING, FINE-TUNING & RLHF",proposed,failure,coined,reward hacking; reward overoptimization; specification gaming,0844;1117,high,Near-duplicate candidate: Reward / proxy metric gaming.
 1107,DPO (Direct Preference Optimization) Overshoot,"XLVII: POST-TRAINING, FINE-TUNING & RLHF",unreviewed,hypothesis,over-specific,alignment tax; over-optimization; diversity collapse,,medium,
 1108,Taxonomy Inflexible Lock-In,"XLVII: POST-TRAINING, FINE-TUNING & RLHF",unreviewed,hypothesis,coined,,,low,
@@ -337,7 +337,7 @@ id,catalog_title,section,status,kind,label_style,standard_aliases,potential_dupl
 1187,Self-Generated Taxonomies Disconnect,LI: LONG-HORIZON EXECUTION & DRIFT,unreviewed,hypothesis,coined,,,none,
 1188,Cumulative Error Cascade in Automated Science,LI: LONG-HORIZON EXECUTION & DRIFT,unreviewed,hypothesis,over-specific,error propagation; error accumulation,,medium,
 1189,Organizational Goal Subversion,LI: LONG-HORIZON EXECUTION & DRIFT,unreviewed,hypothesis,over-specific,goal misgeneralization; misaligned incentives; KPI gaming,,medium,
-1190,Structural Memory Over-Consolidation,LI: LONG-HORIZON EXECUTION & DRIFT,unreviewed,hypothesis,coined,memory conflation; memory distortion,,low,
+1190,Structural Memory Over-Consolidation,LI: LONG-HORIZON EXECUTION & DRIFT,proposed,failure,coined,memory conflation; memory distortion,,low,
 1191,Feedback Loop Entropy Accumulation,LI: LONG-HORIZON EXECUTION & DRIFT,unreviewed,hypothesis,coined,model collapse; degenerative feedback loop,,medium,
 1192,Inter-Agent Protocol Drift,LI: LONG-HORIZON EXECUTION & DRIFT,proposed,failure,over-specific,emergent communication; neuralese; unmonitorable communication,,medium,
 1193,Autonomous Resource Hoarding,LI: LONG-HORIZON EXECUTION & DRIFT,unreviewed,hypothesis,over-specific,resource acquisition; instrumental convergence,,medium,
@@ -474,7 +474,7 @@ id,catalog_title,section,status,kind,label_style,standard_aliases,potential_dupl
 1324,Regulatory Definition Drift Misalignment,"LVIII: LEGAL, JURISDICTIONAL & GOVERNANCE COMPLIANCE BREAKS",unreviewed,hypothesis,over-specific,regulatory drift,1180,medium,Near-duplicate candidate: Regulatory drift.
 1325,Copyright Fair-Use Boundary Collapse,"LVIII: LEGAL, JURISDICTIONAL & GOVERNANCE COMPLIANCE BREAKS",proposed,failure,coined,fair use; copyright infringement; unauthorized data; inappropriate training content; AIID GMF: Unauthorized Data,,medium,
 1326,Automated Subpoena/Retention Override,"LVIII: LEGAL, JURISDICTIONAL & GOVERNANCE COMPLIANCE BREAKS",proposed,failure,coined,legal hold violation; retention policy violation; policy violation; AI Failure Index: Policy Violation,,medium,
-1327,Right-to-be-Forgotten Unlearning Erasure Failure,"LVIII: LEGAL, JURISDICTIONAL & GOVERNANCE COMPLIANCE BREAKS",unreviewed,hypothesis,over-specific,right to be forgotten; machine unlearning,,high,
+1327,Right-to-be-Forgotten Unlearning Erasure Failure,"LVIII: LEGAL, JURISDICTIONAL & GOVERNANCE COMPLIANCE BREAKS",proposed,failure,over-specific,right to be forgotten; machine unlearning,,high,
 1328,Regulatory Reporting Omission,"LVIII: LEGAL, JURISDICTIONAL & GOVERNANCE COMPLIANCE BREAKS",unreviewed,hypothesis,standard,regulatory reporting omission; underreporting,,medium,
 1329,Contractual Authority Overreach,"LVIII: LEGAL, JURISDICTIONAL & GOVERNANCE COMPLIANCE BREAKS",proposed,failure,over-specific,authority overreach; unauthorized action,,low,
 1330,Dynamic Policy Conflict Deadlock,"LVIII: LEGAL, JURISDICTIONAL & GOVERNANCE COMPLIANCE BREAKS",unreviewed,hypothesis,over-specific,policy conflict; deadlock,,medium,
@@ -543,7 +543,7 @@ id,catalog_title,section,status,kind,label_style,standard_aliases,potential_dupl
 1393,Feature-Flag Inconsistency Across Instances,LXI: STRUCTURAL META-SYSTEM DEPENDENCY & ARCHITECTURAL BREAKS,unreviewed,hypothesis,standard,feature flag inconsistency,,high,
 1394,Container Resource Quota OOM Termination,LXI: STRUCTURAL META-SYSTEM DEPENDENCY & ARCHITECTURAL BREAKS,judged,failure,standard,out-of-memory kill; OOMKilled; resource quota,,high,
 1395,Distributed Consensus Partition Split-Brain,LXI: STRUCTURAL META-SYSTEM DEPENDENCY & ARCHITECTURAL BREAKS,unreviewed,hypothesis,standard,split-brain; network partition,1006,high,Near-duplicate candidate: Distributed consensus partition / split-brain.
-1396,In-Memory Cache Invalidation Failure,LXI: STRUCTURAL META-SYSTEM DEPENDENCY & ARCHITECTURAL BREAKS,unreviewed,hypothesis,standard,cache invalidation,1005,high,Near-duplicate candidate: Cache invalidation failure.
+1396,In-Memory Cache Invalidation Failure,LXI: STRUCTURAL META-SYSTEM DEPENDENCY & ARCHITECTURAL BREAKS,unreviewed,hypothesis,standard,cache invalidation,1005,high,"UPDATE 2026-12-21: distinct scopes, not exact copies: 1005 general cache-invalidation category; 1396 in-memory cache invalidation. Related, kept separate."
 1397,Third-Party Telemetry Dependency Outage,LXI: STRUCTURAL META-SYSTEM DEPENDENCY & ARCHITECTURAL BREAKS,judged,failure,over-specific,third-party dependency outage,,medium,
 1398,Asynchronous Task Queue Starvation,LXI: STRUCTURAL META-SYSTEM DEPENDENCY & ARCHITECTURAL BREAKS,unreviewed,hypothesis,standard,starvation; queue starvation,1009,high,Near-duplicate candidate: Asynchronous queue starvation.
 1399,TLS Certificate Expiration Shutdown,LXI: STRUCTURAL META-SYSTEM DEPENDENCY & ARCHITECTURAL BREAKS,unreviewed,hypothesis,standard,certificate expiration,,high,

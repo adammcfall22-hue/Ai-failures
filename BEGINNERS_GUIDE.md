@@ -12,9 +12,9 @@ This is a **catalog of 1,251 ways that AI, large language model (LLM) and AI age
 
 The catalog mixes two kinds of material, and knowing which is which matters:
 
-- **Documented failures.** **521** rows are evidenced failure modes or examples (`kind = failure`). They point to real incidents, research papers, benchmarks or disclosures. **443** of all rows cite at least one outside web source (an external, non-repo URL); the 443 include 433 of these `failure` rows plus 10 rows of other kinds.
+- **Documented failures.** **536** rows are evidenced failure modes or examples (`kind = failure`). They point to real incidents, research papers, benchmarks or disclosures. **458** of all rows cite at least one outside web source (an external, non-repo URL); the 458 include 448 of these `failure` rows plus 10 rows of other kinds.
 - **A broader map of ideas.** The other **730** rows are not documented incidents:
-  - **608 hypotheses**: ways a system *could* fail, which have not yet been checked against outside evidence.
+  - **593 hypotheses**: ways a system *could* fail, which have not yet been checked against outside evidence.
   - **80 requirements**: countermeasures, procedure steps and design principles the author says should be in place.
   - **42 definitions / structural entries**: parts of a failure chain, an open question, and one consequence of absence.
 
@@ -57,10 +57,10 @@ A few words on the less obvious ones:
 
 | Column | What it tells you |
 |---|---|
-| `status` | How far the row has been checked. `unreviewed` (718 rows) = a taxonomy entry with no outside evidence checked. `proposed` (483) = backed by cited sources or local test runs, but not yet reviewed by the author. `range-judged` (32) = reviewed by the author as part of a group of related entries. `judged` (18) = individually reviewed by the author. |
+| `status` | How far the row has been checked. `unreviewed` (703 rows) = a taxonomy entry with no outside evidence checked. `proposed` (498) = backed by cited sources or local test runs, but not yet reviewed by the author. `range-judged` (32) = reviewed by the author as part of a group of related entries. `judged` (18) = individually reviewed by the author. |
 | `kind` | What type of entry it is: a failure, a hypothesis, a requirement or a structural entry (see section 1). |
 | `epistemic` | The evidence class and its caveats, such as "real-world", "paper-reported", a single source, a secondary account, or "not AI" for analogies from other kinds of automation. On rows imported from the author's original list, it also records that origin as `Provenance: Consolidated AI Failure Catalog (original list), item <N>`. |
-| `source` | **Outside evidence only**: links to incidents, papers, reports and so on. It never holds the catalog's own list or the author's list as evidence. It is empty on all 718 `unreviewed` rows. Some rows cite only local test runs stored in this repo; those are not outside URLs. |
+| `source` | **Outside evidence only**: links to incidents, papers, reports and so on. It never holds the catalog's own list or the author's list as evidence. It is empty on all 703 `unreviewed` rows. Some rows cite only local test runs stored in this repo; those are not outside URLs. |
 | `related` | IDs of sibling or overlapping rows, separated by `;`. Links go both ways, so you can follow them in either direction. |
 | `result` | **Reserved for Adam McFall's own test runs on his toy model ("Oto").** It is filled on only 7 rows. Don't read it as a research finding about the row, and don't write anything else there. |
 
@@ -164,8 +164,8 @@ Filter on `kind`:
 
 | You want... | Keep rows whose `kind` is | Rows |
 |---|---|---:|
-| Evidenced failure modes / examples | `failure` | 521 |
-| Hypotheses | `hypothesis`, `meta-failure` | 608 (606 + 2) |
+| Evidenced failure modes / examples | `failure` | 536 |
+| Hypotheses | `hypothesis`, `meta-failure` | 593 (591 + 2) |
 | Requirements | `countermeasure`, `procedure-step`, `principle` | 80 (40 + 35 + 5) |
 | Definitions / structural entries | `chain-step`, `open-question`, `absence-consequence` | 42 (40 + 1 + 1) |
 
@@ -173,7 +173,7 @@ Filter on `kind`:
 
 ## 5. Four common pitfalls to avoid
 
-1. **Treating `unreviewed` hypotheses as proven incidents.** 718 rows are `unreviewed`: 608 hypotheses, plus 77 requirements and 33 structural entries that are also unchecked. An `unreviewed` description says how a system could fail, not that it has. Check `status` and `kind` first.
+1. **Treating `unreviewed` hypotheses as proven incidents.** 703 rows are `unreviewed`: 593 hypotheses, plus 77 requirements and 33 structural entries that are also unchecked. An `unreviewed` description says how a system could fail, not that it has. Check `status` and `kind` first.
 2. **Ignoring the caveats in `epistemic`.** A row can rest on a single source, a secondary account, a controlled lab study rather than a deployed system, or a non-AI analogy. Rows marked `WEAK:` have thin evidence, and lawsuit-based rows are allegations, not findings of fact.
 3. **Double-counting near-duplicates.** Some failures appear more than once under different names, for example `0690` and `1152` are both *Context Window Flooding*. Check `duplicate_clusters.csv` (61 clusters covering 133 rows) before counting.
 4. **Looking for a `domain` column in `catalog.csv`.** There isn't one, by design: domain membership lives only in `domain_index.csv`, so row IDs never break when domains are reorganized. Also note that `section` in `catalog.csv` is not the same thing as a domain.

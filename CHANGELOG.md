@@ -1042,3 +1042,28 @@ Audit trail: `research/external_db_audit_2026-12-21/` (`audit_report_2026-12-21.
 - Added symmetric reverse `related` links on 8 existing rows (`0789`, `2118`, `2519`, `2533`, `2541`, `2543`, `2576`, `2925`); no other existing cell changed, and `status` and `result` are untouched.
 - Recorded the domain in `intended_domains.json` (41 mappings), rebuilt `domain_index.csv` (1,251 rows, 0 disagreements), and appended 1 synced row to `aliases.csv` (1,251 rows; 867 with at least one standard alias).
 - Live totals across **1,251** rows: **718 `unreviewed` (57.4%)**, **483 `proposed` (38.6%)**, **32 `range-judged` (2.6%)**, **18 `judged` (1.4%)**; **533 non-`unreviewed` (42.6%)**; **443 (35.4%)** with an external non-repo URL; `kind = failure` **521**. Refreshed live counts in `README.md`, `EXECUTIVE_SUMMARY.md`, `DOMAIN_BOUNDARIES.md` and `BEGINNERS_GUIDE.md`.
+
+## 2026-12-21 update (62nd update — Unreviewed-row review batch: Memory/RAG cluster, 15 promotions)
+- Adam reviewed the 20-row slate (`/workspace/failure-catalog/unreviewed_review_batch_2026-12-21.md`, local) and approved promotions only where external evidence exists.
+- **Promoted 15 `unreviewed` `hypothesis` rows to `proposed` `failure`**, with `source` set only to live-verified external URLs (HTTP 200, arXiv / ACL Anthology; no repo links or original-list text), and dated `UPDATE 2026-12-21:` notes written into the previously blank `example` and `epistemic` cells:
+  - `1086` Vector Search Chunk Granularity Disconnect: arXiv:2505.21700; arXiv:2601.14123
+  - `1087` Semantic Vector Cluttering: arXiv:2505.06914; arXiv:2310.01558
+  - `1089` Temporal Chunk Ingestion Inversion: arXiv:2612.27585; arXiv:2609.31342
+  - `1091` Dense Retrieval Boundary Shadowing: arXiv:2612.20045; arXiv:2503.05037 (ACL 2025)
+  - `1092` Graph Traversal Explosion: arXiv:2511.19648; arXiv:2510.13193
+  - `1094` Embedding Asymmetry Failure: ACL Anthology 2022.coling-1.98; arXiv:2004.04906
+  - `1096` Vector DB Index Quantization Loss: arXiv:2311.18724; arXiv:2612.17664
+  - `1098` Memory Recency vs. Salience Conflict: arXiv:2606.12945; arXiv:2609.08279
+  - `1103` Query Expansion Drift: arXiv:2605.00560; arXiv:2309.08541; arXiv:2603.13301
+  - `1104` Sparse-Dense Hybrid Weight Miscalibration: arXiv:2610.30612
+  - `1105` Discontiguous Evidence Reconstruction Failure: arXiv:2502.18993; arXiv:2508.04699
+  - `0157` Prefix-Cache State Desynchronization: arXiv:2405.16444; arXiv:2609.31415
+  - `1190` Structural Memory Over-Consolidation: arXiv:2605.12978
+  - `1327` Right-to-be-Forgotten Unlearning Erasure Failure: arXiv:2606.18497; arXiv:2612.28144; arXiv:2410.15267
+  - `1005` Cache Invalidation Failure: arXiv:2609.00243; arXiv:2607.26076
+- **`1005` vs `1396`:** inspected every column. They are not exact copies: titles differ ("Cache Invalidation Failure" vs "In-Memory Cache Invalidation Failure"), descriptions differ ("clear cached system rules" vs "purge cached system prompt or context rules"), and sections differ (XIV vs LXI). Both kept, with appended `UPDATE 2026-12-21:` scope notes in `description` (and `epistemic`) stating that `1005` is the general cache-invalidation category, `1396` is the in-memory case, and out-of-memory/persistent cache invalidation has no separate row and falls under the general category. The existing symmetric `related` link was already present. `1005` was promoted because the two papers concern cached fixes in a persistent store and RAG answer caches generally, not in-memory caches specifically; `1396` stays `unreviewed` `hypothesis`. `duplicate_clusters.csv` C08 reclassified from `exact_duplicate` to `related_subcase`, and its `member_statuses` updated.
+- **`1102` Hierarchical Summary Decay:** kept `unreviewed` `hypothesis`, not merged with `0159`/`1410` (near-duplicate is not a complete copy); appended an `UPDATE 2026-12-21:` note in `epistemic` keeping it distinct as the multi-layer hierarchical-summary variant, pending direct empirical evidence (only a partial fit, arXiv:2502.00977, was found).
+- **`1095`, `1099`, `1181`:** untouched (`unreviewed` `hypothesis`), no direct external evidence.
+- `result` untouched on every row. No populated cell was overwritten; appended text only, apart from the instructed `status`/`kind` promotions and filling blank `source` cells.
+- Rebuilt `domain_index.csv` (1,251 rows, 0 disagreements; unchanged). Synced `status`/`kind` in `aliases.csv` (1,251 rows) and noted the 1005/1396 scope distinction there.
+- Live totals across **1,251** rows: **703 `unreviewed` (56.2%)**, **498 `proposed` (39.8%)**, **32 `range-judged` (2.6%)**, **18 `judged` (1.4%)**; **548 non-`unreviewed` (43.8%)**; **458 (36.6%)** with an external non-repo URL; `kind = failure` **536**; `kind = hypothesis` **591**. Refreshed live counts in `README.md`, `EXECUTIVE_SUMMARY.md`, `DOMAIN_BOUNDARIES.md` and `BEGINNERS_GUIDE.md`.

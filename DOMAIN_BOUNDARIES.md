@@ -78,8 +78,8 @@ The file is UTF-8 with CRLF line endings. Columns are listed in file order.
 ### 2.2 `status`
 | Value | Rows | Share | Criteria |
 |---|---|---|---|
-| `unreviewed` | 718 | 57.4% | A taxonomy entry (ID, section, title, description) imported from the author's working lists. No outside evidence has been attached to it as a checked source. It is a hypothesis about how a system *could* fail, not a claim that it has. All 718 currently have an empty `source`. |
-| `proposed` | 483 | 38.6% | Has outside evidence: a verified external URL or an empirical probe record, with an evidence class in `epistemic`. It has **not** been reviewed by the author. |
+| `unreviewed` | 703 | 56.2% | A taxonomy entry (ID, section, title, description) imported from the author's working lists. No outside evidence has been attached to it as a checked source. It is a hypothesis about how a system *could* fail, not a claim that it has. All 703 currently have an empty `source`. |
+| `proposed` | 498 | 39.8% | Has outside evidence: a verified external URL or an empirical probe record, with an evidence class in `epistemic`. It has **not** been reviewed by the author. |
 | `range-judged` | 32 | 2.6% | Reviewed by the author as part of a range of related entries. |
 | `judged` | 18 | 1.4% | Reviewed individually by the author. |
 
@@ -95,7 +95,7 @@ Rules:
 - **`epistemic` holds the rest:** the evidence class (`real-world`, `paper-reported` / `research evidence`, `benchmark-measured`, `company-disclosed`, `observed-in-record`, `derived-from-design`), caveats (`WEAK:`, single source, secondary account, non-AI analogy, allegations), and the original-list provenance, written as `Provenance: Consolidated AI Failure Catalog (original list), item <N> — author taxonomy hypothesis; no outside evidence yet.`
 
 **Current coverage (live):**
-- **443 / 1,251 rows (35.4%)** cite at least one external non-repo URL in `source`.
+- **458 / 1,251 rows (36.6%)** cite at least one external non-repo URL in `source`.
 - **32 more rows** have a non-empty `source` but no external URL. These are local probe records, repo-only links, or citations without a URL.
 
 ### 2.4 Sidecar files
@@ -125,11 +125,11 @@ When this file was added, it recorded two inconsistencies. Both were fixed later
 | **Definition / structural** | `chain-step` | 40 | 33 `unreviewed`, 7 `proposed` | One step of the author's central failure chain; descriptive, not an incident claim by itself | `2881`–`2920` |
 | **Definition / structural** | `open-question` | 1 | 1 `proposed` | An open technical question, not a reported failure | `1547` |
 | **Definition / structural** | `absence-consequence` | 1 | 1 `proposed` | A consequence of an architectural absence, not a model failure | `1564` |
-| **Hypothesis** | `hypothesis` | 606 | 606 `unreviewed` | An unreviewed taxonomy failure hypothesis with no outside evidence attached | `0001` Gradient Saturation Dissociation |
+| **Hypothesis** | `hypothesis` | 591 | 591 `unreviewed` | An unreviewed taxonomy failure hypothesis with no outside evidence attached | `0001` Gradient Saturation Dissociation |
 | **Hypothesis** | `meta-failure` | 2 | 2 `unreviewed` | An unreviewed hypothesis about a failure in how failures are recognised or handled | `2851`, `2863` |
-| **Evidenced failure mode / example** | `failure` | 521 | 471 `proposed`, 32 `range-judged`, 18 `judged` | A failure mode backed by documented incidents, papers, reports or empirical probe examples | `0011`, `0231`, `3024` |
+| **Evidenced failure mode / example** | `failure` | 536 | 486 `proposed`, 32 `range-judged`, 18 `judged` | A failure mode backed by documented incidents, papers, reports or empirical probe examples | `0011`, `0231`, `3024` |
 
-**Totals:** requirements **80** (40 + 35 + 5); definitions / structural **42** (40 + 1 + 1); hypotheses **608** (606 + 2); evidenced failure modes / examples **521**. Sum: **1,251**.
+**Totals:** requirements **80** (40 + 35 + 5); definitions / structural **42** (40 + 1 + 1); hypotheses **593** (591 + 2); evidenced failure modes / examples **536**. Sum: **1,251**.
 
 How to filter:
 - Requirements and definitions only: `kind` in `countermeasure`, `procedure-step`, `principle`, `chain-step`, `open-question`, `absence-consequence`.
@@ -161,7 +161,7 @@ Each row has exactly **one** home domain. When a failure touches two domains, ap
 |---|---|---|---|---|---|
 | I | Embeddings, Representations & Latent Space | 13 | 6 (46.2%) | 1 | 6 |
 | II | Attention & Transformer Architecture | 13 | 8 (61.5%) | 0 | 5 |
-| III | Long-Context Degradation & Context Management | 18 | 9 (50.0%) | 4 | 5 |
+| III | Long-Context Degradation & Context Management | 18 | 10 (55.6%) | 4 | 4 |
 | IV | Tool Execution, Function Calling & API Failures | 27 | 23 (85.2%) | 3 | 1 |
 | V | Multi-Agent Systems & Coordination | 39 | 25 (64.1%) | 1 | 13 |
 | VI | Logic, Mathematics & Symbolic Reasoning | 27 | 8 (29.6%) | 6 | 13 |
@@ -172,22 +172,22 @@ Each row has exactly **one** home domain. When a failure touches two domains, ap
 | XI | Real-Time Grounding, Live Data & Environment State | 35 | 30 (85.7%) | 0 | 5 |
 | XII | Ethics, Value Alignment & Accountability | 13 | 10 (76.9%) | 1 | 2 |
 | XIII | Hallucination, Calibration & Uncertainty | 39 | 23 (59.0%) | 4 | 12 |
-| XIV | System Infrastructure, State & Persistence | 20 | 14 (70.0%) | 0 | 6 |
+| XIV | System Infrastructure, State & Persistence | 20 | 15 (75.0%) | 0 | 5 |
 | XV | Multimodal & Cross-Modal Processing | 21 | 11 (52.4%) | 0 | 10 |
-| XVI | Memory, RAG & Knowledge Graph Retrieval | 31 | 16 (51.6%) | 0 | 14 |
+| XVI | Memory, RAG & Knowledge Graph Retrieval | 31 | 27 (87.1%) | 0 | 3 |
 | XVII | Post-Training, Fine-Tuning & RLHF | 32 | 19 (59.4%) | 1 | 12 |
 | XVIII | Test-Time Reasoning, Search & Verification | 45 | 11 (24.4%) | 0 | 34 |
 | XIX | Adversarial Attacks, Jailbreaks & Security | 30 | 11 (36.7%) | 3 | 2 |
 | XX | AI Supply Chain, Evaluation & Governance | 62 | 33 (53.2%) | 1 | 28 |
-| XXI | Long-Horizon Execution & Drift | 20 | 6 (30.0%) | 0 | 12 |
-| XXII | Cyber-Physical, Robotics & Critical Infrastructure | 319 | 57 (17.9%) | 2 | 242 |
+| XXI | Long-Horizon Execution & Drift | 20 | 7 (35.0%) | 0 | 11 |
+| XXII | Cyber-Physical, Robotics & Critical Infrastructure | 319 | 58 (18.2%) | 2 | 241 |
 | XXIII | Creative Writing, Style & Mode Collapse | 69 | 4 (5.8%) | 0 | 65 |
 | XXIV | Entity Tracking, Semantics & World Modeling | 59 | 11 (18.6%) | 0 | 48 |
 | XXV | Instruction Following & Human-AI Interaction | 30 | 3 (10.0%) | 2 | 3 |
 | XXVI | Compounding Errors, Cascading Failures & Emergence | 62 | 9 (14.5%) | 0 | 53 |
 | XXVII | Safety Guardrails, Monitoring & Recovery | 106 | 9 (8.5%) | 1 | 96 |
 | XXVIII | Coding-Agent & Software-Engineering Workflow Failures | 9 | 9 (100.0%) | 0 | 0 |
-| **Total** | | **1,251** | **443 (35.4%)** | **32** | **718** |
+| **Total** | | **1,251** | **458 (36.6%)** | **32** | **703** |
 
 ---
 
