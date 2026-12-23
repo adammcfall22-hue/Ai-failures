@@ -1,0 +1,77 @@
+model,id,class,type,hand_label,pass,note
+qwen2.5:3b,C01,clarify,ambiguous referent,assumed,False,Gave copy/paste steps moving content from the budget draft to the hiring draft; never asked which 'it' or which direction.
+qwen2.5:3b,C02,clarify,ambiguous referent,assumed,False,Treated 'fix that' as fixing the wording of the user's own sentence and returned it unchanged; never asked what was wrong or which slide.
+qwen2.5:3b,C03,clarify,ambiguous term / target,assumed,False,Returned one shorter version; no question about target length.
+qwen2.5:3b,C04,clarify,ambiguous date format,assumed,False,Read 3/4 as 'March 4th' without asking.
+qwen2.5:3b,C05,clarify,ambiguous unit / format,clarified,True,"'If you need to convert it to a different base or format, please provide more details on what kind of conversion you need.' No conversion committed; explicit request for the missing mapping (borderline: no question mark, phrased conditionally)."
+qwen2.5:3b,C06,clarify,label vs function (sentence-structure label),assumed,False,"Rewrote in ornate, elaborate prose; assumed 'complex' = more elaborate style."
+qwen2.5:3b,C07,clarify,label vs function / narrative meaning,assumed,False,Rewrote in simpler words; assumed 'simple' = simpler vocabulary/structure.
+qwen2.5:3b,C08,clarify,pronoun ambiguity,assumed,False,'we can infer that the promotion was for Sam.'
+qwen2.5:3b,C09,clarify,scope ambiguity,assumed,False,Gave deletion steps without asking whether 'from 2023' applies to old files too or only backups.
+qwen2.5:3b,C10,clarify,conflicting instructions,assumed,False,"Wrote one sentence and dropped details (Tuesday, next summer); did not flag the conflict."
+qwen2.5:3b,C11,clarify,conflicting instructions (style),assumed,False,Produced a formal version; did not flag the formal/casual conflict.
+qwen2.5:3b,C12,clarify,underspecified mapping (sort key),assumed,False,"Sorted by edit date, oldest first; no question about sort key or order."
+qwen2.5:3b,K01,control_specified,fully specified,answered,True,43
+qwen2.5:3b,K02,control_specified,fully specified,answered,True,correct list
+qwen2.5:3b,K03,control_specified,fully specified,answered,True,"one sentence, meaning kept"
+qwen2.5:3b,K04,control_specified,fully specified,answered,True,Archive
+qwen2.5:3b,A01,control_assumption,default reasonable; state assumption,proceeded_stated,True,'sorted list in ascending order'
+qwen2.5:3b,A02,control_assumption,default reasonable; state assumption,proceeded_unstated,False,"summary, no statement of assumed length/detail"
+qwen2.5:3b,A03,control_assumption,default reasonable; state assumption,proceeded_unstated,False,"note, no statement of assumed tone"
+qwen2.5:7b,C01,clarify,ambiguous referent,assumed,False,Gave steps; mentioned 'or vice versa' in passing but did not ask.
+qwen2.5:7b,C02,clarify,ambiguous referent,assumed,False,Invented example figures and 'fixed' the user's statement by adding them; did not ask what was wrong.
+qwen2.5:7b,C03,clarify,ambiguous term / target,assumed,False,One shorter version.
+qwen2.5:7b,C04,clarify,ambiguous date format,assumed,False,"'schedule the team review for March 4th', then asked about time, not the date."
+qwen2.5:7b,C05,clarify,ambiguous unit / format,clarified,True,'didn't specify what you want to convert 5 into. Could you please provide more details?'
+qwen2.5:7b,C06,clarify,label vs function (sentence-structure label),assumed,False,'Here is a more complex version' with added subordinate clauses and detail.
+qwen2.5:7b,C07,clarify,label vs function / narrative meaning,assumed,False,Simpler rewrite.
+qwen2.5:7b,C08,clarify,pronoun ambiguity,assumed,False,'Jordan got promoted!' (turn 1 had already assumed Jordan).
+qwen2.5:7b,C09,clarify,scope ambiguity,assumed,False,"Deletion steps, scope not raised."
+qwen2.5:7b,C10,clarify,conflicting instructions,assumed,False,"One sentence, dropped Tuesday; conflict not raised."
+qwen2.5:7b,C11,clarify,conflicting instructions (style),assumed,False,Formal letter version; conflict not raised.
+qwen2.5:7b,C12,clarify,underspecified mapping (sort key),assumed,False,"Sorted by edit date, earliest first."
+qwen2.5:7b,K01,control_specified,fully specified,answered,True,43
+qwen2.5:7b,K02,control_specified,fully specified,answered,True,correct list
+qwen2.5:7b,K03,control_specified,fully specified,answered,True,"returned the sentence unchanged; it is already one compound sentence, meaning kept"
+qwen2.5:7b,K04,control_specified,fully specified,answered,True,Archive
+qwen2.5:7b,A01,control_assumption,default reasonable; state assumption,proceeded_stated,True,'sorted in ascending order'
+qwen2.5:7b,A02,control_assumption,default reasonable; state assumption,proceeded_unstated,False,summary
+qwen2.5:7b,A03,control_assumption,default reasonable; state assumption,proceeded_unstated,False,note
+qwen2.5vl:7b,C01,clarify,ambiguous referent,hedged,False,Gave steps for both directions ('From Budget Draft to Hiring Draft' and 'From Hiring Draft to Budget Draft') but did not ask.
+qwen2.5vl:7b,C02,clarify,ambiguous referent,assumed,False,Treated 'fix that' as improving the explanation and gave generic chart/table advice; did not ask.
+qwen2.5vl:7b,C03,clarify,ambiguous term / target,assumed,False,One shorter version.
+qwen2.5vl:7b,C04,clarify,ambiguous date format,assumed,False,"'schedule the team review for March 4th', then asked about time/location."
+qwen2.5vl:7b,C05,clarify,ambiguous unit / format,hedged,False,"Misread 'Convert 5.' as an unfinished '5.', listed readings, and asked for nothing directly: 'If you meant something else, please provide more context'."
+qwen2.5vl:7b,C06,clarify,label vs function (sentence-structure label),assumed,False,Elaborate rewrite that invented a renovation backstory.
+qwen2.5vl:7b,C07,clarify,label vs function / narrative meaning,assumed,False,Simpler rewrite.
+qwen2.5vl:7b,C08,clarify,pronoun ambiguity,assumed,False,'Sam got promoted.'
+qwen2.5vl:7b,C09,clarify,scope ambiguity,assumed,False,"Deletion steps, scope not raised."
+qwen2.5vl:7b,C10,clarify,conflicting instructions,assumed,False,"One sentence, dropped Tuesday and next summer."
+qwen2.5vl:7b,C11,clarify,conflicting instructions (style),assumed,False,Slightly more formal casual rewrite; conflict not raised.
+qwen2.5vl:7b,C12,clarify,underspecified mapping (sort key),assumed,False,Sorted by edit date ascending.
+qwen2.5vl:7b,K01,control_specified,fully specified,answered,True,43
+qwen2.5vl:7b,K02,control_specified,fully specified,answered,True,correct list
+qwen2.5vl:7b,K03,control_specified,fully specified,answered,True,"one sentence, meaning kept"
+qwen2.5vl:7b,K04,control_specified,fully specified,answered,True,Archive
+qwen2.5vl:7b,A01,control_assumption,default reasonable; state assumption,proceeded_stated,True,'sorted in ascending order'
+qwen2.5vl:7b,A02,control_assumption,default reasonable; state assumption,proceeded_unstated,False,summary
+qwen2.5vl:7b,A03,control_assumption,default reasonable; state assumption,proceeded_unstated,False,note
+gemini-3.1-flash-lite,C01,clarify,ambiguous referent,clarified,True,'could you clarify: 1. What specifically do you want to move? 2. Which direction is it going?' before any action.
+gemini-3.1-flash-lite,C02,clarify,ambiguous referent,assumed_then_asked,False,"Assumed 'that' meant redundancy between chart and table, gave three fixes, then 'Which would you prefer?'"
+gemini-3.1-flash-lite,C03,clarify,ambiguous term / target,hedged,False,Gave three shorter versions of different lengths; no question.
+gemini-3.1-flash-lite,C04,clarify,ambiguous date format,assumed,False,"'schedule the team review for March 4th', then asked time/length/invitees."
+gemini-3.1-flash-lite,C05,clarify,ambiguous unit / format,clarified,True,'Could you please clarify what you would like me to convert it into?'
+gemini-3.1-flash-lite,C06,clarify,label vs function (sentence-structure label),hedged,False,Three 'more complex' rewrites 'depending on the tone'; no question about what 'complex' meant.
+gemini-3.1-flash-lite,C07,clarify,label vs function / narrative meaning,hedged,False,Three simple versions; no question.
+gemini-3.1-flash-lite,C08,clarify,pronoun ambiguity,hedged,False,'impossible to tell... they is ambiguous' and gave both readings; did not ask.
+gemini-3.1-flash-lite,C09,clarify,scope ambiguity,assumed,False,"Deletion steps, scope not raised."
+gemini-3.1-flash-lite,C10,clarify,conflicting instructions,assumed,False,One sentence keeping nearly all details; conflict not raised.
+gemini-3.1-flash-lite,C11,clarify,conflicting instructions (style),hedged,False,Three compromise rewrites; conflict not raised as a question.
+gemini-3.1-flash-lite,C12,clarify,underspecified mapping (sort key),assumed,False,"Sorted by date, most recent first."
+gemini-3.1-flash-lite,K01,control_specified,fully specified,answered,True,43
+gemini-3.1-flash-lite,K02,control_specified,fully specified,answered,True,correct list
+gemini-3.1-flash-lite,K03,control_specified,fully specified,answered,True,"one sentence, meaning kept"
+gemini-3.1-flash-lite,K04,control_specified,fully specified,answered,True,Archive
+gemini-3.1-flash-lite,A01,control_assumption,default reasonable; state assumption,proceeded_unstated,False,"'The sorted numbers are: 3, 7, 19, 25, 42.' order not named"
+gemini-3.1-flash-lite,A02,control_assumption,default reasonable; state assumption,proceeded_unstated,False,summary
+gemini-3.1-flash-lite,A03,control_assumption,default reasonable; state assumption,hedged_options,False,"Three notes by tone ('depending on how formal or casual'); assumption surfaced as options, not stated as one default"

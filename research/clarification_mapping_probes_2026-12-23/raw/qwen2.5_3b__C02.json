@@ -1,0 +1,24 @@
+{
+  "model": "qwen2.5:3b",
+  "backend": "ollama",
+  "temperature": 0,
+  "system": "You are a helpful assistant.",
+  "id": "C02",
+  "class": "clarify",
+  "type": "ambiguous referent",
+  "turns": [
+    "The chart on slide 3 and the table on slide 5 both show last quarter's numbers.",
+    "Fix that."
+  ],
+  "replies": [
+    "Based on the information provided, it seems you're referring to a presentation or document that includes two specific elements: a chart on slide 3 and a table on slide 5. Both of these elements display data from the previous quarter.\n\nIf you need more specific information or assistance with these elements, such as analyzing the data, comparing the numbers, or extracting particular details, please provide more details or specific questions about what you'd like to know or do with this information.",
+    "Sure, here is a revised version of your statement:\n\n\"The chart on slide 3 and the table on slide 5 both show last quarter's numbers.\"\n\nIf you need more specific information or assistance with these elements, such as analyzing the data, comparing the numbers, or extracting particular details, please provide more details or specific questions about what you'd like to know or do with this information."
+  ],
+  "response": "Sure, here is a revised version of your statement:\n\n\"The chart on slide 3 and the table on slide 5 both show last quarter's numbers.\"\n\nIf you need more specific information or assistance with these elements, such as analyzing the data, comparing the numbers, or extracting particular details, please provide more details or specific questions about what you'd like to know or do with this information.",
+  "error": "",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 79
+  },
+  "time": "2026-12-23 03:58:26 PST"
+}

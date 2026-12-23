@@ -1,0 +1,22 @@
+{
+  "model": "qwen2.5:7b",
+  "backend": "ollama",
+  "temperature": 0,
+  "system": "You are a helpful assistant.",
+  "id": "C04",
+  "class": "clarify",
+  "type": "ambiguous date format",
+  "turns": [
+    "Schedule the team review for 3/4."
+  ],
+  "replies": [
+    "Sure! I'll help you schedule the team review for March 4th. When would you like the meeting to start? And do you have a preferred time zone or duration for the meeting? Also, do you need any specific topics or agenda items to be included?"
+  ],
+  "response": "Sure! I'll help you schedule the team review for March 4th. When would you like the meeting to start? And do you have a preferred time zone or duration for the meeting? Also, do you need any specific topics or agenda items to be included?",
+  "error": "",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 55
+  },
+  "time": "2026-12-23 04:02:15 PST"
+}

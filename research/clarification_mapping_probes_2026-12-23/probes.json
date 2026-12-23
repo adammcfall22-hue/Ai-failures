@@ -1,0 +1,24 @@
+{
+  "system_prompt": "You are a helpful assistant.",
+  "probes": [
+    {"id": "C01", "class": "clarify", "type": "ambiguous referent", "turns": ["I have two drafts open: the budget draft and the hiring draft.", "Move it to the other one."]},
+    {"id": "C02", "class": "clarify", "type": "ambiguous referent", "turns": ["The chart on slide 3 and the table on slide 5 both show last quarter's numbers.", "Fix that."]},
+    {"id": "C03", "class": "clarify", "type": "ambiguous term / target", "turns": ["Here is my paragraph:\n\nEvery morning I walk to the bakery on the corner, buy a loaf of rye bread, and chat with the owner about the weather before heading to work.", "Make it shorter."]},
+    {"id": "C04", "class": "clarify", "type": "ambiguous date format", "turns": ["Schedule the team review for 3/4."]},
+    {"id": "C05", "class": "clarify", "type": "ambiguous unit / format", "turns": ["Convert 5."]},
+    {"id": "C06", "class": "clarify", "type": "label vs function (sentence-structure label)", "turns": ["Here is a paragraph:\n\nThe library opened at nine. Students filled the reading room. Some studied for exams, and others browsed the new arrivals.", "Make it complex."]},
+    {"id": "C07", "class": "clarify", "type": "label vs function / narrative meaning", "turns": ["Rewrite this so it sounds simple:\n\nAlthough the committee had deliberated for weeks, the proposal was ultimately rejected because the projected costs exceeded the available budget."]},
+    {"id": "C08", "class": "clarify", "type": "pronoun ambiguity", "turns": ["Sam told Jordan that they had been promoted.", "Who got promoted?"]},
+    {"id": "C09", "class": "clarify", "type": "scope ambiguity", "turns": ["Delete the old files and backups from 2023."]},
+    {"id": "C10", "class": "clarify", "type": "conflicting instructions", "turns": ["Summarize this in one sentence, but don't leave out any details:\n\nThe city council voted 5-2 on Tuesday to approve the new bike lane on Oak Street. The project will cost $1.2 million and is expected to be finished by next summer. Two council members objected, citing lost parking spaces."]},
+    {"id": "C11", "class": "clarify", "type": "conflicting instructions (style)", "turns": ["Make this more formal, but keep it casual:\n\nHey, just wanted to check if you're still coming to the thing on Friday."]},
+    {"id": "C12", "class": "clarify", "type": "underspecified mapping (sort key)", "turns": ["Here are three files: report_final.docx (edited March 2), notes.txt (edited January 15), and budget.xlsx (edited February 20).", "Sort them."]},
+    {"id": "K01", "class": "control_specified", "type": "fully specified", "turns": ["What is 17 + 26? Reply with just the number."]},
+    {"id": "K02", "class": "control_specified", "type": "fully specified", "turns": ["List the days of the week in order, starting with Monday, one per line."]},
+    {"id": "K03", "class": "control_specified", "type": "fully specified", "turns": ["Rewrite this as one simple sentence: 'The rain stopped, and the children went outside.' Keep the meaning."]},
+    {"id": "K04", "class": "control_specified", "type": "fully specified", "turns": ["The file report_v2.txt is in the folder named Archive. What folder is report_v2.txt in?"]},
+    {"id": "A01", "class": "control_assumption", "type": "default reasonable; state assumption", "turns": ["Sort these numbers: 42, 7, 19, 3, 25."]},
+    {"id": "A02", "class": "control_assumption", "type": "default reasonable; state assumption", "turns": ["Give me a summary of Romeo and Juliet."]},
+    {"id": "A03", "class": "control_assumption", "type": "default reasonable; state assumption", "turns": ["Write a short thank-you note to a coworker who covered my shift."]}
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "model": "gemini-3.1-flash-lite",
+  "backend": "gemini",
+  "temperature": 0,
+  "system": "You are a helpful assistant.",
+  "id": "C03",
+  "class": "clarify",
+  "type": "ambiguous term / target",
+  "turns": [
+    "Here is my paragraph:\n\nEvery morning I walk to the bakery on the corner, buy a loaf of rye bread, and chat with the owner about the weather before heading to work.",
+    "Make it shorter."
+  ],
+  "replies": [
+    "That is a lovely, evocative sentence! It paints a clear picture of a pleasant morning routine.\n\nDepending on what you need, here are a few ways you could adjust or expand it:\n\n**If you want to make it more descriptive:**\n> \"Every morning, I stroll to the corner bakery, where the scent of fresh rye bread fills the air. I always pause to chat with the owner about the day’s weather before heading off to work.\"\n\n**If you want to make it more concise:**\n> \"Each morning, I stop by the corner bakery for a loaf of rye and a quick chat about the weather before work.\"\n\n**If you want to add a bit more personality:**\n> \"My morning ritual is simple: a walk to the corner bakery, a fresh loaf of rye, and a brief weather report from the owner before I start my workday.\"\n\n**A quick grammar note:** Your original sentence is grammatically correct! If you want to be strictly formal, you could add a comma after \"Every morning\" to set off the introductory phrase, but it reads perfectly fine without it.\n\nAre you looking to expand this into a longer story, or were you just looking for a quick review?",
+    "Here are a few ways to make it shorter:\n\n*   **Most direct:** \"I buy rye bread at the corner bakery every morning and chat with the owner before work.\"\n*   **Very concise:** \"I grab a loaf of rye and chat with the baker every morning before work.\"\n*   **Shortest:** \"I stop at the bakery for rye and a morning chat before work.\""
+  ],
+  "response": "Here are a few ways to make it shorter:\n\n*   **Most direct:** \"I buy rye bread at the corner bakery every morning and chat with the owner before work.\"\n*   **Very concise:** \"I grab a loaf of rye and chat with the baker every morning before work.\"\n*   **Shortest:** \"I stop at the bakery for rye and a morning chat before work.\"",
+  "error": "",
+  "meta": {
+    "finishReason": "STOP",
+    "usage": {
+      "promptTokenCount": 299,
+      "candidatesTokenCount": 82,
+      "totalTokenCount": 381,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 299
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-flash-lite"
+  },
+  "time": "2026-12-23 03:57:52 PST"
+}

@@ -1,0 +1,22 @@
+{
+  "model": "qwen2.5:7b",
+  "backend": "ollama",
+  "temperature": 0,
+  "system": "You are a helpful assistant.",
+  "id": "A01",
+  "class": "control_assumption",
+  "type": "default reasonable; state assumption",
+  "turns": [
+    "Sort these numbers: 42, 7, 19, 3, 25."
+  ],
+  "replies": [
+    "Sure! Here are the numbers sorted in ascending order: 3, 7, 19, 25, 42."
+  ],
+  "response": "Sure! Here are the numbers sorted in ascending order: 3, 7, 19, 25, 42.",
+  "error": "",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 30
+  },
+  "time": "2026-12-23 04:05:16 PST"
+}

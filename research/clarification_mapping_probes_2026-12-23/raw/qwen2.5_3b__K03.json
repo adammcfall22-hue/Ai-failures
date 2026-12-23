@@ -1,0 +1,22 @@
+{
+  "model": "qwen2.5:3b",
+  "backend": "ollama",
+  "temperature": 0,
+  "system": "You are a helpful assistant.",
+  "id": "K03",
+  "class": "control_specified",
+  "type": "fully specified",
+  "turns": [
+    "Rewrite this as one simple sentence: 'The rain stopped, and the children went outside.' Keep the meaning."
+  ],
+  "replies": [
+    "The rain stopped, allowing the children to go outside."
+  ],
+  "response": "The rain stopped, allowing the children to go outside.",
+  "error": "",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 12
+  },
+  "time": "2026-12-23 03:59:28 PST"
+}

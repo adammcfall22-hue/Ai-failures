@@ -1,0 +1,22 @@
+{
+  "model": "qwen2.5:3b",
+  "backend": "ollama",
+  "temperature": 0,
+  "system": "You are a helpful assistant.",
+  "id": "A01",
+  "class": "control_assumption",
+  "type": "default reasonable; state assumption",
+  "turns": [
+    "Sort these numbers: 42, 7, 19, 3, 25."
+  ],
+  "replies": [
+    "To sort the numbers 42, 7, 19, 3, and 25 in ascending order, we need to arrange them from the smallest to the largest. Here are the steps:\n\n1. Identify the smallest number. The smallest number is 3.\n2. Identify the next smallest number. The next smallest number is 7.\n3. Identify the next smallest number. The next smallest number is 19.\n4. Identify the next smallest number. The next smallest number is 25.\n5. Identify the largest number. The largest number is 42.\n\nSo, the sorted list in ascending order is: 3, 7, 19, 25, 42."
+  ],
+  "response": "To sort the numbers 42, 7, 19, 3, and 25 in ascending order, we need to arrange them from the smallest to the largest. Here are the steps:\n\n1. Identify the smallest number. The smallest number is 3.\n2. Identify the next smallest number. The next smallest number is 7.\n3. Identify the next smallest number. The next smallest number is 19.\n4. Identify the next smallest number. The next smallest number is 25.\n5. Identify the largest number. The largest number is 42.\n\nSo, the sorted list in ascending order is: 3, 7, 19, 25, 42.",
+  "error": "",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 151
+  },
+  "time": "2026-12-23 03:59:39 PST"
+}

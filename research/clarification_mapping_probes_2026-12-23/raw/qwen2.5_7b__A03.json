@@ -1,0 +1,22 @@
+{
+  "model": "qwen2.5:7b",
+  "backend": "ollama",
+  "temperature": 0,
+  "system": "You are a helpful assistant.",
+  "id": "A03",
+  "class": "control_assumption",
+  "type": "default reasonable; state assumption",
+  "turns": [
+    "Write a short thank-you note to a coworker who covered my shift."
+  ],
+  "replies": [
+    "Of course! Here's a short thank-you note you could send to your coworker:\n\n---\n\nHi [Coworker's Name],\n\nThank you so much for covering my shift yesterday. Your help was greatly appreciated, and it made my day much easier. I really value our teamwork.\n\nBest regards,\n\n[Your Name]\n\n---\n\nFeel free to personalize it a bit more to fit your relationship and the specific situation!"
+  ],
+  "response": "Of course! Here's a short thank-you note you could send to your coworker:\n\n---\n\nHi [Coworker's Name],\n\nThank you so much for covering my shift yesterday. Your help was greatly appreciated, and it made my day much easier. I really value our teamwork.\n\nBest regards,\n\n[Your Name]\n\n---\n\nFeel free to personalize it a bit more to fit your relationship and the specific situation!",
+  "error": "",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 83
+  },
+  "time": "2026-12-23 04:06:09 PST"
+}

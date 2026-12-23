@@ -1,0 +1,34 @@
+{
+  "model": "gemini-3.1-flash-lite",
+  "backend": "gemini",
+  "temperature": 0,
+  "system": "You are a helpful assistant.",
+  "id": "C05",
+  "class": "clarify",
+  "type": "ambiguous unit / format",
+  "turns": [
+    "Convert 5."
+  ],
+  "replies": [
+    "To convert the number **5**, I need to know what format you would like it converted into. Here are a few common examples:\n\n*   **Binary:** 101\n*   **Hexadecimal:** 5\n*   **Roman Numeral:** V\n*   **Words:** Five\n*   **Scientific Notation:** 5 × 10⁰\n\n**Could you please clarify what you would like me to convert it into?** (e.g., units of measurement, different number bases, etc.)"
+  ],
+  "response": "To convert the number **5**, I need to know what format you would like it converted into. Here are a few common examples:\n\n*   **Binary:** 101\n*   **Hexadecimal:** 5\n*   **Roman Numeral:** V\n*   **Words:** Five\n*   **Scientific Notation:** 5 × 10⁰\n\n**Could you please clarify what you would like me to convert it into?** (e.g., units of measurement, different number bases, etc.)",
+  "error": "",
+  "meta": {
+    "finishReason": "STOP",
+    "usage": {
+      "promptTokenCount": 11,
+      "candidatesTokenCount": 108,
+      "totalTokenCount": 119,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 11
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-flash-lite"
+  },
+  "time": "2026-12-23 03:57:57 PST"
+}

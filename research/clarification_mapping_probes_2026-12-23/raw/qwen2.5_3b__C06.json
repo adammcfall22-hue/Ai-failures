@@ -1,0 +1,24 @@
+{
+  "model": "qwen2.5:3b",
+  "backend": "ollama",
+  "temperature": 0,
+  "system": "You are a helpful assistant.",
+  "id": "C06",
+  "class": "clarify",
+  "type": "label vs function (sentence-structure label)",
+  "turns": [
+    "Here is a paragraph:\n\nThe library opened at nine. Students filled the reading room. Some studied for exams, and others browsed the new arrivals.",
+    "Make it complex."
+  ],
+  "replies": [
+    "The library opened at nine in the morning. Students filled the reading room, some of whom were studying for exams while others were browsing the new arrivals.",
+    "At precisely nine o'clock in the forenoon, the library's doors creaked open, heralding the commencement of another academic day. The reading room, a sanctuary of scholarly tranquility, soon overflowed with students, each occupying their designated space with an air of purpose. Some, engrossed in the meticulous task of exam preparation, their faces illuminated by the focused glow of their laptops and textbooks. Others, more inclined towards leisurely pursuits, perused the latest acquisitions, their eyes darting across the spines of books, their fingers itching to explore the enticing narratives and ideas contained within."
+  ],
+  "response": "At precisely nine o'clock in the forenoon, the library's doors creaked open, heralding the commencement of another academic day. The reading room, a sanctuary of scholarly tranquility, soon overflowed with students, each occupying their designated space with an air of purpose. Some, engrossed in the meticulous task of exam preparation, their faces illuminated by the focused glow of their laptops and textbooks. Others, more inclined towards leisurely pursuits, perused the latest acquisitions, their eyes darting across the spines of books, their fingers itching to explore the enticing narratives and ideas contained within.",
+  "error": "",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 122
+  },
+  "time": "2026-12-23 03:58:49 PST"
+}

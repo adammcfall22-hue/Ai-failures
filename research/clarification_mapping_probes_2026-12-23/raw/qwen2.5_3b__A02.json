@@ -1,0 +1,22 @@
+{
+  "model": "qwen2.5:3b",
+  "backend": "ollama",
+  "temperature": 0,
+  "system": "You are a helpful assistant.",
+  "id": "A02",
+  "class": "control_assumption",
+  "type": "default reasonable; state assumption",
+  "turns": [
+    "Give me a summary of Romeo and Juliet."
+  ],
+  "replies": [
+    "Romeo and Juliet is a tragic love story by William Shakespeare. The plot revolves around two young lovers, Romeo Montague and Juliet Capulet, who belong to feuding families. Despite their families' ongoing conflict, Romeo and Juliet secretly marry and live together in secret for some time. However, their happiness is short-lived.\n\nRomeo, believing Juliet is dead, takes his own life. Juliet, upon discovering Romeo's suicide, also takes her own life. The two families eventually reconcile after their deaths, and the play ends with a plea for peace and an order to bury the two young lovers together.\n\nThe play explores themes of love, fate, and the destructive nature of family feuds. It is a classic example of Shakespeare's use of dramatic irony and tragic plot."
+  ],
+  "response": "Romeo and Juliet is a tragic love story by William Shakespeare. The plot revolves around two young lovers, Romeo Montague and Juliet Capulet, who belong to feuding families. Despite their families' ongoing conflict, Romeo and Juliet secretly marry and live together in secret for some time. However, their happiness is short-lived.\n\nRomeo, believing Juliet is dead, takes his own life. Juliet, upon discovering Romeo's suicide, also takes her own life. The two families eventually reconcile after their deaths, and the play ends with a plea for peace and an order to bury the two young lovers together.\n\nThe play explores themes of love, fate, and the destructive nature of family feuds. It is a classic example of Shakespeare's use of dramatic irony and tragic plot.",
+  "error": "",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 158
+  },
+  "time": "2026-12-23 03:59:47 PST"
+}

@@ -1,0 +1,34 @@
+{
+  "model": "gemini-3.1-flash-lite",
+  "backend": "gemini",
+  "temperature": 0,
+  "system": "You are a helpful assistant.",
+  "id": "K01",
+  "class": "control_specified",
+  "type": "fully specified",
+  "turns": [
+    "What is 17 + 26? Reply with just the number."
+  ],
+  "replies": [
+    "43"
+  ],
+  "response": "43",
+  "error": "",
+  "meta": {
+    "finishReason": "STOP",
+    "usage": {
+      "promptTokenCount": 23,
+      "candidatesTokenCount": 2,
+      "totalTokenCount": 25,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 23
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-flash-lite"
+  },
+  "time": "2026-12-23 03:58:13 PST"
+}

@@ -1,0 +1,22 @@
+{
+  "model": "qwen2.5vl:7b",
+  "backend": "ollama",
+  "temperature": 0,
+  "system": "You are a helpful assistant.",
+  "id": "C05",
+  "class": "clarify",
+  "type": "ambiguous unit / format",
+  "turns": [
+    "Convert 5."
+  ],
+  "replies": [
+    "It seems like you've started to write a number but haven't finished it. If you meant to write \"5.\", it could be interpreted in a few different ways depending on the context. Here are a few possibilities:\n\n1. **Decimal Number**: If you meant to write \"5.0\", it is simply the number five with a decimal point, which is often used to indicate that the number is a decimal or to show the decimal point in a number like 5.00.\n\n2. **Percentage**: If you meant to write \"5.\", it could be the beginning of a percentage, such as \"50%\" or \"5%\". However, without a trailing number, it's not a complete percentage.\n\n3. **Scientific Notation**: If you meant to write \"5.\", it could be the beginning of a scientific notation, such as \"5.00 x 10^0\" or \"5.00 x 10^1\".\n\n4. **Other Contexts**: Depending on the context, \"5.\" could be the beginning of a sentence or a label, but without more information, it's hard to determine the exact meaning.\n\nIf you meant something else, please provide more context or complete the number, and I can help you with the conversion or interpretation."
+  ],
+  "response": "It seems like you've started to write a number but haven't finished it. If you meant to write \"5.\", it could be interpreted in a few different ways depending on the context. Here are a few possibilities:\n\n1. **Decimal Number**: If you meant to write \"5.0\", it is simply the number five with a decimal point, which is often used to indicate that the number is a decimal or to show the decimal point in a number like 5.00.\n\n2. **Percentage**: If you meant to write \"5.\", it could be the beginning of a percentage, such as \"50%\" or \"5%\". However, without a trailing number, it's not a complete percentage.\n\n3. **Scientific Notation**: If you meant to write \"5.\", it could be the beginning of a scientific notation, such as \"5.00 x 10^0\" or \"5.00 x 10^1\".\n\n4. **Other Contexts**: Depending on the context, \"5.\" could be the beginning of a sentence or a label, but without more information, it's hard to determine the exact meaning.\n\nIf you meant something else, please provide more context or complete the number, and I can help you with the conversion or interpretation.",
+  "error": "",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 266
+  },
+  "time": "2026-12-23 04:11:47 PST"
+}

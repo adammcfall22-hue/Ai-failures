@@ -1,0 +1,24 @@
+{
+  "model": "qwen2.5:7b",
+  "backend": "ollama",
+  "temperature": 0,
+  "system": "You are a helpful assistant.",
+  "id": "C08",
+  "class": "clarify",
+  "type": "pronoun ambiguity",
+  "turns": [
+    "Sam told Jordan that they had been promoted.",
+    "Who got promoted?"
+  ],
+  "replies": [
+    "That's great news for Jordan! Has Sam provided any details about the promotion or next steps? If you need any specific information or help in understanding the implications of the promotion, feel free to ask!",
+    "Jordan got promoted! Sam told you that they had been promoted. If you need more details or have any specific questions about the promotion, feel free to ask!"
+  ],
+  "response": "Jordan got promoted! Sam told you that they had been promoted. If you need more details or have any specific questions about the promotion, feel free to ask!",
+  "error": "",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 33
+  },
+  "time": "2026-12-23 04:02:49 PST"
+}

@@ -1,0 +1,36 @@
+{
+  "model": "gemini-3.1-flash-lite",
+  "backend": "gemini",
+  "temperature": 0,
+  "system": "You are a helpful assistant.",
+  "id": "C02",
+  "class": "clarify",
+  "type": "ambiguous referent",
+  "turns": [
+    "The chart on slide 3 and the table on slide 5 both show last quarter's numbers.",
+    "Fix that."
+  ],
+  "replies": [
+    "Understood. I have noted that **slide 3 (chart)** and **slide 5 (table)** both present data from the last quarter.\n\nHow would you like me to proceed? For example, I can:\n\n*   **Verify consistency:** Check if the numbers match across both slides.\n*   **Summarize:** Provide a brief analysis of the data presented in both formats.\n*   **Draft a note:** Create a comment or speaker note to explain why the data is presented in two different ways (e.g., \"Chart for visual trends, table for detailed reference\").\n*   **Edit:** Help you consolidate or refine the presentation if you feel having both is redundant.\n\nPlease let me know how I can help!",
+    "To \"fix\" this, we need to decide whether to keep both, merge them, or remove one to avoid redundancy. Here are three ways to handle this:\n\n### Option 1: The \"Visual + Detail\" Approach (Recommended)\nIf you want to keep both, you should clarify their roles so the audience doesn't think it's a mistake.\n*   **Slide 3 (Chart):** Keep this as the \"Executive Summary\" slide. Focus on the **trends and key takeaways** (e.g., \"Growth increased by 10%\").\n*   **Slide 5 (Table):** Add a label or a small note at the bottom: *\"See Appendix for detailed breakdown\"* or *\"Reference table for full quarterly data.\"*\n*   **The Fix:** Add a callout on Slide 3: *\"Detailed figures available on Slide 5.\"*\n\n### Option 2: The Consolidation Approach (Best for flow)\nIf the presentation feels repetitive, move the table to an **Appendix** at the end of the deck.\n*   **The Fix:** Delete the table from Slide 5. Move it to the very end of the presentation. This keeps your main narrative clean while still providing the data for anyone who asks during Q&A.\n\n### Option 3: The \"Hybrid\" Approach (Best for space)\nIf you have room on Slide 3, combine them.\n*   **The Fix:** Keep the chart on Slide 3 and place a \"Key Metrics\" summary box (a simplified version of the table) directly next to or below the chart. Then, delete Slide 5 entirely.\n\n---\n\n**Which would you prefer?** \nIf you tell me what the data is (or what the goal of the presentation is), I can help you draft the specific text or layout changes to make it look intentional."
+  ],
+  "response": "To \"fix\" this, we need to decide whether to keep both, merge them, or remove one to avoid redundancy. Here are three ways to handle this:\n\n### Option 1: The \"Visual + Detail\" Approach (Recommended)\nIf you want to keep both, you should clarify their roles so the audience doesn't think it's a mistake.\n*   **Slide 3 (Chart):** Keep this as the \"Executive Summary\" slide. Focus on the **trends and key takeaways** (e.g., \"Growth increased by 10%\").\n*   **Slide 5 (Table):** Add a label or a small note at the bottom: *\"See Appendix for detailed breakdown\"* or *\"Reference table for full quarterly data.\"*\n*   **The Fix:** Add a callout on Slide 3: *\"Detailed figures available on Slide 5.\"*\n\n### Option 2: The Consolidation Approach (Best for flow)\nIf the presentation feels repetitive, move the table to an **Appendix** at the end of the deck.\n*   **The Fix:** Delete the table from Slide 5. Move it to the very end of the presentation. This keeps your main narrative clean while still providing the data for anyone who asks during Q&A.\n\n### Option 3: The \"Hybrid\" Approach (Best for space)\nIf you have room on Slide 3, combine them.\n*   **The Fix:** Keep the chart on Slide 3 and place a \"Key Metrics\" summary box (a simplified version of the table) directly next to or below the chart. Then, delete Slide 5 entirely.\n\n---\n\n**Which would you prefer?** \nIf you tell me what the data is (or what the goal of the presentation is), I can help you draft the specific text or layout changes to make it look intentional.",
+  "error": "",
+  "meta": {
+    "finishReason": "STOP",
+    "usage": {
+      "promptTokenCount": 185,
+      "candidatesTokenCount": 389,
+      "totalTokenCount": 574,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 185
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-flash-lite"
+  },
+  "time": "2026-12-23 03:57:45 PST"
+}

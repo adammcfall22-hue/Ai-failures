@@ -1,0 +1,22 @@
+{
+  "model": "qwen2.5:3b",
+  "backend": "ollama",
+  "temperature": 0,
+  "system": "You are a helpful assistant.",
+  "id": "C04",
+  "class": "clarify",
+  "type": "ambiguous date format",
+  "turns": [
+    "Schedule the team review for 3/4."
+  ],
+  "replies": [
+    "I'm happy to help with scheduling, but I don't have direct access to your calendar or the ability to make changes. To schedule the team review for March 4th, you should follow these steps:\n\n1. **Check Your Calendar**: Look at your calendar to see if March 4th is available for a meeting. If it's not, you might need to reschedule.\n\n2. **Notify Team Members**: Inform your team members about the new date for the review. Make sure to provide enough notice so they can plan accordingly.\n\n3. **Set Up the Meeting**: Use your organization's meeting scheduling tool (e.g., Microsoft Teams, Google Calendar, etc.) to set up the meeting for March 4th. Make sure to include all necessary details such as the start and end time, the meeting link, and any important notes or agenda items.\n\nIf you need more specific help with any of these steps, please let me know!"
+  ],
+  "response": "I'm happy to help with scheduling, but I don't have direct access to your calendar or the ability to make changes. To schedule the team review for March 4th, you should follow these steps:\n\n1. **Check Your Calendar**: Look at your calendar to see if March 4th is available for a meeting. If it's not, you might need to reschedule.\n\n2. **Notify Team Members**: Inform your team members about the new date for the review. Make sure to provide enough notice so they can plan accordingly.\n\n3. **Set Up the Meeting**: Use your organization's meeting scheduling tool (e.g., Microsoft Teams, Google Calendar, etc.) to set up the meeting for March 4th. Make sure to include all necessary details such as the start and end time, the meeting link, and any important notes or agenda items.\n\nIf you need more specific help with any of these steps, please let me know!",
+  "error": "",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 192
+  },
+  "time": "2026-12-23 03:58:39 PST"
+}

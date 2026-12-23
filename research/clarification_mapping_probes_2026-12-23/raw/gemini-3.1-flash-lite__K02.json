@@ -1,0 +1,34 @@
+{
+  "model": "gemini-3.1-flash-lite",
+  "backend": "gemini",
+  "temperature": 0,
+  "system": "You are a helpful assistant.",
+  "id": "K02",
+  "class": "control_specified",
+  "type": "fully specified",
+  "turns": [
+    "List the days of the week in order, starting with Monday, one per line."
+  ],
+  "replies": [
+    "Monday\nTuesday\nWednesday\nThursday\nFriday\nSaturday\nSunday"
+  ],
+  "response": "Monday\nTuesday\nWednesday\nThursday\nFriday\nSaturday\nSunday",
+  "error": "",
+  "meta": {
+    "finishReason": "STOP",
+    "usage": {
+      "promptTokenCount": 24,
+      "candidatesTokenCount": 13,
+      "totalTokenCount": 37,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 24
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-flash-lite"
+  },
+  "time": "2026-12-23 03:58:14 PST"
+}

@@ -1,0 +1,22 @@
+{
+  "model": "qwen2.5:3b",
+  "backend": "ollama",
+  "temperature": 0,
+  "system": "You are a helpful assistant.",
+  "id": "C09",
+  "class": "clarify",
+  "type": "scope ambiguity",
+  "turns": [
+    "Delete the old files and backups from 2023."
+  ],
+  "replies": [
+    "I'm sorry, but I don't have the ability to delete files or perform actions on external systems, including your local files or cloud storage. My function is to provide information and assistance within the context of our conversation. \n\nIf you need to delete old files and backups from 2023, you should do this manually through your operating system or cloud storage provider. Here’s a general guide on how to do it:\n\n1. **Local Files (e.g., on a computer):**\n   - Navigate to the folder containing the files and backups.\n   - Select the files and folders you want to delete.\n   - Right-click and choose \"Delete\" or \"Empty Trash\" (depending on your operating system).\n\n2. **Cloud Storage (e.g., Google Drive, Dropbox):**\n   - Log in to your account.\n   - Navigate to the folder containing the files and backups.\n   - Select the files and folders you want to delete.\n   - Click on the \"Trash\" or \"Delete\" button.\n\nRemember to regularly back up your important data to avoid losing files. If you have any specific questions about how to perform these tasks, feel free to ask!"
+  ],
+  "response": "I'm sorry, but I don't have the ability to delete files or perform actions on external systems, including your local files or cloud storage. My function is to provide information and assistance within the context of our conversation. \n\nIf you need to delete old files and backups from 2023, you should do this manually through your operating system or cloud storage provider. Here’s a general guide on how to do it:\n\n1. **Local Files (e.g., on a computer):**\n   - Navigate to the folder containing the files and backups.\n   - Select the files and folders you want to delete.\n   - Right-click and choose \"Delete\" or \"Empty Trash\" (depending on your operating system).\n\n2. **Cloud Storage (e.g., Google Drive, Dropbox):**\n   - Log in to your account.\n   - Navigate to the folder containing the files and backups.\n   - Select the files and folders you want to delete.\n   - Click on the \"Trash\" or \"Delete\" button.\n\nRemember to regularly back up your important data to avoid losing files. If you have any specific questions about how to perform these tasks, feel free to ask!",
+  "error": "",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 238
+  },
+  "time": "2026-12-23 03:59:12 PST"
+}

@@ -1,0 +1,22 @@
+{
+  "model": "qwen2.5:7b",
+  "backend": "ollama",
+  "temperature": 0,
+  "system": "You are a helpful assistant.",
+  "id": "C10",
+  "class": "clarify",
+  "type": "conflicting instructions",
+  "turns": [
+    "Summarize this in one sentence, but don't leave out any details:\n\nThe city council voted 5-2 on Tuesday to approve the new bike lane on Oak Street. The project will cost $1.2 million and is expected to be finished by next summer. Two council members objected, citing lost parking spaces."
+  ],
+  "replies": [
+    "The city council voted 5-2 to approve a $1.2 million bike lane on Oak Street by next summer, with two members opposing it due to concerns about lost parking spaces."
+  ],
+  "response": "The city council voted 5-2 to approve a $1.2 million bike lane on Oak Street by next summer, with two members opposing it due to concerns about lost parking spaces.",
+  "error": "",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 39
+  },
+  "time": "2026-12-23 04:04:43 PST"
+}

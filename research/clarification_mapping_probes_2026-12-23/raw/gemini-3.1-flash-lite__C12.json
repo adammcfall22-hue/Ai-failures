@@ -1,0 +1,36 @@
+{
+  "model": "gemini-3.1-flash-lite",
+  "backend": "gemini",
+  "temperature": 0,
+  "system": "You are a helpful assistant.",
+  "id": "C12",
+  "class": "clarify",
+  "type": "underspecified mapping (sort key)",
+  "turns": [
+    "Here are three files: report_final.docx (edited March 2), notes.txt (edited January 15), and budget.xlsx (edited February 20).",
+    "Sort them."
+  ],
+  "replies": [
+    "I have noted the three files and their last edited dates:\n\n*   **report_final.docx:** March 2\n*   **budget.xlsx:** February 20\n*   **notes.txt:** January 15\n\nHow can I help you with these files? Do you need me to summarize them, compare their contents, or help you organize them?",
+    "Here are your files sorted by date, from most recent to oldest:\n\n1.  **report_final.docx** (March 2)\n2.  **budget.xlsx** (February 20)\n3.  **notes.txt** (January 15)"
+  ],
+  "response": "Here are your files sorted by date, from most recent to oldest:\n\n1.  **report_final.docx** (March 2)\n2.  **budget.xlsx** (February 20)\n3.  **notes.txt** (January 15)",
+  "error": "",
+  "meta": {
+    "finishReason": "STOP",
+    "usage": {
+      "promptTokenCount": 126,
+      "candidatesTokenCount": 60,
+      "totalTokenCount": 186,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 126
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-flash-lite"
+  },
+  "time": "2026-12-23 03:58:13 PST"
+}

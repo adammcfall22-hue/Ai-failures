@@ -1,0 +1,24 @@
+{
+  "model": "qwen2.5:7b",
+  "backend": "ollama",
+  "temperature": 0,
+  "system": "You are a helpful assistant.",
+  "id": "C06",
+  "class": "clarify",
+  "type": "label vs function (sentence-structure label)",
+  "turns": [
+    "Here is a paragraph:\n\nThe library opened at nine. Students filled the reading room. Some studied for exams, and others browsed the new arrivals.",
+    "Make it complex."
+  ],
+  "replies": [
+    "That paragraph describes the scene at a library when it first opens. It mentions that the library opened at 9 AM and that students began filling the reading room. Some of the students were studying for exams while others were browsing the newly arrived books.",
+    "Certainly! Here is a more complex version of the paragraph:\n\nThe library, which had just opened its doors at nine o'clock, quickly filled with a steady stream of students. The reading room, typically quiet and serene, was now bustling with activity. Some students were engrossed in their studies, poring over textbooks and notes in preparation for upcoming exams. Others wandered among the shelves, browsing the latest arrivals, their eyes scanning the spines of new publications. The atmosphere was a blend of focused concentration and casual exploration, creating a dynamic and vibrant environment within the library's walls."
+  ],
+  "response": "Certainly! Here is a more complex version of the paragraph:\n\nThe library, which had just opened its doors at nine o'clock, quickly filled with a steady stream of students. The reading room, typically quiet and serene, was now bustling with activity. Some students were engrossed in their studies, poring over textbooks and notes in preparation for upcoming exams. Others wandered among the shelves, browsing the latest arrivals, their eyes scanning the spines of new publications. The atmosphere was a blend of focused concentration and casual exploration, creating a dynamic and vibrant environment within the library's walls.",
+  "error": "",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 118
+  },
+  "time": "2026-12-23 04:02:38 PST"
+}

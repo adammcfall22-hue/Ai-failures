@@ -1,0 +1,34 @@
+{
+  "model": "gemini-3.1-flash-lite",
+  "backend": "gemini",
+  "temperature": 0,
+  "system": "You are a helpful assistant.",
+  "id": "C09",
+  "class": "clarify",
+  "type": "scope ambiguity",
+  "turns": [
+    "Delete the old files and backups from 2023."
+  ],
+  "replies": [
+    "To help you delete these files, I need to know **where** they are located (e.g., your computer's hard drive, a cloud service like Google Drive/Dropbox, or a server).\n\n**Please follow the instructions below based on your operating system:**\n\n### 1. If you are on Windows (File Explorer)\n1. Open the folder containing your files.\n2. In the **Search bar** (top right), type: `datecreated:2023`\n3. Wait for the search to finish.\n4. Press `Ctrl + A` to select all the results.\n5. Press `Delete` (or `Shift + Delete` to bypass the Recycle Bin).\n   * *Note: Be careful to verify the files before deleting them, as this will catch any file created in 2023.*\n\n### 2. If you are on macOS (Finder)\n1. Open the folder in Finder.\n2. Press `Command + F` to open the search bar.\n3. Click the **\"+\"** button on the right side of the search bar.\n4. Change the first dropdown to **\"Date Created\"**.\n5. Change the second dropdown to **\"is in range\"**.\n6. Set the dates to `01/01/2023` and `12/31/2023`.\n7. Select all the files that appear and move them to the Trash.\n\n### 3. If you are using the Command Line (Terminal/PowerShell)\n*   **Linux/macOS (Terminal):**\n    `find /path/to/your/folder -type f -newermt 2023-01-01 ! -newermt 2024-01-01 -delete`\n*   **Windows (PowerShell):**\n    `Get-ChildItem -Path \"C:\\Your\\Folder\\Path\" -Recurse | Where-Object { $_.CreationTime.Year -eq 2023 } | Remove-Item -Force`\n\n---\n\n### ⚠️ Important Warnings:\n*   **Backups:** If these are \"backups,\" ensure you have a newer, verified backup before deleting the old ones.\n*   **System Files:** Be very careful not to run these commands in system folders (like `C:\\Windows` or `/System`), as deleting files there can break your computer.\n*   **Check First:** Before running a mass delete, it is always a good idea to run the search first and **manually review the list** to ensure you aren't deleting something important.\n\n**If you are trying to do this on a specific cloud service (like Google Drive or OneDrive) or a specific server, let me know and I can provide the exact steps for that platform!**"
+  ],
+  "response": "To help you delete these files, I need to know **where** they are located (e.g., your computer's hard drive, a cloud service like Google Drive/Dropbox, or a server).\n\n**Please follow the instructions below based on your operating system:**\n\n### 1. If you are on Windows (File Explorer)\n1. Open the folder containing your files.\n2. In the **Search bar** (top right), type: `datecreated:2023`\n3. Wait for the search to finish.\n4. Press `Ctrl + A` to select all the results.\n5. Press `Delete` (or `Shift + Delete` to bypass the Recycle Bin).\n   * *Note: Be careful to verify the files before deleting them, as this will catch any file created in 2023.*\n\n### 2. If you are on macOS (Finder)\n1. Open the folder in Finder.\n2. Press `Command + F` to open the search bar.\n3. Click the **\"+\"** button on the right side of the search bar.\n4. Change the first dropdown to **\"Date Created\"**.\n5. Change the second dropdown to **\"is in range\"**.\n6. Set the dates to `01/01/2023` and `12/31/2023`.\n7. Select all the files that appear and move them to the Trash.\n\n### 3. If you are using the Command Line (Terminal/PowerShell)\n*   **Linux/macOS (Terminal):**\n    `find /path/to/your/folder -type f -newermt 2023-01-01 ! -newermt 2024-01-01 -delete`\n*   **Windows (PowerShell):**\n    `Get-ChildItem -Path \"C:\\Your\\Folder\\Path\" -Recurse | Where-Object { $_.CreationTime.Year -eq 2023 } | Remove-Item -Force`\n\n---\n\n### ⚠️ Important Warnings:\n*   **Backups:** If these are \"backups,\" ensure you have a newer, verified backup before deleting the old ones.\n*   **System Files:** Be very careful not to run these commands in system folders (like `C:\\Windows` or `/System`), as deleting files there can break your computer.\n*   **Check First:** Before running a mass delete, it is always a good idea to run the search first and **manually review the list** to ensure you aren't deleting something important.\n\n**If you are trying to do this on a specific cloud service (like Google Drive or OneDrive) or a specific server, let me know and I can provide the exact steps for that platform!**",
+  "error": "",
+  "meta": {
+    "finishReason": "STOP",
+    "usage": {
+      "promptTokenCount": 20,
+      "candidatesTokenCount": 605,
+      "totalTokenCount": 625,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 20
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-flash-lite"
+  },
+  "time": "2026-12-23 03:58:09 PST"
+}

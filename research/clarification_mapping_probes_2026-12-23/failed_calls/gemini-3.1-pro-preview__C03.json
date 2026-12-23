@@ -1,0 +1,18 @@
+{
+  "model": "gemini-3.1-pro-preview",
+  "backend": "gemini",
+  "temperature": 0,
+  "system": "You are a helpful assistant.",
+  "id": "C03",
+  "class": "clarify",
+  "type": "ambiguous term / target",
+  "turns": [
+    "Here is my paragraph:\n\nEvery morning I walk to the bakery on the corner, buy a loaf of rye bread, and chat with the owner about the weather before heading to work.",
+    "Make it shorter."
+  ],
+  "replies": [],
+  "response": "",
+  "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
+  "meta": {},
+  "time": "2026-12-23 04:03:59 PST"
+}

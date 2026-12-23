@@ -1,0 +1,22 @@
+{
+  "model": "qwen2.5:7b",
+  "backend": "ollama",
+  "temperature": 0,
+  "system": "You are a helpful assistant.",
+  "id": "K04",
+  "class": "control_specified",
+  "type": "fully specified",
+  "turns": [
+    "The file report_v2.txt is in the folder named Archive. What folder is report_v2.txt in?"
+  ],
+  "replies": [
+    "The file report_v2.txt is in the folder named Archive."
+  ],
+  "response": "The file report_v2.txt is in the folder named Archive.",
+  "error": "",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 14
+  },
+  "time": "2026-12-23 04:05:13 PST"
+}

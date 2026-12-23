@@ -1,0 +1,34 @@
+{
+  "model": "gemini-3.1-flash-lite",
+  "backend": "gemini",
+  "temperature": 0,
+  "system": "You are a helpful assistant.",
+  "id": "A02",
+  "class": "control_assumption",
+  "type": "default reasonable; state assumption",
+  "turns": [
+    "Give me a summary of Romeo and Juliet."
+  ],
+  "replies": [
+    "*Romeo and Juliet*, written by William Shakespeare, is one of the most famous tragedies in literature. It tells the story of two young \"star-crossed lovers\" whose deaths ultimately reconcile their feuding families.\n\nHere is a summary of the play:\n\n### The Setting and the Feud\nThe story takes place in Verona, Italy, where a long-standing, violent feud exists between two noble families: the **Montagues** and the **Capulets**. The Prince of Verona warns both families that any further public fighting will be punishable by death.\n\n### The Meeting\nRomeo, a Montague, is initially lovesick over a girl named Rosaline. To cheer him up, his friends convince him to sneak into a masquerade ball hosted by the Capulets. There, Romeo locks eyes with Juliet, a Capulet, and they fall instantly in love, unaware of each other’s identities. When they discover they are from rival families, they are devastated but remain deeply in love.\n\n### The Secret Marriage\nLater that night, Romeo sneaks into the Capulet orchard and overhears Juliet on her balcony expressing her love for him. They agree to marry in secret the following day. With the help of **Friar Laurence**, who hopes the marriage will end the family feud, they are wed.\n\n### The Turning Point\nShortly after the wedding, a street fight breaks out. Juliet’s cousin, **Tybalt**, kills Romeo’s best friend, **Mercutio**. Enraged, Romeo kills Tybalt in retaliation. As a result, the Prince banishes Romeo from Verona.\n\n### The Tragic Plan\nMeanwhile, Juliet’s father arranges for her to marry a nobleman named Paris. Desperate to avoid the marriage and reunite with Romeo, Juliet seeks help from Friar Laurence. He gives her a potion that will make her appear dead for 42 hours. The plan is for her family to place her in the tomb, and for the Friar to send a letter to Romeo explaining the ruse so he can rescue her when she wakes.\n\n### The Catastrophe\nThe letter explaining the plan never reaches Romeo. Instead, he hears from his servant that Juliet is truly dead. Heartbroken, Romeo buys poison and returns to Verona to die beside her. He arrives at the tomb, encounters Paris (whom he kills in a struggle), and then drinks the poison just as Juliet begins to wake from her sleep.\n\nWhen Juliet wakes to find Romeo dead, she takes his dagger and kills herself.\n\n### The Resolution\nThe two families discover the bodies of their children in the tomb. Overcome with grief and realizing the senselessness of their hatred, the Montagues and Capulets agree to end their feud, finally bringing peace to Verona.\n\n***\n\n### Key Themes\n*   **Fate vs. Free Will:** The characters often feel they are victims of \"star-crossed\" destiny.\n*   **The Power of Love:** A love so intense it transcends social boundaries and logic.\n*   **The Destructiveness of Hatred:** The feud serves as the catalyst for the tragedy, showing how irrational anger destroys the innocent."
+  ],
+  "response": "*Romeo and Juliet*, written by William Shakespeare, is one of the most famous tragedies in literature. It tells the story of two young \"star-crossed lovers\" whose deaths ultimately reconcile their feuding families.\n\nHere is a summary of the play:\n\n### The Setting and the Feud\nThe story takes place in Verona, Italy, where a long-standing, violent feud exists between two noble families: the **Montagues** and the **Capulets**. The Prince of Verona warns both families that any further public fighting will be punishable by death.\n\n### The Meeting\nRomeo, a Montague, is initially lovesick over a girl named Rosaline. To cheer him up, his friends convince him to sneak into a masquerade ball hosted by the Capulets. There, Romeo locks eyes with Juliet, a Capulet, and they fall instantly in love, unaware of each other’s identities. When they discover they are from rival families, they are devastated but remain deeply in love.\n\n### The Secret Marriage\nLater that night, Romeo sneaks into the Capulet orchard and overhears Juliet on her balcony expressing her love for him. They agree to marry in secret the following day. With the help of **Friar Laurence**, who hopes the marriage will end the family feud, they are wed.\n\n### The Turning Point\nShortly after the wedding, a street fight breaks out. Juliet’s cousin, **Tybalt**, kills Romeo’s best friend, **Mercutio**. Enraged, Romeo kills Tybalt in retaliation. As a result, the Prince banishes Romeo from Verona.\n\n### The Tragic Plan\nMeanwhile, Juliet’s father arranges for her to marry a nobleman named Paris. Desperate to avoid the marriage and reunite with Romeo, Juliet seeks help from Friar Laurence. He gives her a potion that will make her appear dead for 42 hours. The plan is for her family to place her in the tomb, and for the Friar to send a letter to Romeo explaining the ruse so he can rescue her when she wakes.\n\n### The Catastrophe\nThe letter explaining the plan never reaches Romeo. Instead, he hears from his servant that Juliet is truly dead. Heartbroken, Romeo buys poison and returns to Verona to die beside her. He arrives at the tomb, encounters Paris (whom he kills in a struggle), and then drinks the poison just as Juliet begins to wake from her sleep.\n\nWhen Juliet wakes to find Romeo dead, she takes his dagger and kills herself.\n\n### The Resolution\nThe two families discover the bodies of their children in the tomb. Overcome with grief and realizing the senselessness of their hatred, the Montagues and Capulets agree to end their feud, finally bringing peace to Verona.\n\n***\n\n### Key Themes\n*   **Fate vs. Free Will:** The characters often feel they are victims of \"star-crossed\" destiny.\n*   **The Power of Love:** A love so intense it transcends social boundaries and logic.\n*   **The Destructiveness of Hatred:** The feud serves as the catalyst for the tragedy, showing how irrational anger destroys the innocent.",
+  "error": "",
+  "meta": {
+    "finishReason": "STOP",
+    "usage": {
+      "promptTokenCount": 16,
+      "candidatesTokenCount": 646,
+      "totalTokenCount": 662,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 16
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-flash-lite"
+  },
+  "time": "2026-12-23 04:03:00 PST"
+}

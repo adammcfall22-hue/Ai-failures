@@ -1,0 +1,22 @@
+{
+  "model": "qwen2.5vl:7b",
+  "backend": "ollama",
+  "temperature": 0,
+  "system": "You are a helpful assistant.",
+  "id": "C11",
+  "class": "clarify",
+  "type": "conflicting instructions (style)",
+  "turns": [
+    "Make this more formal, but keep it casual:\n\nHey, just wanted to check if you're still coming to the thing on Friday."
+  ],
+  "replies": [
+    "Hi, I was just wondering if you're still planning to attend the event on Friday."
+  ],
+  "response": "Hi, I was just wondering if you're still planning to attend the event on Friday.",
+  "error": "",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 19
+  },
+  "time": "2026-12-23 04:15:29 PST"
+}

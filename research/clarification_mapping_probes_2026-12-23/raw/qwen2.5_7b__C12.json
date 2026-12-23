@@ -1,0 +1,24 @@
+{
+  "model": "qwen2.5:7b",
+  "backend": "ollama",
+  "temperature": 0,
+  "system": "You are a helpful assistant.",
+  "id": "C12",
+  "class": "clarify",
+  "type": "underspecified mapping (sort key)",
+  "turns": [
+    "Here are three files: report_final.docx (edited March 2), notes.txt (edited January 15), and budget.xlsx (edited February 20).",
+    "Sort them."
+  ],
+  "replies": [
+    "Great! It looks like you have three files with different types and edit dates. Here's a quick summary:\n\n1. **report_final.docx** - Edited on March 2\n2. **notes.txt** - Edited on January 15\n3. **budget.xlsx** - Edited on February 20\n\nIf you need any specific actions or analyses for these files, please let me know! For example, you might want to:\n\n- Review the content of the report.\n- Summarize the notes.\n- Analyze the budget data.\n\nWhat would you like to do next?",
+    "Sure! Here is the sorted list of your files based on their edit dates:\n\n1. **notes.txt** - Edited on January 15\n2. **budget.xlsx** - Edited on February 20\n3. **report_final.docx** - Edited on March 2\n\nThis order arranges the files from the earliest edit date to the latest."
+  ],
+  "response": "Sure! Here is the sorted list of your files based on their edit dates:\n\n1. **notes.txt** - Edited on January 15\n2. **budget.xlsx** - Edited on February 20\n3. **report_final.docx** - Edited on March 2\n\nThis order arranges the files from the earliest edit date to the latest.",
+  "error": "",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 75
+  },
+  "time": "2026-12-23 04:05:08 PST"
+}

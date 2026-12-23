@@ -1,0 +1,22 @@
+{
+  "model": "qwen2.5:3b",
+  "backend": "ollama",
+  "temperature": 0,
+  "system": "You are a helpful assistant.",
+  "id": "C05",
+  "class": "clarify",
+  "type": "ambiguous unit / format",
+  "turns": [
+    "Convert 5."
+  ],
+  "replies": [
+    "The number 5 is already in its simplest form. If you need to convert it to a different base or format, please provide more details on what kind of conversion you need."
+  ],
+  "response": "The number 5 is already in its simplest form. If you need to convert it to a different base or format, please provide more details on what kind of conversion you need.",
+  "error": "",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 37
+  },
+  "time": "2026-12-23 03:58:41 PST"
+}

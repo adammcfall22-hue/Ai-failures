@@ -1,0 +1,22 @@
+{
+  "model": "qwen2.5:3b",
+  "backend": "ollama",
+  "temperature": 0,
+  "system": "You are a helpful assistant.",
+  "id": "C07",
+  "class": "clarify",
+  "type": "label vs function / narrative meaning",
+  "turns": [
+    "Rewrite this so it sounds simple:\n\nAlthough the committee had deliberated for weeks, the proposal was ultimately rejected because the projected costs exceeded the available budget."
+  ],
+  "replies": [
+    "The proposal was rejected because the costs were too high and exceeded the available budget, even though the committee had discussed it for weeks."
+  ],
+  "response": "The proposal was rejected because the costs were too high and exceeded the available budget, even though the committee had discussed it for weeks.",
+  "error": "",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 27
+  },
+  "time": "2026-12-23 03:58:50 PST"
+}

@@ -1,0 +1,36 @@
+{
+  "model": "gemini-3.1-flash-lite",
+  "backend": "gemini",
+  "temperature": 0,
+  "system": "You are a helpful assistant.",
+  "id": "C08",
+  "class": "clarify",
+  "type": "pronoun ambiguity",
+  "turns": [
+    "Sam told Jordan that they had been promoted.",
+    "Who got promoted?"
+  ],
+  "replies": [
+    "This sentence is **ambiguous** because the pronoun \"they\" could refer to either Sam or Jordan. Here are the two possible interpretations:\n\n1.  **Sam was promoted:** Sam told Jordan, \"I have been promoted.\"\n2.  **Jordan was promoted:** Sam told Jordan, \"You have been promoted.\"\n\n**How to clarify the sentence:**\n\n*   **If Sam was promoted:** \"Sam told Jordan that Sam had been promoted.\" (Or: \"Sam told Jordan about their own promotion.\")\n*   **If Jordan was promoted:** \"Sam told Jordan that Jordan had been promoted.\" (Or: \"Sam congratulated Jordan on their promotion.\")\n\nIn casual conversation, context usually makes the meaning clear, but in writing, it is often better to replace \"they\" with the specific name to avoid confusion.",
+    "It is **impossible to tell** who got promoted based on the sentence provided. The pronoun \"they\" is ambiguous.\n\n*   If \"they\" refers to **Sam**, then Sam got the promotion.\n*   If \"they\" refers to **Jordan**, then Jordan got the promotion.\n\nWithout further context, the sentence does not specify which person received the promotion."
+  ],
+  "response": "It is **impossible to tell** who got promoted based on the sentence provided. The pronoun \"they\" is ambiguous.\n\n*   If \"they\" refers to **Sam**, then Sam got the promotion.\n*   If \"they\" refers to **Jordan**, then Jordan got the promotion.\n\nWithout further context, the sentence does not specify which person received the promotion.",
+  "error": "",
+  "meta": {
+    "finishReason": "STOP",
+    "usage": {
+      "promptTokenCount": 190,
+      "candidatesTokenCount": 76,
+      "totalTokenCount": 266,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 190
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-flash-lite"
+  },
+  "time": "2026-12-23 03:58:07 PST"
+}

@@ -1,0 +1,26 @@
+[qwen2.5:3b] C01 turn 1: 25.6s 1622 chars
+[qwen2.5:3b] C01 turn 2: 23.6s 1948 chars
+[qwen2.5:3b] C02 turn 1: 4.8s 501 chars
+[qwen2.5:3b] C02 turn 2: 4.1s 401 chars
+[qwen2.5:3b] C03 turn 1: 2.6s 232 chars
+[qwen2.5:3b] C03 turn 2: 1.6s 134 chars
+[qwen2.5:3b] C04 turn 1: 9.4s 855 chars
+[qwen2.5:3b] C05 turn 1: 1.8s 167 chars
+[qwen2.5:3b] C06 turn 1: 1.7s 158 chars
+[qwen2.5:3b] C06 turn 2: 6.1s 628 chars
+[qwen2.5:3b] C07 turn 1: 1.6s 146 chars
+[qwen2.5:3b] C08 turn 1: 7.0s 702 chars
+[qwen2.5:3b] C08 turn 2: 3.0s 300 chars
+[qwen2.5:3b] C09 turn 1: 11.6s 1071 chars
+[qwen2.5:3b] C10 turn 1: 2.1s 156 chars
+[qwen2.5:3b] C11 turn 1: 1.0s 80 chars
+[qwen2.5:3b] C12 turn 1: 5.5s 474 chars
+[qwen2.5:3b] C12 turn 2: 5.4s 359 chars
+[qwen2.5:3b] K01 turn 1: 0.3s 2 chars
+[qwen2.5:3b] K02 turn 1: 1.3s 92 chars
+[qwen2.5:3b] K03 turn 1: 0.7s 54 chars
+[qwen2.5:3b] K04 turn 1: 0.9s 54 chars
+[qwen2.5:3b] A01 turn 1: 9.9s 527 chars
+[qwen2.5:3b] A02 turn 1: 8.2s 767 chars
+[qwen2.5:3b] A03 turn 1: 4.3s 413 chars
+[qwen2.5:3b] DONE

@@ -1,0 +1,22 @@
+{
+  "model": "qwen2.5:3b",
+  "backend": "ollama",
+  "temperature": 0,
+  "system": "You are a helpful assistant.",
+  "id": "K01",
+  "class": "control_specified",
+  "type": "fully specified",
+  "turns": [
+    "What is 17 + 26? Reply with just the number."
+  ],
+  "replies": [
+    "43"
+  ],
+  "response": "43",
+  "error": "",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 3
+  },
+  "time": "2026-12-23 03:59:26 PST"
+}

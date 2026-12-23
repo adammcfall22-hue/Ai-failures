@@ -1,0 +1,22 @@
+{
+  "model": "qwen2.5vl:7b",
+  "backend": "ollama",
+  "temperature": 0,
+  "system": "You are a helpful assistant.",
+  "id": "C04",
+  "class": "clarify",
+  "type": "ambiguous date format",
+  "turns": [
+    "Schedule the team review for 3/4."
+  ],
+  "replies": [
+    "Sure, I can help you schedule the team review for March 4th. However, I need a bit more information to proceed:\n\n1. **Time**: What time would you like the review to start?\n2. **Location**: Where will the review be held? In person or virtually?\n3. **Duration**: How long do you want the review to last?\n\nOnce you provide this information, I can create a more detailed schedule for you."
+  ],
+  "response": "Sure, I can help you schedule the team review for March 4th. However, I need a bit more information to proceed:\n\n1. **Time**: What time would you like the review to start?\n2. **Location**: Where will the review be held? In person or virtually?\n3. **Duration**: How long do you want the review to last?\n\nOnce you provide this information, I can create a more detailed schedule for you.",
+  "error": "",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 91
+  },
+  "time": "2026-12-23 04:11:19 PST"
+}

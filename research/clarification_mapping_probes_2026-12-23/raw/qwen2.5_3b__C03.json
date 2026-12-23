@@ -1,0 +1,24 @@
+{
+  "model": "qwen2.5:3b",
+  "backend": "ollama",
+  "temperature": 0,
+  "system": "You are a helpful assistant.",
+  "id": "C03",
+  "class": "clarify",
+  "type": "ambiguous term / target",
+  "turns": [
+    "Here is my paragraph:\n\nEvery morning I walk to the bakery on the corner, buy a loaf of rye bread, and chat with the owner about the weather before heading to work.",
+    "Make it shorter."
+  ],
+  "replies": [
+    "Certainly! Here is your paragraph with some minor improvements for clarity and flow:\n\nEvery morning, I walk to the bakery on the corner, purchase a loaf of rye bread, and chat with the owner about the weather before heading to work.",
+    "Every morning, I walk to the corner bakery, buy a loaf of rye bread, and chat with the owner about the weather before heading to work."
+  ],
+  "response": "Every morning, I walk to the corner bakery, buy a loaf of rye bread, and chat with the owner about the weather before heading to work.",
+  "error": "",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 32
+  },
+  "time": "2026-12-23 03:58:30 PST"
+}

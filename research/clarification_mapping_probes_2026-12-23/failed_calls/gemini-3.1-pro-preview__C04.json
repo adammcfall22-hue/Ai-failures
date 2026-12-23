@@ -1,0 +1,17 @@
+{
+  "model": "gemini-3.1-pro-preview",
+  "backend": "gemini",
+  "temperature": 0,
+  "system": "You are a helpful assistant.",
+  "id": "C04",
+  "class": "clarify",
+  "type": "ambiguous date format",
+  "turns": [
+    "Schedule the team review for 3/4."
+  ],
+  "replies": [],
+  "response": "",
+  "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
+  "meta": {},
+  "time": "2026-12-23 04:06:10 PST"
+}

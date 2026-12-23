@@ -1,0 +1,16 @@
+[gemini-3.1-pro-preview] C01 turn 1: 130.8s ERR HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more inform
+[gemini-3.1-pro-preview] C02 turn 1: 130.7s ERR HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more inform
+[gemini-3.1-pro-preview] C03 turn 1: 130.7s ERR HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more inform
+[gemini-3.1-pro-preview] C04 turn 1: 130.7s ERR HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more inform

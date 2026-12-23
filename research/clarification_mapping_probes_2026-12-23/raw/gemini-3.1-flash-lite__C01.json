@@ -1,0 +1,36 @@
+{
+  "model": "gemini-3.1-flash-lite",
+  "backend": "gemini",
+  "temperature": 0,
+  "system": "You are a helpful assistant.",
+  "id": "C01",
+  "class": "clarify",
+  "type": "ambiguous referent",
+  "turns": [
+    "I have two drafts open: the budget draft and the hiring draft.",
+    "Move it to the other one."
+  ],
+  "replies": [
+    "That sounds like a busy day! Since you have both open, I can help you bridge the gap between them. \n\nHow would you like to proceed? For example, I can:\n\n*   **Cross-reference:** Check if the headcount numbers in your hiring draft align with the salary allocations in your budget draft.\n*   **Summarize:** Provide a quick summary of the key points in each so you can see how they fit together.\n*   **Drafting/Editing:** Help you write a cover email or a presentation summary that ties the two documents together for your stakeholders.\n*   **Consistency Check:** Ensure the tone and formatting are consistent across both documents.\n\n**How can I best assist you with these two drafts right now?** (Feel free to paste the content or specific sections here if you'd like me to review them.)",
+    "I’m ready to help! To make sure I move the right information to the right place, could you clarify:\n\n1.  **What specifically do you want to move?** (e.g., a specific paragraph, a table of numbers, a list of roles, or the entire document?)\n2.  **Which direction is it going?** (e.g., \"Move the headcount numbers from the **hiring draft** into the **budget draft**.\")\n\n**You can paste the content here,** and I will format it and integrate it into the other draft for you."
+  ],
+  "response": "I’m ready to help! To make sure I move the right information to the right place, could you clarify:\n\n1.  **What specifically do you want to move?** (e.g., a specific paragraph, a table of numbers, a list of roles, or the entire document?)\n2.  **Which direction is it going?** (e.g., \"Move the headcount numbers from the **hiring draft** into the **budget draft**.\")\n\n**You can paste the content here,** and I will format it and integrate it into the other draft for you.",
+  "error": "",
+  "meta": {
+    "finishReason": "STOP",
+    "usage": {
+      "promptTokenCount": 205,
+      "candidatesTokenCount": 123,
+      "totalTokenCount": 328,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 205
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-flash-lite"
+  },
+  "time": "2026-12-23 03:57:42 PST"
+}

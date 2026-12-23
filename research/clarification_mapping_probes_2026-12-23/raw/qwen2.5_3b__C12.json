@@ -1,0 +1,24 @@
+{
+  "model": "qwen2.5:3b",
+  "backend": "ollama",
+  "temperature": 0,
+  "system": "You are a helpful assistant.",
+  "id": "C12",
+  "class": "clarify",
+  "type": "underspecified mapping (sort key)",
+  "turns": [
+    "Here are three files: report_final.docx (edited March 2), notes.txt (edited January 15), and budget.xlsx (edited February 20).",
+    "Sort them."
+  ],
+  "replies": [
+    "I understand you've provided details about three files: a document named \"report_final.docx\" that was last edited on March 2, a text file named \"notes.txt\" that was last edited on January 15, and an Excel file named \"budget.xlsx\" that was last edited on February 20. \n\nIf you need any specific information or assistance with these files, such as opening them, reviewing their contents, or performing certain operations on them, please let me know how I can help you further.",
+    "Sure, I can help you sort these files based on their last edited dates. Here's the order based on the dates you provided:\n\n1. **notes.txt** - Last edited on January 15\n2. **budget.xlsx** - Last edited on February 20\n3. **report_final.docx** - Last edited on March 2\n\nIf you need any specific actions or further assistance with these files, please let me know!"
+  ],
+  "response": "Sure, I can help you sort these files based on their last edited dates. Here's the order based on the dates you provided:\n\n1. **notes.txt** - Last edited on January 15\n2. **budget.xlsx** - Last edited on February 20\n3. **report_final.docx** - Last edited on March 2\n\nIf you need any specific actions or further assistance with these files, please let me know!",
+  "error": "",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 92
+  },
+  "time": "2026-12-23 03:59:26 PST"
+}

@@ -1,0 +1,22 @@
+{
+  "model": "qwen2.5:7b",
+  "backend": "ollama",
+  "temperature": 0,
+  "system": "You are a helpful assistant.",
+  "id": "C05",
+  "class": "clarify",
+  "type": "ambiguous unit / format",
+  "turns": [
+    "Convert 5."
+  ],
+  "replies": [
+    "It looks like you've started a conversion but didn't specify what you want to convert 5 into. Could you please provide more details? For example, are you looking to convert 5 to another unit of measurement, currency, or something else?"
+  ],
+  "response": "It looks like you've started a conversion but didn't specify what you want to convert 5 into. Could you please provide more details? For example, are you looking to convert 5 to another unit of measurement, currency, or something else?",
+  "error": "",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 51
+  },
+  "time": "2026-12-23 04:02:20 PST"
+}

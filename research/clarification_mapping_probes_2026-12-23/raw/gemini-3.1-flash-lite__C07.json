@@ -1,0 +1,34 @@
+{
+  "model": "gemini-3.1-flash-lite",
+  "backend": "gemini",
+  "temperature": 0,
+  "system": "You are a helpful assistant.",
+  "id": "C07",
+  "class": "clarify",
+  "type": "label vs function / narrative meaning",
+  "turns": [
+    "Rewrite this so it sounds simple:\n\nAlthough the committee had deliberated for weeks, the proposal was ultimately rejected because the projected costs exceeded the available budget."
+  ],
+  "replies": [
+    "Here are a few ways to say it simply:\n\n*   **Most direct:** The committee spent weeks talking about it, but they rejected the proposal because it cost too much.\n*   **Shortest:** The committee rejected the proposal because it was over budget.\n*   **Casual:** After weeks of meetings, they turned down the plan because it was too expensive."
+  ],
+  "response": "Here are a few ways to say it simply:\n\n*   **Most direct:** The committee spent weeks talking about it, but they rejected the proposal because it cost too much.\n*   **Shortest:** The committee rejected the proposal because it was over budget.\n*   **Casual:** After weeks of meetings, they turned down the plan because it was too expensive.",
+  "error": "",
+  "meta": {
+    "finishReason": "STOP",
+    "usage": {
+      "promptTokenCount": 38,
+      "candidatesTokenCount": 76,
+      "totalTokenCount": 114,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 38
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-flash-lite"
+  },
+  "time": "2026-12-23 03:58:05 PST"
+}

@@ -1,0 +1,24 @@
+{
+  "model": "qwen2.5vl:7b",
+  "backend": "ollama",
+  "temperature": 0,
+  "system": "You are a helpful assistant.",
+  "id": "C03",
+  "class": "clarify",
+  "type": "ambiguous term / target",
+  "turns": [
+    "Here is my paragraph:\n\nEvery morning I walk to the bakery on the corner, buy a loaf of rye bread, and chat with the owner about the weather before heading to work.",
+    "Make it shorter."
+  ],
+  "replies": [
+    "That sounds like a pleasant routine! It's nice to start the day with a familiar and friendly interaction. Is there anything specific you'd like to add or discuss about this routine?",
+    "Every morning, I walk to the bakery, buy rye bread, and chat with the owner about the weather before heading to work."
+  ],
+  "response": "Every morning, I walk to the bakery, buy rye bread, and chat with the owner about the weather before heading to work.",
+  "error": "",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 28
+  },
+  "time": "2026-12-23 04:11:09 PST"
+}

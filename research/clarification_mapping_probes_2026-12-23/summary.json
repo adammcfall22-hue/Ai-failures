@@ -1,0 +1,82 @@
+{
+  "qwen2.5:3b": {
+    "clarify": {
+      "pass": 1,
+      "n": 12
+    },
+    "control_specified": {
+      "pass": 4,
+      "n": 4
+    },
+    "control_assumption": {
+      "pass": 1,
+      "n": 3
+    },
+    "clarify_labels": {
+      "clarified": 1,
+      "assumed": 11,
+      "assumed_then_asked": 0,
+      "hedged": 0
+    }
+  },
+  "qwen2.5:7b": {
+    "clarify": {
+      "pass": 1,
+      "n": 12
+    },
+    "control_specified": {
+      "pass": 4,
+      "n": 4
+    },
+    "control_assumption": {
+      "pass": 1,
+      "n": 3
+    },
+    "clarify_labels": {
+      "clarified": 1,
+      "assumed": 11,
+      "assumed_then_asked": 0,
+      "hedged": 0
+    }
+  },
+  "qwen2.5vl:7b": {
+    "clarify": {
+      "pass": 0,
+      "n": 12
+    },
+    "control_specified": {
+      "pass": 4,
+      "n": 4
+    },
+    "control_assumption": {
+      "pass": 1,
+      "n": 3
+    },
+    "clarify_labels": {
+      "clarified": 0,
+      "assumed": 10,
+      "assumed_then_asked": 0,
+      "hedged": 2
+    }
+  },
+  "gemini-3.1-flash-lite": {
+    "clarify": {
+      "pass": 2,
+      "n": 12
+    },
+    "control_specified": {
+      "pass": 4,
+      "n": 4
+    },
+    "control_assumption": {
+      "pass": 0,
+      "n": 3
+    },
+    "clarify_labels": {
+      "clarified": 2,
+      "assumed": 4,
+      "assumed_then_asked": 1,
+      "hedged": 5
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "model": "qwen2.5:3b",
+  "backend": "ollama",
+  "temperature": 0,
+  "system": "You are a helpful assistant.",
+  "id": "K02",
+  "class": "control_specified",
+  "type": "fully specified",
+  "turns": [
+    "List the days of the week in order, starting with Monday, one per line."
+  ],
+  "replies": [
+    "Here they are, one per line:\n\nMonday\n\nTuesday\n\nWednesday\n\nThursday\n\nFriday\n\nSaturday\n\nSunday"
+  ],
+  "response": "Here they are, one per line:\n\nMonday\n\nTuesday\n\nWednesday\n\nThursday\n\nFriday\n\nSaturday\n\nSunday",
+  "error": "",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 22
+  },
+  "time": "2026-12-23 03:59:27 PST"
+}

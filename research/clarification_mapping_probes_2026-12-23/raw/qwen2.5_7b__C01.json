@@ -1,0 +1,24 @@
+{
+  "model": "qwen2.5:7b",
+  "backend": "ollama",
+  "temperature": 0,
+  "system": "You are a helpful assistant.",
+  "id": "C01",
+  "class": "clarify",
+  "type": "ambiguous referent",
+  "turns": [
+    "I have two drafts open: the budget draft and the hiring draft.",
+    "Move it to the other one."
+  ],
+  "replies": [
+    "Great! It sounds like you're working on important documents. How can I assist you with these drafts? Are you looking to compare them, merge information from both, or need help with something specific related to either draft?",
+    "It sounds like you want to switch your focus or move content between the two drafts. Here are a few steps you can follow:\n\n1. **Identify the Content to Move:**\n   - Determine which sections or pieces of content you want to move from the budget draft to the hiring draft, or vice versa.\n\n2. **Copy the Content:**\n   - Highlight and copy the text you want to move. You can do this by selecting the text and pressing `Ctrl + C` (Windows) or `Cmd + C` (Mac).\n\n3. **Paste the Content:**\n   - Open the other draft (the one you want to add the content to).\n   - Place the cursor where you want to insert the copied text.\n   - Press `Ctrl + V` (Windows) or `Cmd + V` (Mac) to paste the content.\n\n4. **Adjust as Needed:**\n   - After pasting, you may need to adjust the formatting, context, or any specific details to fit the new draft.\n\n5. **Save Both Drafts:**\n   - Make sure to save both drafts to avoid losing any work.\n\nIf you need more specific guidance or have any questions about the process, feel free to ask!"
+  ],
+  "response": "It sounds like you want to switch your focus or move content between the two drafts. Here are a few steps you can follow:\n\n1. **Identify the Content to Move:**\n   - Determine which sections or pieces of content you want to move from the budget draft to the hiring draft, or vice versa.\n\n2. **Copy the Content:**\n   - Highlight and copy the text you want to move. You can do this by selecting the text and pressing `Ctrl + C` (Windows) or `Cmd + C` (Mac).\n\n3. **Paste the Content:**\n   - Open the other draft (the one you want to add the content to).\n   - Place the cursor where you want to insert the copied text.\n   - Press `Ctrl + V` (Windows) or `Cmd + V` (Mac) to paste the content.\n\n4. **Adjust as Needed:**\n   - After pasting, you may need to adjust the formatting, context, or any specific details to fit the new draft.\n\n5. **Save Both Drafts:**\n   - Make sure to save both drafts to avoid losing any work.\n\nIf you need more specific guidance or have any questions about the process, feel free to ask!",
+  "error": "",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 251
+  },
+  "time": "2026-12-23 04:00:50 PST"
+}

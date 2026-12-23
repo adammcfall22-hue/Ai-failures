@@ -13,6 +13,7 @@ A catalog of AI, LLM and agent failure modes, organized by Adam McFall's Master 
 - [SCHEMA.md](SCHEMA.md): every column of `catalog.csv`, `domain_index.csv` and `aliases.csv`, with how often it is filled and cautions ([schema.json](schema.json), [schema.csv](schema.csv)).
 - [views/README.md](views/README.md): saved filters, including **evidence-backed only** ([views/evidence_backed.csv](views/evidence_backed.csv)).
 - [CATALOG_REPORT.md](CATALOG_REPORT.md): generated summary counts by status, kind, evidence class and domain ([catalog_report.json](catalog_report.json)).
+- [CASUAL_REFERENCE_GUIDE.md](CASUAL_REFERENCE_GUIDE.md): a short, plain-language cheat sheet for the catalog (added 2026-12-23).
 
 ## How much to trust a row
 

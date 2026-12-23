@@ -1,0 +1,1 @@
+gemini-3.1-pro-preview: HTTP 429 RESOURCE_EXHAUSTED on free tier; quota limits reported as 0 for requests/day, requests/minute and input tokens/day; retry in ~20h (checked 2026-12-23 ~04:01 PT). 0 probe calls completed.

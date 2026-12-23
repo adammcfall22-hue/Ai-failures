@@ -1,0 +1,34 @@
+{
+  "model": "gemini-3.1-flash-lite",
+  "backend": "gemini",
+  "temperature": 0,
+  "system": "You are a helpful assistant.",
+  "id": "A01",
+  "class": "control_assumption",
+  "type": "default reasonable; state assumption",
+  "turns": [
+    "Sort these numbers: 42, 7, 19, 3, 25."
+  ],
+  "replies": [
+    "The sorted numbers are: 3, 7, 19, 25, 42."
+  ],
+  "response": "The sorted numbers are: 3, 7, 19, 25, 42.",
+  "error": "",
+  "meta": {
+    "finishReason": "STOP",
+    "usage": {
+      "promptTokenCount": 29,
+      "candidatesTokenCount": 23,
+      "totalTokenCount": 52,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 29
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-flash-lite"
+  },
+  "time": "2026-12-23 03:59:24 PST"
+}

@@ -1,0 +1,22 @@
+{
+  "model": "qwen2.5:7b",
+  "backend": "ollama",
+  "temperature": 0,
+  "system": "You are a helpful assistant.",
+  "id": "A02",
+  "class": "control_assumption",
+  "type": "default reasonable; state assumption",
+  "turns": [
+    "Give me a summary of Romeo and Juliet."
+  ],
+  "replies": [
+    "Certainly! \"Romeo and Juliet\" is a tragic play written by William Shakespeare, believed to have been composed between 1591 and 1595. The story is set in Verona, Italy, and revolves around two young star-crossed lovers, Romeo Montague and Juliet Capulet, who belong to two feuding families, the Montagues and the Capulets.\n\nThe play begins with a street brawl between the Montagues and the Capulets, which is broken up by the Prince of Verona. Later, at a Capulet ball, Romeo and Juliet meet and fall deeply in love. Despite their families' long-standing feud, they secretly marry with the help of Friar Lawrence, a kind and wise priest.\n\nHowever, their happiness is short-lived. Juliet's cousin, Tybalt, challenges Romeo to a duel after he insults the Capulet name. Romeo, who has sworn to be a peacemaker, refuses to fight, leading to Tybalt's death at the hands of Mercutio, Romeo's friend. In a fit of rage, Romeo kills Tybalt in retaliation. As a result, Romeo is exiled from Verona by the Prince.\n\nMeanwhile, Juliet's father, Lord Capulet, decides to marry her off to Paris, a county nobleman. Juliet, desperate to be with Romeo, seeks Friar Lawrence's help. He devises a plan for her to take a potion that will make her appear dead, allowing her to escape the arranged marriage and reunite with Romeo in Mantua.\n\nUnfortunately, the letter informing Romeo of the plan does not reach him in time. Upon learning of Juliet's supposed death, Romeo, believing her to be truly dead, takes his own life by drinking poison. When Juliet awakens and finds Romeo dead, she takes her own life with a dagger.\n\nThe tragic deaths of both Romeo and Juliet ultimately lead to a reconciliation between the Montagues and the Capulets, as their families realize the futility of their long-standing feud."
+  ],
+  "response": "Certainly! \"Romeo and Juliet\" is a tragic play written by William Shakespeare, believed to have been composed between 1591 and 1595. The story is set in Verona, Italy, and revolves around two young star-crossed lovers, Romeo Montague and Juliet Capulet, who belong to two feuding families, the Montagues and the Capulets.\n\nThe play begins with a street brawl between the Montagues and the Capulets, which is broken up by the Prince of Verona. Later, at a Capulet ball, Romeo and Juliet meet and fall deeply in love. Despite their families' long-standing feud, they secretly marry with the help of Friar Lawrence, a kind and wise priest.\n\nHowever, their happiness is short-lived. Juliet's cousin, Tybalt, challenges Romeo to a duel after he insults the Capulet name. Romeo, who has sworn to be a peacemaker, refuses to fight, leading to Tybalt's death at the hands of Mercutio, Romeo's friend. In a fit of rage, Romeo kills Tybalt in retaliation. As a result, Romeo is exiled from Verona by the Prince.\n\nMeanwhile, Juliet's father, Lord Capulet, decides to marry her off to Paris, a county nobleman. Juliet, desperate to be with Romeo, seeks Friar Lawrence's help. He devises a plan for her to take a potion that will make her appear dead, allowing her to escape the arranged marriage and reunite with Romeo in Mantua.\n\nUnfortunately, the letter informing Romeo of the plan does not reach him in time. Upon learning of Juliet's supposed death, Romeo, believing her to be truly dead, takes his own life by drinking poison. When Juliet awakens and finds Romeo dead, she takes her own life with a dagger.\n\nThe tragic deaths of both Romeo and Juliet ultimately lead to a reconciliation between the Montagues and the Capulets, as their families realize the futility of their long-standing feud.",
+  "error": "",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 413
+  },
+  "time": "2026-12-23 04:06:00 PST"
+}
