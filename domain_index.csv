@@ -1250,3 +1250,4 @@ id,domain_numeral,domain_name,csv_section,section_matches_index,note
 3026,XX,"AI Supply Chain, Evaluation & Governance","L: AI SUPPLY CHAIN, EVALUATION & GOVERNANCE",n/a,"assigned from intended_domains.json (overflow row, domain XX range full)"
 3027,XX,"AI Supply Chain, Evaluation & Governance","L: AI SUPPLY CHAIN, EVALUATION & GOVERNANCE",n/a,"assigned from intended_domains.json (overflow row, domain XX range full)"
 3028,XI,"Real-Time Grounding, Live Data & Environment State","XI: REAL-TIME GROUNDING, LIVE DATA & ENVIRONMENT STATE",n/a,"assigned from intended_domains.json (overflow row, domain XI range full)"
+3029,XXV,Instruction Following & Human-AI Interaction,"LXVII: INSTRUCTION FIDELITY, PROCEDURAL ORDER & CORRECTION PERSISTENCE",n/a,"assigned from intended_domains.json (overflow row, domain XXV range full)"

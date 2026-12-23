@@ -1,25 +1,25 @@
 {
   "generated_by": "build_summary.py",
-  "total_rows": 1251,
+  "total_rows": 1252,
   "headline": {
     "unreviewed": 695,
     "hypothesis_kind": 584,
     "hypotheses_incl_meta_failure": 586,
     "taxonomy_rows_not_failure_kind": 708,
-    "kind_failure": 543,
-    "evidence_backed_external_url": 466,
-    "evidence_backed_and_kind_failure": 455,
+    "kind_failure": 544,
+    "evidence_backed_external_url": 467,
+    "evidence_backed_and_kind_failure": 456,
     "local_probe_only": 28,
     "author_reviewed": 50
   },
   "status": {
     "unreviewed": 695,
-    "proposed": 506,
+    "proposed": 507,
     "range-judged": 32,
     "judged": 18
   },
   "kind": {
-    "failure": 543,
+    "failure": 544,
     "hypothesis": 584,
     "meta-failure": 2,
     "chain-step": 40,
@@ -30,13 +30,13 @@
     "absence-consequence": 1
   },
   "kind_category": {
-    "evidenced failure mode / example": 543,
+    "evidenced failure mode / example": 544,
     "hypothesis": 586,
     "requirement": 80,
     "definition / structural": 42
   },
   "evidence_class": {
-    "external-url": 466,
+    "external-url": 467,
     "local-probe-only": 28,
     "named-source-no-url": 4,
     "record-no-url": 58,
@@ -49,14 +49,14 @@
     "record-no-url": "source is empty, but the row is not unreviewed. Some of these rows describe an observation in example/epistemic without a link (for example the single-interaction audit rows 1503-1526); others have no example or epistemic text either.",
     "none": "source is empty and the row is unreviewed: a taxonomy entry with no evidence checked."
   },
-  "external_urls_total_in_source": 955,
+  "external_urls_total_in_source": 956,
   "rows_whose_source_also_links_this_repo": 182,
   "status_by_kind": {
     "judged | failure": 18,
     "proposed | absence-consequence": 1,
     "proposed | chain-step": 7,
     "proposed | countermeasure": 3,
-    "proposed | failure": 493,
+    "proposed | failure": 494,
     "proposed | meta-failure": 1,
     "proposed | open-question": 1,
     "range-judged | failure": 32,
@@ -70,7 +70,7 @@
   "evidence_class_by_kind": {
     "external-url | chain-step": 7,
     "external-url | countermeasure": 2,
-    "external-url | failure": 455,
+    "external-url | failure": 456,
     "external-url | meta-failure": 1,
     "external-url | open-question": 1,
     "local-probe-only | countermeasure": 1,
@@ -644,21 +644,21 @@
     },
     "XXV": {
       "name": "Instruction Following & Human-AI Interaction",
-      "rows": 30,
+      "rows": 31,
       "status": {
         "unreviewed": 3,
-        "proposed": 27,
+        "proposed": 28,
         "range-judged": 0,
         "judged": 0
       },
       "kind_category": {
-        "evidenced failure mode / example": 27,
+        "evidenced failure mode / example": 28,
         "hypothesis": 3,
         "requirement": 0,
         "definition / structural": 0
       },
       "evidence_class": {
-        "external-url": 3,
+        "external-url": 4,
         "local-probe-only": 2,
         "named-source-no-url": 0,
         "record-no-url": 22,

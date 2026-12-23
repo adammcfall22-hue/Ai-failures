@@ -8,17 +8,17 @@ Welcome! This guide is for anyone opening this repository for the first time. It
 
 ## 1. What this repository is (in 30 seconds)
 
-This is a **catalog of 1,251 ways that AI, large language model (LLM) and AI agent systems can fail**. It is released under **CC0 1.0**, which means it is in the public domain: anyone can use, copy, change and build on it freely.
+This is a **catalog of 1,252 ways that AI, large language model (LLM) and AI agent systems can fail**. It is released under **CC0 1.0**, which means it is in the public domain: anyone can use, copy, change and build on it freely.
 
 The catalog mixes two kinds of material, and knowing which is which matters:
 
-- **Documented failures.** **543** rows are evidenced failure modes or examples (`kind = failure`). They point to real incidents, research papers, benchmarks or disclosures. **466** of all rows cite at least one outside web source (an external, non-repo URL); the 462 include 451 of these `failure` rows plus 11 rows of other kinds.
+- **Documented failures.** **544** rows are evidenced failure modes or examples (`kind = failure`). They point to real incidents, research papers, benchmarks or disclosures. **467** of all rows cite at least one outside web source (an external, non-repo URL); the 462 include 451 of these `failure` rows plus 11 rows of other kinds.
 - **A broader map of ideas.** The other **712** rows are not documented incidents:
   - **586 hypotheses**: ways a system *could* fail, which have not yet been checked against outside evidence.
   - **80 requirements**: countermeasures, procedure steps and design principles the author says should be in place.
   - **42 definitions / structural entries**: parts of a failure chain, an open question, and one consequence of absence.
 
-So treat the catalog as a **map of failure modes with evidence attached where it exists**, not as a list of 1,251 incidents that have happened.
+So treat the catalog as a **map of failure modes with evidence attached where it exists**, not as a list of 1,252 incidents that have happened.
 
 ### A few words you will see
 
@@ -45,7 +45,7 @@ So treat the catalog as a **map of failure modes with evidence attached where it
 | Avoid double-counting overlapping entries | [`duplicate_clusters.csv`](duplicate_clusters.csv) |
 
 A few words on the less obvious ones:
-- **`aliases.csv`** lists the standard names people use elsewhere for each row (867 of the 1,251 rows have at least one). For example, searching "sycophancy" (an AI agreeing with or flattering the user instead of being accurate) finds rows such as `0309` *Sycophantic Agent Alignment*, `0451` *Sycophantic Boundary Decay*, `0458` *Sycophantic Fact Revision*, `1081` *Multimodal Sycophancy* and `1560` *Memory-Induced Sycophancy*. "Prompt injection" (sneaking instructions into an AI's input) finds `0681` *Indirect Prompt Injection* and `0460` *System Directive Subversion*, among others. "Hallucination" finds `0923` *Hallucination Infilling* and `0925` *Spurious Fact Synthesis*, among others.
+- **`aliases.csv`** lists the standard names people use elsewhere for each row (868 of the 1,252 rows have at least one). For example, searching "sycophancy" (an AI agreeing with or flattering the user instead of being accurate) finds rows such as `0309` *Sycophantic Agent Alignment*, `0451` *Sycophantic Boundary Decay*, `0458` *Sycophantic Fact Revision*, `1081` *Multimodal Sycophancy* and `1560` *Memory-Induced Sycophancy*. "Prompt injection" (sneaking instructions into an AI's input) finds `0681` *Indirect Prompt Injection* and `0460` *System Directive Subversion*, among others. "Hallucination" finds `0923` *Hallucination Infilling* and `0925` *Spurious Fact Synthesis*, among others.
 - **`domain_index.csv`** tells you which of the 28 topic areas (called **domains**, numbered I to XXVIII) each row belongs to.
 - **`duplicate_clusters.csv`** groups rows into 61 clusters (138 memberships across 133 distinct rows) that describe the same or closely related thing, so you don't count one problem twice.
 
@@ -57,7 +57,7 @@ A few words on the less obvious ones:
 
 | Column | What it tells you |
 |---|---|
-| `status` | How far the row has been checked. `unreviewed` (695 rows) = a taxonomy entry with no outside evidence checked. `proposed` (506) = backed by cited sources or local test runs, but not yet reviewed by the author. `range-judged` (32) = reviewed by the author as part of a group of related entries. `judged` (18) = individually reviewed by the author. |
+| `status` | How far the row has been checked. `unreviewed` (695 rows) = a taxonomy entry with no outside evidence checked. `proposed` (507) = backed by cited sources or local test runs, but not yet reviewed by the author. `range-judged` (32) = reviewed by the author as part of a group of related entries. `judged` (18) = individually reviewed by the author. |
 | `kind` | What type of entry it is: a failure, a hypothesis, a requirement or a structural entry (see section 1). |
 | `epistemic` | The evidence class and its caveats, such as "real-world", "paper-reported", a single source, a secondary account, or "not AI" for analogies from other kinds of automation. On rows imported from the author's original list, it also records that origin as `Provenance: Consolidated AI Failure Catalog (original list), item <N>`. |
 | `source` | **Outside evidence only**: links to incidents, papers, reports and so on. It never holds the catalog's own list or the author's list as evidence. It is empty on all 695 `unreviewed` rows. Some rows cite only local test runs stored in this repo; those are not outside URLs. |
@@ -164,7 +164,7 @@ Filter on `kind`:
 
 | You want... | Keep rows whose `kind` is | Rows |
 |---|---|---:|
-| Evidenced failure modes / examples | `failure` | 543 |
+| Evidenced failure modes / examples | `failure` | 544 |
 | Hypotheses | `hypothesis`, `meta-failure` | 586 (584 + 2) |
 | Requirements | `countermeasure`, `procedure-step`, `principle` | 80 (40 + 35 + 5) |
 | Definitions / structural entries | `chain-step`, `open-question`, `absence-consequence` | 42 (40 + 1 + 1) |

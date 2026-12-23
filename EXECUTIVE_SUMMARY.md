@@ -1,25 +1,25 @@
 # Executive Summary: Top Evidence-Backed AI and Agent Risks
 
-*Updated 2026-12-21. Built from `catalog.csv` (1,251 rows, 23 columns), `domain_index.csv`, `aliases.csv`, `duplicate_clusters.csv`, `README.md` and `research/`. Every count below is computed directly from those files; external URL counts strictly exclude self-referential links to `adammcfall22-hue/Ai-failures`.*
+*Updated 2026-12-21. Built from `catalog.csv` (1,252 rows, 23 columns), `domain_index.csv`, `aliases.csv`, `duplicate_clusters.csv`, `README.md` and `research/`. Every count below is computed directly from those files; external URL counts strictly exclude self-referential links to `adammcfall22-hue/Ai-failures`.*
 
-**Read this first.** Most of this catalog is still a taxonomy of ways AI systems *could* fail, not a record of failures that *have* happened: **695 of 1,251 rows (55.6%) are `unreviewed`** (all 695 have an empty `source` column so author-list provenance is never mistaken for outside evidence), while **556 rows (44.4%)** are `proposed`, `range-judged`, or `judged` — including **466 rows (37.3%)** citing an external non-repo URL in `source` and **28 rows (2.2%)** backed only by local repo probe runs. It is an overview, not standalone compliance evidence: before relying on any row, follow the checklist at the end.
+**Read this first.** Most of this catalog is still a taxonomy of ways AI systems *could* fail, not a record of failures that *have* happened: **695 of 1,252 rows (55.5%) are `unreviewed`** (all 695 have an empty `source` column so author-list provenance is never mistaken for outside evidence), while **557 rows (44.5%)** are `proposed`, `range-judged`, or `judged` — including **467 rows (37.3%)** citing an external non-repo URL in `source` and **28 rows (2.2%)** backed only by local repo probe runs. It is an overview, not standalone compliance evidence: before relying on any row, follow the checklist at the end.
 
 ## 1. At-a-glance snapshot
 
-| Measure | Count | Share of 1,251 |
+| Measure | Count | Share of 1,252 |
 |---|---:|---:|
-| Total rows | 1,251 | 100% |
-| **External-evidence rows** (not `unreviewed` **and** `source` has an external non-repo URL) | 466 | 37.3% |
+| Total rows | 1,252 | 100% |
+| **External-evidence rows** (not `unreviewed` **and** `source` has an external non-repo URL) | 467 | 37.3% |
 | Local-probe-only rows (`source` cites only internal repo probe runs, no external URL) | 28 | 2.2% |
-| Non-`unreviewed` rows total (`proposed` + `range-judged` + `judged`) | 556 | 44.4% |
+| Non-`unreviewed` rows total (`proposed` + `range-judged` + `judged`) | 557 | 44.5% |
 | `unreviewed` rows with any `source` entry | 0 | 0.0% |
 
 ### `status`
 
 | `status` | Rows | Share | Meaning (from `README.md`) |
 |---|---:|---:|---|
-| `unreviewed` | 695 | 55.6% | Taxonomy entry; no outside evidence checked (`source` empty; original-list provenance recorded in `epistemic`) |
-| `proposed` | 506 | 40.4% | Backed by cited external sources or local probe evidence; not yet individually reviewed by the author |
+| `unreviewed` | 695 | 55.5% | Taxonomy entry; no outside evidence checked (`source` empty; original-list provenance recorded in `epistemic`) |
+| `proposed` | 507 | 40.5% | Backed by cited external sources or local probe evidence; not yet individually reviewed by the author |
 | `range-judged` | 32 | 2.6% | Reviewed by the author as part of a range of related entries |
 | `judged` | 18 | 1.4% | Individually reviewed by the author |
 
