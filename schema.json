@@ -3,14 +3,14 @@
   "catalog_rows": 1252,
   "note": "Field meanings follow DOMAIN_BOUNDARIES.md section 2. Counts are computed from the live files. Most rows are taxonomy or hypothesis entries, not verified incidents.",
   "status_values": {
-    "unreviewed": 695,
-    "proposed": 507,
+    "unreviewed": 690,
+    "proposed": 512,
     "range-judged": 32,
     "judged": 18
   },
   "kind_values": {
-    "hypothesis": 584,
-    "failure": 544,
+    "hypothesis": 579,
+    "failure": 549,
     "open-question": 1,
     "absence-consequence": 1,
     "meta-failure": 2,
@@ -31,11 +31,11 @@
     "absence-consequence": "definition / structural"
   },
   "evidence_class_values": {
-    "external-url": 467,
+    "external-url": 472,
     "local-probe-only": 28,
     "named-source-no-url": 4,
     "record-no-url": 58,
-    "none": 695
+    "none": 690
   },
   "evidence_class_note": "evidence_class is not a catalog column. It is computed from source by catalog_reader_lib.py and appears in views/.",
   "fields": [
@@ -120,7 +120,7 @@
       "filled_rows": 1252,
       "total_rows": 1252,
       "filled_share": 1.0,
-      "observed_values": "unreviewed (695); proposed (507); range-judged (32); judged (18)",
+      "observed_values": "unreviewed (690); proposed (512); range-judged (32); judged (18)",
       "caution": "status is not evidence. proposed means added or promoted during research, not reviewed by the author. Only the author moves a row to range-judged or judged."
     },
     {
@@ -201,9 +201,9 @@
       "column": "example",
       "meaning": "The cited incident, study or observation, in prose.",
       "allowed_values": "Free text. Dated UPDATE YYYY-MM-DD: notes are appended, never overwritten.",
-      "filled_rows": 522,
+      "filled_rows": 527,
       "total_rows": 1252,
-      "filled_share": 0.4169,
+      "filled_share": 0.4209,
       "observed_values": "",
       "caution": "May describe a non-AI analogy or a single interaction; read epistemic for caveats."
     },
@@ -237,9 +237,9 @@
       "column": "related",
       "meaning": "Sibling or overlapping row ids.",
       "allowed_values": "Ids separated by ; (no spaces).",
-      "filled_rows": 530,
+      "filled_rows": 548,
       "total_rows": 1252,
-      "filled_share": 0.4233,
+      "filled_share": 0.4377,
       "observed_values": "",
       "caution": "Links are symmetric and deduplicated; a row never lists itself. Related does not mean duplicate."
     },
@@ -249,9 +249,9 @@
       "column": "source",
       "meaning": "Outside evidence only.",
       "allowed_values": "URLs and citations separated by ' ; '. May include dated UPDATE notes and local repo probe paths.",
-      "filled_rows": 499,
+      "filled_rows": 504,
       "total_rows": 1252,
-      "filled_share": 0.3986,
+      "filled_share": 0.4026,
       "observed_values": "",
       "caution": "Holds outside evidence only. Links to github.com/adammcfall22-hue/Ai-failures and paths inside this repo are not external evidence. The original list is never evidence. Empty on every unreviewed row."
     },
@@ -264,7 +264,7 @@
       "filled_rows": 1252,
       "total_rows": 1252,
       "filled_share": 1.0,
-      "observed_values": "hypothesis (584); failure (544); chain-step (40); countermeasure (40); procedure-step (35); principle (5); meta-failure (2); open-question (1); absence-consequence (1)",
+      "observed_values": "hypothesis (579); failure (549); chain-step (40); countermeasure (40); procedure-step (35); principle (5); meta-failure (2); open-question (1); absence-consequence (1)",
       "caution": "kind = failure is a category label, not proof: not every failure row cites an external URL. See kind_category in the views."
     },
     {
@@ -432,7 +432,7 @@
       "filled_rows": 1252,
       "total_rows": 1252,
       "filled_share": 1.0,
-      "observed_values": "unreviewed (695); proposed (507); range-judged (32); judged (18)",
+      "observed_values": "unreviewed (690); proposed (512); range-judged (32); judged (18)",
       "caution": "A copy; catalog.csv is authoritative."
     },
     {
@@ -444,7 +444,7 @@
       "filled_rows": 1252,
       "total_rows": 1252,
       "filled_share": 1.0,
-      "observed_values": "hypothesis (584); failure (544); chain-step (40); countermeasure (40); procedure-step (35); principle (5); meta-failure (2); open-question (1); absence-consequence (1)",
+      "observed_values": "hypothesis (579); failure (549); chain-step (40); countermeasure (40); procedure-step (35); principle (5); meta-failure (2); open-question (1); absence-consequence (1)",
       "caution": "A copy; catalog.csv is authoritative."
     },
     {

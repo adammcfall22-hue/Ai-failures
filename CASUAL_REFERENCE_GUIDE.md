@@ -12,7 +12,7 @@ It's a big list of ways AI systems can go wrong. There are **1,252 entries**, ea
 
 The main file is `catalog.csv`. Each row has a permanent 4-digit ID like `0681`, a title, and 23 columns of detail.
 
-One thing to know up front: **not every row is a documented incident.** Only about a third of the rows (467, or 37.3%) cite an outside source. Many of the rest are ideas about how a system *could* fail, still waiting to be checked. The `status` and `kind` columns tell you which is which (sections 3 and 5).
+One thing to know up front: **not every row is a documented incident.** Only about a third of the rows (472, or 37.7%) cite an outside source. Many of the rest are ideas about how a system *could* fail, still waiting to be checked. The `status` and `kind` columns tell you which is which (sections 3 and 5).
 
 The repo is public domain (CC0), so anyone can use it.
 
@@ -40,8 +40,8 @@ Heads-up: the `section` column in `catalog.csv` is **not** the same as a domain.
 
 | Status | Rows | In plain words |
 |---|---:|---|
-| `unreviewed` | 695 | "Nobody has checked this against outside evidence yet." It's an entry from the author's working lists. Treat it as an idea, not a fact. |
-| `proposed` | 507 | "Evidence has been attached (usually outside sources, sometimes local test runs), but the author hasn't signed off on it." |
+| `unreviewed` | 690 | "Nobody has checked this against outside evidence yet." It's an entry from the author's working lists. Treat it as an idea, not a fact. |
+| `proposed` | 512 | "Evidence has been attached (usually outside sources, sometimes local test runs), but the author hasn't signed off on it." |
 | `range-judged` | 32 | "The author reviewed this as part of a group of related entries." |
 | `judged` | 18 | "The author reviewed this one individually." |
 
@@ -53,8 +53,8 @@ Only the author moves a row to `range-judged` or `judged`.
 
 | Kind | Rows | In plain words |
 |---|---:|---|
-| `failure` | 544 | A failure mode with documented incidents, papers, reports or test examples behind it. |
-| `hypothesis` | 584 | A way a system *could* fail. No outside evidence attached yet. |
+| `failure` | 549 | A failure mode with documented incidents, papers, reports or test examples behind it. |
+| `hypothesis` | 579 | A way a system *could* fail. No outside evidence attached yet. |
 | `meta-failure` | 2 | A hypothesis about failing to recognise or handle failures properly. |
 | `chain-step` | 40 | One step in the author's "central failure chain" (`2881`–`2920`). It describes a stage, not an incident. |
 | `countermeasure` | 40 | A safeguard the author says should be in place, e.g. `2927` *Preserve unresolved contradictions*. |
@@ -63,7 +63,7 @@ Only the author moves a row to `range-judged` or `judged`.
 | `open-question` | 1 | An open technical question (`1547`). |
 | `absence-consequence` | 1 | Something that follows from a missing piece of design (`1564`). |
 
-Quick grouping: **544** evidenced failures, **586** hypotheses (584 + 2), **80** safeguards and rules (40 + 35 + 5), and **42** structural or definitional entries (40 + 1 + 1).
+Quick grouping: **549** evidenced failures, **581** hypotheses (579 + 2), **80** safeguards and rules (40 + 35 + 5), and **42** structural or definitional entries (40 + 1 + 1).
 
 A tip: filter on both. A `proposed` row isn't always a failure. 13 `proposed` rows are chain steps, safeguards or other non-failure kinds.
 
@@ -117,7 +117,7 @@ The short version: **only outside sources count as outside evidence.**
 - **Links back to this repo don't count either.** A link to `github.com/adammcfall22-hue/Ai-failures` just points at the catalog's own notes or test runs. Local test-run records can support a row, but they aren't counted as external URLs.
 - `epistemic` holds the caveats: whether it's a real-world incident or a lab study, whether there's only one source, whether it's a non-AI analogy, or whether it's a lawsuit allegation rather than a finding. `WEAK:` means thin evidence.
 
-Right now **467 of 1,252 rows (37.3%)** have at least one outside link. Another **32** rows have something in `source` but no outside link (local test records, repo-only links, or citations without a URL). All 695 `unreviewed` rows have an empty `source`.
+Right now **472 of 1,252 rows (37.7%)** have at least one outside link. Another **32** rows have something in `source` but no outside link (local test records, repo-only links, or citations without a URL). All 690 `unreviewed` rows have an empty `source`.
 
 One more trap: the `result` column is reserved for the author's own toy-model ("Oto") test runs. It's filled on only 7 rows. Don't read it as a research finding.
 

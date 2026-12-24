@@ -2,25 +2,25 @@
   "generated_by": "build_summary.py",
   "total_rows": 1252,
   "headline": {
-    "unreviewed": 695,
-    "hypothesis_kind": 584,
-    "hypotheses_incl_meta_failure": 586,
-    "taxonomy_rows_not_failure_kind": 708,
-    "kind_failure": 544,
-    "evidence_backed_external_url": 467,
-    "evidence_backed_and_kind_failure": 456,
+    "unreviewed": 690,
+    "hypothesis_kind": 579,
+    "hypotheses_incl_meta_failure": 581,
+    "taxonomy_rows_not_failure_kind": 703,
+    "kind_failure": 549,
+    "evidence_backed_external_url": 472,
+    "evidence_backed_and_kind_failure": 461,
     "local_probe_only": 28,
     "author_reviewed": 50
   },
   "status": {
-    "unreviewed": 695,
-    "proposed": 507,
+    "unreviewed": 690,
+    "proposed": 512,
     "range-judged": 32,
     "judged": 18
   },
   "kind": {
-    "failure": 544,
-    "hypothesis": 584,
+    "failure": 549,
+    "hypothesis": 579,
     "meta-failure": 2,
     "chain-step": 40,
     "countermeasure": 40,
@@ -30,17 +30,17 @@
     "absence-consequence": 1
   },
   "kind_category": {
-    "evidenced failure mode / example": 544,
-    "hypothesis": 586,
+    "evidenced failure mode / example": 549,
+    "hypothesis": 581,
     "requirement": 80,
     "definition / structural": 42
   },
   "evidence_class": {
-    "external-url": 467,
+    "external-url": 472,
     "local-probe-only": 28,
     "named-source-no-url": 4,
     "record-no-url": 58,
-    "none": 695
+    "none": 690
   },
   "evidence_class_definitions": {
     "external-url": "source cites at least one external (non-repo) URL. This is the \"evidence-backed\" class.",
@@ -49,20 +49,20 @@
     "record-no-url": "source is empty, but the row is not unreviewed. Some of these rows describe an observation in example/epistemic without a link (for example the single-interaction audit rows 1503-1526); others have no example or epistemic text either.",
     "none": "source is empty and the row is unreviewed: a taxonomy entry with no evidence checked."
   },
-  "external_urls_total_in_source": 956,
+  "external_urls_total_in_source": 964,
   "rows_whose_source_also_links_this_repo": 182,
   "status_by_kind": {
     "judged | failure": 18,
     "proposed | absence-consequence": 1,
     "proposed | chain-step": 7,
     "proposed | countermeasure": 3,
-    "proposed | failure": 494,
+    "proposed | failure": 499,
     "proposed | meta-failure": 1,
     "proposed | open-question": 1,
     "range-judged | failure": 32,
     "unreviewed | chain-step": 33,
     "unreviewed | countermeasure": 37,
-    "unreviewed | hypothesis": 584,
+    "unreviewed | hypothesis": 579,
     "unreviewed | meta-failure": 1,
     "unreviewed | principle": 5,
     "unreviewed | procedure-step": 35
@@ -70,7 +70,7 @@
   "evidence_class_by_kind": {
     "external-url | chain-step": 7,
     "external-url | countermeasure": 2,
-    "external-url | failure": 456,
+    "external-url | failure": 461,
     "external-url | meta-failure": 1,
     "external-url | open-question": 1,
     "local-probe-only | countermeasure": 1,
@@ -78,7 +78,7 @@
     "named-source-no-url | failure": 4,
     "none | chain-step": 33,
     "none | countermeasure": 37,
-    "none | hypothesis": 584,
+    "none | hypothesis": 579,
     "none | meta-failure": 1,
     "none | principle": 5,
     "none | procedure-step": 35,
@@ -600,23 +600,23 @@
       "name": "Creative Writing, Style & Mode Collapse",
       "rows": 69,
       "status": {
-        "unreviewed": 65,
-        "proposed": 4,
+        "unreviewed": 60,
+        "proposed": 9,
         "range-judged": 0,
         "judged": 0
       },
       "kind_category": {
-        "evidenced failure mode / example": 4,
-        "hypothesis": 65,
+        "evidenced failure mode / example": 9,
+        "hypothesis": 60,
         "requirement": 0,
         "definition / structural": 0
       },
       "evidence_class": {
-        "external-url": 4,
+        "external-url": 9,
         "local-probe-only": 0,
         "named-source-no-url": 0,
         "record-no-url": 0,
-        "none": 65
+        "none": 60
       }
     },
     "XXIV": {

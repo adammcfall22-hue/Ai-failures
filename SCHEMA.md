@@ -51,8 +51,8 @@ UTF-8, CRLF line endings, ids unique and ascending.
 
 | Value | Rows | Meaning |
 |---|---:|---|
-| `unreviewed` | 695 | Taxonomy entry (id, section, title, description) from the author's working lists. No evidence checked. |
-| `proposed` | 506 | Added or promoted during research. Not yet reviewed by the author. |
+| `unreviewed` | 690 | Taxonomy entry (id, section, title, description) from the author's working lists. No evidence checked. |
+| `proposed` | 512 | Added or promoted during research. Not yet reviewed by the author. |
 | `range-judged` | 32 | Reviewed by the author as part of a range of related entries. |
 | `judged` | 18 | Individually reviewed by the author. |
 
@@ -60,8 +60,8 @@ UTF-8, CRLF line endings, ids unique and ascending.
 
 | Category | `kind` | Rows |
 |---|---|---:|
-| Evidenced failure mode / example | `failure` | 544 |
-| Hypothesis | `hypothesis` | 584 |
+| Evidenced failure mode / example | `failure` | 549 |
+| Hypothesis | `hypothesis` | 579 |
 | Hypothesis | `meta-failure` | 2 |
 | Requirement | `countermeasure` | 40 |
 | Requirement | `procedure-step` | 35 |
@@ -70,7 +70,7 @@ UTF-8, CRLF line endings, ids unique and ascending.
 | Definition / structural | `open-question` | 1 |
 | Definition / structural | `absence-consequence` | 1 |
 
-`kind = failure` is a category, not proof: 544 rows have it, but only 456 of them cite an external URL.
+`kind = failure` is a category, not proof: 549 rows have it, but only 461 of them cite an external URL.
 
 ### Evidence class (computed, not a column)
 
@@ -78,11 +78,11 @@ The views add an `evidence_class` computed from `source`. See [views/README.md](
 
 | `evidence_class` | Rows |
 |---|---:|
-| `external-url` (evidence-backed) | 467 |
+| `external-url` (evidence-backed) | 472 |
 | `local-probe-only` | 28 |
 | `named-source-no-url` | 4 |
 | `record-no-url` | 58 |
-| `none` | 695 |
+| `none` | 690 |
 
 ## `domain_index.csv`: domain of every row
 
@@ -120,8 +120,8 @@ The views add an `evidence_class` computed from `source`. See [views/README.md](
 ## Differences from existing docs (noted, not changed)
 
 - DOMAIN_BOUNDARIES.md 2.1 says `testable` is `yes` on 16 rows. The live file has `yes` on 20 rows: the 7 Oto rows plus 13 newer rows `3016`-`3028`. An earlier version of the catalog (1,247 rows, commit `1457eb5` on 2026-12-21) did have 16.
-- DOMAIN_BOUNDARIES.md 2.2 says of `unreviewed` rows: "All 699 currently have an empty `source`". The `unreviewed` count in the same table is 695, and all 695 do have an empty `source`. 699 looks like a leftover from an earlier count.
+- DOMAIN_BOUNDARIES.md 2.2 says of `unreviewed` rows: "All 699 currently have an empty `source`". The `unreviewed` count in the same table is 690, and all 690 do have an empty `source`. 699 looks like a leftover from an earlier count.
 - DOMAIN_BOUNDARIES.md 2.4 lists `duplicate_clusters.csv` as 15 `exact_duplicate`, 23 `near_duplicate`, 23 `related_subcase`. The live file has 14, 23 and 24, because cluster C08 (`1005`, `1396`) was reclassified from `exact_duplicate` to `related_subcase` on 2026-12-21.
-- BEGINNERS_GUIDE.md section 1 says "**466** of all rows cite at least one outside web source ...; the 462 include 451 of these `failure` rows plus 11 rows of other kinds." The 466 was right when written; "the 462" is a leftover, and the live split is now 456 `failure` rows plus 11 of other kinds (467 evidence-backed rows).
+- BEGINNERS_GUIDE.md section 1 quoted "the 462 include 451 of these `failure` rows plus 11 rows of other kinds", where "the 462" was a leftover from an earlier count. The 2026-12-23 Domain XXIII promotion refresh corrected that sentence to the live split: 461 `failure` rows plus 11 of other kinds (472 evidence-backed rows).
 - README.md and DOMAIN_BOUNDARIES.md describe `generator`, `locus`, `testable`, `target`, `probe`, `date` and `acceptance_test` as Oto experiment fields. That is true for most filled cells, but newer rows also use them: 9 rows added 2026-12-21 put a research-pass name in `generator` and a boundary in `locus`, and rows `3016`-`3028` fill `testable`, `target` and `probe`.
 - The single-letter codes in `generator` (A, E, O) and `locus` (S, W, V, X) are not explained anywhere in the repository docs.
