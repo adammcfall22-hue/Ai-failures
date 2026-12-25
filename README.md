@@ -195,7 +195,7 @@ Ids follow the Master Domain Index (`master_domain_index.md`). Domain I is 0001�
 
 ## 2026-12-21 update (Unreviewed-row review batch)
 - Promoted 15 evidenced `unreviewed` rows to `proposed` `failure` with verified external sources: `0157`, `1005`, `1086`, `1087`, `1089`, `1091`, `1092`, `1094`, `1096`, `1098`, `1103`, `1104`, `1105`, `1190`, `1327`. Kept `1095`, `1099`, `1102` and `1181` `unreviewed`; `1102` stays distinct from `0159`/`1410`. `1005` and `1396` are not exact copies and stay separate rows, with scope notes: `1005` is the general cache-invalidation category and `1396` the in-memory case (`1396` remains `unreviewed`).
-- Across **1,251** rows: **695 `unreviewed` (55.6%)**, **506 `proposed` (40.4%)**, **32 `range-judged` (2.6%)**, **18 `judged` (1.4%)**; **466 (37.3%)** cite an external non-repo URL.
+- Across **1,251** rows: **703 `unreviewed` (56.2%)**, **498 `proposed` (39.8%)**, **32 `range-judged` (2.6%)**, **18 `judged` (1.4%)**; **458 (36.6%)** cite an external non-repo URL.
 
 ## 2026-12-21 update (Unreviewed-row review batch 2: Domain XXVI)
 - Promoted 2 evidenced `unreviewed` `hypothesis` rows to `proposed` `failure` with verified external sources: `2812` Multiple individually correct inferences producing a false global conclusion, and `2820` Tool composition creating capabilities absent from individual tools (caveat noted: both works frame composition as a security risk). Added symmetric `related` links for two partial-fit rows, which stay `unreviewed` `hypothesis`: `2841` ↔ `2840`, `2841` ↔ `2892`; `2844` ↔ `2901`, `2844` ↔ `2902`. Left `unreviewed`: `2473`, `2477`, `2478`, `2479`, `2485`, `2664`, `2665`, `2666`, `2667`, `2668`, `2670`, `2821`, `2827`, `2837`, `2847`, `2851`. `result` untouched.
