@@ -213,9 +213,9 @@
       "column": "epistemic",
       "meaning": "Evidence class, caveats, and original-list provenance.",
       "allowed_values": "Free text. Classes include real-world, paper-reported / research evidence, benchmark-measured, company-disclosed, observed-in-record, derived-from-design. WEAK: marks thin evidence.",
-      "filled_rows": 885,
+      "filled_rows": 912,
       "total_rows": 1252,
-      "filled_share": 0.7069,
+      "filled_share": 0.7284,
       "observed_values": "",
       "caution": "May hold provenance notes such as 'Provenance: Consolidated AI Failure Catalog (original list), item N'. That is where the row came from, not evidence."
     },
