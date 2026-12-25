@@ -1163,3 +1163,11 @@ Audit trail: `research/external_db_audit_2026-12-21/` (`audit_report_2026-12-21.
 - Exact primary-row agreement: A vs B 25/30 (83.3%, Cohen's κ = 0.819); A vs C 21/30 (70.0%, κ = 0.679); B vs C 24/30 (80.0%, κ = 0.785); three-way unanimous 21/30 (70.0%, Fleiss' κ = 0.760); at least two of three agreed on 28/30. Exact primary-domain agreement: A vs B 27/30 (κ = 0.850); A vs C 25/30 (κ = 0.750); B vs C 27/30 (κ = 0.855); three-way unanimous 25/30 (Fleiss' κ = 0.818).
 - Concentration caveat: each rater used 17, 17 and 20 unique primary rows. Six broad rows (`0923`, `0925`, `3022`, `1614`, `1332`, `1532`) absorbed 19/30 assignments for A and B and 16/30 for C. Primary assignments were mostly `proposed` (26, 27 and 27 of 30). A and B each labeled 20/30 fits partial; C labeled 28/30 exact.
 - `catalog.csv` was not changed. Live counts unchanged across 1,252 rows: 690 `unreviewed`, 512 `proposed`, 32 `range-judged`, 18 `judged`; 472 cite an external non-repo URL.
+
+
+## 2026-12-25 update (Joint-ITQ general failure mechanisms)
+
+- Added 14 rows, `3030`–`3043`. `3030` (A), `3031` (D), and `3042` (U) are `proposed` `failure` rows with verified external URLs in `source`. The other 11 general mechanisms are `unreviewed` `hypothesis` rows with empty `source`. The 8 app-specific bugs were left out.
+- Appended symmetric `related` links on 41 existing rows. No other column on those rows changed.
+- Sidecars: `intended_domains.json`, `domain_index.csv` (1,266 rows, 0 disagreements), `aliases.csv`. Regenerated `views/`, `schema.csv`, `schema.json`, `CATALOG_REPORT.md`, and `catalog_report.json`.
+- Live counts: 1,266 rows; 701 `unreviewed`; 515 `proposed`; 32 `range-judged`; 18 `judged`; 475 rows cite an external non-repo URL.

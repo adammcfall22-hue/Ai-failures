@@ -1,11 +1,11 @@
 view,rows,definition
-evidence_backed.csv,472,Evidence-backed: source cites at least one external (non-repo) URL
-evidence_backed_failures.csv,461,Evidence-backed failure modes: evidence-backed AND kind = failure
+evidence_backed.csv,475,Evidence-backed: source cites at least one external (non-repo) URL
+evidence_backed_failures.csv,464,Evidence-backed failure modes: evidence-backed AND kind = failure
 evidence_backed_other_kinds.csv,11,"Evidence-backed rows whose kind is not failure (requirements, chain steps, etc.)"
 local_probe_backed.csv,28,Local-probe-backed only: source points only to test runs in this repo; NOT external evidence
 no_external_url_other.csv,62,"Not unreviewed, but no external URL and no repo probe: named sources without a link, or records without a link"
-hypotheses.csv,581,Hypotheses: kind = hypothesis or meta-failure
+hypotheses.csv,592,Hypotheses: kind = hypothesis or meta-failure
 requirements_and_definitions.csv,122,"Requirements and definitions: kind = countermeasure, procedure-step, principle, chain-step, open-question or absence-consequence"
-unreviewed.csv,690,Unreviewed taxonomy rows: status = unreviewed
+unreviewed.csv,701,Unreviewed taxonomy rows: status = unreviewed
 author_reviewed.csv,50,Reviewed by the author: status = range-judged or judged
-all_rows_evidence_class.csv,1252,"All rows, with evidence_class filled in; filter this file on evidence_class, kind or status"
+all_rows_evidence_class.csv,1266,"All rows, with evidence_class filled in; filter this file on evidence_class, kind or status"

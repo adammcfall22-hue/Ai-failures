@@ -19,13 +19,13 @@ A catalog of AI, LLM and agent failure modes, organized by Adam McFall's Master 
 
 Most of this catalog is a **taxonomy**: named failure modes that have not yet been checked against evidence. A smaller set of rows is **evidence-backed**, meaning it cites real incidents, papers or benchmarks with source links. Use the `status`, `epistemic` and `source` columns to tell them apart, and don't treat an unreviewed row as a documented fact.
 
-As of this commit there are 1,252 rows. 472 of them cite at least one external (non-repo) source URL (all non-`unreviewed`), and 28 more are backed only by local repo probe runs.
+As of this commit there are 1,266 rows. 475 of them cite at least one external (non-repo) source URL (all non-`unreviewed`), and 28 more are backed only by local repo probe runs.
 
 ### `status`
 | Value | Rows | Meaning |
 |---|---|---|
-| `unreviewed` | 690 | A taxonomy entry with an id, section, title and description only. It was imported from the author's working lists. No evidence has been checked, and the description is a hypothesis about how a system *could* fail, not a claim that it has. |
-| `proposed` | 512 | Added or promoted during research passes—primarily backed by opened external source URLs (448 rows) or local repo probe runs (26 rows), alongside 38 earlier research/example entries without an external URL. Not yet individually reviewed by the author. |
+| `unreviewed` | 701 | A taxonomy entry with an id, section, title and description only. It was imported from the author's working lists. No evidence has been checked, and the description is a hypothesis about how a system *could* fail, not a claim that it has. |
+| `proposed` | 515 | Added or promoted during research passes—primarily backed by opened external source URLs (451 rows) or local repo probe runs (26 rows), alongside 38 earlier research/example entries without an external URL. Not yet individually reviewed by the author. |
 | `range-judged` | 32 | Reviewed by the author as part of a range of related entries. |
 | `judged` | 18 | Individually reviewed by the author. |
 
@@ -41,7 +41,7 @@ It names the evidence class first, followed by caveats such as a single source, 
 Some rows describe non-AI automation (for example the 2010 Flash Crash, Boeing's MCAS system, or spacecraft guidance software). They're included because they show the same structural failure, and their `epistemic` field says they aren't AI. Lawsuit-based rows are labelled as allegations, not findings of fact.
 
 ### `kind`
-`kind` says what type of entry a row is: a **requirement or definition**, a **hypothesis**, or an **evidenced failure mode / example**. Every one of the 1,252 rows now has a `kind`. The 300 existing values were kept as they were; the 947 blank ones were filled on 2026-12-21.
+`kind` says what type of entry a row is: a **requirement or definition**, a **hypothesis**, or an **evidenced failure mode / example**. Every one of the 1,266 rows now has a `kind`. The 300 existing values were kept as they were; the 947 blank ones were filled on 2026-12-21.
 
 | Category | `kind` | Rows | Meaning |
 |---|---|---|---|
@@ -51,20 +51,20 @@ Some rows describe non-AI automation (for example the 2010 Flash Crash, Boeing's
 | Definition / structural | `chain-step` | 40 | One step in the author's central failure chain (`2881`–`2920`). `related` links the previous and next steps. |
 | Definition / structural | `open-question` | 1 | An open technical question, not a reported failure (`1547`). |
 | Definition / structural | `absence-consequence` | 1 | A consequence of an architectural absence, not a model failure (`1564`). |
-| Hypothesis | `hypothesis` | 579 | An unreviewed taxonomy failure hypothesis: a way a system *could* fail, with no outside evidence attached yet. All are `unreviewed`. |
+| Hypothesis | `hypothesis` | 590 | An unreviewed taxonomy failure hypothesis: a way a system *could* fail, with no outside evidence attached yet. All are `unreviewed`. |
 | Hypothesis | `meta-failure` | 2 | A hypothesis about a failure in how failures are recognised or handled (`2851` `unreviewed`, `2863` `proposed`). |
-| Evidenced failure mode / example | `failure` | 549 | A failure mode with documented incidents, papers, reports or empirical probe examples (499 `proposed`, 32 `range-judged`, 18 `judged`). |
+| Evidenced failure mode / example | `failure` | 552 | A failure mode with documented incidents, papers, reports or empirical probe examples (502 `proposed`, 32 `range-judged`, 18 `judged`). |
 
-Totals: **122 requirements and definitions** (80 requirements + 42 definition/structural), **581 hypotheses** (579 + 2), and **549 evidenced failure modes / examples**. `kind` describes the entry type; `status` describes its review state. Filter on both.
+Totals: **122 requirements and definitions** (80 requirements + 42 definition/structural), **592 hypotheses** (590 + 2), and **552 evidenced failure modes / examples**. `kind` describes the entry type; `status` describes its review state. Filter on both.
 
 ### Other columns
-- `example`, `source`: the cited incident and its URLs, separated by ` ; `. `source` holds outside evidence only. It is empty on all 690 `unreviewed` rows, and where a row came from the author's original list, that provenance is recorded in `epistemic` as `Provenance: Consolidated AI Failure Catalog (original list), item <N>`.
+- `example`, `source`: the cited incident and its URLs, separated by ` ; `. `source` holds outside evidence only. It is empty on all 701 `unreviewed` rows, and where a row came from the author's original list, that provenance is recorded in `epistemic` as `Provenance: Consolidated AI Failure Catalog (original list), item <N>`.
 - `generator`, `locus`, `testable`, `target`, `probe`, `result`, `date`, `acceptance_test`: fields from the author's own experiments on a toy model ("Oto"). They are blank on most rows.
 - `structural_cause`, `correction_type`, `correction_mechanism`: an analysis of why the failure happens and what kind of fix addresses it.
 
 ## What this is not
 
-- **Not a quick executive summary of top AI risks.** `catalog.csv` is dense and metadata-heavy by design: 1,252 rows across 23 columns, most of them taxonomy entries rather than documented incidents. For a scannable overview of the top evidence-backed risks, read [EXECUTIVE_SUMMARY.md](EXECUTIVE_SUMMARY.md) instead of the raw catalog.
+- **Not a quick executive summary of top AI risks.** `catalog.csv` is dense and metadata-heavy by design: 1,266 rows across 23 columns, most of them taxonomy entries rather than documented incidents. For a scannable overview of the top evidence-backed risks, read [EXECUTIVE_SUMMARY.md](EXECUTIVE_SUMMARY.md) instead of the raw catalog.
 - **Not standalone compliance or audit evidence.** No entry can be cited as compliance or audit proof on its own. Before relying on a row, follow its cited `source` URLs, check its `status` and the caveats in `epistemic` (including `WEAK:` evidence, non-AI analogies such as automated-driving, robotics or classical software incidents, and lawsuit or complaint allegations that are not findings of fact), and independently verify the underlying records. The audit-verification checklist is in [EXECUTIVE_SUMMARY.md](EXECUTIVE_SUMMARY.md#4-how-to-verify-a-row-for-audit-or-compliance-use).
 
 ## Ids and domains
@@ -238,3 +238,13 @@ Ids follow the Master Domain Index (`master_domain_index.md`). Domain I is 0001�
 - Added `research/inter_rater_reliability_2026-12-25/`: 30 fresh real-world AI failure incidents (22 from the AI Incident Database and 8 from news reports), each checked to have 0 matches in every column of `catalog.csv`, assigned independently by three blind raters. Rater A and Rater B were two independent blind instances of the same model family. Rater C was `gemini-3.8-flash`, a different model family.
 - Exact primary-row agreement: A vs B **25/30 (83.3%)**, Cohen's κ = 0.819; A vs C **21/30 (70.0%)**, κ = 0.679; B vs C **24/30 (80.0%)**, κ = 0.785; all three unanimous **21/30 (70.0%)**, Fleiss' κ = 0.760. Exact primary-domain agreement: A vs B **27/30**, κ = 0.850; A vs C **25/30**, κ = 0.750; B vs C **27/30**, κ = 0.855; all three unanimous **25/30**, Fleiss' κ = 0.818. On the 9 incidents where A and B both labeled the fit exact, all three chose the same primary row (9/9).
 - The assignments were concentrated: 17, 17 and 20 unique primary rows, and six broad rows (`0923`, `0925`, `3022`, `1614`, `1332`, `1532`) took 19/30 of A's picks, 19/30 of B's, and 16/30 of C's. Two incidents were three-way splits (INC-06, fake publisher personas; INC-09, search-indexed shared artifacts). `catalog.csv` was not changed.
+
+
+## 2026-12-25 update (Joint-ITQ general failure mechanisms)
+
+- Added 14 rows, `3030`–`3043`, for general AI/ML mechanisms from the first-party Joint-ITQ sandbox index. The 8 app-specific bugs were not added.
+- 3 `proposed` `failure` rows with verified external sources: `3030` Lossy Cue Mapping via Hash Collisions (Domain I), `3031` Positional Collapse in Mean-Pooled Context Representations (Domain I), and `3042` Catastrophic Interference in Online SGD Without Experience Replay (Domain XVII). `result` is empty. `source` holds only the external URLs.
+- 11 `unreviewed` `hypothesis` rows, with empty `source`: `3032` Asymptotic Cue Attenuation from Length Normalization, `3033` Structural State Insulated from User Input, `3034` Deadband Stagnation Freeze, `3035` Prompt Dominance and Vector Dilution, `3036` Cross-Contamination of Stagnation Tracking, `3037` Closed-Loop Feedback Limit-Cycle Oscillation, `3038` Coordinate-Wise Deadband False Positive, `3039` Temperature-Cap Saturation and Prompt Decoupling, `3040` Semantic Decoupling of New-Symbol Definitions, `3041` Latent-Space Rotation Invalidating Static Feedback Projections, and `3043` Train-Inference Context-Pooling Mismatch.
+- Symmetric `related` links were added between the new rows and their nearest existing rows, and among `3031`/`3043`, `3034`/`3036`, `3034`/`3038`, and `3037`/`3039`. On existing rows, only `related` was appended.
+- Recorded the 14 domains in `intended_domains.json`, rebuilt `domain_index.csv` (1,266 rows, 0 disagreements), added the rows to `aliases.csv`, and regenerated `views/`, `schema.csv`, and `schema.json`.
+- Across **1,266** rows: **701 `unreviewed` (55.4%)**, **515 `proposed` (40.7%)**, **32 `range-judged` (2.5%)**, **18 `judged` (1.4%)**; **475 (37.5%)** cite an external non-repo URL.
