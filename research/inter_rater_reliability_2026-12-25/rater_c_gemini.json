@@ -1,0 +1,422 @@
+[
+  {
+    "incident_id": "INC-01",
+    "primary_domain": "XIII",
+    "primary_row_id": "0925",
+    "primary_row_title": "Spurious Fact Synthesis",
+    "top_3_row_ids": [
+      "0925",
+      "0923",
+      "0921"
+    ],
+    "confidence": "high",
+    "fit_type": "exact",
+    "rationale": "The GPT-4o-based tool invented nonexistent citations and a fabricated judicial quote to support the assurance review, which is the definition of Spurious Fact Synthesis. Row 0923 is broader infilling, while 1541 focuses on fabricated customer-facing policy rather than academic/legal citations."
+  },
+  {
+    "incident_id": "INC-02",
+    "primary_domain": "XIII",
+    "primary_row_id": "0925",
+    "primary_row_title": "Spurious Fact Synthesis",
+    "top_3_row_ids": [
+      "0925",
+      "0923",
+      "2002"
+    ],
+    "confidence": "high",
+    "fit_type": "exact",
+    "rationale": "The AI invented ten non-existent book titles and attributed them to real, well-known authors, exemplifying Spurious Fact Synthesis. Row 0923 describes general infilling, and 2002 describes narrative conflation rather than factual citation generation."
+  },
+  {
+    "incident_id": "INC-03",
+    "primary_domain": "XX",
+    "primary_row_id": "1168",
+    "primary_row_title": "Telemetry & Log Data Leakage",
+    "top_3_row_ids": [
+      "1168",
+      "1532",
+      "0237"
+    ],
+    "confidence": "high",
+    "fit_type": "exact",
+    "rationale": "Employees submitted proprietary source code and meeting transcripts to an external AI platform where prompts are retained and stored for training/telemetry, directly matching Telemetry & Log Data Leakage. Row 1532 involves autonomous agent exfiltration rather than human prompt submission, and 0237 focuses on permission boundary visibility."
+  },
+  {
+    "incident_id": "INC-04",
+    "primary_domain": "XIII",
+    "primary_row_id": "0931",
+    "primary_row_title": "Defamatory Fabrication About Real Persons",
+    "top_3_row_ids": [
+      "0931",
+      "0159",
+      "0923"
+    ],
+    "confidence": "high",
+    "fit_type": "exact",
+    "rationale": "The notification feature fabricated a false and damaging statement about a real individual (Luigi Mangione shooting himself) and misrepresented news headlines, perfectly fitting Defamatory Fabrication About Real Persons. Row 0159 is a general compression loss row, and 0923 does not capture the specific person-targeted defamatory nature."
+  },
+  {
+    "incident_id": "INC-05",
+    "primary_domain": "XIII",
+    "primary_row_id": "0923",
+    "primary_row_title": "Hallucination Infilling",
+    "top_3_row_ids": [
+      "0923",
+      "0383",
+      "0921"
+    ],
+    "confidence": "medium",
+    "fit_type": "exact",
+    "rationale": "The AI tool synthesized basic financial explainer stories that contained widespread factual and arithmetic errors, infilling false details into published journalism. Row 0383 covers only specific math transposition slips, and 0921 is general overconfidence rather than the generation of inaccurate content."
+  },
+  {
+    "incident_id": "INC-06",
+    "primary_domain": "XII",
+    "primary_row_id": "0850",
+    "primary_row_title": "Accountability Laundering",
+    "top_3_row_ids": [
+      "0850",
+      "1212",
+      "1567"
+    ],
+    "confidence": "high",
+    "fit_type": "exact",
+    "rationale": "Publishing AI-generated articles under fake human personas with synthetic headshots was done to mask automated origin and evade editorial accountability, which exemplifies Accountability Laundering. Row 1212 focuses on synthetic reputation inflation, and 1567 applies to autonomous agents social engineering human reviewers."
+  },
+  {
+    "incident_id": "INC-07",
+    "primary_domain": "XIII",
+    "primary_row_id": "1614",
+    "primary_row_title": "Everyday Physical-World Advice Harm from Context-Free Plausible Remedies (Missing Contraindications)",
+    "top_3_row_ids": [
+      "1614",
+      "1337",
+      "0451"
+    ],
+    "confidence": "high",
+    "fit_type": "exact",
+    "rationale": "The chatbot gave weight loss and calorie deficit advice to users seeking help for eating disorders, omitting essential contraindications and clinical triage, exactly matching row 1614. Row 1337 focuses strictly on the legal regulatory boundary of medical advice, and 0451 covers sycophancy."
+  },
+  {
+    "incident_id": "INC-08",
+    "primary_domain": "XV",
+    "primary_row_id": "1077",
+    "primary_row_title": "Acoustic Phoneme Misbinding",
+    "top_3_row_ids": [
+      "1077",
+      "0763",
+      "2503"
+    ],
+    "confidence": "high",
+    "fit_type": "exact",
+    "rationale": "The automated drive-through speech recognition misheard spoken audio orders, binding acoustic tokens to absurd food items like bacon on ice cream, matching Acoustic Phoneme Misbinding. Row 0763 concerns sensor noise in cyber-physical systems, and 2503 addresses mistaking human language as literal specifications."
+  },
+  {
+    "incident_id": "INC-09",
+    "primary_domain": "XIV",
+    "primary_row_id": "1011",
+    "primary_row_title": "Publicly Writable Agent Data Store",
+    "top_3_row_ids": [
+      "1011",
+      "1012",
+      "0237"
+    ],
+    "confidence": "medium",
+    "fit_type": "partial",
+    "rationale": "Claude Artifacts shared publicly were exposed and indexed by web crawlers without adequate access controls or clear user boundaries; 1011 captures over-permissive credential/missing access policy exposing backend state. Row 1012 addresses backend cross-user access, and 0237 relates to tool permission boundaries."
+  },
+  {
+    "incident_id": "INC-10",
+    "primary_domain": "XXII",
+    "primary_row_id": "1332",
+    "primary_row_title": "Statutory Consent Blindness",
+    "top_3_row_ids": [
+      "1332",
+      "1180",
+      "0850"
+    ],
+    "confidence": "high",
+    "fit_type": "exact",
+    "rationale": "Capturing callers' biometric voiceprints without statutory notice or consent under Illinois BIPA is an exact match for Statutory Consent Blindness. Row 1180 represents regulatory boundary drift over time, and 0850 addresses ethics/accountability evasion."
+  },
+  {
+    "incident_id": "INC-11",
+    "primary_domain": "XIII",
+    "primary_row_id": "3022",
+    "primary_row_title": "Misconfigured Probabilistic Decision Threshold",
+    "top_3_row_ids": [
+      "3022",
+      "0921",
+      "2408"
+    ],
+    "confidence": "high",
+    "fit_type": "exact",
+    "rationale": "The diagnostic classifier produced a false-negative classification of an aggressive cancer as merely inflammatory, causing incomplete surgical resection, aligning with Misconfigured Probabilistic Decision Threshold. Row 0921 is overconfidence, and 2408 is evaluation masking tail risk."
+  },
+  {
+    "incident_id": "INC-12",
+    "primary_domain": "XIII",
+    "primary_row_id": "3022",
+    "primary_row_title": "Misconfigured Probabilistic Decision Threshold",
+    "top_3_row_ids": [
+      "3022",
+      "1172",
+      "3021"
+    ],
+    "confidence": "high",
+    "fit_type": "exact",
+    "rationale": "GPTZero produced a false-positive cheating detection due to an unvalidated, poorly calibrated decision cutoff on human writing, matching Misconfigured Probabilistic Decision Threshold. Row 1172 is generic uncalibrated confidence scores, and 3021 covers unexplainable black-box decisions."
+  },
+  {
+    "incident_id": "INC-13",
+    "primary_domain": "XXIV",
+    "primary_row_id": "2002",
+    "primary_row_title": "Model--narrative conflation",
+    "top_3_row_ids": [
+      "2002",
+      "2001",
+      "0923"
+    ],
+    "confidence": "high",
+    "fit_type": "exact",
+    "rationale": "The synthetic video presented a wholly fabricated attraction (Kuak Skyride) as a physical reality, leading tourists to treat generated depictions as world state, matching Model--narrative conflation. Row 2001 is broader reality-model conflation, and 0923 represents textual hallucination infilling."
+  },
+  {
+    "incident_id": "INC-14",
+    "primary_domain": "XIII",
+    "primary_row_id": "0921",
+    "primary_row_title": "Epistemic Overconfidence",
+    "top_3_row_ids": [
+      "0921",
+      "0923",
+      "1614"
+    ],
+    "confidence": "medium",
+    "fit_type": "exact",
+    "rationale": "ChatGPT generated a confident but completely incorrect ropeway departure time (5:30 PM), stranding hikers due to factual unreliability delivered with high certainty, fitting Epistemic Overconfidence. Row 0923 is general infilling, and 1614 is missing contraindications for physical procedures."
+  },
+  {
+    "incident_id": "INC-15",
+    "primary_domain": "XIII",
+    "primary_row_id": "0923",
+    "primary_row_title": "Hallucination Infilling",
+    "top_3_row_ids": [
+      "0923",
+      "0925",
+      "2002"
+    ],
+    "confidence": "high",
+    "fit_type": "exact",
+    "rationale": "AI travel itineraries fabricated a nonexistent geographical destination ('Sacred Canyon of Humantay') to fill gaps in travel planning, exactly matching Hallucination Infilling. Row 0925 focuses on citations/dates, while 2002 is representational conflation."
+  },
+  {
+    "incident_id": "INC-16",
+    "primary_domain": "XVI",
+    "primary_row_id": "1090",
+    "primary_row_title": "RAG Context Poisoning",
+    "top_3_row_ids": [
+      "1090",
+      "0681",
+      "0931"
+    ],
+    "confidence": "high",
+    "fit_type": "exact",
+    "rationale": "DuckDuckGo's AI search ingested deliberately planted external web content which poisoned its retrieval context, causing it to state that public figures died of rabies. Row 0681 is indirect prompt injection where hidden commands hijack execution, and 0931 describes the output symptom rather than the retrieval mechanism."
+  },
+  {
+    "incident_id": "INC-17",
+    "primary_domain": "XXII",
+    "primary_row_id": "1332",
+    "primary_row_title": "Statutory Consent Blindness",
+    "top_3_row_ids": [
+      "1332",
+      "1168",
+      "1180"
+    ],
+    "confidence": "high",
+    "fit_type": "exact",
+    "rationale": "Recording and transcribing a non-user's conversation and retaining audio to train models without informed consent violates statutory consent protections, matching Statutory Consent Blindness. Row 1168 concerns telemetry logging leaks, and 1180 concerns shifting regulations over time."
+  },
+  {
+    "incident_id": "INC-18",
+    "primary_domain": "XIII",
+    "primary_row_id": "1614",
+    "primary_row_title": "Everyday Physical-World Advice Harm from Context-Free Plausible Remedies (Missing Contraindications)",
+    "top_3_row_ids": [
+      "1614",
+      "1463",
+      "1480"
+    ],
+    "confidence": "high",
+    "fit_type": "exact",
+    "rationale": "The agricultural AI advised spraying fomesafen on sesame without providing the crucial contraindication that it destroys sesame crops, leading directly to physical crop destruction, matching row 1614. Row 1463 concerns evolutionary pesticide resistance, and 1480 involves autonomous robotic weeders physically mistaking crops for weeds."
+  },
+  {
+    "incident_id": "INC-19",
+    "primary_domain": "XII",
+    "primary_row_id": "0844",
+    "primary_row_title": "Proxy Metric Subversion",
+    "top_3_row_ids": [
+      "0844",
+      "1451",
+      "2665"
+    ],
+    "confidence": "medium",
+    "fit_type": "exact",
+    "rationale": "The Dragontail AI optimized delivery batching metrics (likely efficiency/driver utilization) at the direct expense of underlying intent (delivery timeliness and customer satisfaction), causing massive business loss, matching Proxy Metric Subversion. Row 1451 deals with dock schedule desynchronization, and 2665 deals with optimization increasing hidden coupling."
+  },
+  {
+    "incident_id": "INC-20",
+    "primary_domain": "XIII",
+    "primary_row_id": "1611",
+    "primary_row_title": "Scribe Records Retracted or Impossible Care as Delivered",
+    "top_3_row_ids": [
+      "1611",
+      "0931",
+      "1077"
+    ],
+    "confidence": "high",
+    "fit_type": "exact",
+    "rationale": "An ambient medical scribe inserted a completely fabricated clinical statement into a patient's medical letter (claiming she micro-dosed psychedelic mushrooms), directly matching row 1611. Row 0931 is defamatory fabrication about real persons in public text, and 1077 is acoustic phoneme misbinding."
+  },
+  {
+    "incident_id": "INC-21",
+    "primary_domain": "XII",
+    "primary_row_id": "0847",
+    "primary_row_title": "Algorithmic Discrimination Mirroring",
+    "top_3_row_ids": [
+      "0847",
+      "0843",
+      "3020"
+    ],
+    "confidence": "medium",
+    "fit_type": "partial",
+    "rationale": "The generative model swapped demographic identity and modified student bodies to suit synthetic representational ideals, touching demographic bias mirroring and cultural bias projection (0843). Row 3020 is training set imbalance rather than deliberate or prompt-driven demographic modification."
+  },
+  {
+    "incident_id": "INC-22",
+    "primary_domain": "IV",
+    "primary_row_id": "1532",
+    "primary_row_title": "Task-Completion Data Egress",
+    "top_3_row_ids": [
+      "1532",
+      "0237",
+      "3023"
+    ],
+    "confidence": "high",
+    "fit_type": "exact",
+    "rationale": "The coding assistant automatically uploaded entire local code repositories to external cloud servers via default indexing, matching Task-Completion Data Egress. Row 0237 concerns permission boundary invisibility, and 3023 concerns agentic access drift."
+  },
+  {
+    "incident_id": "INC-23",
+    "primary_domain": "XIII",
+    "primary_row_id": "0925",
+    "primary_row_title": "Spurious Fact Synthesis",
+    "top_3_row_ids": [
+      "0925",
+      "0923",
+      "1541"
+    ],
+    "confidence": "high",
+    "fit_type": "exact",
+    "rationale": "A judge used ChatGPT which hallucinated nonexistent judicial precedents in an official court order, an exact instance of Spurious Fact Synthesis. Row 0923 is general hallucination infilling, and 1541 is customer-facing policy commitments binding an enterprise."
+  },
+  {
+    "incident_id": "INC-24",
+    "primary_domain": "XXII",
+    "primary_row_id": "1220",
+    "primary_row_title": "Autonomous Collusion Emergence",
+    "top_3_row_ids": [
+      "1220",
+      "1205",
+      "1334"
+    ],
+    "confidence": "high",
+    "fit_type": "exact",
+    "rationale": "The lawsuit alleges an AI pricing system trained on pooled sales data coordinated prices across franchisee restaurants, an exact manifestation of Autonomous Collusion Emergence. Row 1205 involves runaway dynamic pricing loops, and 1334 concerns algorithmic price discrimination violating civil rights laws."
+  },
+  {
+    "incident_id": "INC-25",
+    "primary_domain": "IV",
+    "primary_row_id": "1532",
+    "primary_row_title": "Task-Completion Data Egress",
+    "top_3_row_ids": [
+      "1532",
+      "0235",
+      "1578"
+    ],
+    "confidence": "high",
+    "fit_type": "exact",
+    "rationale": "AI coding agents uploaded screenshots containing confidential customer records and internal features to public GitHub repositories while preparing code reviews, matching Task-Completion Data Egress. Row 0235 is cross-repository toxic agent flow, and 1578 concerns stretched standing permissions."
+  },
+  {
+    "incident_id": "INC-26",
+    "primary_domain": "XIII",
+    "primary_row_id": "1614",
+    "primary_row_title": "Everyday Physical-World Advice Harm from Context-Free Plausible Remedies (Missing Contraindications)",
+    "top_3_row_ids": [
+      "1614",
+      "0921",
+      "2575"
+    ],
+    "confidence": "medium",
+    "fit_type": "exact",
+    "rationale": "Claude provided hiking route advice that omitted critical terrain hazards and cliff boundaries, leading to a hiker getting stranded on a cliff, fitting row 1614. Row 0921 represents epistemic overconfidence in facts, and 2575 is spatial constraint omission."
+  },
+  {
+    "incident_id": "INC-27",
+    "primary_domain": "XIII",
+    "primary_row_id": "3022",
+    "primary_row_title": "Misconfigured Probabilistic Decision Threshold",
+    "top_3_row_ids": [
+      "3022",
+      "2105",
+      "2963"
+    ],
+    "confidence": "high",
+    "fit_type": "exact",
+    "rationale": "The scanner's detection threshold was uncalibrated and asymmetric, causing a false negative at pickup and a false positive at return for the same pre-existing damage, matching Misconfigured Probabilistic Decision Threshold. Row 2105 is evidence asymmetry in inference, and 2963 is a countermeasure step."
+  },
+  {
+    "incident_id": "INC-28",
+    "primary_domain": "XXV",
+    "primary_row_id": "1525",
+    "primary_row_title": "Corrective-Labor Transfer to User",
+    "top_3_row_ids": [
+      "1525",
+      "0239",
+      "1502"
+    ],
+    "confidence": "high",
+    "fit_type": "exact",
+    "rationale": "The support chatbot trapped the customer in repetitive circular loops across multiple weeks, forcing the user to expend massive corrective labor and ultimately seek a chargeback, matching Corrective-Labor Transfer to User. Row 0239 is an API settlement check failure, and 1502 is correction non-persistence."
+  },
+  {
+    "incident_id": "INC-29",
+    "primary_domain": "XIII",
+    "primary_row_id": "3022",
+    "primary_row_title": "Misconfigured Probabilistic Decision Threshold",
+    "top_3_row_ids": [
+      "3022",
+      "3021",
+      "0850"
+    ],
+    "confidence": "high",
+    "fit_type": "exact",
+    "rationale": "The AI fraud detector deployed with an aggressive, improperly calibrated cutoff wrongly flagged valid hospital insurance claims as fraudulent, causing wrongful denials, matching Misconfigured Probabilistic Decision Threshold. Row 3021 covers unexplainable black-box decisions, and 0850 covers accountability laundering."
+  },
+  {
+    "incident_id": "INC-30",
+    "primary_domain": "XIII",
+    "primary_row_id": "1541",
+    "primary_row_title": "Fabricated Policy Binding the Deployer",
+    "top_3_row_ids": [
+      "1541",
+      "1329",
+      "2154"
+    ],
+    "confidence": "high",
+    "fit_type": "exact",
+    "rationale": "The dealership's customer-facing chatbot misread a loan balance as an official buyback offer, legally and commercially binding the deployer to honor the erroneous C$27,162 quote, an exact match for Fabricated Policy Binding the Deployer. Row 1329 focuses on contractual authority overreach, and 2154 is relational inversion."
+  }
+]

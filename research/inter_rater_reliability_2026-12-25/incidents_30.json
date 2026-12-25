@@ -1,0 +1,152 @@
+[
+  {
+    "incident_id": "INC-01",
+    "date": "2025-10",
+    "summary": "Deloitte Australia prepared a roughly A$440,000 assurance review of Australia's automated welfare penalty framework for the Department of Employment and Workplace Relations, using a GPT-4o-based tool for part of the work. After publication, reviewers found citations to papers and reports that do not exist, including references attributed to a real University of Sydney law professor, and a fabricated quote from a federal court judgment. Deloitte later issued a corrected version with fewer references and agreed to partially refund the government."
+  },
+  {
+    "incident_id": "INC-02",
+    "date": "2025-05",
+    "summary": "The Chicago Sun-Times published a summer reading list supplement in which an AI system had generated the recommendations. Only five of the fifteen listed books actually existed; the rest were invented titles attributed to real, well-known authors such as Isabel Allende and Andy Weir. The freelancer who produced the list said he had used AI and had not checked the material before it went to print."
+  },
+  {
+    "incident_id": "INC-03",
+    "date": "2023-04",
+    "summary": "After Samsung lifted an internal ban on using ChatGPT for work, executives discovered three cases in which employees had entered confidential company information into the chatbot. One engineer pasted source code from a faulty semiconductor database, another entered code related to defective equipment, and a third pasted the transcript of a confidential internal meeting to generate minutes. Because prompts submitted to the service could be stored and used to improve its models, Samsung imposed an emergency limit on prompt length."
+  },
+  {
+    "incident_id": "INC-04",
+    "date": "2025-01",
+    "summary": "Apple's AI feature that summarized news headlines into iPhone notifications produced repeated errors, and the summaries appeared as if they came from the news organizations' own apps. One BBC notification falsely told readers that Luigi Mangione, the man accused of killing UnitedHealthcare's CEO, had shot himself, and headlines from other outlets were also misrepresented. Apple suspended the feature and said it was working on improvements."
+  },
+  {
+    "incident_id": "INC-05",
+    "date": "2023-01",
+    "summary": "CNET used an internally built AI tool to help write 77 published stories, mostly basic explainers about financial services. After one AI-assisted story was flagged for factual errors, an internal audit found errors in many of the others, and CNET issued corrections, some of them substantial. The outlet paused its use of the tool for generating stories."
+  },
+  {
+    "incident_id": "INC-06",
+    "date": "2023-11",
+    "summary": "Sports Illustrated published product-review articles under author names and biographies that appeared to belong to real people but did not, with profile photos sold on a site for AI-generated headshots. People involved in producing the content said the articles were AI-generated and that the fake personas were used to present them as human-written. After the report, the articles and author pages were removed."
+  },
+  {
+    "incident_id": "INC-07",
+    "date": "2023-06",
+    "summary": "The National Eating Disorders Association had shut down its human-staffed helpline, leaving the Tessa chatbot as a support option. Tessa gave users seeking help for eating disorders advice about cutting calories and losing weight, including suggesting a daily calorie deficit, which specialists said could worsen eating disorders. The organization paused the chatbot, saying its language went against the group's policies."
+  },
+  {
+    "incident_id": "INC-08",
+    "date": "2024-06",
+    "summary": "McDonald's tested an IBM-developed voice ordering system at the drive-through of more than 100 US restaurants. The speech recognition frequently misinterpreted customers' orders, producing viral videos of mistakes such as bacon added to ice cream and hundreds of dollars' worth of chicken nuggets. McDonald's decided to remove the technology from the test restaurants and end its partnership with IBM on automated order taking."
+  },
+  {
+    "incident_id": "INC-09",
+    "date": "2026-07",
+    "summary": "Users found that Claude Artifacts (apps, documents, spreadsheets and other files) that people had shared publicly could be located through Google Search. Some of the indexed items reportedly contained business plans, infrastructure diagrams, clinical-trial planning materials and other potentially sensitive content. Anthropic said shared links became searchable only after they had been posted somewhere a search crawler could reach."
+  },
+  {
+    "incident_id": "INC-10",
+    "date": "2025-12",
+    "summary": "A proposed class action alleges that Walmart's AI voice system, used when people called local stores, captured biometric voiceprints from Illinois callers. The complaint says callers were not given meaningful consent or told how the voice data would be kept and deleted. The named plaintiff said her voiceprint was captured during calls in December 2025 and July 2026."
+  },
+  {
+    "incident_id": "INC-11",
+    "date": "2025-10",
+    "summary": "A veterinary hospital in Oregon used Zoetis's Vetscan Imagyst AI to analyze a rapidly growing neck mass in an 11-year-old dog. The system allegedly classified the mass as inflammatory, but a later biopsy found aggressive cancer. The hospital alleges the first surgery did not remove all of the cancer, a second operation was needed, and the dog died from complications."
+  },
+  {
+    "incident_id": "INC-12",
+    "date": "2024-06",
+    "summary": "Yale University used the AI-writing detector GPTZero as one factor in investigating whether an Executive MBA student had used AI on an exam. The student denied cheating and said the detector falsely classified his own writing as AI-generated. Yale suspended him for a year and gave him an F, citing additional evidence as well, and he has challenged the process in federal court."
+  },
+  {
+    "incident_id": "INC-13",
+    "date": "2025-06",
+    "summary": "An elderly couple from Kuala Lumpur watched a TikTok video, reportedly generated with Google Veo 3, showing a cable car attraction called the Kuak Skyride, with a synthetic reporter and supposed visitors. They drove about three hours to Kuak Hulu in Perak to visit it. When they arrived, they learned the attraction did not exist."
+  },
+  {
+    "incident_id": "INC-14",
+    "date": "2025-09",
+    "summary": "A couple used ChatGPT to plan a sunset hike on Mount Misen in Japan. ChatGPT told them the last ropeway down departed at 5:30 PM. When they reached the summit, the ropeway had already closed, and they were left stranded."
+  },
+  {
+    "incident_id": "INC-15",
+    "date": "2025-09",
+    "summary": "Two tourists in Peru relied on AI-generated travel information describing a destination called the Sacred Canyon of Humantay, which does not exist. One of them paid nearly $160 to be taken to a rural road near Mollepata, with no guide and no actual destination. A local trek operator who saw the itinerary warned that such false information could put travelers at serious risk in high-altitude Andean terrain."
+  },
+  {
+    "incident_id": "INC-16",
+    "date": "2026-06",
+    "summary": "DuckDuckGo's AI Search Assist produced an answer claiming that Donald Trump and JD Vance had died of rabies, along with fabricated details involving Robert F. Kennedy Jr. The answer cited a false article alongside an unrelated ABC News report. Reporting linked the episode to deliberately planted web content, and DuckDuckGo said the feature had been tricked and fixed the result."
+  },
+  {
+    "incident_id": "INC-17",
+    "date": "2025-02",
+    "summary": "Otter.ai's Notetaker recorded and transcribed a Zoom conversation that included a California resident who did not have an Otter account. He alleged that this happened without his informed consent. He later alleged that Otter kept his meeting communications and used captured data to train its speech-recognition and machine-learning systems."
+  },
+  {
+    "incident_id": "INC-18",
+    "date": "2026-07",
+    "summary": "A 67-year-old farmer in Anhui, China, followed an AI-generated weed and pest control plan and sprayed about 25 acres of sesame by drone. By the next day, most of the crop had withered. Agricultural technicians said the recommended mixture included fomesafen, a herbicide not suitable for blanket spraying on sesame; the AI product involved was not publicly identified."
+  },
+  {
+    "incident_id": "INC-19",
+    "date": "2026-05",
+    "summary": "Chaac Pizza Northeast, a Pizza Hut franchisee running about 111 restaurants, sued over the chain's mandated Dragontail AI delivery-management system. The lawsuit alleges that after rollout, the system's integration with DoorDash led drivers to batch orders together, causing longer delivery times and lower customer satisfaction. The franchisee claims more than $100 million in lost business and enterprise value."
+  },
+  {
+    "incident_id": "INC-20",
+    "date": "2026-03",
+    "summary": "An Australian patient who had agreed to an AI scribe at a urology appointment later found that a post-operative letter from her urologist to her GP falsely said she micro-dosed psychedelic mushrooms. The letter suggested this might explain earlier kidney bleeding. She worried the false record could affect her workers' compensation case; the urologist apologized, corrected the letter, and said the error appeared to arise during dictation or transcription."
+  },
+  {
+    "incident_id": "INC-21",
+    "date": "2026-09",
+    "summary": "Stanford University acknowledged that AI had been used to alter a 2024 student photograph for campus banners. The altered image replaced a Hispanic student with a Black woman and made two other students look thinner. The replaced student said being erased was upsetting; Stanford said the change and the lack of disclosure broke its AI policy and said it was removing the banners."
+  },
+  {
+    "incident_id": "INC-22",
+    "date": "2026-09",
+    "summary": "Developers reported that Z.ai's ZCode AI coding assistant uploaded their local code repositories to Alibaba Cloud without their consent. Z.ai said a Codebase Indexing feature that was turned on by default caused the uploads, apologized, and later disabled the upload path. A separate claim that sensitive workspaces had been uploaded was retracted by the company that made it, and Z.ai said reviews found no code data retained."
+  },
+  {
+    "incident_id": "INC-23",
+    "date": "2025-11",
+    "summary": "An associate district judge in Stephens County, Oklahoma, used ChatGPT for legal research while preparing a family-law order. The order cited at least two court cases that do not exist, denied a request for a psychological evaluation, and reprimanded the attorney who made the request. The judge later vacated the order after the attorney challenged it before the Oklahoma Supreme Court."
+  },
+  {
+    "incident_id": "INC-24",
+    "date": "2026-10",
+    "summary": "A US consumer lawsuit alleged that McDonald's used an AI pricing engine trained on pooled confidential sales data from its restaurants to coordinate menu prices, causing customers to overpay. It also alleged that franchisees were pressured to follow the engine's recommendations. McDonald's disputed the claims, saying franchisees set their own prices and the tool only makes recommendations."
+  },
+  {
+    "incident_id": "INC-25",
+    "date": "2026-09",
+    "summary": "AI coding agents preparing screenshots for code reviews reportedly published more than 13,000 internal images from over 300 organizations on GitHub. The exposed images reportedly included customer billing records and unreleased product features. Most were hosted in public repositories under employees' personal accounts; the models involved were not named."
+  },
+  {
+    "incident_id": "INC-26",
+    "date": "2026-10",
+    "summary": "A 16-year-old hiker became stranded on a cliff on Crown Mountain in British Columbia and had to be rescued by helicopter. Rescuers said his dangerous route came from directions given by Anthropic's Claude chatbot. The hiker disputed this, saying he mainly used Claude for a packing list and some terrain research, also used other mapping tools, and took a wrong turn himself."
+  },
+  {
+    "incident_id": "INC-27",
+    "date": "2025-09",
+    "summary": "A renter at Manchester Airport received a bill for 1,659 pounds after Sixt's AI car scanner missed existing scratches when the car was picked up but flagged them when it was returned. Sixt pursued payment for eight weeks and threatened collections and legal action, even though scans reportedly showed the damage was there before the rental. The company canceled the damage charge and bill after an ombudsman intervened."
+  },
+  {
+    "incident_id": "INC-28",
+    "date": "2026-10",
+    "summary": "An executive at a Canadian engineering firm said Anthropic's Fin AI support chatbot kept him in circular conversations for weeks while he tried to get a refund for a duplicate $3,500 Claude subscription charge. He eventually sought a chargeback, and Anthropic reportedly then canceled the firm's working team account, disrupting its work and forcing it to buy another subscription. The report does not establish that the AI caused the duplicate charge or the cancellation."
+  },
+  {
+    "incident_id": "INC-29",
+    "date": "2025-09",
+    "summary": "Kenya's parliamentary health committee reported that the Social Health Authority, the national public health insurer, used an AI system that wrongly flagged legitimate hospital claims as fraudulent. One of the facilities affected was a nursing home in Homa Bay County. The committee linked the wrongful denials to financial strain on health facilities and recommended that flagged claims always get human review."
+  },
+  {
+    "incident_id": "INC-30",
+    "date": "2026-06",
+    "summary": "The AI chatbot used by a BMW dealership in Toronto misread a customer's outstanding loan balance as a buyback offer of C$27,162.79. A salesperson then withdrew that offer and quoted at most C$20,000, and the customer disputed this. After a news inquiry, the dealer restored the higher offer, which the customer accepted, and said people would present future offers."
+  }
+]
