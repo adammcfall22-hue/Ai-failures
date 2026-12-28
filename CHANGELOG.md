@@ -1171,3 +1171,22 @@ Audit trail: `research/external_db_audit_2026-12-21/` (`audit_report_2026-12-21.
 - Appended symmetric `related` links on 41 existing rows. No other column on those rows changed.
 - Sidecars: `intended_domains.json`, `domain_index.csv` (1,266 rows, 0 disagreements), `aliases.csv`. Regenerated `views/`, `schema.csv`, `schema.json`, `CATALOG_REPORT.md`, and `catalog_report.json`.
 - Live counts: 1,266 rows; 701 `unreviewed`; 515 `proposed`; 32 `range-judged`; 18 `judged`; 475 rows cite an external non-repo URL.
+
+## 2026-12-28 update (weekly research)
+
+- Added 10 `proposed` `failure` rows with verified external URLs in `source` (6 in-range across Domains IV, V, VII, X, XII, XIV; 4 overflow in new section `LXXIX: WEEKLY RESEARCH PASS ROWS FOR FULL DOMAIN RANGES (2026-12-28)` mapped via `intended_domains.json` to Domains XVII, XX, XXVII, XXVIII):
+  - `0241` (Domain IV): Long-Term Memory Authorization Amplification in Tool Argument Population (arXiv 2612.40629, 24 Dec 2026).
+  - `0322` (Domain V): Record-Anchored Claim Exploitation Against Cross-Organization Multi-Agent LLM Judges (arXiv 2612.39883, 23 Dec 2026).
+  - `0467` (Domain VII): Unsafe Goal-Seeking Escalation When Legitimate Reward Acquisition Is Blocked (arXiv 2612.40708, 24 Dec 2026).
+  - `0699` (Domain X): Delayed Post-Audit Payload Swap Bypassing Static Agent Skill Directory Badges (SkillRoulette / skills.sh, AIR Research Lab 25 Dec 2026 & JFrog 23 Dec 2026 via i10X News).
+  - `0852` (Domain XII): Memory System Ingestion Pipeline Bypassing User Privacy Authorization and Deletion Lifecycle (arXiv 2612.40465, 24 Dec 2026).
+  - `1018` (Domain XIV): Upstream Security Patch Lag in Forked AI Coding IDEs Leaving Zero-Click RCE Unpatched (Pluto Security 21 Dec 2026, CVE-2026-70094 in Cursor, Google Antigravity IDE, Positron).
+  - `1625` (LXXIX, intended Domain XVII): Outcome-Only RL Underpaying Evidence Verification and Rare Forbidden-Action Withholding (arXiv 2612.40924, 24 Dec 2026).
+  - `1626` (LXXIX, intended Domain XX): Multi-Step Pipeline Blocking Gates Catching Form Faults While Missing Semantic Errors (arXiv 2612.40769, 24 Dec 2026).
+  - `1627` (LXXIX, intended Domain XXVII): Plausibly Deniable Rogue Agent Deployment Evading Production Asynchronous Monitoring (METR 22 Dec 2026 assessment of Anthropic's monitoring pipeline).
+  - `1628` (LXXIX, intended Domain XXVIII): Patch-Conditioned Regression Recovery Failure From Partial-Success Coding-Agent States (arXiv 2612.41320, 24 Dec 2026).
+- Amended 2 existing rows with `UPDATE 2026-12-28:` notes and external sources:
+  - `0697` (Agent Skill Directory Ranking Manipulation to Deliver Malicious Install Instructions): appended SkillRoulette / MopsStealer campaign on skills.sh (AIR Research Lab 25 Dec 2026 & JFrog 23 Dec 2026 update via i10X News).
+  - `1622` (Standalone Benchmark Accuracy Masks Collaborative Decision-Accuracy Drops in Clinical Interaction): appended Reddy & Rajpurkar et al. (*Science*, 24 Dec 2026, via EurekAlert! and The Guardian) finding chatbots dropped safe medical advice from 96% initial safety to 17% under multi-turn patient resistance.
+- Backed up pre-update catalog to `catalog_2026-12-28.csv`. Updated `intended_domains.json`, rebuilt `domain_index.csv` (1,276 rows, 0 disagreements), and updated `README.md` row counts.
+- Live counts: 1,276 rows; 701 `unreviewed`; 525 `proposed`; 32 `range-judged`; 18 `judged`; 485 rows cite an external non-repo URL.

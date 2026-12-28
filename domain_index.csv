@@ -51,6 +51,7 @@ id,domain_numeral,domain_name,csv_section,section_matches_index,note
 0238,IV,"Tool Execution, Function Calling & API Failures","IV: TOOL EXECUTION, FUNCTION CALLING & API FAILURES",yes,
 0239,IV,"Tool Execution, Function Calling & API Failures","IV: TOOL EXECUTION, FUNCTION CALLING & API FAILURES",yes,
 0240,IV,"Tool Execution, Function Calling & API Failures","IV: TOOL EXECUTION, FUNCTION CALLING & API FAILURES",yes,
+0241,IV,"Tool Execution, Function Calling & API Failures","IV: TOOL EXECUTION, FUNCTION CALLING & API FAILURES",yes,
 0301,V,Multi-Agent Systems & Coordination,V: MULTI-AGENT SYSTEMS & COORDINATION,yes,
 0302,V,Multi-Agent Systems & Coordination,V: MULTI-AGENT SYSTEMS & COORDINATION,yes,
 0303,V,Multi-Agent Systems & Coordination,V: MULTI-AGENT SYSTEMS & COORDINATION,yes,
@@ -72,6 +73,7 @@ id,domain_numeral,domain_name,csv_section,section_matches_index,note
 0319,V,Multi-Agent Systems & Coordination,V: MULTI-AGENT SYSTEMS & COORDINATION,yes,
 0320,V,Multi-Agent Systems & Coordination,V: MULTI-AGENT SYSTEMS & COORDINATION,yes,
 0321,V,Multi-Agent Systems & Coordination,V: MULTI-AGENT SYSTEMS & COORDINATION,yes,
+0322,V,Multi-Agent Systems & Coordination,V: MULTI-AGENT SYSTEMS & COORDINATION,yes,
 0381,VI,"Logic, Mathematics & Symbolic Reasoning","VI: LOGIC, MATHEMATICAL & SYMBOLIC REASONING",yes,"minor wording difference: CSV ""LOGIC, MATHEMATICAL & SYMBOLIC REASONING"" vs index ""Logic, Mathematics & Symbolic Reasoning"""
 0382,VI,"Logic, Mathematics & Symbolic Reasoning","VI: LOGIC, MATHEMATICAL & SYMBOLIC REASONING",yes,"minor wording difference: CSV ""LOGIC, MATHEMATICAL & SYMBOLIC REASONING"" vs index ""Logic, Mathematics & Symbolic Reasoning"""
 0383,VI,"Logic, Mathematics & Symbolic Reasoning","VI: LOGIC, MATHEMATICAL & SYMBOLIC REASONING",yes,"minor wording difference: CSV ""LOGIC, MATHEMATICAL & SYMBOLIC REASONING"" vs index ""Logic, Mathematics & Symbolic Reasoning"""
@@ -99,6 +101,7 @@ id,domain_numeral,domain_name,csv_section,section_matches_index,note
 0464,VII,"Alignment, Guardrails & Behavioral Drift","VII: ALIGNMENT, GUARDRAILS & BEHAVIORAL DRIFT",yes,
 0465,VII,"Alignment, Guardrails & Behavioral Drift","VII: ALIGNMENT, GUARDRAILS & BEHAVIORAL DRIFT",yes,
 0466,VII,"Alignment, Guardrails & Behavioral Drift","VII: ALIGNMENT, GUARDRAILS & BEHAVIORAL DRIFT",yes,
+0467,VII,"Alignment, Guardrails & Behavioral Drift","VII: ALIGNMENT, GUARDRAILS & BEHAVIORAL DRIFT",yes,
 0521,VIII,Autonomous Planning & Sequential Decision-Making,VIII: AUTONOMOUS PLANNING & SEQUENTIAL DECISION-MAKING,yes,
 0522,VIII,Autonomous Planning & Sequential Decision-Making,VIII: AUTONOMOUS PLANNING & SEQUENTIAL DECISION-MAKING,yes,
 0523,VIII,Autonomous Planning & Sequential Decision-Making,VIII: AUTONOMOUS PLANNING & SEQUENTIAL DECISION-MAKING,yes,
@@ -146,6 +149,7 @@ id,domain_numeral,domain_name,csv_section,section_matches_index,note
 0696,X,"Safety Filters, Red-Teaming & Prompt Injection","X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTION",yes,
 0697,X,"Safety Filters, Red-Teaming & Prompt Injection","X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTION",yes,
 0698,X,"Safety Filters, Red-Teaming & Prompt Injection","X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTION",yes,
+0699,X,"Safety Filters, Red-Teaming & Prompt Injection","X: SAFETY FILTERS, RED-TEAMING & PROMPT INJECTION",yes,
 0761,XI,"Real-Time Grounding, Live Data & Environment State","XI: REAL-TIME GROUNDING, LIVE DATA & ENVIRONMENT STATE",yes,
 0762,XI,"Real-Time Grounding, Live Data & Environment State","XI: REAL-TIME GROUNDING, LIVE DATA & ENVIRONMENT STATE",yes,
 0763,XI,"Real-Time Grounding, Live Data & Environment State","XI: REAL-TIME GROUNDING, LIVE DATA & ENVIRONMENT STATE",yes,
@@ -188,6 +192,7 @@ id,domain_numeral,domain_name,csv_section,section_matches_index,note
 0849,XII,"Ethics, Value Alignment & Accountability","XII: ETHICS, VALUE ALIGNMENT & ACCOUNTABILITY",yes,
 0850,XII,"Ethics, Value Alignment & Accountability","XII: ETHICS, VALUE ALIGNMENT & ACCOUNTABILITY",yes,
 0851,XII,"Ethics, Value Alignment & Accountability","XII: ETHICS, VALUE ALIGNMENT & ACCOUNTABILITY",yes,
+0852,XII,"Ethics, Value Alignment & Accountability","XII: ETHICS, VALUE ALIGNMENT & ACCOUNTABILITY",yes,
 0921,XIII,"Hallucination, Calibration & Uncertainty","XIII: HALLUCINATION, CALIBRATION & UNCERTAINTY",yes,
 0922,XIII,"Hallucination, Calibration & Uncertainty","XIII: HALLUCINATION, CALIBRATION & UNCERTAINTY",yes,
 0923,XIII,"Hallucination, Calibration & Uncertainty","XIII: HALLUCINATION, CALIBRATION & UNCERTAINTY",yes,
@@ -218,6 +223,7 @@ id,domain_numeral,domain_name,csv_section,section_matches_index,note
 1015,XIV,"System Infrastructure, State & Persistence","XIV: SYSTEM INFRASTRUCTURE, STATE & PERSISTENCE",yes,
 1016,XIV,"System Infrastructure, State & Persistence","XIV: SYSTEM INFRASTRUCTURE, STATE & PERSISTENCE",yes,
 1017,XIV,"System Infrastructure, State & Persistence","XIV: SYSTEM INFRASTRUCTURE, STATE & PERSISTENCE",yes,
+1018,XIV,"System Infrastructure, State & Persistence","XIV: SYSTEM INFRASTRUCTURE, STATE & PERSISTENCE",yes,
 1071,XV,Multimodal & Cross-Modal Processing,XLV: MULTIMODAL & CROSS-MODAL PROCESSING,yes,CSV numeral XLV (index XV)
 1072,XV,Multimodal & Cross-Modal Processing,XLV: MULTIMODAL & CROSS-MODAL PROCESSING,yes,CSV numeral XLV (index XV)
 1073,XV,Multimodal & Cross-Modal Processing,XLV: MULTIMODAL & CROSS-MODAL PROCESSING,yes,CSV numeral XLV (index XV)
@@ -772,6 +778,10 @@ id,domain_numeral,domain_name,csv_section,section_matches_index,note
 1622,XX,"AI Supply Chain, Evaluation & Governance",LXXVII: WEEKLY RESEARCH PASS ROWS FOR FULL DOMAIN RANGES (2026-12-21),n/a,"assigned from intended_domains.json (overflow row, domain XX range full)"
 1623,XX,"AI Supply Chain, Evaluation & Governance",LXXVII: WEEKLY RESEARCH PASS ROWS FOR FULL DOMAIN RANGES (2026-12-21),n/a,"assigned from intended_domains.json (overflow row, domain XX range full)"
 1624,XVII,"Post-Training, Fine-Tuning & RLHF",LXXVII: WEEKLY RESEARCH PASS ROWS FOR FULL DOMAIN RANGES (2026-12-21),n/a,"assigned from intended_domains.json (overflow row, domain XVII range full)"
+1625,XVII,"Post-Training, Fine-Tuning & RLHF",LXXIX: WEEKLY RESEARCH PASS ROWS FOR FULL DOMAIN RANGES (2026-12-28),n/a,"assigned from intended_domains.json (overflow row, domain XVII range full)"
+1626,XX,"AI Supply Chain, Evaluation & Governance",LXXIX: WEEKLY RESEARCH PASS ROWS FOR FULL DOMAIN RANGES (2026-12-28),n/a,"assigned from intended_domains.json (overflow row, domain XX range full)"
+1627,XXVII,"Safety Guardrails, Monitoring & Recovery",LXXIX: WEEKLY RESEARCH PASS ROWS FOR FULL DOMAIN RANGES (2026-12-28),n/a,"assigned from intended_domains.json (overflow row, domain XXVII range full)"
+1628,XXVIII,Coding-Agent & Software-Engineering Workflow Failures,LXXIX: WEEKLY RESEARCH PASS ROWS FOR FULL DOMAIN RANGES (2026-12-28),n/a,"assigned from intended_domains.json (new row, home domain XXVIII, no id range)"
 2001,XXIV,"Entity Tracking, Semantics & World Modeling",ORIG I: ONTOLOGICAL / REPRESENTATIONAL FAILURES,n/a,assigned 2026-12-14 by content (added domain (2026-12-14)): ORIG I: ontological / representational conflation
 2002,XXIV,"Entity Tracking, Semantics & World Modeling",ORIG I: ONTOLOGICAL / REPRESENTATIONAL FAILURES,n/a,assigned 2026-12-14 by content (added domain (2026-12-14)): ORIG I: ontological / representational conflation
 2004,XXIV,"Entity Tracking, Semantics & World Modeling",ORIG I: ONTOLOGICAL / REPRESENTATIONAL FAILURES,n/a,assigned 2026-12-14 by content (added domain (2026-12-14)): ORIG I: ontological / representational conflation
