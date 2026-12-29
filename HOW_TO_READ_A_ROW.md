@@ -1,6 +1,6 @@
 # How to read a row
 
-**Most rows in this catalog are taxonomy or hypothesis entries, not verified incidents.** This page walks through two real rows, column by column, so you can see the difference. All values are copied exactly from `catalog.csv` as of 2026-12-22.
+**No row in this catalog is a verified incident by itself.** 37.2% of rows are `unreviewed` hypotheses with no evidence checked, and most evidence-backed rows are `proposed`, not yet individually reviewed by the author. This page walks through two real rows, column by column, so you can see the difference. All values are copied exactly from `catalog.csv` as of 2026-12-22.
 
 The short version: look at **`status`**, **`kind`** and **`source`** first.
 

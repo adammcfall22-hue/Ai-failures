@@ -8,7 +8,7 @@ A catalog of AI, LLM and agent failure modes, organized by Adam McFall's Master 
 
 **Domain definitions and crosswalk:** [DOMAIN_BOUNDARIES.md](DOMAIN_BOUNDARIES.md) gives the definitions of all 23 `catalog.csv` columns and `status` values, the `source`/`epistemic` anti-circularity rule, tie-breaker rules for picking one domain, inclusion and exclusion boundaries for all 28 domains (I-XXVIII, with XXVI and XXVII kept separate), and a crosswalk to OWASP, MITRE ATLAS, NIST AI RMF, AIID and the AI Failure Index.
 
-**Start here (added 2026-12-22):** most rows are taxonomy or hypothesis entries, not verified incidents. To get oriented quickly:
+**Start here (added 2026-12-22):** about half the rows (47.8%) now cite outside evidence and 37.2% are still `unreviewed` hypotheses, but no row is a verified incident by itself. To get oriented quickly:
 - [HOW_TO_READ_A_ROW.md](HOW_TO_READ_A_ROW.md): one evidence-backed row and one unreviewed hypothesis, walked through column by column.
 - [SCHEMA.md](SCHEMA.md): every column of `catalog.csv`, `domain_index.csv` and `aliases.csv`, with how often it is filled and cautions ([schema.json](schema.json), [schema.csv](schema.csv)).
 - [views/README.md](views/README.md): saved filters, including **evidence-backed only** ([views/evidence_backed.csv](views/evidence_backed.csv)).
@@ -17,9 +17,9 @@ A catalog of AI, LLM and agent failure modes, organized by Adam McFall's Master 
 
 ## How much to trust a row
 
-Most of this catalog is a **taxonomy**: named failure modes that have not yet been checked against evidence. A smaller set of rows is **evidence-backed**, meaning it cites real incidents, papers or benchmarks with source links. Use the `status`, `epistemic` and `source` columns to tell them apart, and don't treat an unreviewed row as a documented fact.
+The catalog mixes three kinds of rows. About half are **evidence-backed**: they cite real incidents, papers or benchmarks with source links. Just over a third are **unreviewed hypotheses**: named failure modes that have not yet been checked against evidence. The rest are requirements and structural entries marked `not-applicable`. Even evidence-backed rows are mostly `proposed`, meaning not yet individually reviewed by the author. Use the `status`, `epistemic` and `source` columns to tell them apart, and don't treat an unreviewed row as a documented fact.
 
-As of this commit there are 1,321 rows. 632 of them cite at least one external (non-repo) source URL (none of them `unreviewed`), and 25 more are backed only by local repo probe runs.
+As of this commit there are 1,321 rows. 632 of them (47.8%) cite at least one external (non-repo) source URL (none of them `unreviewed`), and 25 more (1.9%) are backed only by local repo probe runs. 491 (37.2%) are `unreviewed`.
 
 ### `status`
 | Value | Rows | Meaning |
