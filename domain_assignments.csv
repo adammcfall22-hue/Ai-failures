@@ -560,3 +560,8 @@ id,domain_numeral,reason,fit
 3000,XXVII,step of the closed safeguard loop,clear
 3001,XVIII,test-time compute allocation (search / inference compute),borderline
 3007,XX,speculative decoding draft/target drift (inference acceleration),borderline
+0013,XVI,moved 2026-12-29 from Domain I on Adam's approval: embedding or retrieval weakness in a RAG store (DOMAIN_BOUNDARIES.md); id kept,override
+0015,XVI,moved 2026-12-29 from Domain I on Adam's approval: embedding or retrieval weakness in a RAG store (DOMAIN_BOUNDARIES.md); id kept,override
+0020,XVI,moved 2026-12-29 from Domain I on Adam's approval: embedding or retrieval weakness in a RAG store (DOMAIN_BOUNDARIES.md); id kept,override
+0021,XVI,moved 2026-12-29 from Domain I on Adam's approval: embedding or retrieval weakness in a RAG store (DOMAIN_BOUNDARIES.md); id kept,override
+0022,XVI,moved 2026-12-29 from Domain I on Adam's approval: embedding or retrieval weakness in a RAG store (DOMAIN_BOUNDARIES.md); id kept,override

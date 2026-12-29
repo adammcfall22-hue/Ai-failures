@@ -2,7 +2,7 @@
 Columns: id, domain_numeral, domain_name, csv_section, section_matches_index, note.
 Rows outside the Master Domain Index id ranges (1501+) get a domain in this order: intended_domains.json (overflow rows of a full domain),
 then domain_assignments.csv (content-based assignment of 2026-12-14, domains I-XXII or the added domains XXIII+ in added_domains.json),
-else blank. Never edits catalog.csv. Added domains have no id ranges (ids are never renumbered)."""
+else blank. Rows inside an id range follow that range, except explicit owner-approved moves listed in domain_assignments.csv with fit=override, which take precedence. Never edits catalog.csv. Added domains have no id ranges (ids are never renumbered)."""
 import csv,re,json,os
 IDX=[]
 for l in open('master_domain_index.md',encoding='utf-8'):
@@ -27,7 +27,12 @@ ALLOWED_STATUS={'unreviewed','proposed','range-judged','judged','not-applicable'
 assert all(r['status'] in ALLOWED_STATUS for r in rows), 'invalid status in catalog.csv'
 out=[];dis=[]
 for r in rows:
-    i=int(r['id']); d=dom(i); sec=r['section']; secname=sec.split(': ',1)[1] if ': ' in sec else sec
+    i=int(r['id']); d=dom(i); sec=r['section']
+    # explicit owner-approved moves: domain_assignments.csv rows with fit=override take precedence over id ranges
+    ov=ASSIGN.get(r['id'])
+    override=bool(ov and ov['fit']=='override')
+    if override: d=(ov['domain_numeral'],NAMES[ov['domain_numeral']])
+    secname=sec.split(': ',1)[1] if ': ' in sec else sec
     if d:
         num,name=d
         # domains XXII: CSV uses sub-sections LII-LXVI; compare by id range only
@@ -42,6 +47,7 @@ for r in rows:
                 ok=False; note='numeral differs'
             if num in ('XV','XVI','XVII','XVIII','XIX','XX','XXI') and ok:
                 note=(note+'; ' if note else '')+f'CSV numeral {sec.split(":")[0]} (index {num})'
+        if override: note=(note+'; ' if note else '')+'override from domain_assignments.csv: '+ov['reason']
         out.append({'id':r['id'],'domain_numeral':num,'domain_name':name,'csv_section':sec,'section_matches_index':'yes' if ok else 'NO','note':note})
         if not ok: dis.append((r['id'],num,name,sec))
     else:

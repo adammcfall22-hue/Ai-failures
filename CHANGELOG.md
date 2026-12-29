@@ -1285,3 +1285,15 @@ Audit trail: `research/external_db_audit_2026-12-21/` (`audit_report_2026-12-21.
 - Backup: `/workspace/failure-catalog/backups/pre_domain_I_deep_dive_20261229_042311/`.
 - Rebuilt `domain_index.csv`, `views/`, `schema.csv`/`schema.json`, `CATALOG_REPORT.md`, `catalog_report.json`, `taxonomy_tree.md`; refreshed live counts in the docs and the Domain I header in `DOMAIN_BOUNDARIES.md`.
 - Live counts: 1,317 rows; 491 `unreviewed`; 665 `proposed`; 32 `range-judged`; 18 `judged`; 111 `not-applicable`; 627 rows cite an external non-repo URL; 26 local-probe-only. Domain I: 30 rows, 22 with external URLs.
+
+## 2026-12-29 update (five rows moved from Domain I to Domain XVI; documentation refresh)
+
+- Adam approved moving rows and updating the other documents: "Yes, and update the other documents too."
+- Moved 0013, 0015, 0020, 0021 and 0022 from Domain I to Domain XVI (Memory, RAG & Knowledge Graph Retrieval), keeping their IDs. Per `DOMAIN_BOUNDARIES.md`, embedding or retrieval weaknesses in a RAG store belong to XVI.
+- Changed their `section` to `XLVI: MEMORY, RAG & KNOWLEDGE GRAPH RETRIEVAL`, as ordered by Adam, and appended an `UPDATE 2026-12-29:` note to each row's `example`. Synced `aliases.csv` (section plus appended dated note), appended five `fit = override` entries to `domain_assignments.csv`, and rebuilt `domain_index.csv` and views. `build_domain_index.py` now gives owner-approved `override` assignments precedence over ID ranges.
+- No other catalog cells changed: IDs, `source`, `related`, `status` and `result` untouched. Total remains 1,317 rows.
+- Domain I: 25 rows, 17 with external URLs (was 30 and 22). Domain XVI: 37 rows, 33 with external URLs (was 32 and 28).
+- Refreshed live counts and domain-resolution notes in `DOMAIN_BOUNDARIES.md`, `README.md`, `EXECUTIVE_SUMMARY.md`, `BEGINNERS_GUIDE.md`, `CASUAL_REFERENCE_GUIDE.md`, `SCHEMA.md`, `HOW_TO_READ_A_ROW.md`, `CATALOG_REPORT.md`, `master_domain_index.md`, `taxonomy_tree.md`, `views/README.md`, `NOTES.md`. Dated history entries left unchanged. `DOMAIN_BOUNDARIES.md` still showed mostly 2026-12-21 counts (1,252 rows, 472 with external URLs); its full domain table, totals, headers, status and kind counts are now live. `HOW_TO_READ_A_ROW.md` used 0003 as its local-probe-only example, but 0003 gained outside sources earlier today; the example is now 0158.
+- The mirrored `duplicate_clusters.csv` was an older copy; synced it to the repository version, in which cluster C08 is a `related_subcase` rather than an `exact_duplicate` (14 exact duplicates, 23 near-duplicates, 24 related subcases).
+- Backup: `/workspace/failure-catalog/backups/pre_xvi_move_docs_20261229_042852`.
+- Ran all five build scripts. Verified 23 columns, UTF-8 without BOM, CRLF, symmetric `related` links, 0 domain disagreements, and a cell diff limited to the five section changes plus five appends.

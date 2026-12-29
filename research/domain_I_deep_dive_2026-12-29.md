@@ -99,3 +99,9 @@ Notes on individual rows:
 - Related links symmetric across the catalog.
 - Every `unreviewed` row still has an empty `source`.
 - No self-referential source added.
+
+## UPDATE 2026-12-29: follow-up move to Domain XVI
+
+Adam approved moving 0013, 0015, 0020, 0021 and 0022 from Domain I to Domain XVI (Memory, RAG & Knowledge Graph Retrieval). They keep their IDs, sources and links; their section is now `XLVI: MEMORY, RAG & KNOWLEDGE GRAPH RETRIEVAL`, and each has a dated note in `example`. Per `DOMAIN_BOUNDARIES.md`, embedding or retrieval weaknesses in a RAG store belong to XVI.
+
+After this move, Domain I has **25 rows, 17 with external URLs** (8 `unreviewed`), and Domain XVI has **37 rows, 33 with external URLs** (3 `unreviewed`). The earlier report above records the state before the move, when Domain I had 30 rows and 22 with external URLs. Live counts in the reader documentation were refreshed at the same time.

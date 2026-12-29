@@ -29,19 +29,19 @@
 
 | Domain | Name | Rows in domain | External-URL evidence |
 |---|---|---:|---:|
-| XXII | Cyber-Physical, Robotics & Critical Infrastructure | 320 | 89 |
-| XX | AI Supply Chain, Evaluation & Governance | 65 | 47 |
+| XXII | Cyber-Physical, Robotics & Critical Infrastructure | 320 | 106 |
+| XX | AI Supply Chain, Evaluation & Governance | 65 | 50 |
+| XVI | Memory, RAG & Knowledge Graph Retrieval | 37 | 33 |
 | XI | Real-Time Grounding, Live Data & Environment State | 35 | 31 |
 | VII | Alignment, Guardrails & Behavioral Drift | 36 | 30 |
-| XVI | Memory, RAG & Knowledge Graph Retrieval | 32 | 28 |
+| XXIII | Creative Writing, Style & Mode Collapse | 86 | 27 |
 | V | Multi-Agent Systems & Coordination | 41 | 27 |
+| X | Safety Filters, Red-Teaming & Prompt Injection | 35 | 26 |
+| XVII | Post-Training, Fine-Tuning & RLHF | 35 | 26 |
+| XIII | Hallucination, Calibration & Uncertainty | 40 | 25 |
 | IV | Tool Execution, Function Calling & API Failures | 29 | 25 |
-| X | Safety Filters, Red-Teaming & Prompt Injection | 35 | 25 |
-| XIII | Hallucination, Calibration & Uncertainty | 39 | 24 |
-| XVII | Post-Training, Fine-Tuning & RLHF | 35 | 23 |
-| XIV | System Infrastructure, State & Persistence | 23 | 18 |
 | XVIII | Test-Time Reasoning, Search & Verification | 48 | 18 |
-| IX | Code Generation, Execution & Runtime Safety | 23 | 17 |
+| XIV | System Infrastructure, State & Persistence | 23 | 18 |
 
 ## 2. Top evidence-backed AI risk clusters
 

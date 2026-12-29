@@ -2,7 +2,7 @@
 
 *A quick, skimmable cheat sheet for the catalog. If you want a proper walkthrough (how to read a row column by column, spreadsheet and Python filters), see `BEGINNERS_GUIDE.md`. If you want the precise definitions and where each domain starts and stops, see `DOMAIN_BOUNDARIES.md`.*
 
-*Snapshot taken 2026-12-22 from the repo at commit `766d7b1`. Every number, ID and title below was read straight from the files. Counts will drift as the catalog changes, so recheck before quoting.*
+*Original snapshot taken 2026-12-22 from the repo at commit `766d7b1`; counts refreshed 2026-12-29. Every number, ID and title below was read straight from the files. Counts will drift as the catalog changes, so recheck before quoting.*
 
 ---
 
@@ -26,7 +26,7 @@ The repo is public domain (CC0), so anyone can use it.
 | Browse by topic | Open `domain_index.csv`. It maps every ID to one of the 28 domains (I to XXVIII). `catalog.csv` itself has **no** domain column. |
 | See what's well checked vs. unchecked | Filter `catalog.csv` on `status`. |
 | Separate real failures from ideas and safeguards | Filter `catalog.csv` on `kind`. |
-| Search by a common name, like "sycophancy" | Search `aliases.csv`, which lists the standard names people use elsewhere. On the current files, "sycophancy" matches 7 rows, "prompt injection" 19 and "hallucination" 25. |
+| Search by a common name, like "sycophancy" | Search `aliases.csv`, which lists the standard names people use elsewhere. On the current files, "sycophancy" matches 7 rows, "prompt injection" 19 and "hallucination" 26. |
 | Find neighbouring or overlapping entries | Look at the `related` column. Links go both ways, so you can follow them in either direction. |
 | Check if two rows are basically the same thing | Check `duplicate_clusters.csv` (61 clusters covering 133 rows). For example, `0690` and `1152` are both *Context Window Flooding*. |
 
@@ -76,7 +76,7 @@ Each domain gets a line or two and one real example row.
 
 | Domain | Rows | What's in it | Example row |
 |---|---:|---|---|
-| **I** Embeddings, Representations & Latent Space | 19 | Problems inside the model's internal number-vectors: clumping, drift, and odd "glitch" tokens. | `0011` *Under-Trained Glitch Token Activation* |
+| **I** Embeddings, Representations & Latent Space | 25 | Problems inside the model's internal number-vectors: clumping, drift, and odd "glitch" tokens. | `0011` *Under-Trained Glitch Token Activation* |
 | **II** Attention & Transformer Architecture | 13 | Problems caused by how the transformer itself works, like attention, position encoding and its internal cache. | `0081` *Attention Sink Over-Allocation* |
 | **III** Long-Context Degradation & Context Management | 18 | Losing or mishandling information in long inputs or long sessions. | `0153` *Middle-Context Blind Spot (Lost-in-the-Middle)* |
 | **IV** Tool Execution, Function Calling & API Failures | 29 | Things going wrong where the model meets the tools, APIs and permissions it calls. | `0224` *Stale State Tool Verification* |
@@ -88,17 +88,17 @@ Each domain gets a line or two and one real example row.
 | **X** Safety Filters, Red-Teaming & Prompt Injection | 35 | Safety filters failing, and hidden instructions sneaking in through inputs. | `0681` *Indirect Prompt Injection* |
 | **XI** Real-Time Grounding, Live Data & Environment State | 35 | Not keeping up with what's actually happening right now, from sensors, live data or the clock. | `3028` *Missed Midnight / Date-Boundary Rollover* |
 | **XII** Ethics, Value Alignment & Accountability | 14 | Fairness, human values, and who's accountable for a decision. | `0844` *Proxy Metric Subversion* |
-| **XIII** Hallucination, Calibration & Uncertainty | 39 | Made-up facts, overconfidence, and not knowing what it doesn't know. | `0925` *Spurious Fact Synthesis* |
+| **XIII** Hallucination, Calibration & Uncertainty | 40 | Made-up facts, overconfidence, and not knowing what it doesn't know. | `0925` *Spurious Fact Synthesis* |
 | **XIV** System Infrastructure, State & Persistence | 23 | The plumbing around the model: databases, caches, logs, sessions, backups. | `1529` *Recovery Path Inside Agent Blast Radius* |
 | **XV** Multimodal & Cross-Modal Processing | 21 | Mistakes with images, audio, video and scanned text. | `1076` *OCR Hallucination Infilling* |
-| **XVI** Memory, RAG & Knowledge Graph Retrieval | 32 | Retrieval and long-term memory going wrong: bad chunks, stale or poisoned sources, cluttered search. | `1090` *RAG Context Poisoning* |
+| **XVI** Memory, RAG & Knowledge Graph Retrieval | 37 | Retrieval and long-term memory going wrong: bad chunks, stale or poisoned sources, cluttered search. | `1090` *RAG Context Poisoning* |
 | **XVII** Post-Training, Fine-Tuning & RLHF | 35 | Problems introduced by extra training after the base model, like fine-tuning and reward tuning. | `1111` *Catastrophic Forgetting under LoRA Fine-Tuning* |
 | **XVIII** Test-Time Reasoning, Search & Verification | 48 | Problems while the model "thinks": search, step-by-step reasoning, and checkers that miss mistakes. | `1133` *Step-Level Verification Blindness* |
 | **XIX** Adversarial Attacks, Jailbreaks & Security | 30 | Deliberate attacks on AI systems and what they lead to. | `1535` *Containment Escape Through Permitted Egress* |
 | **XX** AI Supply Chain, Evaluation & Governance | 65 | Dependencies, benchmarks that get gamed, and organisational oversight. | `1164` *Metric Hacking via Benchmark Over-Specialization* |
 | **XXI** Long-Horizon Execution & Drift | 20 | Slow drift that shows up over long runs, weeks of operation, or many model generations. | `1186` *Autonomous Strategy Creep* |
 | **XXII** Cyber-Physical, Robotics & Critical Infrastructure | 320 | The biggest domain. Robots, vehicles, power grids and industry, plus large social, economic and legal systems built around AI. | `1590` *Mobile Robot Fails to Stop After Human Contact* |
-| **XXIII** Creative Writing, Style & Mode Collapse | 69 | Fiction and prose going flat or samey: repeated names, tropes and styles, odd detail errors. | `2247` *Excessive jitter* |
+| **XXIII** Creative Writing, Style & Mode Collapse | 86 | Fiction and prose going flat or samey: repeated names, tropes and styles, odd detail errors. | `2247` *Excessive jitter* |
 | **XXIV** Entity Tracking, Semantics & World Modeling | 59 | Mixing up story, model and reality; losing track of who or what has which attribute. | `2008` *Category--instance collapse* |
 | **XXV** Instruction Following & Human-AI Interaction | 31 | Not doing what was asked, forgetting corrections, or misreading the user. | `1502` *Correction Non-Persistence* |
 | **XXVI** Compounding Errors, Cascading Failures & Emergence | 62 | How small mistakes pile up into bigger ones over time, including the central failure chain. | `2812` *Multiple individually correct inferences producing a false global conclusion* |

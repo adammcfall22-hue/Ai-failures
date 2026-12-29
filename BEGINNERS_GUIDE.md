@@ -2,7 +2,7 @@
 
 Welcome! This guide is for anyone opening this repository for the first time. It explains what the catalog is, which file to open, how to read a row, and how to filter the data, all in plain English. You don't need any background in AI safety research to follow along.
 
-*Written 2026-12-21. Every count and example below was checked against the live files at that date (1,251 rows). If the data changes later, the counts may move; recheck them before quoting.*
+*Written 2026-12-21. Every count and example below was checked against the live files at that date (1,251 rows); counts refreshed 2026-12-29 (1,317 rows). If the data changes later, the counts may move; recheck them before quoting.*
 
 ---
 
@@ -156,7 +156,7 @@ for a in aliases.values():
         print(a["id"], a["catalog_title"], "|", r["status"], r["kind"])
 ```
 
-On the live files, `"sycophancy"` finds 7 rows, `"prompt injection"` finds 19 and `"hallucination"` finds 25.
+On the live files, `"sycophancy"` finds 7 rows, `"prompt injection"` finds 19 and `"hallucination"` finds 26.
 
 ### Which rows are requirements, definitions or hypotheses?
 

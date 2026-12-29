@@ -27,7 +27,7 @@ domain_index.csv,2,domain_numeral,Domain number in Roman numerals.,I to XXVIII.,
 domain_index.csv,3,domain_name,Domain name from the Master Domain Index or its addenda.,Text.,1317,1317,1.0,,
 domain_index.csv,4,csv_section,Copy of the row's section in catalog.csv.,Text.,1317,1317,1.0,,
 domain_index.csv,5,section_matches_index,Whether the CSV section agrees with the index domain.,yes | NO | n/a,1317,1317,1.0,yes (674); n/a (643),n/a means the row is outside the index id ranges and was assigned by content or intent.
-domain_index.csv,6,note,"How the domain was decided, or a wording difference.",Text.,1084,1317,0.8231,,
+domain_index.csv,6,note,"How the domain was decided, or a wording difference.",Text.,1089,1317,0.8269,,
 aliases.csv,1,id,Catalog id.,Matches catalog.csv id.,1317,1317,1.0,,
 aliases.csv,2,catalog_title,Copy of the catalog title.,Text.,1317,1317,1.0,,
 aliases.csv,3,section,Copy of the catalog section.,Text.,1317,1317,1.0,,

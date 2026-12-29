@@ -390,9 +390,9 @@
       "column": "note",
       "meaning": "How the domain was decided, or a wording difference.",
       "allowed_values": "Text.",
-      "filled_rows": 1084,
+      "filled_rows": 1089,
       "total_rows": 1317,
-      "filled_share": 0.8231,
+      "filled_share": 0.8269,
       "observed_values": "",
       "caution": ""
     },

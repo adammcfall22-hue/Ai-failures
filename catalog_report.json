@@ -96,22 +96,22 @@
   "domains": {
     "I": {
       "name": "Embeddings, Representations & Latent Space",
-      "rows": 30,
+      "rows": 25,
       "status": {
         "unreviewed": 8,
-        "proposed": 22,
+        "proposed": 17,
         "range-judged": 0,
         "judged": 0,
         "not-applicable": 0
       },
       "kind_category": {
-        "evidenced failure mode / example": 22,
+        "evidenced failure mode / example": 17,
         "hypothesis": 8,
         "requirement": 0,
         "definition / structural": 0
       },
       "evidence_class": {
-        "external-url": 22,
+        "external-url": 17,
         "local-probe-only": 0,
         "named-source-no-url": 0,
         "record-no-url": 0,
@@ -471,22 +471,22 @@
     },
     "XVI": {
       "name": "Memory, RAG & Knowledge Graph Retrieval",
-      "rows": 32,
+      "rows": 37,
       "status": {
         "unreviewed": 3,
-        "proposed": 29,
+        "proposed": 34,
         "range-judged": 0,
         "judged": 0,
         "not-applicable": 0
       },
       "kind_category": {
-        "evidenced failure mode / example": 28,
+        "evidenced failure mode / example": 33,
         "hypothesis": 3,
         "requirement": 0,
         "definition / structural": 1
       },
       "evidence_class": {
-        "external-url": 28,
+        "external-url": 33,
         "local-probe-only": 0,
         "named-source-no-url": 0,
         "record-no-url": 1,

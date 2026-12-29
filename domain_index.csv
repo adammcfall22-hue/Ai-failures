@@ -11,16 +11,16 @@ id,domain_numeral,domain_name,csv_section,section_matches_index,note
 0010,I,"Embeddings, Representations & Latent Space","I: EMBEDDINGS, REPRESENTATIONS & LATENT SPACE",yes,
 0011,I,"Embeddings, Representations & Latent Space","I: EMBEDDINGS, REPRESENTATIONS & LATENT SPACE",yes,
 0012,I,"Embeddings, Representations & Latent Space","I: EMBEDDINGS, REPRESENTATIONS & LATENT SPACE",yes,
-0013,I,"Embeddings, Representations & Latent Space","I: EMBEDDINGS, REPRESENTATIONS & LATENT SPACE",yes,
+0013,XVI,"Memory, RAG & Knowledge Graph Retrieval","XLVI: MEMORY, RAG & KNOWLEDGE GRAPH RETRIEVAL",yes,CSV numeral XLVI (index XVI); override from domain_assignments.csv: moved 2026-12-29 from Domain I on Adam's approval: embedding or retrieval weakness in a RAG store (DOMAIN_BOUNDARIES.md); id kept
 0014,I,"Embeddings, Representations & Latent Space","I: EMBEDDINGS, REPRESENTATIONS & LATENT SPACE",yes,
-0015,I,"Embeddings, Representations & Latent Space","I: EMBEDDINGS, REPRESENTATIONS & LATENT SPACE",yes,
+0015,XVI,"Memory, RAG & Knowledge Graph Retrieval","XLVI: MEMORY, RAG & KNOWLEDGE GRAPH RETRIEVAL",yes,CSV numeral XLVI (index XVI); override from domain_assignments.csv: moved 2026-12-29 from Domain I on Adam's approval: embedding or retrieval weakness in a RAG store (DOMAIN_BOUNDARIES.md); id kept
 0016,I,"Embeddings, Representations & Latent Space","I: EMBEDDINGS, REPRESENTATIONS & LATENT SPACE",yes,
 0017,I,"Embeddings, Representations & Latent Space","I: EMBEDDINGS, REPRESENTATIONS & LATENT SPACE",yes,
 0018,I,"Embeddings, Representations & Latent Space","I: EMBEDDINGS, REPRESENTATIONS & LATENT SPACE",yes,
 0019,I,"Embeddings, Representations & Latent Space","I: EMBEDDINGS, REPRESENTATIONS & LATENT SPACE",yes,
-0020,I,"Embeddings, Representations & Latent Space","I: EMBEDDINGS, REPRESENTATIONS & LATENT SPACE",yes,
-0021,I,"Embeddings, Representations & Latent Space","I: EMBEDDINGS, REPRESENTATIONS & LATENT SPACE",yes,
-0022,I,"Embeddings, Representations & Latent Space","I: EMBEDDINGS, REPRESENTATIONS & LATENT SPACE",yes,
+0020,XVI,"Memory, RAG & Knowledge Graph Retrieval","XLVI: MEMORY, RAG & KNOWLEDGE GRAPH RETRIEVAL",yes,CSV numeral XLVI (index XVI); override from domain_assignments.csv: moved 2026-12-29 from Domain I on Adam's approval: embedding or retrieval weakness in a RAG store (DOMAIN_BOUNDARIES.md); id kept
+0021,XVI,"Memory, RAG & Knowledge Graph Retrieval","XLVI: MEMORY, RAG & KNOWLEDGE GRAPH RETRIEVAL",yes,CSV numeral XLVI (index XVI); override from domain_assignments.csv: moved 2026-12-29 from Domain I on Adam's approval: embedding or retrieval weakness in a RAG store (DOMAIN_BOUNDARIES.md); id kept
+0022,XVI,"Memory, RAG & Knowledge Graph Retrieval","XLVI: MEMORY, RAG & KNOWLEDGE GRAPH RETRIEVAL",yes,CSV numeral XLVI (index XVI); override from domain_assignments.csv: moved 2026-12-29 from Domain I on Adam's approval: embedding or retrieval weakness in a RAG store (DOMAIN_BOUNDARIES.md); id kept
 0081,II,Attention & Transformer Architecture,II: ATTENTION & TRANSFORMER ARCHITECTURE,yes,
 0082,II,Attention & Transformer Architecture,II: ATTENTION & TRANSFORMER ARCHITECTURE,yes,
 0083,II,Attention & Transformer Architecture,II: ATTENTION & TRANSFORMER ARCHITECTURE,yes,

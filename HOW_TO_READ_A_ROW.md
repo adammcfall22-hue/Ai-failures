@@ -85,7 +85,7 @@ Sidecars:
 
 ## A middle case worth knowing
 
-Some rows are `proposed` but cite only test runs stored in this repository, for example `0003` *Contextual Memory Inversion*, whose `source` is `UPDATE 2026-12-21: research/aof_mega_probe_v3_2026-12-21/aof_mega_probe_v3_report_2026-12-21.md ; research/aof_mega_probe_v3_2026-12-21/aof_mega_probe_v3_results_2026-12-21.json`. That is **local-probe-backed**, not outside evidence. See [views/README.md](views/README.md).
+Some rows are `proposed` but cite only test runs stored in this repository, for example `0158` *Window Sliding Frame Corruption*, whose `source` is `https://github.com/adammcfall22-hue/Ai-failures/blob/main/omni_protocol/real_model_test_2026-12-11/omni_ctx_real_model_test_2026-12-11.md`. That is **local-probe-backed**, not outside evidence. There are 26 such rows as of 2026-12-29 (`0003` *Contextual Memory Inversion*, the earlier example, gained outside sources that day). See [views/README.md](views/README.md).
 
 ## Rows where failure evidence does not apply
 

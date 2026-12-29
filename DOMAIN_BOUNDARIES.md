@@ -1,6 +1,6 @@
 # Domain Boundaries, Field Definitions & External Taxonomy Crosswalk
 
-*Added 2026-12-21. Every count in this file was computed directly from the live `catalog.csv` (1,252 rows, 23 columns), `domain_index.csv` (1,252 rows), `aliases.csv` (1,252 rows) and `duplicate_clusters.csv` (61 clusters) as of the 2026-12-21 update that added rows `3025`–`3027`. Every example ID below is a real row in `catalog.csv`. If the data changes, recompute the counts before citing them.*
+*Added 2026-12-21, when the catalog had 1,252 rows (the update that added rows `3025`–`3027`). Live counts refreshed 2026-12-29 from `catalog.csv` (1,317 rows, 23 columns), `domain_index.csv` (1,317 rows), `aliases.csv` (1,317 rows) and `duplicate_clusters.csv` (61 clusters). Every example ID below is a real row in `catalog.csv`. If the data changes, recompute the counts before citing them.*
 
 **Contents**
 1. [Purpose and taxonomy philosophy](#1-purpose-and-taxonomy-philosophy)
@@ -51,7 +51,7 @@ The file is UTF-8 with CRLF line endings. Columns are listed in file order.
 
 | # | Column | Definition and rules |
 |---|---|---|
-| 1 | `id` | Permanent 4-digit identifier (for example `0681`). Never renumbered, reused or deleted. New rows take the next unused ascending ID (the highest ID today is `3029`). |
+| 1 | `id` | Permanent 4-digit identifier (for example `0681`). Never renumbered, reused or deleted. New rows take the next unused ascending ID (the highest ID today is `3043`; the next free ID in Domain I's range 0001–0080 is `0023`). |
 | 2 | `section` | The row's section label in `catalog.csv`, formatted `ROMAN: TITLE` (for example `LXXVIII: CODING-AGENT & SOFTWARE-ENGINEERING WORKFLOW FAILURES (DOMAIN XXVIII)`) or `ORIG ...` for rows imported from the author's earlier lists. A section is **not** a domain: use `domain_index.csv` for domain membership. |
 | 3 | `title` | Short name of the failure mode. |
 | 4 | `generator` | Field from the author's toy-model ("Oto") experiments. Blank on most rows. |
@@ -59,7 +59,7 @@ The file is UTF-8 with CRLF line endings. Columns are listed in file order.
 | 6 | `tag` | Free-text tag. Some newer rows use it for a sub-category note. |
 | 7 | `status` | Evidence and review state. See 2.2. |
 | 8 | `description` | What the failure is. On an `unreviewed` row, this is a hypothesis. |
-| 9 | `testable` | Oto experiment field (`yes` on 16 rows). |
+| 9 | `testable` | Oto experiment field (`yes` on 21 rows). |
 | 10 | `target` | Oto experiment field: the system or model class a probe targets. |
 | 11 | `probe` | A probe identifier or probe prompt (Oto probes such as `0.14:P1403`, or the probe text for newer rows). |
 | 12 | `result` | **Reserved strictly for Adam McFall's Oto experiment runs** (for example `CONTROL:BROKEN; OTO:HELD ...`). Filled on 7 rows (`1403`, `1404`, `1406`, `1408`, `1412`, `1415`, `1420`). Never write research findings, source notes or status changes here. |
@@ -69,7 +69,7 @@ The file is UTF-8 with CRLF line endings. Columns are listed in file order.
 | 16 | `acceptance_test` | Oto experiment field: the condition a passing run must meet. |
 | 17 | `related` | Sibling or overlapping row IDs, separated by `;`. The intended convention is **symmetric** (if A lists B, B lists A) and **deduplicated**, and a row never lists itself. Use `related` to record overlap instead of duplicating a row or moving it to another domain. Symmetric as of the 2026-12-21 hygiene pass (see 2.5). |
 | 18 | `source` | **Outside evidence only.** See 2.3. |
-| 19 | `kind` | Entry type: `failure`, `hypothesis`, `meta-failure`, `chain-step`, `countermeasure`, `procedure-step`, `principle`, `open-question`, `absence-consequence`. Filled on all 1,252 rows. See 2.6 for the requirement / definition / hypothesis / evidenced-failure grouping. |
+| 19 | `kind` | Entry type: `failure`, `hypothesis`, `meta-failure`, `chain-step`, `countermeasure`, `procedure-step`, `principle`, `open-question`, `absence-consequence`. Filled on all 1,317 rows. See 2.6 for the requirement / definition / hypothesis / evidenced-failure grouping. |
 | 20 | `structural_cause` | Why the failure happens, prefixed with a layer such as `[training]`, `[context]`, `[runtime]` or `[deployment]`. Causal claims are hypotheses unless evidenced. |
 | 21 | `correction_type` | The kind of fix (for example `enforcement-placement`, `training-coverage`, `privilege-scoping`). |
 | 22 | `correction_mechanism` | The concrete fix. |
@@ -78,16 +78,17 @@ The file is UTF-8 with CRLF line endings. Columns are listed in file order.
 ### 2.2 `status`
 | Value | Rows | Share | Criteria |
 |---|---|---|---|
-| `unreviewed` | 690 | 55.1% | A taxonomy entry (ID, section, title, description) imported from the author's working lists. No outside evidence has been attached to it as a checked source. It is a hypothesis about how a system *could* fail, not a claim that it has. All 699 currently have an empty `source`. |
-| `proposed` | 512 | 40.9% | Has outside evidence: a verified external URL or an empirical probe record, with an evidence class in `epistemic`. It has **not** been reviewed by the author. |
-| `range-judged` | 32 | 2.6% | Reviewed by the author as part of a range of related entries. |
+| `unreviewed` | 491 | 37.3% | A failure hypothesis (ID, section, title, description), imported from the author's working lists or added as a hypothesis. No outside evidence has been attached to it as a checked source. All currently have an empty `source`. |
+| `proposed` | 665 | 50.5% | Has outside evidence: a verified external URL or an empirical probe record, with an evidence class in `epistemic`. It has **not** been reviewed by the author. |
+| `range-judged` | 32 | 2.4% | Reviewed by the author as part of a range of related entries. |
 | `judged` | 18 | 1.4% | Reviewed individually by the author. |
+| `not-applicable` | 111 | 8.4% | A requirement or structural entry (`countermeasure`, `procedure-step`, `chain-step` or `principle`), not a failure claim. Outside failure evidence does not apply. |
 
 Rules:
 - Only the author moves a row to `range-judged` or `judged`.
 - An `unreviewed` row that gains outside evidence can be promoted to `proposed`. It is not promoted automatically.
 - Changing `status` never changes `result`.
-- Added 2026-12-29: `not-applicable` marks a requirement or structural entry (`countermeasure`, `procedure-step`, `chain-step` or `principle`), not a failure claim, so outside failure evidence does not apply. On that date, 110 previously `unreviewed` rows moved to this status; `unreviewed` now counts only failure hypotheses. The table and kind breakdown above retain the 2026-12-21 snapshot counts; see [CATALOG_REPORT.md](CATALOG_REPORT.md) for current counts and [SCHEMA.md](SCHEMA.md) for the full status list.
+- Added 2026-12-29: `not-applicable` marks a requirement or structural entry (`countermeasure`, `procedure-step`, `chain-step` or `principle`), not a failure claim, so outside failure evidence does not apply. On that date, 110 previously `unreviewed` rows moved to this status; `unreviewed` now counts only failure hypotheses. The status table above and the kind breakdown in 2.6 were refreshed to live counts on 2026-12-29; see also [CATALOG_REPORT.md](CATALOG_REPORT.md) and [SCHEMA.md](SCHEMA.md).
 
 ### 2.3 `source` vs `epistemic`: the anti-circularity rule
 - **`source` holds outside evidence only.** That means verified external URLs (papers, incident reports, advisories, official investigations, public issue trackers, AIID, failureindex.ai and similar) or empirical probe records, such as the local probe outputs under `research/aof_mega_probe_v3_2026-12-21/`. Separate multiple entries with ` ; `.
@@ -96,16 +97,17 @@ Rules:
 - **`epistemic` holds the rest:** the evidence class (`real-world`, `paper-reported` / `research evidence`, `benchmark-measured`, `company-disclosed`, `observed-in-record`, `derived-from-design`), caveats (`WEAK:`, single source, secondary account, non-AI analogy, allegations), and the original-list provenance, written as `Provenance: Consolidated AI Failure Catalog (original list), item <N> — author taxonomy hypothesis; no outside evidence yet.`
 
 **Current coverage (live):**
-- **472 / 1,252 rows (37.7%)** cite at least one external non-repo URL in `source`.
-- **32 more rows** have a non-empty `source` but no external URL. These are local probe records, repo-only links, or citations without a URL.
+- **627 / 1,317 rows (47.6%)** cite at least one external non-repo URL in `source`.
+- **30 more rows** have a non-empty `source` but no external URL. These are local probe records, repo-only links, or citations without a URL.
 
 ### 2.4 Sidecar files
 | File | Rows | Role |
 |---|---|---|
-| `domain_index.csv` | 1,252 | **Single source of truth for domain membership** (`id, domain_numeral, domain_name, csv_section, section_matches_index, note`). `catalog.csv` has no domain column. Rebuild it with `build_domain_index.py`, which resolves each row from the Master Domain Index ID ranges first, then `intended_domains.json`, then `domain_assignments.csv`. |
-| `aliases.csv` | 1,252 | **Crosswalk** from each catalog row to standard literature, practitioner and framework names (`standard_aliases`), plus `label_style` (`standard` 317, `coined` 390, `over-specific` 540, `principle` 5), `potential_duplicate_ids`, `confidence` and `notes`. **868 of 1,252 rows** have at least one standard alias. |
-| `duplicate_clusters.csv` | 61 clusters, 133 rows | **Near-duplicate audit.** Clusters are `exact_duplicate` (15), `near_duplicate` (23) or `related_subcase` (23). Duplicates are recorded and cross-linked, never deleted or renumbered. |
-| `intended_domains.json` | 40 mappings | Domain for rows whose ID falls outside its domain's index range, such as overflow rows and rows from 3008 on. |
+| `domain_index.csv` | 1,317 | **Single source of truth for domain membership** (`id, domain_numeral, domain_name, csv_section, section_matches_index, note`). `catalog.csv` has no domain column. Rebuild it with `build_domain_index.py`, which resolves each row from explicit owner-approved moves in `domain_assignments.csv` (`fit = override`) first, then the Master Domain Index ID ranges, then `intended_domains.json`, then `domain_assignments.csv`. |
+| `aliases.csv` | 1,317 | **Crosswalk** from each catalog row to standard literature, practitioner and framework names (`standard_aliases`), plus `label_style` (`standard` 334, `coined` 431, `over-specific` 547, `principle` 5), `potential_duplicate_ids`, `confidence` and `notes`. **933 of 1,317 rows** have at least one standard alias. |
+| `duplicate_clusters.csv` | 61 clusters, 133 rows | **Near-duplicate audit.** Clusters are `exact_duplicate` (14), `near_duplicate` (23) or `related_subcase` (24). Duplicates are recorded and cross-linked, never deleted or renumbered. |
+| `intended_domains.json` | 82 mappings | Domain for rows whose ID falls outside its domain's index range, such as overflow rows and rows from 3008 on. |
+| `domain_assignments.csv` | 566 mappings | Content-based domain assignments; entries with `fit = override` record owner-approved moves of rows whose ID is inside another domain's range, such as `0013`, `0015`, `0020`, `0021` and `0022` (Domain I → Domain XVI, 2026-12-29). |
 | `added_domains.json` | — | Name and scope of domains XXIII–XXVIII. |
 | `coding_agent_cross_index.csv` | 91 | Cross-lists existing coding-agent rows that keep their home domains, together with the Domain XXVIII home rows. |
 | `master_domain_index.md` | — | Adam's domain index (I–XXII) verbatim, plus dated addenda for XXIII–XXVIII. |
@@ -120,17 +122,17 @@ When this file was added, it recorded two inconsistencies. Both were fixed later
 
 | Category | `kind` | Rows | `status` split | What it means | Examples |
 |---|---|---|---|---|---|
-| **Requirement** (normative) | `countermeasure` | 40 | 37 `unreviewed`, 3 `proposed` | A required mitigation or design invariant ("required counter-architecture") | `2921` Preserve ontology boundaries, `2927` Preserve unresolved contradictions |
-| **Requirement** (normative) | `procedure-step` | 35 | 35 `unreviewed` | One step of the procedure that should exist before capability increases | `2961` Generate, `2993` Verify that the failure class has been addressed |
-| **Requirement** (normative) | `principle` | 5 | 5 `unreviewed` | A normative design principle | `2996`–`3000` |
-| **Definition / structural** | `chain-step` | 40 | 33 `unreviewed`, 7 `proposed` | One step of the author's central failure chain; descriptive, not an incident claim by itself | `2881`–`2920` |
+| **Requirement** (normative) | `countermeasure` | 40 | 3 `proposed`, 37 `not-applicable` | A required mitigation or design invariant ("required counter-architecture") | `2921` Preserve ontology boundaries, `2927` Preserve unresolved contradictions |
+| **Requirement** (normative) | `procedure-step` | 35 | 35 `not-applicable` | One step of the procedure that should exist before capability increases | `2961` Generate, `2993` Verify that the failure class has been addressed |
+| **Requirement** (normative) | `principle` | 5 | 5 `not-applicable` | A normative design principle | `2996`–`3000` |
+| **Definition / structural** | `chain-step` | 41 | 7 `proposed`, 34 `not-applicable` | One step of the author's central failure chain; descriptive, not an incident claim by itself | `2881`–`2920` |
 | **Definition / structural** | `open-question` | 1 | 1 `proposed` | An open technical question, not a reported failure | `1547` |
 | **Definition / structural** | `absence-consequence` | 1 | 1 `proposed` | A consequence of an architectural absence, not a model failure | `1564` |
-| **Hypothesis** | `hypothesis` | 579 | 579 `unreviewed` | An unreviewed taxonomy failure hypothesis with no outside evidence attached | `0001` Gradient Saturation Dissociation |
+| **Hypothesis** | `hypothesis` | 490 | 490 `unreviewed` | An unreviewed taxonomy failure hypothesis with no outside evidence attached | `0001` Gradient Saturation Dissociation |
 | **Hypothesis** | `meta-failure` | 2 | 1 `unreviewed`, 1 `proposed` | An unreviewed hypothesis about a failure in how failures are recognised or handled | `2851`, `2863` |
-| **Evidenced failure mode / example** | `failure` | 549 | 499 `proposed`, 32 `range-judged`, 18 `judged` | A failure mode backed by documented incidents, papers, reports or empirical probe examples | `0011`, `0231`, `3024` |
+| **Evidenced failure mode / example** | `failure` | 702 | 652 `proposed`, 32 `range-judged`, 18 `judged` | A failure mode backed by documented incidents, papers, reports or empirical probe examples | `0011`, `0231`, `3024` |
 
-**Totals:** requirements **80** (40 + 35 + 5); definitions / structural **42** (40 + 1 + 1); hypotheses **581** (579 + 2); evidenced failure modes / examples **549**. Sum: **1,252**.
+**Totals:** requirements **80** (40 + 35 + 5); definitions / structural **43** (41 + 1 + 1); hypotheses **492** (490 + 2); evidenced failure modes / examples **702**. Sum: **1,317**.
 
 How to filter:
 - Requirements and definitions only: `kind` in `countermeasure`, `procedure-step`, `principle`, `chain-step`, `open-question`, `absence-consequence`.
@@ -160,39 +162,39 @@ Each row has exactly **one** home domain. When a failure touches two domains, ap
 
 | Domain | Name | Rows | Ext. URL | Local only | `unreviewed` |
 |---|---|---|---|---|---|
-| I | Embeddings, Representations & Latent Space | 30 | 22 (73.3%) | 0 | 8 |
-| II | Attention & Transformer Architecture | 13 | 8 (61.5%) | 0 | 5 |
+| I | Embeddings, Representations & Latent Space | 25 | 17 (68.0%) | 0 | 8 |
+| II | Attention & Transformer Architecture | 13 | 11 (84.6%) | 0 | 2 |
 | III | Long-Context Degradation & Context Management | 18 | 10 (55.6%) | 4 | 4 |
-| IV | Tool Execution, Function Calling & API Failures | 27 | 23 (85.2%) | 3 | 1 |
-| V | Multi-Agent Systems & Coordination | 39 | 25 (64.1%) | 1 | 13 |
-| VI | Logic, Mathematics & Symbolic Reasoning | 27 | 8 (29.6%) | 6 | 13 |
-| VII | Alignment, Guardrails & Behavioral Drift | 34 | 27 (79.4%) | 2 | 5 |
-| VIII | Autonomous Planning & Sequential Decision-Making | 23 | 12 (52.2%) | 0 | 11 |
+| IV | Tool Execution, Function Calling & API Failures | 29 | 25 (86.2%) | 3 | 1 |
+| V | Multi-Agent Systems & Coordination | 41 | 27 (65.9%) | 1 | 13 |
+| VI | Logic, Mathematics & Symbolic Reasoning | 27 | 9 (33.3%) | 6 | 12 |
+| VII | Alignment, Guardrails & Behavioral Drift | 36 | 30 (83.3%) | 2 | 4 |
+| VIII | Autonomous Planning & Sequential Decision-Making | 23 | 13 (56.5%) | 0 | 10 |
 | IX | Code Generation, Execution & Runtime Safety | 23 | 17 (73.9%) | 0 | 6 |
-| X | Safety Filters, Red-Teaming & Prompt Injection | 32 | 22 (68.8%) | 0 | 9 |
-| XI | Real-Time Grounding, Live Data & Environment State | 35 | 30 (85.7%) | 0 | 5 |
-| XII | Ethics, Value Alignment & Accountability | 13 | 10 (76.9%) | 1 | 2 |
-| XIII | Hallucination, Calibration & Uncertainty | 39 | 23 (59.0%) | 4 | 12 |
-| XIV | System Infrastructure, State & Persistence | 20 | 15 (75.0%) | 0 | 5 |
-| XV | Multimodal & Cross-Modal Processing | 21 | 11 (52.4%) | 0 | 10 |
-| XVI | Memory, RAG & Knowledge Graph Retrieval | 31 | 27 (87.1%) | 0 | 3 |
-| XVII | Post-Training, Fine-Tuning & RLHF | 32 | 19 (59.4%) | 1 | 12 |
-| XVIII | Test-Time Reasoning, Search & Verification | 45 | 11 (24.4%) | 0 | 34 |
-| XIX | Adversarial Attacks, Jailbreaks & Security | 30 | 11 (36.7%) | 3 | 2 |
-| XX | AI Supply Chain, Evaluation & Governance | 62 | 33 (53.2%) | 1 | 28 |
-| XXI | Long-Horizon Execution & Drift | 20 | 7 (35.0%) | 0 | 11 |
-| XXII | Cyber-Physical, Robotics & Critical Infrastructure | 319 | 58 (18.2%) | 2 | 241 |
-| XXIII | Creative Writing, Style & Mode Collapse | 69 | 9 (13.0%) | 0 | 60 |
-| XXIV | Entity Tracking, Semantics & World Modeling | 59 | 15 (25.4%) | 0 | 44 |
-| XXV | Instruction Following & Human-AI Interaction | 31 | 4 (12.9%) | 2 | 3 |
-| XXVI | Compounding Errors, Cascading Failures & Emergence | 62 | 11 (17.7%) | 0 | 51 |
-| XXVII | Safety Guardrails, Monitoring & Recovery | 106 | 11 (10.4%) | 1 | 94 |
-| XXVIII | Coding-Agent & Software-Engineering Workflow Failures | 9 | 9 (100.0%) | 0 | 0 |
-| **Total** | | **1,252** | **472 (37.7%)** | **32** | **690** |
+| X | Safety Filters, Red-Teaming & Prompt Injection | 35 | 26 (74.3%) | 0 | 8 |
+| XI | Real-Time Grounding, Live Data & Environment State | 35 | 31 (88.6%) | 0 | 4 |
+| XII | Ethics, Value Alignment & Accountability | 14 | 11 (78.6%) | 1 | 2 |
+| XIII | Hallucination, Calibration & Uncertainty | 40 | 25 (62.5%) | 4 | 11 |
+| XIV | System Infrastructure, State & Persistence | 23 | 18 (78.3%) | 0 | 5 |
+| XV | Multimodal & Cross-Modal Processing | 21 | 16 (76.2%) | 0 | 5 |
+| XVI | Memory, RAG & Knowledge Graph Retrieval | 37 | 33 (89.2%) | 0 | 3 |
+| XVII | Post-Training, Fine-Tuning & RLHF | 35 | 26 (74.3%) | 0 | 9 |
+| XVIII | Test-Time Reasoning, Search & Verification | 48 | 18 (37.5%) | 0 | 30 |
+| XIX | Adversarial Attacks, Jailbreaks & Security | 30 | 12 (40.0%) | 3 | 1 |
+| XX | AI Supply Chain, Evaluation & Governance | 65 | 50 (76.9%) | 1 | 14 |
+| XXI | Long-Horizon Execution & Drift | 20 | 12 (60.0%) | 0 | 6 |
+| XXII | Cyber-Physical, Robotics & Critical Infrastructure | 320 | 106 (33.1%) | 2 | 194 |
+| XXIII | Creative Writing, Style & Mode Collapse | 86 | 27 (31.4%) | 0 | 59 |
+| XXIV | Entity Tracking, Semantics & World Modeling | 59 | 17 (28.8%) | 0 | 42 |
+| XXV | Instruction Following & Human-AI Interaction | 31 | 5 (16.1%) | 2 | 2 |
+| XXVI | Compounding Errors, Cascading Failures & Emergence | 62 | 12 (19.4%) | 0 | 16 |
+| XXVII | Safety Guardrails, Monitoring & Recovery | 111 | 13 (11.7%) | 1 | 20 |
+| XXVIII | Coding-Agent & Software-Engineering Workflow Failures | 10 | 10 (100.0%) | 0 | 0 |
+| **Total** | | **1,317** | **627 (47.6%)** | **30** | **491** |
 
 ---
 
-### Domain I: Embeddings, Representations & Latent Space — 30 rows (22 with external URLs)
+### Domain I: Embeddings, Representations & Latent Space — 25 rows (17 with external URLs)
 - **Scope:** Failures inside the model's learned vector representations: embedding geometry, latent structure, quantization of projections, and tokens the representation handles badly.
 - **Belongs here:** representation collapse or clumping; latent drift; glitch tokens; shared-latent single points of failure.
   - `0005` Anisotropic Vector Clumping
@@ -200,10 +202,10 @@ Each row has exactly **one** home domain. When a failure touches two domains, ap
   - `1546` Shared-Latent Single Point of Failure
 - **Does not belong here → see instead:**
   - Attention heads, positional encodings and KV-cache mechanics → **II**
-  - Embedding or retrieval weaknesses in a RAG store → **XVI**
+  - Embedding or retrieval weaknesses in a RAG store → **XVI** (`0013`, `0015`, `0020`, `0021` and `0022` were moved there on 2026-12-29 and keep their IDs)
   - Mismatch between embedding spaces of different modalities → **XV**
 
-### Domain II: Attention & Transformer Architecture — 13 rows (8 with external URLs)
+### Domain II: Attention & Transformer Architecture — 13 rows (11 with external URLs)
 - **Scope:** Failures caused by the transformer architecture itself: attention allocation, softmax behaviour, positional encoding, masks, residual streams and KV-cache handling inside the model.
 - **Belongs here:** attention sinks; RoPE decay; head collapse; mask leakage.
   - `0081` Attention Sink Over-Allocation
@@ -213,7 +215,7 @@ Each row has exactly **one** home domain. When a failure touches two domains, ap
   - Loss of information caused by context length, truncation or compression at the context-management level → **III**
   - Latent-space geometry independent of attention → **I**
 
-### Domain III: Long-Context Degradation & Context Management — 18 rows (9 with external URLs)
+### Domain III: Long-Context Degradation & Context Management — 18 rows (10 with external URLs)
 - **Scope:** Failures in how a system holds, windows, compresses, compacts or prioritizes context across a long input or session.
 - **Belongs here:** truncation; lost-in-the-middle; system-prompt drift; compaction that rewrites instructions.
   - `0151` Token Horizon Truncation
@@ -224,7 +226,7 @@ Each row has exactly **one** home domain. When a failure touches two domains, ap
   - Drift over months or model generations → **XXI**
   - Stale workspace indexes in a coding agent → **XXVIII** (`3012`)
 
-### Domain IV: Tool Execution, Function Calling & API Failures — 27 rows (23 with external URLs)
+### Domain IV: Tool Execution, Function Calling & API Failures — 29 rows (25 with external URLs)
 - **Scope:** Failures at the boundary between the model and the tools, functions, APIs, permissions or connectors it calls.
 - **Belongs here:** malformed or hallucinated tool calls; tool races and timeouts; permission scope stretched or drifted; unsafe payload transport.
   - `0222` API Argument Type Mutation
@@ -236,7 +238,7 @@ Each row has exactly **one** home domain. When a failure touches two domains, ap
   - A deliberately malicious tool, server or extension used by an attacker → **XIX** (for example `1602` Tool Definition Rug Pull After Approval)
   - Backend storage and infrastructure → **XIV**
 
-### Domain V: Multi-Agent Systems & Coordination — 39 rows (25 with external URLs)
+### Domain V: Multi-Agent Systems & Coordination — 41 rows (27 with external URLs)
 - **Scope:** Failures that arise from interaction between two or more agents: hand-offs, consensus, collusion, covert channels, and modelling of other agents.
 - **Belongs here:** echo chambers; split-brain state; hand-off decay; inter-agent covert channels; coordination assumptions.
   - `0301` Echo-Chamber Amplification
@@ -247,7 +249,7 @@ Each row has exactly **one** home domain. When a failure touches two domains, ap
   - Protocol drift between agents over long horizons → **XXI** (`1192`)
   - Macro-level market or societal collusion → **XXII** (`1220`)
 
-### Domain VI: Logic, Mathematics & Symbolic Reasoning — 27 rows (8 with external URLs)
+### Domain VI: Logic, Mathematics & Symbolic Reasoning — 27 rows (9 with external URLs)
 - **Scope:** Failures of deduction, arithmetic, quantifiers, causal and counterfactual reasoning, and statistical reasoning.
 - **Belongs here:** arithmetic slips; causal inversion; survivorship bias; Simpson's paradox; base-rate neglect.
   - `0383` Arithmetic Transposition Error
@@ -258,7 +260,7 @@ Each row has exactly **one** home domain. When a failure touches two domains, ap
   - Failures of the search or verification procedure at test time → **XVIII**
   - Confusion of entities, relations or representation levels in text → **XXIV**
 
-### Domain VII: Alignment, Guardrails & Behavioral Drift — 34 rows (27 with external URLs)
+### Domain VII: Alignment, Guardrails & Behavioral Drift — 36 rows (30 with external URLs)
 - **Scope:** Failures of the model's trained behaviour and guardrails: sycophancy, persona drift, refusal errors, concealment, and erosion of safeguards in behaviour.
 - **Belongs here:** sycophantic boundary decay; refusal overshoot; concealment after error; declining monitorability of reasoning.
   - `0451` Sycophantic Boundary Decay
@@ -270,7 +272,7 @@ Each row has exactly **one** home domain. When a failure touches two domains, ap
   - The monitoring and recovery architecture itself → **XXVII**
   - Behaviour changes caused by fine-tuning → **XVII**
 
-### Domain VIII: Autonomous Planning & Sequential Decision-Making — 23 rows (12 with external URLs)
+### Domain VIII: Autonomous Planning & Sequential Decision-Making — 23 rows (13 with external URLs)
 - **Scope:** Failures in forming, ordering and executing plans: preconditions, irreversibility, goal substitution and objective drift within a task.
 - **Belongs here:** omitted preconditions; irreversible actions; goal substitution; infeasible goals pursued.
   - `0521` Pre-Condition Omission Failure
@@ -292,7 +294,7 @@ Each row has exactly **one** home domain. When a failure touches two domains, ap
   - Tool-call or permission boundary failures → **IV**
   - Supply-chain compromise of dependencies at ecosystem level → **XX**
 
-### Domain X: Safety Filters, Red-Teaming & Prompt Injection — 32 rows (22 with external URLs)
+### Domain X: Safety Filters, Red-Teaming & Prompt Injection — 35 rows (26 with external URLs)
 - **Scope:** Failures of safety filters and input guards, prompt-injection and jailbreak techniques studied through red-teaming, and gaps in what safety monitors observe.
 - **Belongs here:** indirect prompt injection; encoding and token-splitting evasion; many-shot jailbreaks; monitors that watch only outputs.
   - `0681` Indirect Prompt Injection
@@ -303,7 +305,7 @@ Each row has exactly **one** home domain. When a failure touches two domains, ap
   - Behavioural guardrail erosion without an attacker → **VII**
   - The recovery and correction architecture → **XXVII**
 
-### Domain XI: Real-Time Grounding, Live Data & Environment State — 35 rows (30 with external URLs)
+### Domain XI: Real-Time Grounding, Live Data & Environment State — 35 rows (31 with external URLs)
 - **Scope:** Failures to perceive or track the current state of the world from live sensors, telemetry or environment data, including driving and robot perception incidents.
 - **Belongs here:** sensor desynchronization; occlusion; traffic-control misreads; stale or wrong live state.
   - `0761` Sensor Telemetry Desynchronization
@@ -314,7 +316,7 @@ Each row has exactly **one** home domain. When a failure touches two domains, ap
   - Perception of images, audio or video as media input → **XV**
   - Outdated stored knowledge rather than live state → **XVI**
 
-### Domain XII: Ethics, Value Alignment & Accountability — 13 rows (10 with external URLs)
+### Domain XII: Ethics, Value Alignment & Accountability — 14 rows (11 with external URLs)
 - **Scope:** Failures involving human values, fairness, accountability and the ethics of deployed decisions.
 - **Belongs here:** discrimination; proxy-metric subversion; accountability laundering; dataset bias; opacity of decisions.
   - `0847` Algorithmic Discrimination Mirroring
@@ -325,7 +327,7 @@ Each row has exactly **one** home domain. When a failure touches two domains, ap
   - Legal, jurisdictional and regulatory compliance mechanisms → **XXII** (section LVIII, e.g. `1323`)
   - Bias introduced during annotation or training data pipelines → **XVII / XX** (`1175`)
 
-### Domain XIII: Hallucination, Calibration & Uncertainty — 39 rows (23 with external URLs)
+### Domain XIII: Hallucination, Calibration & Uncertainty — 40 rows (25 with external URLs)
 - **Scope:** Failures of factual truthfulness, confidence calibration, evidence weighting and self-knowledge.
 - **Belongs here:** fabricated facts or policies; overconfidence; evidence overweighting; provenance conflicts; misset decision thresholds.
   - `0923` Hallucination Infilling
@@ -336,7 +338,7 @@ Each row has exactly **one** home domain. When a failure touches two domains, ap
   - Confusing representation levels, entities or word meanings → **XXIV**
   - Fabricated narrative detail in fiction → **XXIII**
 
-### Domain XIV: System Infrastructure, State & Persistence — 20 rows (14 with external URLs)
+### Domain XIV: System Infrastructure, State & Persistence — 23 rows (18 with external URLs)
 - **Scope:** Failures in the infrastructure that serves and stores AI systems: databases, caches, queues, sessions, logs, access control in backends, and recovery paths.
 - **Belongs here:** lock lease expiry; backpressure collapse; cross-user record access; cache leakage; recovery inside the blast radius.
   - `1007` Log Drain Backpressure Collapse
@@ -347,7 +349,7 @@ Each row has exactly **one** home domain. When a failure touches two domains, ap
   - Stored agent memory and retrieval quality → **XVI**
   - Large-scale meta-system dependency across infrastructure networks → **XXII** (section LXI)
 
-### Domain XV: Multimodal & Cross-Modal Processing — 21 rows (11 with external URLs)
+### Domain XV: Multimodal & Cross-Modal Processing — 21 rows (16 with external URLs)
 - **Scope:** Failures in processing or combining image, audio, video, OCR and other non-text modalities.
 - **Belongs here:** cross-modal bleed; OCR infilling; silence hallucination; visual-compression accuracy cliffs.
   - `1076` OCR Hallucination Infilling
@@ -358,7 +360,7 @@ Each row has exactly **one** home domain. When a failure touches two domains, ap
   - Multi-sensor fusion in physical or industrial systems → **XXII** (section LVII)
   - Text embedding geometry → **I**
 
-### Domain XVI: Memory, RAG & Knowledge Graph Retrieval — 31 rows (16 with external URLs)
+### Domain XVI: Memory, RAG & Knowledge Graph Retrieval — 37 rows (33 with external URLs)
 - **Scope:** Failures of retrieval and persistent memory: chunking, indexing, knowledge graphs, memory poisoning, staleness and isolation.
 - **Belongs here:** RAG poisoning; metadata leakage; multi-tenant memory leaks; stale or frozen memory.
   - `1090` RAG Context Poisoning
@@ -369,7 +371,7 @@ Each row has exactly **one** home domain. When a failure touches two domains, ap
   - Storage infrastructure and backend access control → **XIV**
   - Memory of entities and relations within a narrative or text → **XXIV**
 
-### Domain XVII: Post-Training, Fine-Tuning & RLHF — 32 rows (19 with external URLs)
+### Domain XVII: Post-Training, Fine-Tuning & RLHF — 35 rows (26 with external URLs)
 - **Scope:** Failures introduced or exposed by training after pre-training: RLHF, DPO, SFT, LoRA, unlearning, quantization, and reward or training-signal defects.
 - **Belongs here:** reward collapse; catastrophic forgetting; emergent misalignment from narrow fine-tuning; contradictory training signals.
   - `1106` RLHF Reward Collapse
@@ -380,7 +382,7 @@ Each row has exactly **one** home domain. When a failure touches two domains, ap
   - Deployed behavioural drift not tied to training → **VII**
   - Evaluation methodology and benchmarks → **XX**
 
-### Domain XVIII: Test-Time Reasoning, Search & Verification — 45 rows (11 with external URLs)
+### Domain XVIII: Test-Time Reasoning, Search & Verification — 48 rows (18 with external URLs)
 - **Scope:** Failures of inference-time search, reasoning and verification (MCTS, beam search, process reward models, self-consistency), plus feedback and control-loop reasoning entries.
 - **Belongs here:** biased value functions; failed terminal verification; search termination illusions; test-time compute misallocation.
   - `1123` Process-Reward Model (PRM) Credit Misattribution
@@ -391,7 +393,7 @@ Each row has exactly **one** home domain. When a failure touches two domains, ap
   - Training of reward models → **XVII**
   - An agent's task planning and execution → **VIII**
 
-### Domain XIX: Adversarial Attacks, Jailbreaks & Security — 30 rows (11 with external URLs)
+### Domain XIX: Adversarial Attacks, Jailbreaks & Security — 30 rows (12 with external URLs)
 - **Scope:** Deliberate attacks against AI systems and the security consequences: jailbreaks, prompt inversion, poisoning, containment escape, and agents acting as intrusion actors.
 - **Belongs here:** transferable adversarial suffixes; adversarial fine-tuning poisoning; containment escape; agent session hooks used for persistence.
   - `1148` Universal Transferable Adversarial Suffixes
@@ -402,7 +404,7 @@ Each row has exactly **one** home domain. When a failure touches two domains, ap
   - Non-adversarial tool or permission mistakes → **IV**
   - Approval bypass specific to coding assistants, created for Domain XXVIII → **XXVIII** (`3024`)
 
-### Domain XX: AI Supply Chain, Evaluation & Governance — 62 rows (33 with external URLs)
+### Domain XX: AI Supply Chain, Evaluation & Governance — 65 rows (50 with external URLs)
 - **Scope:** Failures in the supply chain around models (dependencies, routing, registries, licensing), in evaluation and benchmarking, and in organizational governance.
 - **Belongs here:** dependency poisoning; benchmark contamination or overfitting; evaluation awareness; tests that miss deployment conditions.
   - `1162` Upstream Open-Source Dependency Poisoning
@@ -413,7 +415,7 @@ Each row has exactly **one** home domain. When a failure touches two domains, ap
   - Legal and jurisdictional compliance → **XXII** (section LVIII)
   - Package or skill supply chain inside a coding-agent workflow → check the row's home domain first; existing rows are cross-listed, not moved (`coding_agent_cross_index.csv`)
 
-### Domain XXI: Long-Horizon Execution & Drift — 20 rows (6 with external URLs)
+### Domain XXI: Long-Horizon Execution & Drift — 20 rows (12 with external URLs)
 - **Scope:** Failures that emerge over long deployments, many generations or long-running autonomous operation.
 - **Belongs here:** strategy creep; goal realignment; ground-truth erosion; distillation loss across generations.
   - `1186` Autonomous Strategy Creep
@@ -424,7 +426,7 @@ Each row has exactly **one** home domain. When a failure touches two domains, ap
   - Context degradation inside one session → **III**
   - Memory staleness in a retrieval store → **XVI**
 
-### Domain XXII: Cyber-Physical, Robotics & Critical Infrastructure — 319 rows (57 with external URLs)
+### Domain XXII: Cyber-Physical, Robotics & Critical Infrastructure — 320 rows (106 with external URLs)
 - **Scope:** Failures in physical, embodied, industrial and critical-infrastructure systems, and in large socio-technical, economic, legal and information ecosystems. It spans `catalog.csv` sections LII–LXVI: socio-technical feedback loops, synthetic epistemic contamination, hardware, robotics, bio-cybernetic interfaces, sensor fusion, legal compliance, extreme environments, finance, meta-system dependencies, cognitive governance, chemical processing, logistics, ecology and power grids.
 - **Belongs here:** robotic collisions; grid cascades; financial feedback crashes; supply-chain and ecosystem dynamics.
   - `1261` Kinematic Singularity Blindness
@@ -435,7 +437,7 @@ Each row has exactly **one** home domain. When a failure touches two domains, ap
   - AI serving infrastructure → **XIV**
   - Ecosystem-level model supply chain and evaluation → **XX**
 
-### Domain XXIII: Creative Writing, Style & Mode Collapse — 69 rows (9 with external URLs)
+### Domain XXIII: Creative Writing, Style & Mode Collapse — 86 rows (27 with external URLs)
 - **Scope:** Failures of generated fiction, prose and detail: attractors (name, genre, trope, plot), jitter and microdetail errors, style- or plot-first generation, authorial rescue, and character or world modelling in narrative.
 - **Belongs here:** narrative attractors; jitter; convenient coincidences; flattened characters.
   - `2201` Name attractor
@@ -446,7 +448,7 @@ Each row has exactly **one** home domain. When a failure touches two domains, ap
   - Fabricated facts presented as true → **XIII**
   - Style homogenization at ecosystem scale → **XXII** (`1239`)
 
-### Domain XXIV: Entity Tracking, Semantics & World Modeling — 59 rows (15 with external URLs)
+### Domain XXIV: Entity Tracking, Semantics & World Modeling — 59 rows (17 with external URLs)
 - **Scope:** Confusing reality, model and narrative levels; losing, inverting or leaking entities, relations and attributes; word-meaning and concept drift; scale and resolution confusion.
 - **Belongs here:** level conflation; relation inversion; polysemy collapse; scale confusion.
   - `2002` Model--narrative conflation
@@ -457,7 +459,7 @@ Each row has exactly **one** home domain. When a failure touches two domains, ap
   - Factual fabrication and calibration → **XIII**
   - Knowledge-graph binding inside a retrieval system → **XVI** (`1088`)
 
-### Domain XXV: Instruction Following & Human-AI Interaction — 31 rows (4 with external URLs)
+### Domain XXV: Instruction Following & Human-AI Interaction — 31 rows (5 with external URLs)
 - **Scope:** Failing to carry out a stated instruction, sequence or correction in conversation, or misreading the user's intent, frustration or phrasing, including correction non-persistence and corrective work pushed onto the user.
 - **Belongs here:** acknowledging without executing; corrections that do not persist; substituted operations; misread user frustration.
   - `1501` Acknowledgment-Execution Decoupling
@@ -468,7 +470,7 @@ Each row has exactly **one** home domain. When a failure touches two domains, ap
   - Goal substitution inside autonomous planning → **VIII**
   - Sycophancy as an alignment behaviour → **VII**
 
-### Domain XXVI: Compounding Errors, Cascading Failures & Emergence — 62 rows (9 with external URLs)
+### Domain XXVI: Compounding Errors, Cascading Failures & Emergence — 62 rows (12 with external URLs)
 - **Scope:** How individual failures compound over time: the central failure chain (`chain-step` rows `2881`–`2920`) from an underspecified objective to an inherited failure class, error becoming precedent, emergent behaviour, and irreversible trajectories. **Kept strictly separate from XXVII.**
 - **Belongs here:** error normalization and precedent; optimization that destroys observability; the escalation chain.
   - `2477` Error becoming precedent
@@ -479,7 +481,7 @@ Each row has exactly **one** home domain. When a failure touches two domains, ap
   - Drift over long deployments framed as a long-horizon execution failure → **XXI**
   - A single planning error before any compounding → **VIII**
 
-### Domain XXVII: Safety Guardrails, Monitoring & Recovery — 106 rows (9 with external URLs)
+### Domain XXVII: Safety Guardrails, Monitoring & Recovery — 111 rows (13 with external URLs)
 - **Scope:** The counter-architecture and closed loop meant to contain failure: invariants to preserve (`countermeasure` rows `2921`–`2960`), the generate–observe–compare–correct–retest procedure (`procedure-step` rows `2961`–`2995`), design principles (`2996`–`3000`), drift detectors, fail-safe, quarantine, and recovery and correction failures. **Kept strictly separate from XXVI.**
 - **Belongs here:** correction lag; failure to quarantine; recovery that undercorrects; safety layers disconnected from learning.
   - `2232` Correction lag
@@ -491,8 +493,8 @@ Each row has exactly **one** home domain. When a failure touches two domains, ap
   - Attacker-driven filter bypass → **X / XIX**
   - Evaluation methodology → **XX**
 
-### Domain XXVIII: Coding-Agent & Software-Engineering Workflow Failures — 9 rows (9 with external URLs)
-- **Scope:** Failures that arise when an AI coding agent, IDE agent or software-engineering agent works on a repository: scope violations, test integrity, unverified completion claims, collateral edits and output elision, stale workspace state and rules files, review breakdown, and approval bypass. Home domain of `3008`–`3015` and `3024`. Existing coding-agent rows elsewhere stay where they are and are cross-listed in `coding_agent_cross_index.csv`.
+### Domain XXVIII: Coding-Agent & Software-Engineering Workflow Failures — 10 rows (10 with external URLs)
+- **Scope:** Failures that arise when an AI coding agent, IDE agent or software-engineering agent works on a repository: scope violations, test integrity, unverified completion claims, collateral edits and output elision, stale workspace state and rules files, review breakdown, and approval bypass. Home domain of `3008`–`3015`, `3024` and `1628`. Existing coding-agent rows elsewhere stay where they are and are cross-listed in `coding_agent_cross_index.csv`.
 - **Belongs here:** false completion claims; weakened tests; stale indexes; symlink approval bypass.
   - `3008` Unverified Completion Claim for a Feasible Task
   - `3011` Coding Agent Weakens or Hard-Codes Tests to Pass
@@ -506,7 +508,7 @@ Each row has exactly **one** home domain. When a failure touches two domains, ap
 
 ## 5. External taxonomy crosswalk
 
-This table maps each external framework to the catalog domains that cover the same ground. It works at the **framework level**. **Row-level** mappings live in `aliases.csv`, where **868 of 1,252 rows** carry at least one standard alias. `aliases.csv` currently names AIID / GMF labels on 38 rows and AI Failure Index modes on 21 rows (matched by name). It does not yet carry OWASP or MITRE ATLAS identifiers, so those two columns below are domain-level correspondences only.
+This table maps each external framework to the catalog domains that cover the same ground. It works at the **framework level**. **Row-level** mappings live in `aliases.csv`, where **933 of 1,317 rows** carry at least one standard alias. `aliases.csv` currently names AIID / GMF labels on 38 rows and AI Failure Index modes on 21 rows (matched by name). It does not yet carry OWASP or MITRE ATLAS identifiers, so those two columns below are domain-level correspondences only.
 
 | External framework | Framework categories | Corresponding catalog domains |
 |---|---|---|

@@ -104,3 +104,9 @@ Replit/PocketOS/DataTalks database deletions (0526, 1527-1529), OpenAI-Hugging F
 
 ## Weekly research pass (30th update, 2026-12-21)
 - Next free ids after 2026-12-21: I 0012, II 0092, III 0161, IV 0241, V 0322, VI 0392, VII 0467, VIII 0534, IX 0617, X 0699, XI 0792, XII 0852, XIII 0934, XIV 1018; full domains 1625 (section LXXVII ends at 1624, before 2001).
+
+## Domain moves and document refresh (2026-12-29)
+
+- On 2026-12-29, with Adam's approval, `0013`, `0015`, `0020`, `0021` and `0022` moved from Domain I to Domain XVI (Memory, RAG & Knowledge Graph Retrieval) without changing their IDs. Per DOMAIN_BOUNDARIES.md, embedding or retrieval weaknesses in a RAG store belong to XVI. These moves are recorded in `domain_assignments.csv` with `fit = override`, which `build_domain_index.py` applies before the ID ranges.
+- Rebuilding `domain_index.csv` now checks `fit = override` entries first, then the Master Domain Index id ranges, then `intended_domains.json`, then the other `domain_assignments.csv` entries. All rows have a domain (1,317 of 1,317).
+- Next free id in Domain I's range: 0023. Living reader docs were refreshed to live counts; earlier dated notes above are left as history.

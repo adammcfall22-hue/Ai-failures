@@ -68,7 +68,7 @@ Open `catalog.csv` (column R is `source`, G is `status`, S is `kind`). Add a hel
 ```
 =ISNUMBER(SEARCH("http",SUBSTITUTE(R2,"https://github.com/adammcfall22-hue/Ai-failures","")))
 ```
-`SUBSTITUTE` removes links to this repository first, so a row that only links back here is not counted. Checked in LibreOffice on all 1,251 rows: it returns TRUE for exactly the 466 evidence-backed rows.
+`SUBSTITUTE` removes links to this repository first, so a row that only links back here is not counted. Checked in LibreOffice on all 1,251 rows in an earlier version: it returned TRUE for exactly the 466 evidence-backed rows at that time. On the current catalog (2026-12-29), the same rule matches 627 evidence-backed rows out of 1,317.
 
 **Evidence-backed failures:** the helper above is TRUE **and** `S2="failure"`.
 

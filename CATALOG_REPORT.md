@@ -91,7 +91,7 @@ Domains XXVI and XXVII are separate. "Evidence-backed" counts rows with an exter
 
 | Domain | Name | Rows | `unreviewed` | `not-applicable` | Hypotheses | Evidence-backed | Local-probe only |
 |---|---|---|---|---|---|---|---|
-| I | Embeddings, Representations & Latent Space | 30 | 8 | 0 | 8 | 22 (73.3%) | 0 |
+| I | Embeddings, Representations & Latent Space | 25 | 8 | 0 | 8 | 17 (68.0%) | 0 |
 | II | Attention & Transformer Architecture | 13 | 2 | 0 | 2 | 11 (84.6%) | 0 |
 | III | Long-Context Degradation & Context Management | 18 | 4 | 0 | 4 | 10 (55.6%) | 3 |
 | IV | Tool Execution, Function Calling & API Failures | 29 | 1 | 0 | 1 | 25 (86.2%) | 1 |
@@ -106,7 +106,7 @@ Domains XXVI and XXVII are separate. "Evidence-backed" counts rows with an exter
 | XIII | Hallucination, Calibration & Uncertainty | 40 | 11 | 0 | 11 | 25 (62.5%) | 4 |
 | XIV | System Infrastructure, State & Persistence | 23 | 5 | 0 | 5 | 18 (78.3%) | 0 |
 | XV | Multimodal & Cross-Modal Processing | 21 | 5 | 0 | 5 | 16 (76.2%) | 0 |
-| XVI | Memory, RAG & Knowledge Graph Retrieval | 32 | 3 | 0 | 3 | 28 (87.5%) | 0 |
+| XVI | Memory, RAG & Knowledge Graph Retrieval | 37 | 3 | 0 | 3 | 33 (89.2%) | 0 |
 | XVII | Post-Training, Fine-Tuning & RLHF | 35 | 9 | 0 | 9 | 26 (74.3%) | 0 |
 | XVIII | Test-Time Reasoning, Search & Verification | 48 | 30 | 0 | 30 | 18 (37.5%) | 0 |
 | XIX | Adversarial Attacks, Jailbreaks & Security | 30 | 1 | 0 | 1 | 12 (40.0%) | 3 |
@@ -125,7 +125,7 @@ Domains XXVI and XXVII are separate. "Evidence-backed" counts rows with an exter
 
 | Domain | Rows | `unreviewed` | `proposed` | `range-judged` | `judged` | `not-applicable` | Failure kind | Hypothesis | Requirement | Definition |
 |---|---|---|---|---|---|---|---|---|---|---|
-| I | 30 | 8 | 22 | 0 | 0 | 0 | 22 | 8 | 0 | 0 |
+| I | 25 | 8 | 17 | 0 | 0 | 0 | 17 | 8 | 0 | 0 |
 | II | 13 | 2 | 11 | 0 | 0 | 0 | 10 | 2 | 0 | 1 |
 | III | 18 | 4 | 12 | 1 | 1 | 0 | 14 | 4 | 0 | 0 |
 | IV | 29 | 1 | 26 | 1 | 1 | 0 | 28 | 1 | 0 | 0 |
@@ -140,7 +140,7 @@ Domains XXVI and XXVII are separate. "Evidence-backed" counts rows with an exter
 | XIII | 40 | 11 | 29 | 0 | 0 | 0 | 29 | 11 | 0 | 0 |
 | XIV | 23 | 5 | 17 | 0 | 1 | 0 | 18 | 5 | 0 | 0 |
 | XV | 21 | 5 | 16 | 0 | 0 | 0 | 16 | 5 | 0 | 0 |
-| XVI | 32 | 3 | 29 | 0 | 0 | 0 | 28 | 3 | 0 | 1 |
+| XVI | 37 | 3 | 34 | 0 | 0 | 0 | 33 | 3 | 0 | 1 |
 | XVII | 35 | 9 | 26 | 0 | 0 | 0 | 26 | 9 | 0 | 0 |
 | XVIII | 48 | 30 | 18 | 0 | 0 | 0 | 18 | 30 | 0 | 0 |
 | XIX | 30 | 1 | 9 | 19 | 1 | 0 | 29 | 1 | 0 | 0 |
