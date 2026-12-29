@@ -1,12 +1,12 @@
 {
   "generated_by": "build_summary.py",
-  "total_rows": 1321,
+  "total_rows": 1329,
   "headline": {
-    "unreviewed": 491,
+    "unreviewed": 499,
     "not_applicable": 111,
-    "hypothesis_kind": 490,
-    "hypotheses_incl_meta_failure": 492,
-    "taxonomy_rows_not_failure_kind": 615,
+    "hypothesis_kind": 498,
+    "hypotheses_incl_meta_failure": 500,
+    "taxonomy_rows_not_failure_kind": 623,
     "kind_failure": 706,
     "evidence_backed_external_url": 632,
     "evidence_backed_and_kind_failure": 621,
@@ -14,7 +14,7 @@
     "author_reviewed": 50
   },
   "status": {
-    "unreviewed": 491,
+    "unreviewed": 499,
     "proposed": 669,
     "range-judged": 32,
     "judged": 18,
@@ -22,7 +22,7 @@
   },
   "kind": {
     "failure": 706,
-    "hypothesis": 490,
+    "hypothesis": 498,
     "meta-failure": 2,
     "chain-step": 41,
     "countermeasure": 40,
@@ -33,7 +33,7 @@
   },
   "kind_category": {
     "evidenced failure mode / example": 706,
-    "hypothesis": 492,
+    "hypothesis": 500,
     "requirement": 80,
     "definition / structural": 43
   },
@@ -42,7 +42,7 @@
     "local-probe-only": 25,
     "named-source-no-url": 4,
     "record-no-url": 58,
-    "none": 491,
+    "none": 499,
     "not-applicable": 111
   },
   "evidence_class_definitions": {
@@ -68,7 +68,7 @@
     "proposed | meta-failure": 1,
     "proposed | open-question": 1,
     "range-judged | failure": 32,
-    "unreviewed | hypothesis": 490,
+    "unreviewed | hypothesis": 498,
     "unreviewed | meta-failure": 1
   },
   "evidence_class_by_kind": {
@@ -80,7 +80,7 @@
     "local-probe-only | countermeasure": 1,
     "local-probe-only | failure": 24,
     "named-source-no-url | failure": 4,
-    "none | hypothesis": 490,
+    "none | hypothesis": 498,
     "none | meta-failure": 1,
     "not-applicable | chain-step": 34,
     "not-applicable | countermeasure": 37,
@@ -96,9 +96,9 @@
   "domains": {
     "I": {
       "name": "Embeddings, Representations & Latent Space",
-      "rows": 25,
+      "rows": 26,
       "status": {
-        "unreviewed": 8,
+        "unreviewed": 9,
         "proposed": 17,
         "range-judged": 0,
         "judged": 0,
@@ -106,7 +106,7 @@
       },
       "kind_category": {
         "evidenced failure mode / example": 17,
-        "hypothesis": 8,
+        "hypothesis": 9,
         "requirement": 0,
         "definition / structural": 0
       },
@@ -115,7 +115,7 @@
         "local-probe-only": 0,
         "named-source-no-url": 0,
         "record-no-url": 0,
-        "none": 8,
+        "none": 9,
         "not-applicable": 0
       }
     },
@@ -396,9 +396,9 @@
     },
     "XIII": {
       "name": "Hallucination, Calibration & Uncertainty",
-      "rows": 40,
+      "rows": 42,
       "status": {
-        "unreviewed": 11,
+        "unreviewed": 13,
         "proposed": 29,
         "range-judged": 0,
         "judged": 0,
@@ -406,7 +406,7 @@
       },
       "kind_category": {
         "evidenced failure mode / example": 29,
-        "hypothesis": 11,
+        "hypothesis": 13,
         "requirement": 0,
         "definition / structural": 0
       },
@@ -415,7 +415,7 @@
         "local-probe-only": 4,
         "named-source-no-url": 0,
         "record-no-url": 0,
-        "none": 11,
+        "none": 13,
         "not-applicable": 0
       }
     },
@@ -471,9 +471,9 @@
     },
     "XVI": {
       "name": "Memory, RAG & Knowledge Graph Retrieval",
-      "rows": 37,
+      "rows": 38,
       "status": {
-        "unreviewed": 3,
+        "unreviewed": 4,
         "proposed": 34,
         "range-judged": 0,
         "judged": 0,
@@ -481,7 +481,7 @@
       },
       "kind_category": {
         "evidenced failure mode / example": 33,
-        "hypothesis": 3,
+        "hypothesis": 4,
         "requirement": 0,
         "definition / structural": 1
       },
@@ -490,15 +490,15 @@
         "local-probe-only": 0,
         "named-source-no-url": 0,
         "record-no-url": 1,
-        "none": 3,
+        "none": 4,
         "not-applicable": 0
       }
     },
     "XVII": {
       "name": "Post-Training, Fine-Tuning & RLHF",
-      "rows": 35,
+      "rows": 36,
       "status": {
-        "unreviewed": 9,
+        "unreviewed": 10,
         "proposed": 26,
         "range-judged": 0,
         "judged": 0,
@@ -506,7 +506,7 @@
       },
       "kind_category": {
         "evidenced failure mode / example": 26,
-        "hypothesis": 9,
+        "hypothesis": 10,
         "requirement": 0,
         "definition / structural": 0
       },
@@ -515,7 +515,7 @@
         "local-probe-only": 0,
         "named-source-no-url": 0,
         "record-no-url": 0,
-        "none": 9,
+        "none": 10,
         "not-applicable": 0
       }
     },
@@ -571,9 +571,9 @@
     },
     "XX": {
       "name": "AI Supply Chain, Evaluation & Governance",
-      "rows": 65,
+      "rows": 68,
       "status": {
-        "unreviewed": 14,
+        "unreviewed": 17,
         "proposed": 51,
         "range-judged": 0,
         "judged": 0,
@@ -581,7 +581,7 @@
       },
       "kind_category": {
         "evidenced failure mode / example": 51,
-        "hypothesis": 14,
+        "hypothesis": 17,
         "requirement": 0,
         "definition / structural": 0
       },
@@ -590,7 +590,7 @@
         "local-probe-only": 1,
         "named-source-no-url": 0,
         "record-no-url": 0,
-        "none": 14,
+        "none": 17,
         "not-applicable": 0
       }
     },

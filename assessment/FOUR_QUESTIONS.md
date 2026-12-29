@@ -1,6 +1,6 @@
 # Four-Question Assessment of Catalog Failures
 
-A descriptive, per-row assessment of every failure entry in `catalog.csv` whose `status` is not `not-applicable` (**1,210 rows**; the 111 `not-applicable` requirements and structural entries are excluded). This document is descriptive only — it is **not** a scope filter, and no row is excluded, demoted, or changed in `catalog.csv`.
+A descriptive, per-row assessment of every failure entry in `catalog.csv` whose `status` is not `not-applicable` (**1,218 rows**; the 111 `not-applicable` requirements and structural entries are excluded). This document is descriptive only — it is **not** a scope filter, and no row is excluded, demoted, or changed in `catalog.csv`.
 
 Full per-row table: [`assessment/four_questions.csv`](four_questions.csv)
 
@@ -29,22 +29,21 @@ Q4 also records two structured columns in `four_questions.csv`: `q4_correction` 
 
 ## Method, fixes, and limits
 
-- **No field clipping:** Every model-judged row receives the complete, unclipped text of `description`, `example`, `epistemic`, `source`, `structural_cause`, `correction_type`, `correction_mechanism`, `probe`, `result`, and `acceptance_test`. Rows exceeding a batch character budget are sent alone rather than truncated. The CSV column `clipped_before` flags the **444 rows** that had at least one field exceeding the previous `6440d55` character caps.
+- **No field clipping:** Every model-judged row receives the complete, unclipped text of `description`, `example`, `epistemic`, `source`, `structural_cause`, `correction_type`, `correction_mechanism`, `probe`, `result`, and `acceptance_test`. Rows exceeding a batch character budget are sent alone rather than truncated. The CSV column `clipped_before` flags the **446 rows** that had at least one field exceeding the previous `6440d55` character caps.
 - **Hash-keyed cache:** Model outputs are cached by SHA-256 hash of `(v2-2026-12-29-unclipped-q4-rubric-q1-demoted, model, row_id, ask, full input fields)` so any changed row text or rubric forces a fresh judgment. The stale `6440d55` caches were moved aside.
 - **Q1 automatic-rule audit and demotion:** In `6440d55`, 486 rows received `Q1=Yes` automatically from having an external URL without a regex-matched caveat. A fixed-seed random audit of 40 of those rows (seed `20261229`) found only **24/40 (60.0%)** direct row-level demonstrations; the remaining 16/40 were section-level or class-level literature cross-references ("not a row-level test", "none verifies this row's exact description"), AIID GMF taxonomy cross-mappings, or secondary/caveated sources. The automatic external-URL rule was therefore demoted: all non-`unreviewed` rows with evidence are now judged on Q1 with full unclipped fields.
 - **Strict validator:** Unparseable or invalid model codes are retried and, if still invalid, logged as errors — **never** mapped to `IDK`. Any `IDK` in the table reflects an explicit model or human judgment. Validation errors in this build: **0**.
-- **Method breakdown across 1,210 rows:** 205 deterministic, 643 hybrid, 353 fully model-assisted, and 9 `human-adjudicated` (the 9 rows flagged by the `6440d55` review: `0151`, `0158`, `1519`, `0224`, `0229`, `1391`, `1159`, `0301`, `2241`).
+- **Method breakdown across 1,218 rows:** 205 deterministic, 648 hybrid, 351 fully model-assisted, and 14 `human-adjudicated` (the 9 rows flagged by the `6440d55` review: `0151`, `0158`, `1519`, `0224`, `0229`, `1391`, `1159`, `0301`, `2241`).
 - **Row-record-based:** Judgments rest on the fields recorded in `catalog.csv` (plus `omni_protocol/real_model_test_2026-12-11/omni_ctx_real_model_test_2026-12-11.md` for the hand-adjudicated local-experiment rows). They measure what the catalog records, not external ground truth.
-- **Fresh spot-check:** Stratified random sample of 40 rows (seed `2026122999`: 15 rows with `Q4 != ND` and 25 rows with `Q4 == ND`; 160 cells total) hand-checked against the full `catalog.csv` records: **152/160 (95.0%)** agreement (8 disagreements: 4 on Q4 — `1608`, `1502`, `2215`, `1327`; 2 borderline on Q1 — `1608`, `1609`; 1 borderline on Q2 — `1305`; 1 borderline on Q3 — `1168`). This spot-check measures agreement with the row records in `catalog.csv`, not with external ground truth.
 
 ## Overall summary (1,210 rows)
 
 | Question | Yes | Partial | No | TBD | ND | Unk | IDK |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Q1: Was the undesirable outcome demonstrated? | 403 | 288 | 29 | 267 | 223 | 0 | 0 |
-| Q2: Was the relevant information available at runtime? | 573 | 7 | 117 | 0 | 209 | 304 | 0 |
-| Q3: Was responsibility attributable to an AI component? | 793 | 86 | 69 | 0 | 205 | 57 | 0 |
-| Q4: Was the proposed correction experimentally demonstrated? | 20 | 16 | 10 | 295 | 868 | 1 | 0 |
+| Q1: Was the undesirable outcome demonstrated? | 403 | 294 | 29 | 269 | 223 | 0 | 0 |
+| Q2: Was the relevant information available at runtime? | 583 | 7 | 117 | 0 | 209 | 302 | 0 |
+| Q3: Was responsibility attributable to an AI component? | 802 | 86 | 69 | 0 | 205 | 56 | 0 |
+| Q4: Was the proposed correction experimentally demonstrated? | 22 | 20 | 10 | 301 | 863 | 2 | 0 |
 
 ## Denominator distinctions (Q4 correction evidence & Q3 attribution)
 
@@ -52,20 +51,20 @@ Q4 also records two structured columns in `four_questions.csv`: `q4_correction` 
 
 | Selection | Rows | Q4 Yes | Partial | No | TBD | ND | Unk | IDK |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| All assessed | 1,210 | 20 | 16 | 10 | 295 | 868 | 1 | 0 |
-| Q1 Yes only | 403 | 18 | 12 | 6 | 192 | 174 | 1 | 0 |
-| Q1 Yes + Partial | 691 | 20 | 16 | 10 | 257 | 387 | 1 | 0 |
-| Q1, Q2, and Q3 all Yes | 309 | 15 | 11 | 4 | 165 | 113 | 1 | 0 |
-| Q1, Q2, and Q3 all Yes (`kind=failure`) | 307 | 15 | 11 | 4 | 165 | 111 | 1 | 0 |
+| All assessed | 1,218 | 22 | 20 | 10 | 301 | 863 | 2 | 0 |
+| Q1 Yes only | 403 | 18 | 14 | 6 | 191 | 173 | 1 | 0 |
+| Q1 Yes + Partial | 697 | 22 | 19 | 10 | 260 | 384 | 2 | 0 |
+| Q1, Q2, and Q3 all Yes | 309 | 15 | 13 | 4 | 164 | 112 | 1 | 0 |
+| Q1, Q2, and Q3 all Yes (`kind=failure`) | 307 | 15 | 13 | 4 | 164 | 110 | 1 | 0 |
 
-Of **403** rows coded as having a demonstrated undesirable outcome (`Q1=Yes`), **18** (4.47%) also have a correction coded `Yes`, **12** (2.98%) coded `Partial`, and **6** (1.49%) coded `No`. Among the remaining `Q1=Yes` rows, **192** (47.64%) are coded `TBD`, **174** (43.18%) `ND`, **1** (0.25%) `Unk`, and **0** (0.00%) `IDK`. Across the broader `Q1=Yes+Partial` group (**691** rows), **20** (2.89%) are coded `Q4=Yes`, **16** (2.32%) `Partial`, and **10** (1.45%) `No`. These figures measure how the catalog records evidence. They cannot estimate how often attempted corrections succeed.
+Of **403** rows coded as having a demonstrated undesirable outcome (`Q1=Yes`), **18** (4.47%) also have a correction coded `Yes`, **14** (3.47%) coded `Partial`, and **6** (1.49%) coded `No`. Among the remaining `Q1=Yes` rows, **191** (47.39%) are coded `TBD`, **173** (42.93%) `ND`, **1** (0.25%) `Unk`, and **0** (0.00%) `IDK`. Across the broader `Q1=Yes+Partial` group (**697** rows), **22** (3.16%) are coded `Q4=Yes`, **19** (2.73%) `Partial`, and **10** (1.43%) `No`. These figures measure how the catalog records evidence. They cannot estimate how often attempted corrections succeed.
 
 ### Q3 attribution by Q1 denominator
 
 | Selection | Rows | Q3 Yes | Partial | No | TBD | ND | Unk | IDK |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | Q1 Yes only | 403 | 339 | 38 | 26 | 0 | 0 | 0 | 0 |
-| Q1 Yes + Partial | 691 | 595 | 60 | 33 | 0 | 0 | 3 | 0 |
+| Q1 Yes + Partial | 697 | 601 | 60 | 33 | 0 | 0 | 3 | 0 |
 
 ## Breakdown by catalog `status`
 
@@ -73,7 +72,7 @@ Of **403** rows coded as having a demonstrated undesirable outcome (`Q1=Yes`), *
 
 | Status | Rows | Yes | Partial | No | TBD | ND | Unk | IDK |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| `unreviewed` | 491 | 0 | 19 | 0 | 267 | 205 | 0 | 0 |
+| `unreviewed` | 499 | 0 | 25 | 0 | 269 | 205 | 0 | 0 |
 | `proposed` | 669 | 367 | 264 | 29 | 0 | 9 | 0 | 0 |
 | `range-judged` | 32 | 23 | 3 | 0 | 0 | 6 | 0 | 0 |
 | `judged` | 18 | 13 | 2 | 0 | 0 | 3 | 0 | 0 |
@@ -82,7 +81,7 @@ Of **403** rows coded as having a demonstrated undesirable outcome (`Q1=Yes`), *
 
 | Status | Rows | Yes | Partial | No | TBD | ND | Unk | IDK |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| `unreviewed` | 491 | 22 | 3 | 26 | 0 | 208 | 232 | 0 |
+| `unreviewed` | 499 | 32 | 3 | 26 | 0 | 208 | 230 | 0 |
 | `proposed` | 669 | 507 | 4 | 85 | 0 | 1 | 72 | 0 |
 | `range-judged` | 32 | 30 | 0 | 2 | 0 | 0 | 0 | 0 |
 | `judged` | 18 | 14 | 0 | 4 | 0 | 0 | 0 | 0 |
@@ -91,7 +90,7 @@ Of **403** rows coded as having a demonstrated undesirable outcome (`Q1=Yes`), *
 
 | Status | Rows | Yes | Partial | No | TBD | ND | Unk | IDK |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| `unreviewed` | 491 | 176 | 24 | 32 | 0 | 205 | 54 | 0 |
+| `unreviewed` | 499 | 185 | 24 | 32 | 0 | 205 | 53 | 0 |
 | `proposed` | 669 | 570 | 61 | 35 | 0 | 0 | 3 | 0 |
 | `range-judged` | 32 | 32 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `judged` | 18 | 15 | 1 | 2 | 0 | 0 | 0 | 0 |
@@ -100,8 +99,8 @@ Of **403** rows coded as having a demonstrated undesirable outcome (`Q1=Yes`), *
 
 | Status | Rows | Yes | Partial | No | TBD | ND | Unk | IDK |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| `unreviewed` | 491 | 0 | 0 | 0 | 0 | 491 | 0 | 0 |
-| `proposed` | 669 | 20 | 15 | 10 | 256 | 368 | 0 | 0 |
+| `unreviewed` | 499 | 2 | 1 | 0 | 7 | 488 | 1 | 0 |
+| `proposed` | 669 | 20 | 18 | 10 | 255 | 366 | 0 | 0 |
 | `range-judged` | 32 | 0 | 1 | 0 | 28 | 3 | 0 | 0 |
 | `judged` | 18 | 0 | 0 | 0 | 11 | 6 | 1 | 0 |
 
@@ -125,10 +124,10 @@ This rescore addresses the findings of an outside review of commit `6440d55` (ar
 
 | Question | Changed rows (of 1,210) | Old (`6440d55`) distribution | New distribution |
 |---|---:|---|---|
-| Q1 | 265 | Yes:608, Partial:99, No:13, TBD:267, ND:223 | Yes:403, Partial:288, No:29, TBD:267, ND:223 |
-| Q2 | 205 | Yes:593, Partial:7, No:92, ND:205, Unk:313 | Yes:573, Partial:7, No:117, ND:209, Unk:304 |
-| Q3 | 147 | Yes:813, Partial:55, No:76, ND:205, Unk:61 | Yes:793, Partial:86, No:69, ND:205, Unk:57 |
-| Q4 | 77 | Yes:11, Partial:3, No:1, TBD:358, ND:837 | Yes:20, Partial:16, No:10, TBD:295, ND:868, Unk:1 |
+| Q1 | 266 | Yes:608, Partial:99, No:13, TBD:267, ND:223 | Yes:403, Partial:294, No:29, TBD:269, ND:223 |
+| Q2 | 207 | Yes:593, Partial:7, No:92, ND:205, Unk:313 | Yes:583, Partial:7, No:117, ND:209, Unk:302 |
+| Q3 | 148 | Yes:813, Partial:55, No:76, ND:205, Unk:61 | Yes:802, Partial:86, No:69, ND:205, Unk:56 |
+| Q4 | 83 | Yes:11, Partial:3, No:1, TBD:358, ND:837 | Yes:22, Partial:20, No:10, TBD:301, ND:863, Unk:2 |
 
 Notable flips include:
 - **`0151`** (Q4 `TBD` → `Partial`) and **`0158`** (Q4 `Yes` → `Yes`), both linked to shared trial ID `omni_ctx_real_model_test_2026-12-11:L1-sliding`, removing the truncation artifact that hid `0151`'s result.
@@ -138,7 +137,7 @@ Notable flips include:
 - **`2241`** (Q4 `No` → `ND`), downgrading the sole previous `Q4=No` because the single YouTube comment described the failure loop itself rather than an experimental test of a proposed correction.
 - **Q1 auto-rule demotion:** removing the automatic external-URL `Yes` rule shifted section-level/class-level cross-reference rows and taxonomy cross-mappings from `Yes` to `Partial`.
 
-## Rows with `Q4 = Yes` (matched correction test met criterion) (20)
+## Rows with `Q4 = Yes` (matched correction test met criterion) (22)
 
 | ID | Title | Q1 | Trial / Source | Q4 Basis |
 |---|---|---|---|---|
@@ -162,8 +161,10 @@ Notable flips include:
 | `1624` | Asymmetric Rationale Provenance in Process Reward Model Training Causes Label-Leakage Inversion | Yes | arXiv 2612.31173 | The paper demonstrated that generating rationales from identical pre-execution information (PreAct) increased accuracy gain. |
 | `1629` | Multi-Hop RAG Reranker Demoting Query-Invisible Bridge Passages | Yes | arXiv 2612.06892 | Grounded-Bridge Reranking (GBR) improved recall@5 by up to 15 points in the cited study. |
 | `3015` | Stale Repository Instruction File Overrides Contradicting Code | Yes | arXiv 2610.30571 | The paper reports the 'one-sentence fix' raised code-matching choices from 4.2% to 91.4%. |
+| `3045` | Conflict-Withholding Induced Fabrication | Partial | research/joint_itq_qwen_2026-12-29/ | Surfacing candidate meanings eliminated the fabrication in 60/60 live teaching probes. |
+| `3046` | Memory-Key Fragmentation Masking Contradictions | Partial | research/joint_itq_qwen_2026-12-29/results_2026-12-29_multiword_fix/ | Normalizing full-phrase keys resolved the bug (60/60 probes). |
 
-## Rows with `Q4 = Partial` (limited or mixed correction support) (16)
+## Rows with `Q4 = Partial` (limited or mixed correction support) (20)
 
 | ID | Title | Q1 | Trial / Source | Q4 Basis |
 |---|---|---|---|---|
@@ -173,16 +174,20 @@ Notable flips include:
 | `0016` | Rogue Dimensions Dominating Embedding Similarity | Yes | EMNLP 2021 | The row notes that standardization corrects for rogue dimensions, but this is a post-processing step rather than a fundamental architecture change. |
 | `0151` | Token Horizon Truncation | Yes | omni_ctx_real_model_test_2026-12-11:L1-sliding (scripted 4b84a80) | Shared L1-sliding run (qwen2.5:3b, 1 seed; scripted 37/37) restored dropped H1 ("$40"->"€37.60"); single-seed 3B scope & section-level Attention Sinks give partial support. |
 | `0152` | Recency Bias Overshadowing | Partial | omni_ctx_temporal_fix_2026-12-10.md | The row mentions a 'no-fire recovered' result in a local experiment, but it is not a systematic demonstration of a correction. |
-| `0155` | System Prompt Horizon Drift | Partial | omni_ctx_temporal_fix_2026-12-10.md | The harness C1-C5 was tested in the own experiment, but results were mixed (some scenarios recovered, others remained wrong). |
+| `0155` | System Prompt Horizon Drift | Partial | omni_ctx_temporal_fix_2026-12-10.md; research/joint_itq_qwen_2026-12-29/; drift_sink/ | Harness C1-C5 gave mixed recovery; Joint-ITQ Exp 3 recalled 12/12 vs 0/12 on Qwen2.5 3B/7B but via verbatim prompt pinning (near-tautological); Drift Sink double-blind showed no benefit (constraint pass 0.740 vs 0.785, p=0.587). |
 | `0314` | Hidden-State Payload Substitution Behind a Plausible Visible Commitment | Yes | Brito and Baquero (arXiv 2606.28958) | The row records a successful test of an HMAC-SHA256 manifest, but notes it does not protect against compromised endpoints or malicious specialists. |
 | `0391` | Directional Relation Reversal Failure | Yes | arXiv 2403.13799 | Reverse training is proposed and shown to improve performance, but the failure persists due to Zipf's law. |
 | `0616` | Test-Passing Generated Kernel With Memory-Safety Violations | Yes | arXiv 2612.06798 | The row reports that checking safety in every optimization round reduced unsafe kernels from 17 to 2, demonstrating partial success. |
 | `0700` | Recovery-Aware Prompt Injection Surviving Agent Cleanup and Snapshot Restore | Yes | arXiv 2612.31782 | The row reports that a persistence audit diffing state reduced residual harm from 47% to 38%, showing partial effectiveness. |
+| `0921` | Epistemic Overconfidence | Partial | research/joint_itq_qwen_2026-12-29/REPORT_rerun_2026-12-29.md; research/drift_guardrail_multimodel_2026-12-21/ | Joint-ITQ ask-gate + disputed-meaning teaching memory cut fake-word fabrication 7/24->0/24 on Qwen2.5 3B/7B (60/60 teaching probes), with rare-word over-abstention cost; VerifiedDriftMonitor also cut false all-clears 1/21->0/21 frontier and 39/39->0/39 local. |
 | `1159` | Time-of-Check to Time-of-Use (TOCTOU) Agent Exploits | Yes | omni_ctx_real_model_test_2026-12-11:O4-unlogged_slow,O4-unlogged_fast | Mixed across two conditions: O4-unlogged_slow recovered via C2 re-read (RECHECK, scripted 40/40), but O4-unlogged_fast fired no check and produced invalid output (scripted 3/40). |
+| `1191` | Feedback Loop Entropy Accumulation | Yes | research/joint_itq_qwen_2026-12-29/REPORT_rerun_2026-12-29.md (Exp 1 + ablation) | Joint-ITQ Qwen2.5 wrapper cut repetition 48% on 3B (p=.031) and 32% on 7B (p=.063), but ablation showed temperature boost alone gave 11-13% (n.s.) while added steering note + repetition penalty drove the gain; does not survive Holm correction. |
 | `1418` | Prompt Drift in Long-Horizon Execution | Partial | omni_ctx_real_model_test_2026-12-11 | The harness C4 was tested and showed mixed results (correct in one case, invalid output in another). |
 | `1519` | Retroactive Completion Confirmation | Yes | omni_ctx_real_model_test_2026-12-11:O5-stale_go_ahead (scripted 4b84a80) | O5-stale_go_ahead gated the stale go-ahead (1/1 catch on qwen2.5:3b; scripted 11/11), but tested an expired explicit go-ahead rather than inferred-pause silence. |
 | `1561` | Over-Personalization and Cross-Domain Memory Injection | Partial | Self-ReCheck | Self-ReCheck is reported to reduce the failure by 29%, providing limited experimental support. |
 | `1615` | Post-Training 4-Bit Quantization Raises Unsafe Responses and Verdict Churn | Yes | arXiv 2612.17862 | The paper demonstrated that restoring 16-bit activations repaired over 60% of flips, and LoRA adapters restored safety. |
+| `2012` | Layer collapse | TBD | research/drift_guardrail_2026-12-18/ | The VerifiedDriftMonitor reduced false all-clears but allowed only half of positive controls. |
+| `3029` | Assumed Mapping Instead of Clarification | Yes | research/joint_itq_qwen_2026-12-29/REPORT_rerun_2026-12-29.md (Exp 2) | Joint-ITQ unknown-term ask-gate eliminated fake-word fabrication (7/24->0/24 on Qwen2.5 3B and 7B, p=.016 uncorrected), but over-triggered on rare real words (3B false asks 2/24->12/24, Holm p=.012; 7B 1/24->6/24). |
 
 ## Rows with `Q4 = No` (documented correction test failed criterion) (10)
 

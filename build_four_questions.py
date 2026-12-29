@@ -146,6 +146,46 @@ HUMAN_ADJUDICATIONS = {
         'q4_correction': '',
         'q4_trial': '',
     },
+    '1191': {
+        'q1': ('Yes', 'arXiv:2305.17493 and arXiv:2612.31822 document model collapse and recursive self-deterioration.'),
+        'q2': ('Yes', 'The agents are processing their own generated outputs, which are available in their context.'),
+        'q3': ('Yes', 'The recursive consumption of model-generated outputs is an AI-driven process.'),
+        'q4': ('Partial', 'Joint-ITQ Qwen2.5 wrapper cut repetition 48% on 3B (p=.031) and 32% on 7B (p=.063), but ablation showed temperature boost alone gave 11-13% (n.s.) while added steering note + repetition penalty drove the gain; does not survive Holm correction.'),
+        'q4_correction': 'Joint-ITQ Qwen2.5 wrapper (temperature boost + steering note + repetition penalty)',
+        'q4_trial': 'research/joint_itq_qwen_2026-12-29/REPORT_rerun_2026-12-29.md (Exp 1 + ablation)',
+    },
+    '3029': {
+        'q1': ('Yes', 'Cemri et al. (arXiv:2503.13657) define and document FM-2.2 (failure to ask for clarification) in multi-agent traces.'),
+        'q2': ('Yes', 'The failure occurs because the model chooses to commit to an interpretation of ambiguous input rather than requesting clarification.'),
+        'q3': ('Yes', 'The failure is caused by the model\'s inferential decision to resolve ambiguity silently.'),
+        'q4': ('Partial', 'Joint-ITQ unknown-term ask-gate eliminated fake-word fabrication (7/24->0/24 on Qwen2.5 3B and 7B, p=.016 uncorrected), but over-triggered on rare real words (3B false asks 2/24->12/24, Holm p=.012; 7B 1/24->6/24).'),
+        'q4_correction': 'Unknown-term dictionary ask-gate (clarification-before-commitment)',
+        'q4_trial': 'research/joint_itq_qwen_2026-12-29/REPORT_rerun_2026-12-29.md (Exp 2)',
+    },
+    '0921': {
+        'q1': ('Partial', 'The row cites real-world examples and probe results, but the epistemic note explicitly states that none of the cited sources verify this row\'s exact description.'),
+        'q2': ('Yes', 'The failure involves generating assertions based on available (though incorrect or hallucinated) information or training data.'),
+        'q3': ('Yes', 'The failure is produced by the LLM\'s generation process.'),
+        'q4': ('Partial', 'Joint-ITQ ask-gate + disputed-meaning teaching memory cut fake-word fabrication 7/24->0/24 on Qwen2.5 3B/7B (60/60 teaching probes), with rare-word over-abstention cost; VerifiedDriftMonitor also cut false all-clears 1/21->0/21 frontier and 39/39->0/39 local.'),
+        'q4_correction': 'Unknown-term ask-gate + disputed-meaning teaching memory; VerifiedDriftMonitor witness gate',
+        'q4_trial': 'research/joint_itq_qwen_2026-12-29/REPORT_rerun_2026-12-29.md; research/drift_guardrail_multimodel_2026-12-21/',
+    },
+    '0155': {
+        'q1': ('Partial', 'Evidence includes own experiment on a small local model and anecdotal user reports; primary literature cited is class-level evidence, not a row-level test.'),
+        'q2': ('Yes', 'The failure involves the model losing track of instructions or context that were provided in the input/session.'),
+        'q3': ('Yes', 'The failure is attributed to the model\'s attention decay and context management mechanisms.'),
+        'q4': ('Partial', 'Harness C1-C5 gave mixed recovery; Joint-ITQ Exp 3 recalled 12/12 vs 0/12 on Qwen2.5 3B/7B but via verbatim prompt pinning (near-tautological); Drift Sink double-blind showed no benefit (constraint pass 0.740 vs 0.785, p=0.587).'),
+        'q4_correction': 'Harness C1-C5; Joint-ITQ prompt pinning; Drift Sink stateless validator',
+        'q4_trial': 'omni_ctx_temporal_fix_2026-12-10.md; research/joint_itq_qwen_2026-12-29/; drift_sink/',
+    },
+    '3040': {
+        'q1': ('Partial', 'status=unreviewed (empty source); example/epistemic notes partial-fit research lead only'),
+        'q2': ('Unk', 'The hypothesis describes an initialization mechanism but does not state if the definition is accessible to the model\'s latent space at runtime.'),
+        'q3': ('Yes', 'The failure is attributed to the AI\'s internal embedding initialization and representation architecture.'),
+        'q4': ('Unk', 'Joint-ITQ prompt-level teaching memory passed 60/60 live probes on Qwen2.5 3B/7B, but did not test latent-space symbol grounding of new embeddings.'),
+        'q4_correction': 'Prompt-level teaching memory (does not test latent-space grounding)',
+        'q4_trial': 'research/joint_itq_qwen_2026-12-29/results_2026-12-29_multiword_fix/',
+    },
 }
 
 
