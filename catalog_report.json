@@ -1,20 +1,20 @@
 {
   "generated_by": "build_summary.py",
-  "total_rows": 1329,
+  "total_rows": 1335,
   "headline": {
-    "unreviewed": 499,
+    "unreviewed": 505,
     "not_applicable": 111,
-    "hypothesis_kind": 498,
-    "hypotheses_incl_meta_failure": 500,
-    "taxonomy_rows_not_failure_kind": 623,
+    "hypothesis_kind": 504,
+    "hypotheses_incl_meta_failure": 506,
+    "taxonomy_rows_not_failure_kind": 629,
     "kind_failure": 706,
-    "evidence_backed_external_url": 632,
+    "evidence_backed_external_url": 638,
     "evidence_backed_and_kind_failure": 621,
     "local_probe_only": 25,
     "author_reviewed": 50
   },
   "status": {
-    "unreviewed": 499,
+    "unreviewed": 505,
     "proposed": 669,
     "range-judged": 32,
     "judged": 18,
@@ -22,7 +22,7 @@
   },
   "kind": {
     "failure": 706,
-    "hypothesis": 498,
+    "hypothesis": 504,
     "meta-failure": 2,
     "chain-step": 41,
     "countermeasure": 40,
@@ -33,12 +33,12 @@
   },
   "kind_category": {
     "evidenced failure mode / example": 706,
-    "hypothesis": 500,
+    "hypothesis": 506,
     "requirement": 80,
     "definition / structural": 43
   },
   "evidence_class": {
-    "external-url": 632,
+    "external-url": 638,
     "local-probe-only": 25,
     "named-source-no-url": 4,
     "record-no-url": 58,
@@ -53,7 +53,7 @@
     "none": "source is empty and the row is unreviewed: a failure hypothesis with no evidence checked.",
     "not-applicable": "source is empty and the row has status not-applicable: a requirement or structural entry, not a failure claim, so outside failure evidence does not apply. Not evidence-backed, and not a missing-evidence failure."
   },
-  "external_urls_total_in_source": 1194,
+  "external_urls_total_in_source": 1202,
   "rows_whose_source_also_links_this_repo": 182,
   "status_by_kind": {
     "judged | failure": 18,
@@ -68,13 +68,14 @@
     "proposed | meta-failure": 1,
     "proposed | open-question": 1,
     "range-judged | failure": 32,
-    "unreviewed | hypothesis": 498,
+    "unreviewed | hypothesis": 504,
     "unreviewed | meta-failure": 1
   },
   "evidence_class_by_kind": {
     "external-url | chain-step": 7,
     "external-url | countermeasure": 2,
     "external-url | failure": 621,
+    "external-url | hypothesis": 6,
     "external-url | meta-failure": 1,
     "external-url | open-question": 1,
     "local-probe-only | countermeasure": 1,
@@ -96,9 +97,9 @@
   "domains": {
     "I": {
       "name": "Embeddings, Representations & Latent Space",
-      "rows": 26,
+      "rows": 30,
       "status": {
-        "unreviewed": 9,
+        "unreviewed": 13,
         "proposed": 17,
         "range-judged": 0,
         "judged": 0,
@@ -106,12 +107,12 @@
       },
       "kind_category": {
         "evidenced failure mode / example": 17,
-        "hypothesis": 9,
+        "hypothesis": 13,
         "requirement": 0,
         "definition / structural": 0
       },
       "evidence_class": {
-        "external-url": 17,
+        "external-url": 21,
         "local-probe-only": 0,
         "named-source-no-url": 0,
         "record-no-url": 0,
@@ -496,9 +497,9 @@
     },
     "XVII": {
       "name": "Post-Training, Fine-Tuning & RLHF",
-      "rows": 36,
+      "rows": 38,
       "status": {
-        "unreviewed": 10,
+        "unreviewed": 12,
         "proposed": 26,
         "range-judged": 0,
         "judged": 0,
@@ -506,12 +507,12 @@
       },
       "kind_category": {
         "evidenced failure mode / example": 26,
-        "hypothesis": 10,
+        "hypothesis": 12,
         "requirement": 0,
         "definition / structural": 0
       },
       "evidence_class": {
-        "external-url": 26,
+        "external-url": 28,
         "local-probe-only": 0,
         "named-source-no-url": 0,
         "record-no-url": 0,

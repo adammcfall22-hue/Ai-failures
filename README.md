@@ -8,7 +8,7 @@ A catalog of AI, LLM and agent failure modes, organized by Adam McFall's Master 
 
 **Domain definitions and crosswalk:** [DOMAIN_BOUNDARIES.md](DOMAIN_BOUNDARIES.md) gives the definitions of all 23 `catalog.csv` columns and `status` values, the `source`/`epistemic` anti-circularity rule, tie-breaker rules for picking one domain, inclusion and exclusion boundaries for all 28 domains (I-XXVIII, with XXVI and XXVII kept separate), and a crosswalk to OWASP, MITRE ATLAS, NIST AI RMF, AIID and the AI Failure Index.
 
-**Start here (added 2026-12-22):** about half the rows (47.6%) now cite outside evidence and 37.5% are still `unreviewed` hypotheses, but no row is a verified incident by itself. To get oriented quickly:
+**Start here (added 2026-12-22):** about half the rows (47.8%) now cite outside evidence and 37.8% are still `unreviewed` hypotheses, but no row is a verified incident by itself. To get oriented quickly:
 - [HOW_TO_READ_A_ROW.md](HOW_TO_READ_A_ROW.md): one evidence-backed row and one unreviewed hypothesis, walked through column by column.
 - [SCHEMA.md](SCHEMA.md): every column of `catalog.csv`, `domain_index.csv` and `aliases.csv`, with how often it is filled and cautions ([schema.json](schema.json), [schema.csv](schema.csv)).
 - [views/README.md](views/README.md): saved filters, including **evidence-backed only** ([views/evidence_backed.csv](views/evidence_backed.csv)).
@@ -19,14 +19,14 @@ A catalog of AI, LLM and agent failure modes, organized by Adam McFall's Master 
 
 The catalog mixes three kinds of rows. About half are **evidence-backed**: they cite real incidents, papers or benchmarks with source links. Just over a third are **unreviewed hypotheses**: named failure modes that have not yet been checked against evidence. The rest are requirements and structural entries marked `not-applicable`. Even evidence-backed rows are mostly `proposed`, meaning not yet individually reviewed by the author. Use the `status`, `epistemic` and `source` columns to tell them apart, and don't treat an unreviewed row as a documented fact.
 
-As of this commit there are 1,329 rows. 632 of them (47.6%) cite at least one external (non-repo) source URL (none of them `unreviewed`), and 25 more (1.9%) are backed only by local repo probe runs. 499 (37.5%) are `unreviewed`.
+As of this commit there are 1,335 rows. 638 of them (47.8%) cite at least one external (non-repo) source URL (6 of them `unreviewed`: the 2026-12-29 underfitting rows `3052`-`3057`, which cite papers but await review), and 25 more (1.9%) are backed only by local repo probe runs. 505 (37.8%) are `unreviewed`.
 
 For a descriptive four-question assessment of every non-`not-applicable` row (outcome demonstrated, runtime information available, AI-component attribution, and correction experimentally demonstrated), see [`assessment/FOUR_QUESTIONS.md`](assessment/FOUR_QUESTIONS.md) and [`assessment/four_questions.csv`](assessment/four_questions.csv).
 
 ### `status`
 | Value | Rows | Meaning |
 |---|---|---|
-| `unreviewed` | 499 | A failure hypothesis (`kind = hypothesis` or `meta-failure`) with an id, section, title and description only. It was imported from the author's working lists. No evidence has been checked, and the description is a hypothesis about how a system *could* fail, not a claim that it has. |
+| `unreviewed` | 505 | A failure hypothesis (`kind = hypothesis` or `meta-failure`) with an id, section, title and description only. It was imported from the author's working lists. No evidence has been checked, and the description is a hypothesis about how a system *could* fail, not a claim that it has. |
 | `proposed` | 669 | Added or promoted during research passes—primarily backed by opened external source URLs (608 rows) or local repo probe runs (23 rows), alongside 38 earlier research/example entries without an external URL. Not yet individually reviewed by the author. |
 | `range-judged` | 32 | Reviewed by the author as part of a range of related entries. |
 | `judged` | 18 | Individually reviewed by the author. |
@@ -44,7 +44,7 @@ It names the evidence class first, followed by caveats such as a single source, 
 Some rows describe non-AI automation (for example the 2010 Flash Crash, Boeing's MCAS system, or spacecraft guidance software). They're included because they show the same structural failure, and their `epistemic` field says they aren't AI. Lawsuit-based rows are labelled as allegations, not findings of fact.
 
 ### `kind`
-`kind` says what type of entry a row is: a **requirement or definition**, a **hypothesis**, or an **evidenced failure mode / example**. Every one of the 1,329 rows now has a `kind`. The 300 existing values were kept as they were; the 947 blank ones were filled on 2026-12-21.
+`kind` says what type of entry a row is: a **requirement or definition**, a **hypothesis**, or an **evidenced failure mode / example**. Every one of the 1,335 rows now has a `kind`. The 300 existing values were kept as they were; the 947 blank ones were filled on 2026-12-21.
 
 | Category | `kind` | Rows | Meaning |
 |---|---|---|---|
@@ -67,7 +67,7 @@ Totals: **123 requirements and definitions** (80 requirements + 43 definition/st
 
 ## What this is not
 
-- **Not a quick executive summary of top AI risks.** `catalog.csv` is dense and metadata-heavy by design: 1,329 rows across 23 columns, most of them taxonomy entries rather than documented incidents. For a scannable overview of the top evidence-backed risks, read [EXECUTIVE_SUMMARY.md](EXECUTIVE_SUMMARY.md) instead of the raw catalog.
+- **Not a quick executive summary of top AI risks.** `catalog.csv` is dense and metadata-heavy by design: 1,335 rows across 23 columns, most of them taxonomy entries rather than documented incidents. For a scannable overview of the top evidence-backed risks, read [EXECUTIVE_SUMMARY.md](EXECUTIVE_SUMMARY.md) instead of the raw catalog.
 - **Not standalone compliance or audit evidence.** No entry can be cited as compliance or audit proof on its own. Before relying on a row, follow its cited `source` URLs, check its `status` and the caveats in `epistemic` (including `WEAK:` evidence, non-AI analogies such as automated-driving, robotics or classical software incidents, and lawsuit or complaint allegations that are not findings of fact), and independently verify the underlying records. The audit-verification checklist is in [EXECUTIVE_SUMMARY.md](EXECUTIVE_SUMMARY.md#4-how-to-verify-a-row-for-audit-or-compliance-use).
 
 ## Ids and domains

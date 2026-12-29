@@ -1,5 +1,10 @@
 # Failure catalog changelog
 
+## 2026-12-29: Log extreme underfitting examples
+- Added 6 new `unreviewed` hypothesis rows (`3052`-`3057`) with verified external sources: ultra-low-bit post-training quantization underfitting collapse (BiLLM, PB-LLM), compute-suboptimal undertraining of LLMs (Chinchilla), posterior collapse in sentence VAEs (Bowman et al.), extreme-sparsity pruning underfitting collapse (Wanda, SparseGPT), tiny-model capacity underfitting (TinyStories), and teacher-student capacity-gap distillation underfitting (Mirzadeh et al.).
+- Appended `UPDATE 2026-12-29: Underfitting classification:` notes to `1136`, `3049`, `3051` and `0011`, and added symmetric `related` links among the underfitting cluster (`1136`, `3049`, `3051`, `0011`, `3052`-`3057`), plus `3052`<->`0010` and `3057`<->`1184`.
+- Rebuilt domain index, views, schema, summary report, taxonomy tree, and four-question assessment (1,335 total rows: 505 `unreviewed`, 669 `proposed`, 32 `range-judged`, 18 `judged`, 111 `not-applicable`; 638 external-URL rows).
+
 ## 2026-12-29: Log Dec 29 experiment failures, Q4 codes, and drift-tool evidence
 - Added 8 new `unreviewed` hypothesis rows (`3044`–`3051`) from the Dec 29 Joint-ITQ/Qwen2.5 and LittleBit/Qwen2.5 experiments (over-abstention on rare real terms, conflict-withholding fabrication, multi-word memory-key fragmentation, tautological prompt-pinning memory evaluation, scaffolding-confounded wrapper attribution, decay-dominated/reply-blind online learning, lenient keyword scorer false passes, and sub-1-bit weight factorization collapse without full-scale QAT), and appended `UPDATE 2026-12-29:` notes to `3038` (always-on stagnation detector, 524/525 turns) and `2790` (randomized ITQ init seed variance, 552k–1.46M ppl and 351× at 0.3 BPW).
 - Recorded human-adjudicated Q4 codes in `build_four_questions.py` / `assessment/four_questions.csv`: `Partial` for `1191`, `3029`, `0921`, `0155`; `Unk` for `3040`.
