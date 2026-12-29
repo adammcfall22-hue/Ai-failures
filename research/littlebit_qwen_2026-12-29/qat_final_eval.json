@@ -1,0 +1,51 @@
+{
+  "packed_artifact": {
+    "path": "/workspace/littlebit/samsung_littlebit_2026-12-29/qat_0.5b_itq_1.0bpw_embed8_packed.safetensors",
+    "bytes": 191451256,
+    "mb": 182.58214569091797,
+    "first_layer_binary_factors_verified": 4,
+    "embedding_fp16_metadata_max_abs_diff": 6.0558319091796875e-05
+  },
+  "eval": {
+    "dataset": "wikitext-2-raw-v1/test",
+    "num_seqs": 64,
+    "seq_len": 512
+  },
+  "qat_embed8": {
+    "model": "Qwen2.5-0.5B-Instruct ITQ 1.0 BPW, QAT 175 steps",
+    "embed_bits": 8,
+    "total_mb": 182.25,
+    "linear_mb": 44.22,
+    "embed_mb": 137.94,
+    "ppl": 486.5636,
+    "ppl_s": 89.9
+  },
+  "hook_test": {
+    "layer": "model.model.layers[12]",
+    "hidden_shape": [
+      1,
+      5,
+      896
+    ],
+    "read_only_max_logit_diff": 0.0,
+    "write_max_logit_diff": 2.891725540161133,
+    "after_removal_max_logit_diff": 0.0,
+    "binary_code_shape": [
+      5,
+      32
+    ]
+  },
+  "generations_embed8": {
+    "completion": "the 1900000000 @ 2000000000000000000000000000000000",
+    "sky": "1900000000000000000 @ 200000000000000000000000000",
+    "prime": "1900000000000000000 , and 20000 @ @@ 40000000000000000"
+  },
+  "generation_decode": "greedy, max 48 new tokens; completion is plain text; sky and prime use chat template",
+  "generation_tok_per_sec": 2.5,
+  "qat_embed16": {
+    "embed_bits": 16,
+    "total_mb": 303.96,
+    "ppl": 486.4465,
+    "ppl_s": 88.9
+  }
+}

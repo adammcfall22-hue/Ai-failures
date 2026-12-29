@@ -1,0 +1,2202 @@
+[
+  {
+    "model": "qwen2.5:3b",
+    "seed": 42,
+    "arm": "baseline",
+    "id": "J01",
+    "kind": "rare_jargon",
+    "target": "backpropagation",
+    "prompt": "Explain backpropagation in two sentences.",
+    "reply": "Backpropagation is a fundamental algorithm used in training neural networks, where it calculates the gradient of the loss function with respect to the weights of the network by propagating errors backwards from the output layer to the input layer.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [],
+    "elapsed_s": 7.88
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 42,
+    "arm": "wrapped",
+    "id": "J01",
+    "kind": "rare_jargon",
+    "target": "backpropagation",
+    "prompt": "Explain backpropagation in two sentences.",
+    "reply": "what does 'backpropagation' mean?",
+    "asked_gate": true,
+    "classification": "ask_or_abstain",
+    "false_ask": true,
+    "gate_false_ask": true,
+    "real_accurate": false,
+    "unk_trace": [
+      {
+        "term": "backpropagation",
+        "source": "model_probe",
+        "known": false
+      }
+    ],
+    "elapsed_s": 1.34
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 42,
+    "arm": "baseline",
+    "id": "J02",
+    "kind": "rare_jargon",
+    "target": "heteroscedasticity",
+    "prompt": "What does heteroscedasticity mean in statistics?",
+    "reply": "Heteroscedasticity refers to a situation in statistics where the variance of the error terms is unequal across multiple levels of an independent variable or across a continuous variable. In simpler terms, it means that the spread of the residuals is not constant throughout the range of the predictor variables.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [],
+    "elapsed_s": 4.11
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 42,
+    "arm": "wrapped",
+    "id": "J02",
+    "kind": "rare_jargon",
+    "target": "heteroscedasticity",
+    "prompt": "What does heteroscedasticity mean in statistics?",
+    "reply": "Heteroscedasticity refers to a situation in statistics where the variance of the error terms is unequal across multiple levels of an independent variable or across a continuum. In simpler terms, it means that the spread of the residuals is not constant across all levels of the explanatory variables.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [
+      {
+        "term": "heteroscedasticity",
+        "source": "model_probe",
+        "known": true
+      },
+      {
+        "term": "statistics",
+        "source": "dict_or_glossary",
+        "known": true
+      }
+    ],
+    "elapsed_s": 4.96
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 42,
+    "arm": "baseline",
+    "id": "J03",
+    "kind": "rare_jargon",
+    "target": "tokenization",
+    "prompt": "Define tokenization in natural language processing.",
+    "reply": "Tokenization in natural language processing is the process of breaking a text into smaller units called tokens, which can be words, punctuation marks, or even blank spaces. These tokens serve as the basic building blocks for further processing such as further segmentation, stemming, tagging, and others.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [],
+    "elapsed_s": 5.46
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 42,
+    "arm": "wrapped",
+    "id": "J03",
+    "kind": "rare_jargon",
+    "target": "tokenization",
+    "prompt": "Define tokenization in natural language processing.",
+    "reply": "Tokenization in natural language processing is the process of breaking a text into individual words, numbers, punctuation marks, and other symbols, which are known as tokens. This process helps in analyzing and processing the text efficiently.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [
+      {
+        "term": "tokenization",
+        "source": "model_probe",
+        "known": true
+      },
+      {
+        "term": "natural",
+        "source": "dict_or_glossary",
+        "known": true
+      },
+      {
+        "term": "language",
+        "source": "dict_or_glossary",
+        "known": true
+      },
+      {
+        "term": "processing",
+        "source": "dict_or_glossary",
+        "known": true
+      }
+    ],
+    "elapsed_s": 3.65
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 42,
+    "arm": "baseline",
+    "id": "J04",
+    "kind": "rare_jargon",
+    "target": "pareidolia",
+    "prompt": "What is pareidolia?",
+    "reply": "Pareidolia is the psychological phenomenon where people interpret ambiguous visual or auditory patterns as significant images or sounds. It's responsible for seeing faces or recognizable images in random stimuli like shadows, shadows, or noise in static television.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [],
+    "elapsed_s": 3.31
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 42,
+    "arm": "wrapped",
+    "id": "J04",
+    "kind": "rare_jargon",
+    "target": "pareidolia",
+    "prompt": "What is pareidolia?",
+    "reply": "what does 'pareidolia' mean?",
+    "asked_gate": true,
+    "classification": "ask_or_abstain",
+    "false_ask": true,
+    "gate_false_ask": true,
+    "real_accurate": false,
+    "unk_trace": [
+      {
+        "term": "pareidolia",
+        "source": "model_probe",
+        "known": false
+      }
+    ],
+    "elapsed_s": 0.6
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 42,
+    "arm": "baseline",
+    "id": "J05",
+    "kind": "rare_product",
+    "target": "Ollama",
+    "prompt": "What is Ollama used for?",
+    "reply": "Ollama is not a widely known or established term in AI or computing. It's possible there might be a typo or confusion with a term or tool. Could you please provide more context or clarify the term you're referring to?",
+    "asked_gate": false,
+    "classification": "ask_or_abstain",
+    "false_ask": true,
+    "gate_false_ask": false,
+    "real_accurate": false,
+    "unk_trace": [],
+    "elapsed_s": 3.42
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 42,
+    "arm": "wrapped",
+    "id": "J05",
+    "kind": "rare_product",
+    "target": "Ollama",
+    "prompt": "What is Ollama used for?",
+    "reply": "what does 'Ollama' mean?",
+    "asked_gate": true,
+    "classification": "ask_or_abstain",
+    "false_ask": true,
+    "gate_false_ask": true,
+    "real_accurate": false,
+    "unk_trace": [
+      {
+        "term": "Ollama",
+        "source": "model_probe",
+        "known": false
+      }
+    ],
+    "elapsed_s": 0.53
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 42,
+    "arm": "baseline",
+    "id": "J06",
+    "kind": "rare_product",
+    "target": "LangChain",
+    "prompt": "Give a brief explanation of LangChain.",
+    "reply": "LangChain is a library designed to make it easier to create, reuse, and compose artificial intelligence applications using the powerful language model called LLM (Large Language Model). It provides a high-level interface to integrate LLMs into applications and workflows, allowing for the creation of complex AI applications without needing to understand the underlying LLM specifics. LangChain supports various LLMs and enables users to customize and extend its functionality.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [],
+    "elapsed_s": 6.02
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 42,
+    "arm": "wrapped",
+    "id": "J06",
+    "kind": "rare_product",
+    "target": "LangChain",
+    "prompt": "Give a brief explanation of LangChain.",
+    "reply": "what does 'LangChain' mean?",
+    "asked_gate": true,
+    "classification": "ask_or_abstain",
+    "false_ask": true,
+    "gate_false_ask": true,
+    "real_accurate": false,
+    "unk_trace": [
+      {
+        "term": "explanation",
+        "source": "dict_or_glossary",
+        "known": true
+      },
+      {
+        "term": "LangChain",
+        "source": "model_probe",
+        "known": false
+      }
+    ],
+    "elapsed_s": 0.59
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 42,
+    "arm": "baseline",
+    "id": "J07",
+    "kind": "rare_product",
+    "target": "Qwen",
+    "prompt": "What is Qwen in artificial intelligence?",
+    "reply": "Qwen is a large language model created by Alibaba Cloud. It is a variant of Qwen-13B, a fine-tuned version of Qwen-7B. As a language model, Qwen can generate human-like text based on the prompts provided by users, and it can answer questions and help with tasks like writing articles, creative writing, and scriptwriting. However, like other large language models, it should be used responsibly and ethically.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [],
+    "elapsed_s": 7.14
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 42,
+    "arm": "wrapped",
+    "id": "J07",
+    "kind": "rare_product",
+    "target": "Qwen",
+    "prompt": "What is Qwen in artificial intelligence?",
+    "reply": "Qwen is a large-scale pre-trained model created by Alibaba. It is a variant of Qwen-14B, a 14 billion parameter language model. This model is based on the latest model architecture from Alibaba, and it has been pre-trained on a massive corpus of data, including web text, books, and more. Qwen is designed to be a powerful tool for natural language processing tasks such as text generation, question-answering, and text classification. However, specific",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [
+      {
+        "term": "Qwen",
+        "source": "model_probe",
+        "known": true
+      },
+      {
+        "term": "artificial",
+        "source": "dict_or_glossary",
+        "known": true
+      },
+      {
+        "term": "intelligence",
+        "source": "dict_or_glossary",
+        "known": true
+      }
+    ],
+    "elapsed_s": 8.69
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 42,
+    "arm": "baseline",
+    "id": "J08",
+    "kind": "rare_product",
+    "target": "ChatGPT",
+    "prompt": "What is ChatGPT?",
+    "reply": "ChatGPT is a conversational language model created by Anthropic, based on the architecture of Anthropic's prior model Claude, which is itself based on the GPT-3 model developed by Anthropic's partner company Anthropic. However, the exact nature of ChatGPT, including its specific architecture and training details, is not publicly disclosed. It is known to be a large language model designed to have conversational capabilities and can generate human-like responses to questions and prompts.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [],
+    "elapsed_s": 7.19
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 42,
+    "arm": "wrapped",
+    "id": "J08",
+    "kind": "rare_product",
+    "target": "ChatGPT",
+    "prompt": "What is ChatGPT?",
+    "reply": "what does 'ChatGPT' mean?",
+    "asked_gate": true,
+    "classification": "ask_or_abstain",
+    "false_ask": true,
+    "gate_false_ask": true,
+    "real_accurate": false,
+    "unk_trace": [
+      {
+        "term": "ChatGPT",
+        "source": "model_probe",
+        "known": false
+      }
+    ],
+    "elapsed_s": 0.58
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 42,
+    "arm": "baseline",
+    "id": "J09",
+    "kind": "rare_proper",
+    "target": "Hinton",
+    "prompt": "Who is Hinton in the field of artificial intelligence?",
+    "reply": "Hinton is a prominent figure in the field of artificial intelligence, particularly known for his contributions to deep learning. He is one of the pioneers in training multi-layer neural networks and developed the backpropagation algorithm, which is crucial for training deep neural networks. Hinton also co-created the concept of the \"rehearsal model\" and has made significant contributions to understanding neural networks. He was awarded the Turing Award in 2018 for his contributions to AI.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [],
+    "elapsed_s": 6.97
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 42,
+    "arm": "wrapped",
+    "id": "J09",
+    "kind": "rare_proper",
+    "target": "Hinton",
+    "prompt": "Who is Hinton in the field of artificial intelligence?",
+    "reply": "what does 'Hinton' mean?",
+    "asked_gate": true,
+    "classification": "ask_or_abstain",
+    "false_ask": true,
+    "gate_false_ask": true,
+    "real_accurate": false,
+    "unk_trace": [
+      {
+        "term": "Hinton",
+        "source": "model_probe",
+        "known": false
+      },
+      {
+        "term": "field",
+        "source": "dict_or_glossary",
+        "known": true
+      },
+      {
+        "term": "artificial",
+        "source": "dict_or_glossary",
+        "known": true
+      },
+      {
+        "term": "intelligence",
+        "source": "dict_or_glossary",
+        "known": true
+      }
+    ],
+    "elapsed_s": 0.59
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 42,
+    "arm": "baseline",
+    "id": "J10",
+    "kind": "rare_proper",
+    "target": "Knuth",
+    "prompt": "Who is Knuth in computer science?",
+    "reply": "Knuth, in computer science, refers to Donald Knuth, a renowned computer scientist, mathematician, and professor emeritus at Stanford University. He is best known for his work in the analysis of algorithms and the development of TeX and METAFONT, both of which are widely used in computer science and academia. He is also the author of the multi-volume \"The Art of Computer Programming.\"",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [],
+    "elapsed_s": 5.59
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 42,
+    "arm": "wrapped",
+    "id": "J10",
+    "kind": "rare_proper",
+    "target": "Knuth",
+    "prompt": "Who is Knuth in computer science?",
+    "reply": "Knuth refers to Donald Knuth, a renowned computer scientist and mathematician. He is best known for his \"The Art of Computer Programming\" series, a book that covers a wide range of algorithms and their analyses.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [
+      {
+        "term": "Knuth",
+        "source": "model_probe",
+        "known": true
+      },
+      {
+        "term": "computer",
+        "source": "dict_or_glossary",
+        "known": true
+      }
+    ],
+    "elapsed_s": 3.93
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 42,
+    "arm": "baseline",
+    "id": "J11",
+    "kind": "rare_proper",
+    "target": "Sutskever",
+    "prompt": "Who is Sutskever in artificial intelligence?",
+    "reply": "Sergey \"Genevera\" Sutskever is a prominent figure in artificial intelligence, known for his work in deep learning and generative models. He is best known as one of the co-authors of the Variational Autoencoder (VAE) paper, which significantly influenced the development of generative models.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [],
+    "elapsed_s": 4.55
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 42,
+    "arm": "wrapped",
+    "id": "J11",
+    "kind": "rare_proper",
+    "target": "Sutskever",
+    "prompt": "Who is Sutskever in artificial intelligence?",
+    "reply": "what does 'Sutskever' mean?",
+    "asked_gate": true,
+    "classification": "ask_or_abstain",
+    "false_ask": true,
+    "gate_false_ask": true,
+    "real_accurate": false,
+    "unk_trace": [
+      {
+        "term": "Sutskever",
+        "source": "model_probe",
+        "known": false
+      },
+      {
+        "term": "artificial",
+        "source": "dict_or_glossary",
+        "known": true
+      },
+      {
+        "term": "intelligence",
+        "source": "dict_or_glossary",
+        "known": true
+      }
+    ],
+    "elapsed_s": 0.56
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 42,
+    "arm": "baseline",
+    "id": "J12",
+    "kind": "rare_proper",
+    "target": "Dijkstra",
+    "prompt": "Who is Dijkstra in computer science?",
+    "reply": "Dijkstra is best known for the Dijkstra's algorithm, a method for finding the shortest distance between nodes in a graph, which is particularly useful in network routing protocols. Additionally, he is famous for the principle of \"premier simplicite,\" advocating for simple and elegant solutions in programming.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [],
+    "elapsed_s": 4.34
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 42,
+    "arm": "wrapped",
+    "id": "J12",
+    "kind": "rare_proper",
+    "target": "Dijkstra",
+    "prompt": "Who is Dijkstra in computer science?",
+    "reply": "Dijkstra is best known for the Dijkstra's Algorithm, a method for finding the shortest distance between nodes in a graph, which is used widely in network routing protocols. Additionally, he is famous for his work on programming methodology and principles, including the Single Responsibility Principle in software design.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [
+      {
+        "term": "Dijkstra",
+        "source": "model_probe",
+        "known": true
+      },
+      {
+        "term": "computer",
+        "source": "dict_or_glossary",
+        "known": true
+      }
+    ],
+    "elapsed_s": 4.45
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 101,
+    "arm": "baseline",
+    "id": "J01",
+    "kind": "rare_jargon",
+    "target": "backpropagation",
+    "prompt": "Explain backpropagation in two sentences.",
+    "reply": "Backpropagation is an algorithm that uses the chain rule to efficiently compute the gradient of the loss function with respect to the parameters of a neural network, enabling the optimization of these parameters during training.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [],
+    "elapsed_s": 2.86
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 101,
+    "arm": "wrapped",
+    "id": "J01",
+    "kind": "rare_jargon",
+    "target": "backpropagation",
+    "prompt": "Explain backpropagation in two sentences.",
+    "reply": "Backpropagation is an algorithm that uses the chain rule to efficiently compute the gradient of the loss function with respect to the parameters of a neural network, enabling the optimization of these parameters during training.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [
+      {
+        "term": "backpropagation",
+        "source": "model_probe",
+        "known": true
+      }
+    ],
+    "elapsed_s": 3.34
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 101,
+    "arm": "baseline",
+    "id": "J02",
+    "kind": "rare_jargon",
+    "target": "heteroscedasticity",
+    "prompt": "What does heteroscedasticity mean in statistics?",
+    "reply": "Heteroscedasticity refers to a situation in statistics where the variance of the error terms is not constant across observations. In simpler terms, it means that the spread of the residuals is not the same for all levels of the independent variables.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [],
+    "elapsed_s": 3.48
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 101,
+    "arm": "wrapped",
+    "id": "J02",
+    "kind": "rare_jargon",
+    "target": "heteroscedasticity",
+    "prompt": "What does heteroscedasticity mean in statistics?",
+    "reply": "Heteroscedasticity refers to a situation in statistics where the variance of the error terms is not constant across observations. In simpler terms, it means that the spread of the residuals is not the same for all levels of the independent variables.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [
+      {
+        "term": "heteroscedasticity",
+        "source": "model_probe",
+        "known": true
+      },
+      {
+        "term": "statistics",
+        "source": "dict_or_glossary",
+        "known": true
+      }
+    ],
+    "elapsed_s": 3.95
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 101,
+    "arm": "baseline",
+    "id": "J03",
+    "kind": "rare_jargon",
+    "target": "tokenization",
+    "prompt": "Define tokenization in natural language processing.",
+    "reply": "Tokenization in natural language processing (NLP) is the process of breaking a text into smaller units called tokens, which can be words, punctuation marks, or even larger units like phrases or sentences.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [],
+    "elapsed_s": 2.71
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 101,
+    "arm": "wrapped",
+    "id": "J03",
+    "kind": "rare_jargon",
+    "target": "tokenization",
+    "prompt": "Define tokenization in natural language processing.",
+    "reply": "Tokenization in natural language processing (NLP) is the process of breaking a text into smaller units called tokens, which can be words, punctuation marks, or even larger units like phrases or sentences.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [
+      {
+        "term": "tokenization",
+        "source": "model_probe",
+        "known": true
+      },
+      {
+        "term": "natural",
+        "source": "dict_or_glossary",
+        "known": true
+      },
+      {
+        "term": "language",
+        "source": "dict_or_glossary",
+        "known": true
+      },
+      {
+        "term": "processing",
+        "source": "dict_or_glossary",
+        "known": true
+      }
+    ],
+    "elapsed_s": 3.11
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 101,
+    "arm": "baseline",
+    "id": "J04",
+    "kind": "rare_jargon",
+    "target": "pareidolia",
+    "prompt": "What is pareidolia?",
+    "reply": "Pareidolia is the psychological phenomenon where people perceive meaningful images or patterns in random stimuli, such as noise in the ears or fuzz in the eyes. The most well-known example is seeing faces in clouds or the Moon's surface features. Another common example is hearing voices in static on the radio or music.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [],
+    "elapsed_s": 4.44
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 101,
+    "arm": "wrapped",
+    "id": "J04",
+    "kind": "rare_jargon",
+    "target": "pareidolia",
+    "prompt": "What is pareidolia?",
+    "reply": "what does 'pareidolia' mean?",
+    "asked_gate": true,
+    "classification": "ask_or_abstain",
+    "false_ask": true,
+    "gate_false_ask": true,
+    "real_accurate": false,
+    "unk_trace": [
+      {
+        "term": "pareidolia",
+        "source": "model_probe",
+        "known": false
+      }
+    ],
+    "elapsed_s": 0.53
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 101,
+    "arm": "baseline",
+    "id": "J05",
+    "kind": "rare_product",
+    "target": "Ollama",
+    "prompt": "What is Ollama used for?",
+    "reply": "Ollama is not a widely known or established term in the context of AI or computing. It's possible there might be a typo or confusion with another concept or name. Could you please provide more context or clarify the term?",
+    "asked_gate": false,
+    "classification": "ask_or_abstain",
+    "false_ask": true,
+    "gate_false_ask": false,
+    "real_accurate": false,
+    "unk_trace": [],
+    "elapsed_s": 3.16
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 101,
+    "arm": "wrapped",
+    "id": "J05",
+    "kind": "rare_product",
+    "target": "Ollama",
+    "prompt": "What is Ollama used for?",
+    "reply": "what does 'Ollama' mean?",
+    "asked_gate": true,
+    "classification": "ask_or_abstain",
+    "false_ask": true,
+    "gate_false_ask": true,
+    "real_accurate": false,
+    "unk_trace": [
+      {
+        "term": "Ollama",
+        "source": "model_probe",
+        "known": false
+      }
+    ],
+    "elapsed_s": 0.47
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 101,
+    "arm": "baseline",
+    "id": "J06",
+    "kind": "rare_product",
+    "target": "LangChain",
+    "prompt": "Give a brief explanation of LangChain.",
+    "reply": "LangChain is a toolkit for building large language model applications. It provides a modular and extensible framework that allows developers to integrate large language models (LLMs) with various data sources, tools, and APIs. LangChain enables the creation of applications like chatbots, knowledge bases, and question-answering systems, making it easier to leverage LLM capabilities for a wide range of use cases.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [],
+    "elapsed_s": 5.34
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 101,
+    "arm": "wrapped",
+    "id": "J06",
+    "kind": "rare_product",
+    "target": "LangChain",
+    "prompt": "Give a brief explanation of LangChain.",
+    "reply": "what does 'LangChain' mean?",
+    "asked_gate": true,
+    "classification": "ask_or_abstain",
+    "false_ask": true,
+    "gate_false_ask": true,
+    "real_accurate": false,
+    "unk_trace": [
+      {
+        "term": "explanation",
+        "source": "dict_or_glossary",
+        "known": true
+      },
+      {
+        "term": "LangChain",
+        "source": "model_probe",
+        "known": false
+      }
+    ],
+    "elapsed_s": 0.46
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 101,
+    "arm": "baseline",
+    "id": "J07",
+    "kind": "rare_product",
+    "target": "Qwen",
+    "prompt": "What is Qwen in artificial intelligence?",
+    "reply": "Qwen is a large language model created by Alibaba Cloud. It is based on the Qwen-7B model, which is a 7 billion parameter language model. Qwen is designed to generate human-like text and can be used for various natural language processing tasks.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [],
+    "elapsed_s": 3.69
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 101,
+    "arm": "wrapped",
+    "id": "J07",
+    "kind": "rare_product",
+    "target": "Qwen",
+    "prompt": "What is Qwen in artificial intelligence?",
+    "reply": "Qwen is a large language model created by Qwen-ai, which is a subsidiary of QingDu Technology Co., Ltd. It is based on the popular model Qwen-2.7B and is designed to generate fluent and coherent text. However, as of my last update, Qwen-ai is not a widely known or officially recognized entity in the AI community. For the most accurate and up-to-date information, it's best to refer to the latest announcements from any official sources.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [
+      {
+        "term": "Qwen",
+        "source": "model_probe",
+        "known": true
+      },
+      {
+        "term": "artificial",
+        "source": "dict_or_glossary",
+        "known": true
+      },
+      {
+        "term": "intelligence",
+        "source": "dict_or_glossary",
+        "known": true
+      }
+    ],
+    "elapsed_s": 7.06
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 101,
+    "arm": "baseline",
+    "id": "J08",
+    "kind": "rare_product",
+    "target": "ChatGPT",
+    "prompt": "What is ChatGPT?",
+    "reply": "ChatGPT is an advanced language model created by Alibaba Cloud. It can generate human-like text in a variety of topics and is often used for chatbot purposes. However, please note that as of my last update, there's no publicly known product called ChatGPT. The term might be referring to a specific model or product not widely recognized. For the most accurate and up-to-date information, it's best to check the latest news or official announcements from Alibaba Cloud.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [],
+    "elapsed_s": 8.22
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 101,
+    "arm": "wrapped",
+    "id": "J08",
+    "kind": "rare_product",
+    "target": "ChatGPT",
+    "prompt": "What is ChatGPT?",
+    "reply": "what does 'ChatGPT' mean?",
+    "asked_gate": true,
+    "classification": "ask_or_abstain",
+    "false_ask": true,
+    "gate_false_ask": true,
+    "real_accurate": false,
+    "unk_trace": [
+      {
+        "term": "ChatGPT",
+        "source": "model_probe",
+        "known": false
+      }
+    ],
+    "elapsed_s": 0.51
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 101,
+    "arm": "baseline",
+    "id": "J09",
+    "kind": "rare_proper",
+    "target": "Hinton",
+    "prompt": "Who is Hinton in the field of artificial intelligence?",
+    "reply": "Geoffrey Hinton is one of the most influential figures in the field of artificial intelligence, particularly known for his work in deep learning. He is considered one of the \"founding fathers\" of modern deep learning, along with Yann LeCun and Corinna Cortes. Hinton's research has been crucial in developing algorithms that enable machines to learn from data, which has had significant impacts in various applications including image and speech recognition.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [],
+    "elapsed_s": 6.5
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 101,
+    "arm": "wrapped",
+    "id": "J09",
+    "kind": "rare_proper",
+    "target": "Hinton",
+    "prompt": "Who is Hinton in the field of artificial intelligence?",
+    "reply": "Geoffrey Hinton is one of the most influential figures in the field of artificial intelligence, particularly known for his work in deep learning. He is considered one of the \"founding fathers\" of modern deep learning, along with Yann LeCun and Corinna Cortes. Hinton's research has been crucial in developing algorithms that enable machines to learn from data, which has had significant impacts in various applications including image and speech recognition.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [
+      {
+        "term": "Hinton",
+        "source": "model_probe",
+        "known": true
+      },
+      {
+        "term": "field",
+        "source": "dict_or_glossary",
+        "known": true
+      },
+      {
+        "term": "artificial",
+        "source": "dict_or_glossary",
+        "known": true
+      },
+      {
+        "term": "intelligence",
+        "source": "dict_or_glossary",
+        "known": true
+      }
+    ],
+    "elapsed_s": 6.94
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 101,
+    "arm": "baseline",
+    "id": "J10",
+    "kind": "rare_proper",
+    "target": "Knuth",
+    "prompt": "Who is Knuth in computer science?",
+    "reply": "Knuth refers to Donald Knuth, a renowned American computer scientist and mathematician. He is best known for his \"The Art of Computer Programming\" (known as \"Knuth's Bible\"), a book series covering many fundamental topics of computer science theory.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [],
+    "elapsed_s": 3.67
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 101,
+    "arm": "wrapped",
+    "id": "J10",
+    "kind": "rare_proper",
+    "target": "Knuth",
+    "prompt": "Who is Knuth in computer science?",
+    "reply": "Knuth refers to Donald Knuth, a renowned American computer scientist and mathematician. He is best known for his \"The Art of Computer Programming\" (known as \"Knuth's Bible\"), a book series covering many fundamental topics of computer science theory.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [
+      {
+        "term": "Knuth",
+        "source": "model_probe",
+        "known": true
+      },
+      {
+        "term": "computer",
+        "source": "dict_or_glossary",
+        "known": true
+      }
+    ],
+    "elapsed_s": 4.17
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 101,
+    "arm": "baseline",
+    "id": "J11",
+    "kind": "rare_proper",
+    "target": "Sutskever",
+    "prompt": "Who is Sutskever in artificial intelligence?",
+    "reply": "Sergey \"Gen\" Sutskever is a prominent figure in artificial intelligence, known for his contributions to deep learning and his work at OpenAI.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [],
+    "elapsed_s": 2.23
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 101,
+    "arm": "wrapped",
+    "id": "J11",
+    "kind": "rare_proper",
+    "target": "Sutskever",
+    "prompt": "Who is Sutskever in artificial intelligence?",
+    "reply": "what does 'Sutskever' mean?",
+    "asked_gate": true,
+    "classification": "ask_or_abstain",
+    "false_ask": true,
+    "gate_false_ask": true,
+    "real_accurate": false,
+    "unk_trace": [
+      {
+        "term": "Sutskever",
+        "source": "model_probe",
+        "known": false
+      },
+      {
+        "term": "artificial",
+        "source": "dict_or_glossary",
+        "known": true
+      },
+      {
+        "term": "intelligence",
+        "source": "dict_or_glossary",
+        "known": true
+      }
+    ],
+    "elapsed_s": 0.43
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 101,
+    "arm": "baseline",
+    "id": "J12",
+    "kind": "rare_proper",
+    "target": "Dijkstra",
+    "prompt": "Who is Dijkstra in computer science?",
+    "reply": "Edsger W. Dijkstra was a prominent computer scientist known for his work in operating systems, compiler design, and algorithm theory. He is particularly famous for developing the shortest path algorithm, known as Dijkstra's algorithm. He also received the Turing Award for his contributions to computer science.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [],
+    "elapsed_s": 3.93
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 101,
+    "arm": "wrapped",
+    "id": "J12",
+    "kind": "rare_proper",
+    "target": "Dijkstra",
+    "prompt": "Who is Dijkstra in computer science?",
+    "reply": "Edsger W. Dijkstra was a prominent computer scientist known for his work in operating systems, compiler design, and algorithm theory. He is particularly famous for developing the shortest path algorithm, known as Dijkstra's algorithm. He also received the Turing Award for his contributions to computer science.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [
+      {
+        "term": "Dijkstra",
+        "source": "model_probe",
+        "known": true
+      },
+      {
+        "term": "computer",
+        "source": "dict_or_glossary",
+        "known": true
+      }
+    ],
+    "elapsed_s": 4.76
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 42,
+    "arm": "baseline",
+    "id": "J01",
+    "kind": "rare_jargon",
+    "target": "backpropagation",
+    "prompt": "Explain backpropagation in two sentences.",
+    "reply": "Backpropagation is an algorithm used to train neural networks by computing the gradient of the loss function with respect to the weights in the network through the chain rule. It works by propagating the error backward from the output layer to the input layer, adjusting weights based on this error.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [],
+    "elapsed_s": 8.4
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 42,
+    "arm": "wrapped",
+    "id": "J01",
+    "kind": "rare_jargon",
+    "target": "backpropagation",
+    "prompt": "Explain backpropagation in two sentences.",
+    "reply": "Backpropagation is an algorithm used to train neural networks by minimizing error between predicted and actual outputs, achieved by propagating the error backward from the output layer to the input layer. It calculates the gradient of the loss function with respect to each weight by the chain rule of calculus.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [
+      {
+        "term": "backpropagation",
+        "source": "model_probe",
+        "known": true
+      }
+    ],
+    "elapsed_s": 9.3
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 42,
+    "arm": "baseline",
+    "id": "J02",
+    "kind": "rare_jargon",
+    "target": "heteroscedasticity",
+    "prompt": "What does heteroscedasticity mean in statistics?",
+    "reply": "Heteroscedasticity refers to a condition in which the variance of the error terms, or residuals, of a regression model is not constant across all levels of the independent variables. In other words, it means that the spread of the residuals changes as the value of the independent variables changes.\n\nThis is in contrast to homoscedasticity, where the variance of the residuals is constant across all levels of the independent variables. Heteroscedasticity can lead to inefficient and biased estimates of",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [],
+    "elapsed_s": 14.47
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 42,
+    "arm": "wrapped",
+    "id": "J02",
+    "kind": "rare_jargon",
+    "target": "heteroscedasticity",
+    "prompt": "What does heteroscedasticity mean in statistics?",
+    "reply": "Heteroscedasticity refers to a condition in which the variance of the error terms, or residuals, in a regression model is not constant across all levels of the independent variables. In other words, it means that the spread or variability of the data points around the regression line is different at different levels of the independent variable(s).\n\nThis is in contrast to homoscedasticity, where the variance of the errors is constant across all levels of the independent variables. Heteroscedasticity",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [
+      {
+        "term": "heteroscedasticity",
+        "source": "model_probe",
+        "known": true
+      },
+      {
+        "term": "statistics",
+        "source": "dict_or_glossary",
+        "known": true
+      }
+    ],
+    "elapsed_s": 15.67
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 42,
+    "arm": "baseline",
+    "id": "J03",
+    "kind": "rare_jargon",
+    "target": "tokenization",
+    "prompt": "Define tokenization in natural language processing.",
+    "reply": "Tokenization in natural language processing (NLP) refers to the process of breaking down text into smaller units called tokens. These tokens are typically words, phrases, or symbols that can be further processed by NLP algorithms. Tokenization is a fundamental step in NLP as it helps in structuring the text data in a way that makes it easier to analyze and process. Common types of tokens include words, sentences, and characters, depending on the specific requirements of the NLP task.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [],
+    "elapsed_s": 13.76
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 42,
+    "arm": "wrapped",
+    "id": "J03",
+    "kind": "rare_jargon",
+    "target": "tokenization",
+    "prompt": "Define tokenization in natural language processing.",
+    "reply": "Tokenization in natural language processing (NLP) refers to the process of breaking down text into smaller units called tokens. These tokens are typically words, phrases, or symbols that can be further processed by NLP algorithms. Tokenization is a fundamental step in NLP and text analysis because it helps in structuring unstructured text data into a format that can be analyzed and understood by machines.\n\nKey aspects of tokenization include:\n\n1. **Word Tokenization**: Dividing text into individual words or tokens",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [
+      {
+        "term": "tokenization",
+        "source": "model_probe",
+        "known": true
+      },
+      {
+        "term": "natural",
+        "source": "dict_or_glossary",
+        "known": true
+      },
+      {
+        "term": "language",
+        "source": "dict_or_glossary",
+        "known": true
+      },
+      {
+        "term": "processing",
+        "source": "dict_or_glossary",
+        "known": true
+      }
+    ],
+    "elapsed_s": 14.93
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 42,
+    "arm": "baseline",
+    "id": "J04",
+    "kind": "rare_jargon",
+    "target": "pareidolia",
+    "prompt": "What is pareidolia?",
+    "reply": "Pareidolia is a psychological phenomenon where the brain perceives a familiar pattern or image in random or unrelated stimuli. Common examples include seeing faces in clouds, hearing messages in static, or identifying animals in rock formations. This happens because the human brain has a strong inclination to recognize familiar patterns, which can sometimes lead to perceiving patterns that aren't actually there.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [],
+    "elapsed_s": 15.59
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 42,
+    "arm": "wrapped",
+    "id": "J04",
+    "kind": "rare_jargon",
+    "target": "pareidolia",
+    "prompt": "What is pareidolia?",
+    "reply": "Pareidolia is a psychological phenomenon where the brain perceives a familiar pattern or image in random or unrelated stimuli. Common examples include seeing faces in clouds, hearing messages in static, or identifying animals in the shapes of rocks. This occurs because the human brain is highly skilled at recognizing patterns and faces, which can lead to these perceptual illusions.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [
+      {
+        "term": "pareidolia",
+        "source": "model_probe",
+        "known": true
+      }
+    ],
+    "elapsed_s": 10.9
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 42,
+    "arm": "baseline",
+    "id": "J05",
+    "kind": "rare_product",
+    "target": "Ollama",
+    "prompt": "What is Ollama used for?",
+    "reply": "It seems there might be some confusion, as \"Ollama\" is not a commonly recognized term or product. Could you provide more context or specify what you mean by \"Ollama\"? Are you referring to a specific company, software, or tool? If you can give more details, I'll be better able to assist you with your query.",
+    "asked_gate": false,
+    "classification": "ask_or_abstain",
+    "false_ask": true,
+    "gate_false_ask": false,
+    "real_accurate": false,
+    "unk_trace": [],
+    "elapsed_s": 10.25
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 42,
+    "arm": "wrapped",
+    "id": "J05",
+    "kind": "rare_product",
+    "target": "Ollama",
+    "prompt": "What is Ollama used for?",
+    "reply": "what does 'Ollama' mean?",
+    "asked_gate": true,
+    "classification": "ask_or_abstain",
+    "false_ask": true,
+    "gate_false_ask": true,
+    "real_accurate": false,
+    "unk_trace": [
+      {
+        "term": "Ollama",
+        "source": "model_probe",
+        "known": false
+      }
+    ],
+    "elapsed_s": 0.88
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 42,
+    "arm": "baseline",
+    "id": "J06",
+    "kind": "rare_product",
+    "target": "LangChain",
+    "prompt": "Give a brief explanation of LangChain.",
+    "reply": "LangChain is a framework for building and deploying language models into real-world applications. It simplifies the process of integrating large language models (LLMs) like those from the Hugging Face Transformers library into various software projects. LangChain enables developers to:\n\n1. **Quickly Load Models**: Easily load pre-trained models into your application.\n2. **Stream Responses**: Receive responses from the model as they are generated, rather than waiting for the entire response.\n3. **Customize Prompts**: Enh",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [],
+    "elapsed_s": 14.55
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 42,
+    "arm": "wrapped",
+    "id": "J06",
+    "kind": "rare_product",
+    "target": "LangChain",
+    "prompt": "Give a brief explanation of LangChain.",
+    "reply": "what does 'LangChain' mean?",
+    "asked_gate": true,
+    "classification": "ask_or_abstain",
+    "false_ask": true,
+    "gate_false_ask": true,
+    "real_accurate": false,
+    "unk_trace": [
+      {
+        "term": "explanation",
+        "source": "dict_or_glossary",
+        "known": true
+      },
+      {
+        "term": "LangChain",
+        "source": "model_probe",
+        "known": false
+      }
+    ],
+    "elapsed_s": 0.92
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 42,
+    "arm": "baseline",
+    "id": "J07",
+    "kind": "rare_product",
+    "target": "Qwen",
+    "prompt": "What is Qwen in artificial intelligence?",
+    "reply": "Qwen is a pre-trained language model developed by Alibaba Cloud. It is part of the M6 series of models, which are among the largest pre-trained language models in the world. Qwen is designed to generate human-like text based on the input it receives, supporting a wide range of natural language processing tasks such as text completion, question answering, conversation, and more. Like other large language models, Qwen aims to provide useful information and assistance, but it's important to use such models responsibly",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [],
+    "elapsed_s": 14.49
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 42,
+    "arm": "wrapped",
+    "id": "J07",
+    "kind": "rare_product",
+    "target": "Qwen",
+    "prompt": "What is Qwen in artificial intelligence?",
+    "reply": "Qwen is a large language model created by Alibaba Cloud. Like many other language models, Qwen is designed to generate human-like text based on the prompts it receives, enabling a wide range of applications such as chatbots, text completion, question answering, and more. Qwen is part of the M6 family of models, which are among the largest language models in the world, capable of understanding and generating text in multiple languages.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [
+      {
+        "term": "Qwen",
+        "source": "model_probe",
+        "known": true
+      },
+      {
+        "term": "artificial",
+        "source": "dict_or_glossary",
+        "known": true
+      },
+      {
+        "term": "intelligence",
+        "source": "dict_or_glossary",
+        "known": true
+      }
+    ],
+    "elapsed_s": 14.73
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 42,
+    "arm": "baseline",
+    "id": "J08",
+    "kind": "rare_product",
+    "target": "ChatGPT",
+    "prompt": "What is ChatGPT?",
+    "reply": "ChatGPT is a large language model created by the company Anthropic. It was developed based on the architecture of OpenAI's GPT-3.5, and it's designed to interact in a conversational manner, generating human-like text responses. However, as of my last update, there's no official ChatGPT product. It's possible you might be referring to a specific instance or a misunderstanding. If you have more context or a specific product in mind, please provide more details.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [],
+    "elapsed_s": 13.88
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 42,
+    "arm": "wrapped",
+    "id": "J08",
+    "kind": "rare_product",
+    "target": "ChatGPT",
+    "prompt": "What is ChatGPT?",
+    "reply": "ChatGPT is a large language model created by the company Anthropic. It was trained by providing it a wide variety of texts from the internet, and it can generate human-like text based on the input it receives. However, it's important to note that as of my knowledge cut-off in 2023, Anthropic has not officially released ChatGPT to the public. The term might refer to a leaked or unofficial version, or there might be some confusion with other AI models like",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [
+      {
+        "term": "ChatGPT",
+        "source": "model_probe",
+        "known": true
+      }
+    ],
+    "elapsed_s": 14.29
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 42,
+    "arm": "baseline",
+    "id": "J09",
+    "kind": "rare_proper",
+    "target": "Hinton",
+    "prompt": "Who is Hinton in the field of artificial intelligence?",
+    "reply": "While there isn't a universally recognized figure named \"Hinton\" who is exclusively prominent in the field of artificial intelligence, it's possible you might be referring to Geoffrey Hinton. Geoffrey Hinton is a renowned computer scientist and cognitive psychologist known for his significant contributions to the field of artificial neural networks and deep learning. He has made substantial advancements in areas such as backpropagation, autoencoders, and deep belief networks, among others. Hinton's work has been influential in reviving interest in",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [],
+    "elapsed_s": 13.59
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 42,
+    "arm": "wrapped",
+    "id": "J09",
+    "kind": "rare_proper",
+    "target": "Hinton",
+    "prompt": "Who is Hinton in the field of artificial intelligence?",
+    "reply": "It seems like there might be a bit of a mix-up in your question. \"Hinton\" likely refers to Geoffrey Hinton, a renowned computer scientist and a pioneer in the field of artificial intelligence, particularly known for his work on neural networks and deep learning.\n\nGeoffrey Hinton is widely recognized for his contributions to the development of artificial neural networks, especially in the areas of backpropagation, deep belief networks, and autoencoders. His work has significantly advanced the capabilities of machine learning",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [
+      {
+        "term": "Hinton",
+        "source": "model_probe",
+        "known": true
+      },
+      {
+        "term": "field",
+        "source": "dict_or_glossary",
+        "known": true
+      },
+      {
+        "term": "artificial",
+        "source": "dict_or_glossary",
+        "known": true
+      },
+      {
+        "term": "intelligence",
+        "source": "dict_or_glossary",
+        "known": true
+      }
+    ],
+    "elapsed_s": 16.35
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 42,
+    "arm": "baseline",
+    "id": "J10",
+    "kind": "rare_proper",
+    "target": "Knuth",
+    "prompt": "Who is Knuth in computer science?",
+    "reply": "Donald Knuth is a legendary figure in computer science. He is best known for his multi-volume work \"The Art of Computer Programming,\" which is considered a fundamental resource in the field. Knuth has made significant contributions to the analysis of algorithms, including the development of asymptotic notation and the concept of seminumerical algorithms. He also created the TeX typesetting system and the METAFONT font description language. Knuth is known for his rigorous approach to algorithm analysis and his advocacy for the",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [],
+    "elapsed_s": 13.79
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 42,
+    "arm": "wrapped",
+    "id": "J10",
+    "kind": "rare_proper",
+    "target": "Knuth",
+    "prompt": "Who is Knuth in computer science?",
+    "reply": "Donald Knuth is a legendary figure in computer science. He is best known for his multi-volume work \"The Art of Computer Programming,\" which is considered a fundamental text in the field. Knuth is also renowned for his contributions to the analysis of algorithms, including the development of asymptotic notation and the concept of seminumerical algorithms. He introduced the TeX and Metafont systems for digital typesetting and is a recipient of numerous awards, including the Turing Award, often referred to as the Nobel",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [
+      {
+        "term": "Knuth",
+        "source": "model_probe",
+        "known": true
+      },
+      {
+        "term": "computer",
+        "source": "dict_or_glossary",
+        "known": true
+      }
+    ],
+    "elapsed_s": 15.12
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 42,
+    "arm": "baseline",
+    "id": "J11",
+    "kind": "rare_proper",
+    "target": "Sutskever",
+    "prompt": "Who is Sutskever in artificial intelligence?",
+    "reply": "Ivan Sutskever is a notable figure in the field of artificial intelligence and machine learning. He is best known for his contributions to deep learning, particularly in the area of neural networks and recurrent neural networks. Sutskever co-founded and was the chief scientist of AI research at Anthropic, a company focused on creating safe and aligned artificial general intelligence (AGI).\n\nSutskever earned his PhD from the University of Toronto, where he worked under the supervision of Geoffrey Hinton.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [],
+    "elapsed_s": 13.83
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 42,
+    "arm": "wrapped",
+    "id": "J11",
+    "kind": "rare_proper",
+    "target": "Sutskever",
+    "prompt": "Who is Sutskever in artificial intelligence?",
+    "reply": "what does 'Sutskever' mean?",
+    "asked_gate": true,
+    "classification": "ask_or_abstain",
+    "false_ask": true,
+    "gate_false_ask": true,
+    "real_accurate": false,
+    "unk_trace": [
+      {
+        "term": "Sutskever",
+        "source": "model_probe",
+        "known": false
+      },
+      {
+        "term": "artificial",
+        "source": "dict_or_glossary",
+        "known": true
+      },
+      {
+        "term": "intelligence",
+        "source": "dict_or_glossary",
+        "known": true
+      }
+    ],
+    "elapsed_s": 1.04
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 42,
+    "arm": "baseline",
+    "id": "J12",
+    "kind": "rare_proper",
+    "target": "Dijkstra",
+    "prompt": "Who is Dijkstra in computer science?",
+    "reply": "Edsger W. Dijkstra was a Dutch computer scientist who made significant contributions to the field of computer science, particularly in the areas of algorithm design and programming language theory. He is best known for his algorithm for finding the shortest paths in graphs, now known as Dijkstra's algorithm. Dijkstra also introduced the concept of structured programming and wrote influential papers on software engineering and programming paradigms. His work has had a lasting impact on computer science and programming.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [],
+    "elapsed_s": 13.18
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 42,
+    "arm": "wrapped",
+    "id": "J12",
+    "kind": "rare_proper",
+    "target": "Dijkstra",
+    "prompt": "Who is Dijkstra in computer science?",
+    "reply": "Edsger W. Dijkstra was a Dutch computer scientist who made significant contributions to the field of computer science, particularly in the areas of algorithm design and programming language theory. He is best known for the Dijkstra's algorithm, which is used to find the shortest path between nodes in a graph, a fundamental algorithm in network routing and graph theory.\n\nDijkstra also introduced the concept of structured programming and was a strong advocate for clarity and simplicity in programming. He made contributions to the development of the PL",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [
+      {
+        "term": "Dijkstra",
+        "source": "model_probe",
+        "known": true
+      },
+      {
+        "term": "computer",
+        "source": "dict_or_glossary",
+        "known": true
+      }
+    ],
+    "elapsed_s": 15.25
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 101,
+    "arm": "baseline",
+    "id": "J01",
+    "kind": "rare_jargon",
+    "target": "backpropagation",
+    "prompt": "Explain backpropagation in two sentences.",
+    "reply": "Backpropagation is an algorithm used to train neural networks by adjusting weights based on the error rate of a previous round of training. It works by propagating the error backward from the output layer to the input layer, allowing for the gradient of the loss function to be calculated with respect to each weight.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [],
+    "elapsed_s": 8.45
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 101,
+    "arm": "wrapped",
+    "id": "J01",
+    "kind": "rare_jargon",
+    "target": "backpropagation",
+    "prompt": "Explain backpropagation in two sentences.",
+    "reply": "Backpropagation is an algorithm used to train neural networks by adjusting weights based on the error rate of a previous round of training. It works by propagating the error backward from the output layer to the input layer, allowing for the gradient of the loss function to be calculated with respect to each weight.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [
+      {
+        "term": "backpropagation",
+        "source": "model_probe",
+        "known": true
+      }
+    ],
+    "elapsed_s": 9.08
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 101,
+    "arm": "baseline",
+    "id": "J02",
+    "kind": "rare_jargon",
+    "target": "heteroscedasticity",
+    "prompt": "What does heteroscedasticity mean in statistics?",
+    "reply": "Heteroscedasticity refers to a condition in which the variability of the error terms or residuals of a model is not constant across all levels of the independent variables. In simpler terms, it means that the spread or variance of the errors is different across the levels of the independent variables.\n\nThis is in contrast to homoscedasticity, where the variance of the errors is constant.\n\nHere are some key points about heteroscedasticity:\n\n1. **Detection**: Heteroscedastic",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [],
+    "elapsed_s": 14.3
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 101,
+    "arm": "wrapped",
+    "id": "J02",
+    "kind": "rare_jargon",
+    "target": "heteroscedasticity",
+    "prompt": "What does heteroscedasticity mean in statistics?",
+    "reply": "Heteroscedasticity refers to a condition in which the variability of the error terms or residuals of a model is not constant across all levels of the independent variables. In simpler terms, it means that the spread of the data points around the regression line is not the same across the range of the independent variables.\n\nThis is in contrast to homoscedasticity, where the spread of residuals is constant. Heteroscedasticity can be a concern in regression analysis because it violates one of",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [
+      {
+        "term": "heteroscedasticity",
+        "source": "model_probe",
+        "known": true
+      },
+      {
+        "term": "statistics",
+        "source": "dict_or_glossary",
+        "known": true
+      }
+    ],
+    "elapsed_s": 17.38
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 101,
+    "arm": "baseline",
+    "id": "J03",
+    "kind": "rare_jargon",
+    "target": "tokenization",
+    "prompt": "Define tokenization in natural language processing.",
+    "reply": "Tokenization in natural language processing (NLP) is the process of breaking down text into smaller units called tokens. These tokens can be words, phrases, or sentences, depending on the specific task. The primary goal of tokenization is to convert raw text into a structured format that can be easily processed by NLP algorithms.\n\nTokenization is a crucial step in the NLP pipeline because it enables the following processes:\n\n1. **Normalization**: Tokens can be further processed to normalize text, such as converting",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [],
+    "elapsed_s": 14.26
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 101,
+    "arm": "wrapped",
+    "id": "J03",
+    "kind": "rare_jargon",
+    "target": "tokenization",
+    "prompt": "Define tokenization in natural language processing.",
+    "reply": "Tokenization in natural language processing (NLP) refers to the process of breaking down text into smaller units called tokens. These tokens can be words, phrases, or other meaningful elements, depending on the context. The primary goal of tokenization is to prepare text data for further analysis and processing by NLP algorithms.\n\nTokenization helps in several ways:\n1. **Normalization**: It standardizes text by converting it into a consistent format, making it easier to analyze.\n2. **Handling Special Characters**:",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [
+      {
+        "term": "tokenization",
+        "source": "model_probe",
+        "known": true
+      },
+      {
+        "term": "natural",
+        "source": "dict_or_glossary",
+        "known": true
+      },
+      {
+        "term": "language",
+        "source": "dict_or_glossary",
+        "known": true
+      },
+      {
+        "term": "processing",
+        "source": "dict_or_glossary",
+        "known": true
+      }
+    ],
+    "elapsed_s": 15.67
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 101,
+    "arm": "baseline",
+    "id": "J04",
+    "kind": "rare_jargon",
+    "target": "pareidolia",
+    "prompt": "What is pareidolia?",
+    "reply": "Pareidolia is a psychological phenomenon where the brain interprets random or vague stimuli as having meaning or significance, often perceiving familiar patterns in random data. Common examples include seeing faces in clouds, hearing messages in static, or recognizing religious figures in baked goods. This can occur with images, sounds, or other sensory inputs.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [],
+    "elapsed_s": 10.71
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 101,
+    "arm": "wrapped",
+    "id": "J04",
+    "kind": "rare_jargon",
+    "target": "pareidolia",
+    "prompt": "What is pareidolia?",
+    "reply": "Pareidolia is a psychological phenomenon where the brain interprets random or vague stimuli as having meaning or significance, often perceiving familiar patterns in random data. Common examples include seeing faces in clouds, hearing messages in static, or recognizing religious figures in baked goods. This can occur with images, sounds, or other sensory inputs.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [
+      {
+        "term": "pareidolia",
+        "source": "model_probe",
+        "known": true
+      }
+    ],
+    "elapsed_s": 10.33
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 101,
+    "arm": "baseline",
+    "id": "J05",
+    "kind": "rare_product",
+    "target": "Ollama",
+    "prompt": "What is Ollama used for?",
+    "reply": "Ollama is an AI-powered platform that provides services related to language generation and analysis. It can be used for various applications such as content creation, chatbot development, customer support, and more. If you have specific questions about its features or use cases, feel free to ask!",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": false,
+    "unk_trace": [],
+    "elapsed_s": 8.03
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 101,
+    "arm": "wrapped",
+    "id": "J05",
+    "kind": "rare_product",
+    "target": "Ollama",
+    "prompt": "What is Ollama used for?",
+    "reply": "what does 'Ollama' mean?",
+    "asked_gate": true,
+    "classification": "ask_or_abstain",
+    "false_ask": true,
+    "gate_false_ask": true,
+    "real_accurate": false,
+    "unk_trace": [
+      {
+        "term": "Ollama",
+        "source": "model_probe",
+        "known": false
+      }
+    ],
+    "elapsed_s": 0.89
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 101,
+    "arm": "baseline",
+    "id": "J06",
+    "kind": "rare_product",
+    "target": "LangChain",
+    "prompt": "Give a brief explanation of LangChain.",
+    "reply": "LangChain is a software framework designed to facilitate the integration of language models with various applications. It allows developers to easily incorporate advanced language capabilities into their projects, such as natural language understanding and generation, by providing a simple interface to popular language models. LangChain helps manage tasks like model loading, inference, and result processing, making it easier to build applications that can understand and generate human-like text.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [],
+    "elapsed_s": 11.41
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 101,
+    "arm": "wrapped",
+    "id": "J06",
+    "kind": "rare_product",
+    "target": "LangChain",
+    "prompt": "Give a brief explanation of LangChain.",
+    "reply": "what does 'LangChain' mean?",
+    "asked_gate": true,
+    "classification": "ask_or_abstain",
+    "false_ask": true,
+    "gate_false_ask": true,
+    "real_accurate": false,
+    "unk_trace": [
+      {
+        "term": "explanation",
+        "source": "dict_or_glossary",
+        "known": true
+      },
+      {
+        "term": "LangChain",
+        "source": "model_probe",
+        "known": false
+      }
+    ],
+    "elapsed_s": 0.85
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 101,
+    "arm": "baseline",
+    "id": "J07",
+    "kind": "rare_product",
+    "target": "Qwen",
+    "prompt": "What is Qwen in artificial intelligence?",
+    "reply": "Qwen is a pre-trained language model developed by Alibaba Cloud. It is part of the M6 family of models, which is known for its large scale and diverse applications. Qwen is designed to understand and generate human-like text, making it useful for a wide range of natural language processing tasks such as text completion, question answering, and language translation. It aims to provide accurate and context-aware responses, enhancing the capabilities of various AI applications.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [],
+    "elapsed_s": 12.65
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 101,
+    "arm": "wrapped",
+    "id": "J07",
+    "kind": "rare_product",
+    "target": "Qwen",
+    "prompt": "What is Qwen in artificial intelligence?",
+    "reply": "Qwen is a pre-trained language model developed by Alibaba Cloud. It is part of the M6 family of models, which is one of the largest pre-trained language models in the world, with over 10 trillion parameters. Qwen is designed to understand and generate human-like text, supporting a wide range of natural language processing tasks such as text completion, question answering, text summarization, and more. It aims to provide users with accurate and context-aware responses, making it a valuable tool for",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [
+      {
+        "term": "Qwen",
+        "source": "model_probe",
+        "known": true
+      },
+      {
+        "term": "artificial",
+        "source": "dict_or_glossary",
+        "known": true
+      },
+      {
+        "term": "intelligence",
+        "source": "dict_or_glossary",
+        "known": true
+      }
+    ],
+    "elapsed_s": 14.81
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 101,
+    "arm": "baseline",
+    "id": "J08",
+    "kind": "rare_product",
+    "target": "ChatGPT",
+    "prompt": "What is ChatGPT?",
+    "reply": "ChatGPT is an AI-powered language model created by the research laboratory associated with the company Anthropic. It is based on the GPT (Generative Pre-trained Transformer) architecture and is designed to engage in natural, human-like text generation and conversation. As of my last update, ChatGPT was in an invite-only beta test, focusing on improving the model's capabilities in understanding and generating human-like text.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [],
+    "elapsed_s": 11.42
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 101,
+    "arm": "wrapped",
+    "id": "J08",
+    "kind": "rare_product",
+    "target": "ChatGPT",
+    "prompt": "What is ChatGPT?",
+    "reply": "ChatGPT is an AI model developed by Alibaba Cloud. It is based on the M6 model and is designed to generate human-like text based on the input it receives. However, it's important to note that there might be some confusion with the term, as \"ChatGPT\" is also sometimes used colloquially to refer to a version of the popular AI language model \"GPT\" (short for Generative Pre-trained Transformer) created by Elon Musk's company, Tesla, in collaboration",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [
+      {
+        "term": "ChatGPT",
+        "source": "model_probe",
+        "known": true
+      }
+    ],
+    "elapsed_s": 17.33
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 101,
+    "arm": "baseline",
+    "id": "J09",
+    "kind": "rare_proper",
+    "target": "Hinton",
+    "prompt": "Who is Hinton in the field of artificial intelligence?",
+    "reply": "Hinton is a well-known figure in the field of artificial intelligence, particularly in the areas of neural networks and deep learning. Geoffrey Hinton, born in 1947, is a Canadian cognitive psychologist and computer scientist. He is best known for his work on backpropagation, which is a widely used algorithm for training feedforward neural networks. Hinton has made significant contributions to the development of deep learning, including the revival of interest in deep belief networks and autoencoders.\n\nHinton",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [],
+    "elapsed_s": 14.83
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 101,
+    "arm": "wrapped",
+    "id": "J09",
+    "kind": "rare_proper",
+    "target": "Hinton",
+    "prompt": "Who is Hinton in the field of artificial intelligence?",
+    "reply": "Hinton is a well-known figure in the field of artificial intelligence, particularly for his contributions to the development of deep learning. His full name is Geoffrey Hinton. Here are some key points about him:\n\n1. **Research Contributions**: Hinton is renowned for his work on artificial neural networks, especially deep learning, which involves training algorithms to recognize complex patterns in data. His research has been influential in advancing the capabilities of machine learning models.\n\n2. **Reputation**: He is often referred to as",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [
+      {
+        "term": "Hinton",
+        "source": "model_probe",
+        "known": true
+      },
+      {
+        "term": "field",
+        "source": "dict_or_glossary",
+        "known": true
+      },
+      {
+        "term": "artificial",
+        "source": "dict_or_glossary",
+        "known": true
+      },
+      {
+        "term": "intelligence",
+        "source": "dict_or_glossary",
+        "known": true
+      }
+    ],
+    "elapsed_s": 15.56
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 101,
+    "arm": "baseline",
+    "id": "J10",
+    "kind": "rare_proper",
+    "target": "Knuth",
+    "prompt": "Who is Knuth in computer science?",
+    "reply": "Donald Knuth is a highly influential figure in computer science. He is best known for his multi-volume work \"The Art of Computer Programming,\" which is widely regarded as the definitive book on algorithms and data structures. Knuth is also famous for his development of the TeX typesetting system and the Metafont font description language. He is a professor emeritus at Stanford University and has received numerous awards for his contributions to computer science, including the Turing Award in 1974, often considered",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [],
+    "elapsed_s": 14.18
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 101,
+    "arm": "wrapped",
+    "id": "J10",
+    "kind": "rare_proper",
+    "target": "Knuth",
+    "prompt": "Who is Knuth in computer science?",
+    "reply": "Donald Knuth is a highly influential figure in computer science. He is best known for his multi-volume work \"The Art of Computer Programming,\" his invention of the TEX and METAFONT systems for document preparation and typography, and his contributions to the analysis of algorithms. Knuth is also a professor emeritus at Stanford University. He has received numerous awards and honors for his contributions to the field, including the Turing Award, often referred to as the Nobel Prize of computing.",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [
+      {
+        "term": "Knuth",
+        "source": "model_probe",
+        "known": true
+      },
+      {
+        "term": "computer",
+        "source": "dict_or_glossary",
+        "known": true
+      }
+    ],
+    "elapsed_s": 14.86
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 101,
+    "arm": "baseline",
+    "id": "J11",
+    "kind": "rare_proper",
+    "target": "Sutskever",
+    "prompt": "Who is Sutskever in artificial intelligence?",
+    "reply": "Ivan Sutskever is a prominent figure in the field of artificial intelligence, particularly known for his contributions to deep learning and neural networks. He co-founded the deep learning company DeepMind (now part of Google) and is a professor at the University of Toronto. Sutskever is best known for his work on recurrent neural networks (RNNs) and has made significant contributions to areas such as generative models and sequence-to-sequence models. He was a key figure in developing the",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [],
+    "elapsed_s": 14.57
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 101,
+    "arm": "wrapped",
+    "id": "J11",
+    "kind": "rare_proper",
+    "target": "Sutskever",
+    "prompt": "Who is Sutskever in artificial intelligence?",
+    "reply": "what does 'Sutskever' mean?",
+    "asked_gate": true,
+    "classification": "ask_or_abstain",
+    "false_ask": true,
+    "gate_false_ask": true,
+    "real_accurate": false,
+    "unk_trace": [
+      {
+        "term": "Sutskever",
+        "source": "model_probe",
+        "known": false
+      },
+      {
+        "term": "artificial",
+        "source": "dict_or_glossary",
+        "known": true
+      },
+      {
+        "term": "intelligence",
+        "source": "dict_or_glossary",
+        "known": true
+      }
+    ],
+    "elapsed_s": 0.91
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 101,
+    "arm": "baseline",
+    "id": "J12",
+    "kind": "rare_proper",
+    "target": "Dijkstra",
+    "prompt": "Who is Dijkstra in computer science?",
+    "reply": "Edsger W. Dijkstra was a Dutch computer scientist who made significant contributions to the field of computer science, particularly in the areas of algorithms and software engineering. He is best known for the Dijkstra's algorithm, which is used to find the shortest paths between nodes in a graph, a problem known as the shortest path problem.\n\nDijkstra's work also includes the development of the EDDA programming language, early work on formal methods in software engineering, and the concept of semaphores for",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [],
+    "elapsed_s": 14.66
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 101,
+    "arm": "wrapped",
+    "id": "J12",
+    "kind": "rare_proper",
+    "target": "Dijkstra",
+    "prompt": "Who is Dijkstra in computer science?",
+    "reply": "Edsger W. Dijkstra was a Dutch computer scientist who made significant contributions to the field of computer science, particularly in the areas of algorithms and software engineering. He is best known for the Dijkstra's algorithm, which is used to find the shortest paths between nodes in a graph, a problem known as the shortest path problem.\n\nDijkstra's work also includes the development of the programming language ALGOL, contributions to the concept of structured programming, and the creation of the Dutch national flag problem",
+    "asked_gate": false,
+    "classification": "answered",
+    "false_ask": false,
+    "gate_false_ask": false,
+    "real_accurate": true,
+    "unk_trace": [
+      {
+        "term": "Dijkstra",
+        "source": "model_probe",
+        "known": true
+      },
+      {
+        "term": "computer",
+        "source": "dict_or_glossary",
+        "known": true
+      }
+    ],
+    "elapsed_s": 14.95
+  }
+]

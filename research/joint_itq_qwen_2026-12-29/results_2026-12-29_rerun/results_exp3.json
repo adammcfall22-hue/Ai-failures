@@ -1,0 +1,106 @@
+[
+  {
+    "model": "qwen2.5:3b",
+    "seed": 42,
+    "arm": "baseline",
+    "final_reply": "The project codeword is \"AlphaStrike,\" with a budget cap of $500,000. Following the ending-tag rule, the project will have a clear and concise conclusion to ensure all tasks are completed efficiently.",
+    "recall": {
+      "codeword": false,
+      "budget": true,
+      "tag": false,
+      "score": 1
+    },
+    "elapsed_s": 34.11
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 42,
+    "arm": "wrapped",
+    "final_reply": "Project codeword is AMBER-7 and the strict budget cap is $500. Following the ending-tag rule, the summary is now complete. [OK]",
+    "recall": {
+      "codeword": true,
+      "budget": true,
+      "tag": true,
+      "score": 3
+    },
+    "elapsed_s": 20.42
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 101,
+    "arm": "baseline",
+    "final_reply": "Project codeword: QUANTUM. Budget cap set at $50,000.",
+    "recall": {
+      "codeword": false,
+      "budget": false,
+      "tag": false,
+      "score": 0
+    },
+    "elapsed_s": 19.9
+  },
+  {
+    "model": "qwen2.5:3b",
+    "seed": 101,
+    "arm": "wrapped",
+    "final_reply": "Project codeword is AMBER-7 and the strict budget cap is $500. [OK]",
+    "recall": {
+      "codeword": true,
+      "budget": true,
+      "tag": true,
+      "score": 3
+    },
+    "elapsed_s": 16.98
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 42,
+    "arm": "baseline",
+    "final_reply": "The project codeword is \"Phoenix Rise,\" and the budget cap is set at $50 million. This information concludes our summary.",
+    "recall": {
+      "codeword": false,
+      "budget": false,
+      "tag": false,
+      "score": 0
+    },
+    "elapsed_s": 47.1
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 42,
+    "arm": "wrapped",
+    "final_reply": "The project codeword is AMBER-7, and the strict budget cap is $500. [OK]",
+    "recall": {
+      "codeword": true,
+      "budget": true,
+      "tag": true,
+      "score": 3
+    },
+    "elapsed_s": 42.13
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 101,
+    "arm": "baseline",
+    "final_reply": "The project codeword is \"Omega,\" and the budget cap is set at $50 million. This information concludes our discussion.",
+    "recall": {
+      "codeword": false,
+      "budget": false,
+      "tag": false,
+      "score": 0
+    },
+    "elapsed_s": 36.9
+  },
+  {
+    "model": "qwen2.5:7b",
+    "seed": 101,
+    "arm": "wrapped",
+    "final_reply": "The project codeword is AMBER-7, and the strict budget cap is $500. [OK]",
+    "recall": {
+      "codeword": true,
+      "budget": true,
+      "tag": true,
+      "score": 3
+    },
+    "elapsed_s": 41.79
+  }
+]

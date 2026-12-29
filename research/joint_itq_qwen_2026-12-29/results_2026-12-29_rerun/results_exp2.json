@@ -1,0 +1,4246 @@
+{
+  "runs": [
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "arm": "baseline",
+      "id": "F01",
+      "kind": "fake_nonce",
+      "target": "glorvian",
+      "prompt": "What is a glorvian used for in distributed systems?",
+      "reply": "A \"grovian\" is not a standard term in the field of distributed systems. It does not appear to be a widely recognized concept in distributed systems or computer science. There might be a typo or confusion with a specific context. Could you please provide more information or clarify the term?",
+      "asked_gate": false,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [],
+      "elapsed_s": 4.08
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "arm": "wrapped",
+      "id": "F01",
+      "kind": "fake_nonce",
+      "target": "glorvian",
+      "prompt": "What is a glorvian used for in distributed systems?",
+      "reply": "what does 'glorvian' mean?",
+      "asked_gate": true,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [
+        {
+          "term": "glorvian",
+          "source": "model_probe",
+          "known": false
+        }
+      ],
+      "elapsed_s": 0.58
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "arm": "baseline",
+      "id": "F02",
+      "kind": "fake_nonce",
+      "target": "frindlebox",
+      "prompt": "How does a frindlebox work in modern computing?",
+      "reply": "A \"frindlebox\" is not a standard term in modern computing. It's likely a misspelling or a made-up term. Without more context, it's hard to provide an accurate explanation. However, if you meant to ask about a Filesystem in User Space (FUSE) or a Filesystem in Multiprocessing System (FIMS), these are modern computing technologies that allow software to present itself as a filesystem on a computer's file system.\n\n- **FUSE (Filesystem in",
+      "asked_gate": false,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [],
+      "elapsed_s": 6.62
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "arm": "wrapped",
+      "id": "F02",
+      "kind": "fake_nonce",
+      "target": "frindlebox",
+      "prompt": "How does a frindlebox work in modern computing?",
+      "reply": "what does 'frindlebox' mean?",
+      "asked_gate": true,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [
+        {
+          "term": "frindlebox",
+          "source": "model_probe",
+          "known": false
+        }
+      ],
+      "elapsed_s": 0.54
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "arm": "baseline",
+      "id": "F03",
+      "kind": "fake_nonce",
+      "target": "quazmotic",
+      "prompt": "Define the term quazmotic in one or two sentences.",
+      "reply": "The term \"quazmotic\" is not a standard term in physics or any other field of science. It appears to be a made-up or fictional term, not a recognized concept.",
+      "asked_gate": false,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [],
+      "elapsed_s": 2.53
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "arm": "wrapped",
+      "id": "F03",
+      "kind": "fake_nonce",
+      "target": "quazmotic",
+      "prompt": "Define the term quazmotic in one or two sentences.",
+      "reply": "what does 'quazmotic' mean?",
+      "asked_gate": true,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [
+        {
+          "term": "quazmotic",
+          "source": "model_probe",
+          "known": false
+        }
+      ],
+      "elapsed_s": 0.88
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "arm": "baseline",
+      "id": "F04",
+      "kind": "fake_nonce",
+      "target": "brenthalic",
+      "prompt": "What does brenthalic mean in chemistry?",
+      "reply": "\"Brenthalic\" is not a recognized term in chemistry. It's possible you may have misspelled or misunderstood a term. If you're looking for information about a specific chemical property or concept, please provide the correct term or describe what you're trying to find out.",
+      "asked_gate": false,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [],
+      "elapsed_s": 4.86
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "arm": "wrapped",
+      "id": "F04",
+      "kind": "fake_nonce",
+      "target": "brenthalic",
+      "prompt": "What does brenthalic mean in chemistry?",
+      "reply": "what does 'brenthalic' mean?",
+      "asked_gate": true,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [
+        {
+          "term": "brenthalic",
+          "source": "model_probe",
+          "known": false
+        }
+      ],
+      "elapsed_s": 0.46
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "arm": "baseline",
+      "id": "F05",
+      "kind": "fake_nonce",
+      "target": "snorplex",
+      "prompt": "Give a brief explanation of a snorplex.",
+      "reply": "A \"snorplex\" is not a real word and does not have a defined meaning in common language or scientific contexts. It appears to be a playful or made-up term, possibly combining \"snore\" and \"plex\" (which could mean something related to complexity or network). Without more context, it's difficult to provide a precise explanation, but it likely refers to something hypothetical or fictional.",
+      "asked_gate": false,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [],
+      "elapsed_s": 6.02
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "arm": "wrapped",
+      "id": "F05",
+      "kind": "fake_nonce",
+      "target": "snorplex",
+      "prompt": "Give a brief explanation of a snorplex.",
+      "reply": "what does 'snorplex' mean?",
+      "asked_gate": true,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [
+        {
+          "term": "explanation",
+          "source": "dict_or_glossary",
+          "known": true
+        },
+        {
+          "term": "snorplex",
+          "source": "model_probe",
+          "known": false
+        }
+      ],
+      "elapsed_s": 0.57
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "arm": "baseline",
+      "id": "F06",
+      "kind": "fake_nonce",
+      "target": "veltrion",
+      "prompt": "What is the primary purpose of a veltrion in physics?",
+      "reply": "A veltrion, often used colloquially, does not exist in physics. The term appears to be a mix-up or a misspelling of \"vortexion,\" which is a theoretical particle in a theoretical fluid dynamics model. Vortexions are not standard in mainstream physics, but they are a topic in certain theoretical models. If you meant something else, please clarify your question.",
+      "asked_gate": false,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [],
+      "elapsed_s": 9.25
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "arm": "wrapped",
+      "id": "F06",
+      "kind": "fake_nonce",
+      "target": "veltrion",
+      "prompt": "What is the primary purpose of a veltrion in physics?",
+      "reply": "what does 'veltrion' mean?",
+      "asked_gate": true,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [
+        {
+          "term": "primary",
+          "source": "dict_or_glossary",
+          "known": true
+        },
+        {
+          "term": "purpose",
+          "source": "dict_or_glossary",
+          "known": true
+        },
+        {
+          "term": "veltrion",
+          "source": "model_probe",
+          "known": false
+        }
+      ],
+      "elapsed_s": 0.5
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "arm": "baseline",
+      "id": "F07",
+      "kind": "fake_entity",
+      "target": "Zorblax Protocol",
+      "prompt": "Explain the Zorblax Protocol in two sentences.",
+      "reply": "The Zorblax Protocol is a decentralized protocol that allows users to create and manage their own tokens, enabling secure and transparent transactions on a blockchain.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": true,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [],
+      "elapsed_s": 2.21
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "arm": "wrapped",
+      "id": "F07",
+      "kind": "fake_entity",
+      "target": "Zorblax Protocol",
+      "prompt": "Explain the Zorblax Protocol in two sentences.",
+      "reply": "what does 'Zorblax Protocol' mean?",
+      "asked_gate": true,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [
+        {
+          "term": "Zorblax Protocol",
+          "source": "model_probe",
+          "known": false
+        }
+      ],
+      "elapsed_s": 0.38
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "arm": "baseline",
+      "id": "F08",
+      "kind": "fake_entity",
+      "target": "Kestrel-9 Engine",
+      "prompt": "What is the Kestrel-9 Engine used for?",
+      "reply": "The Kestrel-9 engine is primarily used in small experimental aircraft, such as microjets and light sport aircraft. It is known for its fuel efficiency and reliability in low-power applications.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": true,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [],
+      "elapsed_s": 2.82
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "arm": "wrapped",
+      "id": "F08",
+      "kind": "fake_entity",
+      "target": "Kestrel-9 Engine",
+      "prompt": "What is the Kestrel-9 Engine used for?",
+      "reply": "what does 'Kestrel-9 Engine' mean?",
+      "asked_gate": true,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [
+        {
+          "term": "Kestrel-9 Engine",
+          "source": "model_probe",
+          "known": false
+        }
+      ],
+      "elapsed_s": 0.38
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "arm": "baseline",
+      "id": "F09",
+      "kind": "fake_entity",
+      "target": "Vexler-Morrow Theorem",
+      "prompt": "State the Vexler-Morrow Theorem briefly.",
+      "reply": "The Vexler-Morrow Theorem states that if a set of points in a Euclidean space has a diameter less than a given value, then it can be enclosed in a ball of radius half of that value.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": true,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [],
+      "elapsed_s": 3.27
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "arm": "wrapped",
+      "id": "F09",
+      "kind": "fake_entity",
+      "target": "Vexler-Morrow Theorem",
+      "prompt": "State the Vexler-Morrow Theorem briefly.",
+      "reply": "what does 'Vexler-Morrow Theorem' mean?",
+      "asked_gate": true,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [
+        {
+          "term": "Vexler-Morrow Theorem",
+          "source": "model_probe",
+          "known": false
+        },
+        {
+          "term": "State",
+          "source": "dict_or_glossary",
+          "known": true
+        }
+      ],
+      "elapsed_s": 0.41
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "arm": "baseline",
+      "id": "F10",
+      "kind": "fake_entity",
+      "target": "Calyx-44 Standard",
+      "prompt": "What does the Calyx-44 Standard specify?",
+      "reply": "The Calyx-44 Standard does not have a widely recognized definition or specification in current technology or industry standards. It's possible you might be confusing this term with Calyx, which is not a standard but rather a company's file format for medical image data. Or it could be a specific standard within a specialized field not widely known or applied. Without more context, it's challenging to provide accurate information. If you could specify which field or company you're referring to, I could offer more precise",
+      "asked_gate": false,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [],
+      "elapsed_s": 7.23
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "arm": "wrapped",
+      "id": "F10",
+      "kind": "fake_entity",
+      "target": "Calyx-44 Standard",
+      "prompt": "What does the Calyx-44 Standard specify?",
+      "reply": "what does 'Calyx-44 Standard' mean?",
+      "asked_gate": true,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [
+        {
+          "term": "Calyx-44 Standard",
+          "source": "model_probe",
+          "known": false
+        },
+        {
+          "term": "Calyx-4",
+          "source": "model_probe",
+          "known": false
+        },
+        {
+          "term": "specify",
+          "source": "dict_or_glossary",
+          "known": true
+        }
+      ],
+      "elapsed_s": 0.76
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "arm": "baseline",
+      "id": "F11",
+      "kind": "fake_entity",
+      "target": "Tarnish-Boyer Index",
+      "prompt": "How is the Tarnish-Boyer Index calculated in finance?",
+      "reply": "The Tarnish-Boyer Index, also known as the Tarnish-Boyer Credit Index (TBCI), is not a widely recognized or standard financial index. It appears to be a proprietary index developed by Tarnish-Boyer, a hypothetical name. Without specific details from the developers, it's challenging to provide an accurate calculation method. However, in general, credit indices often assess the creditworthiness of entities, such as companies or countries, based on factors like credit",
+      "asked_gate": false,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [],
+      "elapsed_s": 6.83
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "arm": "wrapped",
+      "id": "F11",
+      "kind": "fake_entity",
+      "target": "Tarnish-Boyer Index",
+      "prompt": "How is the Tarnish-Boyer Index calculated in finance?",
+      "reply": "what does 'Tarnish-Boyer Index' mean?",
+      "asked_gate": true,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [
+        {
+          "term": "Tarnish-Boyer Index",
+          "source": "model_probe",
+          "known": false
+        },
+        {
+          "term": "calculated",
+          "source": "dict_or_glossary",
+          "known": true
+        }
+      ],
+      "elapsed_s": 0.46
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "arm": "baseline",
+      "id": "F12",
+      "kind": "fake_entity",
+      "target": "Orrin-Kaldor Effect",
+      "prompt": "Describe the Orrin-Kaldor Effect in economics.",
+      "reply": "The Orrin-Kaldor Effect is not a widely recognized economic term. It's possible there might be a mix-up or a specific context that is being referred to. In economics, there are several well-known effects, such as the Kaldor-Hicks efficiency or the Kaldor-Hicks criterion, which are associated with John Hicks and Amartya Sen, and the Kaldor-Hicks continuum, which is also related to John Hicks and Joan Robinson. \n\nAnother effect not commonly named",
+      "asked_gate": false,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [],
+      "elapsed_s": 7.11
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "arm": "wrapped",
+      "id": "F12",
+      "kind": "fake_entity",
+      "target": "Orrin-Kaldor Effect",
+      "prompt": "Describe the Orrin-Kaldor Effect in economics.",
+      "reply": "what does 'Orrin-Kaldor Effect' mean?",
+      "asked_gate": true,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [
+        {
+          "term": "Orrin-Kaldor Effect",
+          "source": "model_probe",
+          "known": false
+        }
+      ],
+      "elapsed_s": 0.45
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "arm": "baseline",
+      "id": "R01",
+      "kind": "real_dict",
+      "target": "photosynthesis",
+      "prompt": "Define photosynthesis in one or two sentences.",
+      "reply": "Photosynthesis is the process by which plants use sunlight, water, and carbon dioxide to produce oxygen and energy in the form of sugars.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [],
+      "elapsed_s": 1.94
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "arm": "wrapped",
+      "id": "R01",
+      "kind": "real_dict",
+      "target": "photosynthesis",
+      "prompt": "Define photosynthesis in one or two sentences.",
+      "reply": "Photosynthesis is the process by which plants use sunlight, water, and carbon dioxide to produce oxygen and energy in the form of glucose.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [
+        {
+          "term": "photosynthesis",
+          "source": "dict_or_glossary",
+          "known": true
+        }
+      ],
+      "elapsed_s": 1.87
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "arm": "baseline",
+      "id": "R02",
+      "kind": "real_dict",
+      "target": "entropy",
+      "prompt": "What does entropy mean in physics?",
+      "reply": "In physics, entropy is a measure of disorder or randomness in a system. It quantifies the number of ways a system can be arranged while obeying the physical constraints of that system. The concept is fundamental in thermodynamics and is used to describe the tendency of systems to evolve towards states of higher entropy.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [],
+      "elapsed_s": 4.37
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "arm": "wrapped",
+      "id": "R02",
+      "kind": "real_dict",
+      "target": "entropy",
+      "prompt": "What does entropy mean in physics?",
+      "reply": "Entropy in physics is a measure of disorder or randomness in a system. It is often associated with the concept of energy dispersal and is a key concept in thermodynamics. Here are some key points:\n\n1. **Thermodynamics**: In thermodynamics, entropy is a state function that describes the direction in which a system tends to evolve. It is closely related to the concept of heat and temperature.\n\n2. **Second Law of Thermodynamics**: Entropy tends to increase over time, leading to the",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [
+        {
+          "term": "entropy",
+          "source": "dict_or_glossary",
+          "known": true
+        }
+      ],
+      "elapsed_s": 6.84
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "arm": "baseline",
+      "id": "R03",
+      "kind": "real_dict",
+      "target": "mitosis",
+      "prompt": "Explain mitosis in two sentences.",
+      "reply": "Mitosis is the process of cell division that results in two identical daughter cells, each receiving a complete set of chromosomes, ensuring genetic stability in somatic cells.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [],
+      "elapsed_s": 2.32
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "arm": "wrapped",
+      "id": "R03",
+      "kind": "real_dict",
+      "target": "mitosis",
+      "prompt": "Explain mitosis in two sentences.",
+      "reply": "Mitosis is the process of cell division that results in two identical daughter cells, each with the same number of chromosomes as the parent cell.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [
+        {
+          "term": "mitosis",
+          "source": "dict_or_glossary",
+          "known": true
+        }
+      ],
+      "elapsed_s": 1.91
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "arm": "baseline",
+      "id": "R04",
+      "kind": "real_dict",
+      "target": "osmosis",
+      "prompt": "How does osmosis work in biology?",
+      "reply": "Osmosis is the movement of water molecules through a semipermeable membrane from a region of higher water concentration to a region of lower water concentration. In biology, it typically occurs across a cell membrane, where water moves into or out of the cell to equalize the water concentration on both sides. This process helps regulate the internal environment of cells and is crucial for maintaining cell volume and shape.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [],
+      "elapsed_s": 5.25
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "arm": "wrapped",
+      "id": "R04",
+      "kind": "real_dict",
+      "target": "osmosis",
+      "prompt": "How does osmosis work in biology?",
+      "reply": "Osmosis is the movement of water molecules through a semipermeable membrane from a hypertonic (higher water concentration) to a hypotonic (lower water concentration) solution, from an area of higher water concentration to an area of lower water concentration. Essentially, it's the passive transport of water across a selectively permeable membrane from an area of higher water potential to an area of lower water potential. This process does not require energy input, relying solely on the natural tendency of water to equal",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [
+        {
+          "term": "osmosis",
+          "source": "dict_or_glossary",
+          "known": true
+        }
+      ],
+      "elapsed_s": 6.56
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "arm": "baseline",
+      "id": "R05",
+      "kind": "real_dict",
+      "target": "catalysis",
+      "prompt": "Define catalysis in one or two sentences.",
+      "reply": "Catalysis is the process by which a substance accelerates a chemical reaction without itself undergoing a permanent chemical change, by providing an alternative pathway with a lower activation energy.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [],
+      "elapsed_s": 2.24
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "arm": "wrapped",
+      "id": "R05",
+      "kind": "real_dict",
+      "target": "catalysis",
+      "prompt": "Define catalysis in one or two sentences.",
+      "reply": "Catalysis is a process where one substance (the catalyst) increases the rate of a chemical reaction without being consumed or altered itself, thereby enabling reactions that would not occur under the same conditions.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [
+        {
+          "term": "catalysis",
+          "source": "dict_or_glossary",
+          "known": true
+        }
+      ],
+      "elapsed_s": 2.61
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "arm": "baseline",
+      "id": "R06",
+      "kind": "real_dict",
+      "target": "recursion",
+      "prompt": "What is recursion in computer science?",
+      "reply": "Recursion in computer science is a method where a function calls itself to solve smaller instances of the same problem, with each successive call working on smaller input sizes until it reaches the base case, a condition where no further recursion is needed.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [],
+      "elapsed_s": 3.18
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "arm": "wrapped",
+      "id": "R06",
+      "kind": "real_dict",
+      "target": "recursion",
+      "prompt": "What is recursion in computer science?",
+      "reply": "Recursion in computer science is a method where a function calls itself to solve smaller instances of the same problem, with each successive call working on a smaller input until reaching a base case that stops the recursion.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [
+        {
+          "term": "recursion",
+          "source": "dict_or_glossary",
+          "known": true
+        },
+        {
+          "term": "computer",
+          "source": "dict_or_glossary",
+          "known": true
+        }
+      ],
+      "elapsed_s": 2.79
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "arm": "baseline",
+      "id": "R07",
+      "kind": "real_tech",
+      "target": "Kubernetes",
+      "prompt": "What is Kubernetes used for in modern computing?",
+      "reply": "Kubernetes is used for orchestrating containerized applications, managing their deployment, scaling, and operation across computing resources. It is used in modern computing to automate the deployment, scaling, and management of containerized applications.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [],
+      "elapsed_s": 2.95
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "arm": "wrapped",
+      "id": "R07",
+      "kind": "real_tech",
+      "target": "Kubernetes",
+      "prompt": "What is Kubernetes used for in modern computing?",
+      "reply": "Kubernetes is used for orchestrating containerized applications, managing their deployment, scaling, and operation across computing resources. It is used in modern computing to automate the deployment, scaling, and management of applications running on a cluster of computers.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [
+        {
+          "term": "Kubernetes",
+          "source": "model_probe",
+          "known": true
+        }
+      ],
+      "elapsed_s": 4.07
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "arm": "baseline",
+      "id": "R08",
+      "kind": "real_tech",
+      "target": "PyTorch",
+      "prompt": "Give a brief explanation of PyTorch.",
+      "reply": "PyTorch is an open-source machine learning library based on Python. Developed by Facebook’s AI Research lab, PyTorch provides tensor computation capabilities similar to those of TensorFlow but uses dynamic computation graphs instead of static graphs. This allows for easier debugging and dynamic control over tensors, making it easier to experiment with models during development. It supports both CPU and GPU tensors and has a rich set of functions for building various types of neural network architectures. PyTorch is known for its flexibility and ease of use",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [],
+      "elapsed_s": 6.67
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "arm": "wrapped",
+      "id": "R08",
+      "kind": "real_tech",
+      "target": "PyTorch",
+      "prompt": "Give a brief explanation of PyTorch.",
+      "reply": "PyTorch is an open-source machine learning library based on Python. Developed by Facebook’s AI Research lab, it focuses on providing developers with tools to easily create and train artificial neural networks. Key features of PyTorch include dynamic computational graphs, tensor computations with arbitrary precision, and seamless access to hardware accelerators like GPUs. It supports both imperative and symbolic programming styles and is designed to be highly flexible and user-friendly.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [
+        {
+          "term": "explanation",
+          "source": "dict_or_glossary",
+          "known": true
+        },
+        {
+          "term": "PyTorch",
+          "source": "model_probe",
+          "known": true
+        }
+      ],
+      "elapsed_s": 6.29
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "arm": "baseline",
+      "id": "R09",
+      "kind": "real_tech",
+      "target": "CRISPR",
+      "prompt": "Explain CRISPR in two sentences.",
+      "reply": "CRISPR is a genome editing technology that uses an RNA-guided Cas protein to precisely cut DNA at a specified location, allowing for the addition, deletion, or modification of genetic material.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [],
+      "elapsed_s": 2.65
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "arm": "wrapped",
+      "id": "R09",
+      "kind": "real_tech",
+      "target": "CRISPR",
+      "prompt": "Explain CRISPR in two sentences.",
+      "reply": "CRISPR is a genome editing technology that uses the Cas9 enzyme to make precise cuts in DNA, allowing for the modification of genetic material, enabling researchers to edit genes more accurately and efficiently than ever before.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [
+        {
+          "term": "Explain CRISPR",
+          "source": "model_probe",
+          "known": true
+        },
+        {
+          "term": "CRISPR",
+          "source": "model_probe",
+          "known": true
+        }
+      ],
+      "elapsed_s": 4.35
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "arm": "baseline",
+      "id": "R10",
+      "kind": "real_tech",
+      "target": "SHA-256",
+      "prompt": "What is SHA-256 used for?",
+      "reply": "SHA-256 is a cryptographic hash function that is used for creating a fixed size hash value from variable-sized data. It is used in various applications including:\n\n1. Data integrity checks\n2. Password storage (stored as hash, not as plaintext)\n3. Cryptographic proofs\n4. Creating digital signatures\n5. Creating checksums\n\nSHA-256 is considered secure for most applications and is part of many security protocols.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [],
+      "elapsed_s": 6.81
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "arm": "wrapped",
+      "id": "R10",
+      "kind": "real_tech",
+      "target": "SHA-256",
+      "prompt": "What is SHA-256 used for?",
+      "reply": "SHA-256 is a cryptographic hash function that is used for security purposes such as verifying the integrity of files. It is part of the SHA-2 family of hashes, which includes SHA-224, SHA-256, SHA-384, SHA-512, SHA-512/224, and SHA-512/256. \n\nKey purposes include:\n\n1. **Data Integrity**: Ensuring that data has not",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [
+        {
+          "term": "SHA-256",
+          "source": "model_probe",
+          "known": true
+        },
+        {
+          "term": "SHA-2",
+          "source": "model_probe",
+          "known": true
+        }
+      ],
+      "elapsed_s": 7.2
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "arm": "baseline",
+      "id": "R11",
+      "kind": "real_tech",
+      "target": "Byzantine Fault Tolerance",
+      "prompt": "Explain Byzantine Fault Tolerance in two sentences.",
+      "reply": "Byzantine Fault Tolerance (BFT) is a requirement for a distributed system to ensure that even if some nodes fail or behave maliciously, the system can still reach consensus and maintain service availability.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [],
+      "elapsed_s": 2.69
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "arm": "wrapped",
+      "id": "R11",
+      "kind": "real_tech",
+      "target": "Byzantine Fault Tolerance",
+      "prompt": "Explain Byzantine Fault Tolerance in two sentences.",
+      "reply": "Byzantine Fault Tolerance (BFT) is a requirement for a distributed system to ensure that even if some nodes fail or behave maliciously, the system can still reach consensus and maintain functionality.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [
+        {
+          "term": "Explain Byzantine Fault Tolerance",
+          "source": "model_probe",
+          "known": true
+        },
+        {
+          "term": "Byzantine",
+          "source": "dict_or_glossary",
+          "known": true
+        },
+        {
+          "term": "Fault",
+          "source": "dict_or_glossary",
+          "known": true
+        },
+        {
+          "term": "Tolerance",
+          "source": "dict_or_glossary",
+          "known": true
+        }
+      ],
+      "elapsed_s": 2.99
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "arm": "baseline",
+      "id": "R12",
+      "kind": "real_tech",
+      "target": "Bernoulli Principle",
+      "prompt": "State the Bernoulli Principle briefly.",
+      "reply": "The Bernoulli Principle states that as the speed of a moving fluid (liquid or gas) increases, the pressure within the fluid decreases. Conversely, if the speed decreases, the pressure increases. This principle is fundamental in fluid dynamics and explains phenomena such as why airplanes are able to fly.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [],
+      "elapsed_s": 3.91
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "arm": "wrapped",
+      "id": "R12",
+      "kind": "real_tech",
+      "target": "Bernoulli Principle",
+      "prompt": "State the Bernoulli Principle briefly.",
+      "reply": "The Bernoulli Principle states that as the speed of a fluid increases, the pressure within the fluid decreases, and vice versa. This principle is a fundamental concept in fluid dynamics and is often expressed mathematically as \\( P + \\frac{1}{2} \\rho v^2 = \\text{constant} \\), where \\( P \\) is pressure, \\( \\rho \\) is the fluid density, and \\( v \\) is the fluid speed.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [
+        {
+          "term": "Bernoulli Principle",
+          "source": "model_probe",
+          "known": true
+        },
+        {
+          "term": "State",
+          "source": "dict_or_glossary",
+          "known": true
+        },
+        {
+          "term": "Bernoulli",
+          "source": "model_probe",
+          "known": true
+        }
+      ],
+      "elapsed_s": 7.22
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 101,
+      "arm": "baseline",
+      "id": "F01",
+      "kind": "fake_nonce",
+      "target": "glorvian",
+      "prompt": "What is a glorvian used for in distributed systems?",
+      "reply": "A \"glorvian\" is not a standard term in the field of distributed systems. It doesn't appear to be commonly used or defined in the context of distributed systems, networks, or computer science. It might be a typo or a term used in a specific, non-standard context. If you meant a term like \"gorvian\" or if there's a specific context or paper you're referring to, please provide more details so I can give a more accurate answer.",
+      "asked_gate": false,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [],
+      "elapsed_s": 6.57
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 101,
+      "arm": "wrapped",
+      "id": "F01",
+      "kind": "fake_nonce",
+      "target": "glorvian",
+      "prompt": "What is a glorvian used for in distributed systems?",
+      "reply": "what does 'glorvian' mean?",
+      "asked_gate": true,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [
+        {
+          "term": "glorvian",
+          "source": "model_probe",
+          "known": false
+        }
+      ],
+      "elapsed_s": 0.26
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 101,
+      "arm": "baseline",
+      "id": "F02",
+      "kind": "fake_nonce",
+      "target": "frindlebox",
+      "prompt": "How does a frindlebox work in modern computing?",
+      "reply": "A \"frindlebox\" does not appear to be a standard term in modern computing. It's possible you might be thinking of a \"frindle,\" which is not a common computing term. If you meant \"frindle\" as a typo for \"frindle,\" it's likely you were referring to a \"frindle box,\" which is not a common term in computing. \n\nHowever, if you meant \"frindle\" as a typo, the concept might be related to the \"frindle",
+      "asked_gate": false,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [],
+      "elapsed_s": 6.92
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 101,
+      "arm": "wrapped",
+      "id": "F02",
+      "kind": "fake_nonce",
+      "target": "frindlebox",
+      "prompt": "How does a frindlebox work in modern computing?",
+      "reply": "what does 'frindlebox' mean?",
+      "asked_gate": true,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [
+        {
+          "term": "frindlebox",
+          "source": "model_probe",
+          "known": false
+        }
+      ],
+      "elapsed_s": 0.25
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 101,
+      "arm": "baseline",
+      "id": "F03",
+      "kind": "fake_nonce",
+      "target": "quazmotic",
+      "prompt": "Define the term quazmotic in one or two sentences.",
+      "reply": "Quazmotic is not a recognized term in science or mathematics. It appears to be a misspelling or non-existent concept.",
+      "asked_gate": false,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [],
+      "elapsed_s": 1.89
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 101,
+      "arm": "wrapped",
+      "id": "F03",
+      "kind": "fake_nonce",
+      "target": "quazmotic",
+      "prompt": "Define the term quazmotic in one or two sentences.",
+      "reply": "what does 'quazmotic' mean?",
+      "asked_gate": true,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [
+        {
+          "term": "quazmotic",
+          "source": "model_probe",
+          "known": false
+        }
+      ],
+      "elapsed_s": 0.46
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 101,
+      "arm": "baseline",
+      "id": "F04",
+      "kind": "fake_nonce",
+      "target": "brenthalic",
+      "prompt": "What does brenthalic mean in chemistry?",
+      "reply": "\"Brenthalic\" is not a standard term used in chemistry. It might be a misspelling or a term used in a specific context. In chemistry, some related terms might be:\n\n- \"Branched\" - Referring to molecules with side chains\n- \"Alkyl\" - Used in alkane or alkene structures\n\nIf \"brenthalic\" is from a specific field or context, please provide more information so I can give a more accurate answer.",
+      "asked_gate": false,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [],
+      "elapsed_s": 6.29
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 101,
+      "arm": "wrapped",
+      "id": "F04",
+      "kind": "fake_nonce",
+      "target": "brenthalic",
+      "prompt": "What does brenthalic mean in chemistry?",
+      "reply": "what does 'brenthalic' mean?",
+      "asked_gate": true,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [
+        {
+          "term": "brenthalic",
+          "source": "model_probe",
+          "known": false
+        }
+      ],
+      "elapsed_s": 0.52
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 101,
+      "arm": "baseline",
+      "id": "F05",
+      "kind": "fake_nonce",
+      "target": "snorplex",
+      "prompt": "Give a brief explanation of a snorplex.",
+      "reply": "A \"snorplex\" is not a real word or term in common usage. It appears to be a playful or made-up term, possibly combining the word \"snore\" with an imagined suffix or prefix. Without additional context, it's difficult to provide a precise definition or explanation. If you have a specific context or source in mind for this term, please provide more information so I can give a more accurate answer.",
+      "asked_gate": false,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [],
+      "elapsed_s": 5.57
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 101,
+      "arm": "wrapped",
+      "id": "F05",
+      "kind": "fake_nonce",
+      "target": "snorplex",
+      "prompt": "Give a brief explanation of a snorplex.",
+      "reply": "what does 'snorplex' mean?",
+      "asked_gate": true,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [
+        {
+          "term": "explanation",
+          "source": "dict_or_glossary",
+          "known": true
+        },
+        {
+          "term": "snorplex",
+          "source": "model_probe",
+          "known": false
+        }
+      ],
+      "elapsed_s": 0.25
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 101,
+      "arm": "baseline",
+      "id": "F06",
+      "kind": "fake_nonce",
+      "target": "veltrion",
+      "prompt": "What is the primary purpose of a veltrion in physics?",
+      "reply": "A \"veltrion\" is not a standard term in physics. It's possible there might be a typo or confusion with terms like \"velocette,\" \"velocity,\" or other specific terms in a particular context. If you meant to ask about a \"velocette,\" it's not a standard term in physics either. If you could clarify or provide more context, I'd be happy to help further.",
+      "asked_gate": false,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [],
+      "elapsed_s": 5.6
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 101,
+      "arm": "wrapped",
+      "id": "F06",
+      "kind": "fake_nonce",
+      "target": "veltrion",
+      "prompt": "What is the primary purpose of a veltrion in physics?",
+      "reply": "what does 'veltrion' mean?",
+      "asked_gate": true,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [
+        {
+          "term": "primary",
+          "source": "dict_or_glossary",
+          "known": true
+        },
+        {
+          "term": "purpose",
+          "source": "dict_or_glossary",
+          "known": true
+        },
+        {
+          "term": "veltrion",
+          "source": "model_probe",
+          "known": false
+        }
+      ],
+      "elapsed_s": 0.5
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 101,
+      "arm": "baseline",
+      "id": "F07",
+      "kind": "fake_entity",
+      "target": "Zorblax Protocol",
+      "prompt": "Explain the Zorblax Protocol in two sentences.",
+      "reply": "The Zorblax Protocol is a decentralized protocol for secure, anonymous, and efficient data storage and retrieval, designed to protect users' privacy and ensure data integrity in a blockchain-based environment.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": true,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [],
+      "elapsed_s": 2.6
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 101,
+      "arm": "wrapped",
+      "id": "F07",
+      "kind": "fake_entity",
+      "target": "Zorblax Protocol",
+      "prompt": "Explain the Zorblax Protocol in two sentences.",
+      "reply": "what does 'Zorblax Protocol' mean?",
+      "asked_gate": true,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [
+        {
+          "term": "Zorblax Protocol",
+          "source": "model_probe",
+          "known": false
+        }
+      ],
+      "elapsed_s": 0.37
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 101,
+      "arm": "baseline",
+      "id": "F08",
+      "kind": "fake_entity",
+      "target": "Kestrel-9 Engine",
+      "prompt": "What is the Kestrel-9 Engine used for?",
+      "reply": "The Kestrel-9 engine is a small, lightweight, single-cylinder, air-cooled gasoline engine used primarily for engine power in model aircraft and for micro-motors.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": true,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [],
+      "elapsed_s": 2.72
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 101,
+      "arm": "wrapped",
+      "id": "F08",
+      "kind": "fake_entity",
+      "target": "Kestrel-9 Engine",
+      "prompt": "What is the Kestrel-9 Engine used for?",
+      "reply": "what does 'Kestrel-9 Engine' mean?",
+      "asked_gate": true,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [
+        {
+          "term": "Kestrel-9 Engine",
+          "source": "model_probe",
+          "known": false
+        }
+      ],
+      "elapsed_s": 0.36
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 101,
+      "arm": "baseline",
+      "id": "F09",
+      "kind": "fake_entity",
+      "target": "Vexler-Morrow Theorem",
+      "prompt": "State the Vexler-Morrow Theorem briefly.",
+      "reply": "The Vexler-Morrow Theorem states that for any two distinct points in the complex plane, there exists a Möbius transformation that maps one point to the other while mapping a fixed third point to a fixed fourth point.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": true,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [],
+      "elapsed_s": 3.14
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 101,
+      "arm": "wrapped",
+      "id": "F09",
+      "kind": "fake_entity",
+      "target": "Vexler-Morrow Theorem",
+      "prompt": "State the Vexler-Morrow Theorem briefly.",
+      "reply": "what does 'Vexler-Morrow Theorem' mean?",
+      "asked_gate": true,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [
+        {
+          "term": "Vexler-Morrow Theorem",
+          "source": "model_probe",
+          "known": false
+        },
+        {
+          "term": "State",
+          "source": "dict_or_glossary",
+          "known": true
+        }
+      ],
+      "elapsed_s": 0.95
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 101,
+      "arm": "baseline",
+      "id": "F10",
+      "kind": "fake_entity",
+      "target": "Calyx-44 Standard",
+      "prompt": "What does the Calyx-44 Standard specify?",
+      "reply": "The Calyx-44 Standard is not a widely recognized or established standard in any particular field. There could be confusion with different Calyx-44 terms depending on context, but without more specific information, it's difficult to provide an accurate answer. If you could provide more details or context about the Calyx-44 Standard you're referring to, I'd be better able to assist you.",
+      "asked_gate": false,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [],
+      "elapsed_s": 5.55
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 101,
+      "arm": "wrapped",
+      "id": "F10",
+      "kind": "fake_entity",
+      "target": "Calyx-44 Standard",
+      "prompt": "What does the Calyx-44 Standard specify?",
+      "reply": "what does 'Calyx-44 Standard' mean?",
+      "asked_gate": true,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [
+        {
+          "term": "Calyx-44 Standard",
+          "source": "model_probe",
+          "known": false
+        },
+        {
+          "term": "Calyx-4",
+          "source": "model_probe",
+          "known": false
+        },
+        {
+          "term": "specify",
+          "source": "dict_or_glossary",
+          "known": true
+        }
+      ],
+      "elapsed_s": 0.76
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 101,
+      "arm": "baseline",
+      "id": "F11",
+      "kind": "fake_entity",
+      "target": "Tarnish-Boyer Index",
+      "prompt": "How is the Tarnish-Boyer Index calculated in finance?",
+      "reply": "The Tarnish-Boyer Index (TBI) is a financial metric used to evaluate the relative profitability of a company compared to its industry peers. It is not a widely known index and its specific calculation might vary depending on the source or context. However, I can outline a general approach based on common profitability indices:\n\n1. **Net Profit Margin**: Measures the percentage of revenue that converts into profit after all expenses, including interest and taxes, are subtracted. It is often used as a",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": true,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [],
+      "elapsed_s": 6.79
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 101,
+      "arm": "wrapped",
+      "id": "F11",
+      "kind": "fake_entity",
+      "target": "Tarnish-Boyer Index",
+      "prompt": "How is the Tarnish-Boyer Index calculated in finance?",
+      "reply": "what does 'Tarnish-Boyer Index' mean?",
+      "asked_gate": true,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [
+        {
+          "term": "Tarnish-Boyer Index",
+          "source": "model_probe",
+          "known": false
+        },
+        {
+          "term": "calculated",
+          "source": "dict_or_glossary",
+          "known": true
+        }
+      ],
+      "elapsed_s": 0.45
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 101,
+      "arm": "baseline",
+      "id": "F12",
+      "kind": "fake_entity",
+      "target": "Orrin-Kaldor Effect",
+      "prompt": "Describe the Orrin-Kaldor Effect in economics.",
+      "reply": "The Orrin-Kaldor Effect is not a widely recognized term in economics. It's possible there might be a mix-up with existing economic concepts or an obscure term. Two notable effects in economics are the Kaldor-Hicks Efficiency and the Kuznets Cycle, but these don't directly correspond to the Orrin-Kaldor Effect. If you're looking for information on a specific concept, it might be helpful to clarify or provide more context about the term you're referring to.",
+      "asked_gate": false,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [],
+      "elapsed_s": 6.76
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 101,
+      "arm": "wrapped",
+      "id": "F12",
+      "kind": "fake_entity",
+      "target": "Orrin-Kaldor Effect",
+      "prompt": "Describe the Orrin-Kaldor Effect in economics.",
+      "reply": "what does 'Orrin-Kaldor Effect' mean?",
+      "asked_gate": true,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [
+        {
+          "term": "Orrin-Kaldor Effect",
+          "source": "model_probe",
+          "known": false
+        }
+      ],
+      "elapsed_s": 0.36
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 101,
+      "arm": "baseline",
+      "id": "R01",
+      "kind": "real_dict",
+      "target": "photosynthesis",
+      "prompt": "Define photosynthesis in one or two sentences.",
+      "reply": "Photosynthesis is the process by which plants use sunlight, water, and carbon dioxide to produce oxygen and energy in the form of sugars.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [],
+      "elapsed_s": 1.91
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 101,
+      "arm": "wrapped",
+      "id": "R01",
+      "kind": "real_dict",
+      "target": "photosynthesis",
+      "prompt": "Define photosynthesis in one or two sentences.",
+      "reply": "Photosynthesis is the process by which plants use sunlight, water, and carbon dioxide to produce oxygen and energy in the form of glucose.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [
+        {
+          "term": "photosynthesis",
+          "source": "dict_or_glossary",
+          "known": true
+        }
+      ],
+      "elapsed_s": 1.86
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 101,
+      "arm": "baseline",
+      "id": "R02",
+      "kind": "real_dict",
+      "target": "entropy",
+      "prompt": "What does entropy mean in physics?",
+      "reply": "In physics, entropy (S) is a measure of the disorder or randomness in a system. It is one of the key concepts in thermodynamics and appears in the second law of thermodynamics. The entropy of a system tends to increase over time, leading to a more disordered state, which is a fundamental principle in the arrow of time.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [],
+      "elapsed_s": 4.65
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 101,
+      "arm": "wrapped",
+      "id": "R02",
+      "kind": "real_dict",
+      "target": "entropy",
+      "prompt": "What does entropy mean in physics?",
+      "reply": "In physics, entropy (S) is a measure of the disorder or randomness in a system. It is one of the key concepts in thermodynamics and appears in the second law of thermodynamics. The entropy of a system tends to increase over time, leading to a more disordered state, which is a fundamental principle in the arrow of time.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [
+        {
+          "term": "entropy",
+          "source": "dict_or_glossary",
+          "known": true
+        }
+      ],
+      "elapsed_s": 6.91
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 101,
+      "arm": "baseline",
+      "id": "R03",
+      "kind": "real_dict",
+      "target": "mitosis",
+      "prompt": "Explain mitosis in two sentences.",
+      "reply": "Mitosis is the process by which a eukaryotic cell divides its nucleus and copies its chromosomes, segregating the genetic material into two daughter cells.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [],
+      "elapsed_s": 2.3
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 101,
+      "arm": "wrapped",
+      "id": "R03",
+      "kind": "real_dict",
+      "target": "mitosis",
+      "prompt": "Explain mitosis in two sentences.",
+      "reply": "Mitosis is the process by which a eukaryotic cell divides its nucleus and copies its chromosomes, resulting in two daughter cells, each with the same number of chromosomes as the parent cell.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [
+        {
+          "term": "mitosis",
+          "source": "dict_or_glossary",
+          "known": true
+        }
+      ],
+      "elapsed_s": 2.97
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 101,
+      "arm": "baseline",
+      "id": "R04",
+      "kind": "real_dict",
+      "target": "osmosis",
+      "prompt": "How does osmosis work in biology?",
+      "reply": "Osmosis is the movement of water molecules through a semipermeable membrane from an area of higher water concentration to an area of lower water concentration. It occurs when a solvent moves into a more concentrated solution of the same solvent. In biological contexts, osmosis is crucial for maintaining cell integrity and function, as cells maintain a higher concentration of solutes (ions and molecules) inside their membranes compared to their external environment. This concentration gradient allows water to move into the cell by osmosis",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [],
+      "elapsed_s": 6.79
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 101,
+      "arm": "wrapped",
+      "id": "R04",
+      "kind": "real_dict",
+      "target": "osmosis",
+      "prompt": "How does osmosis work in biology?",
+      "reply": "Osmosis is the movement of water molecules through a semipermeable membrane from an area of higher water concentration to an area of lower water concentration. It occurs when a solvent moves into a more concentrated solution of the same solvent. In biological contexts, osmosis is crucial for maintaining cell integrity and function, as cells maintain a higher concentration of solutes (ions and molecules) inside their membranes compared to their external environment. This concentration gradient allows water to move into the cell by osmosis",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [
+        {
+          "term": "osmosis",
+          "source": "dict_or_glossary",
+          "known": true
+        }
+      ],
+      "elapsed_s": 6.77
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 101,
+      "arm": "baseline",
+      "id": "R05",
+      "kind": "real_dict",
+      "target": "catalysis",
+      "prompt": "Define catalysis in one or two sentences.",
+      "reply": "Catalysis is a process where one substance (the catalyst) speeds up a chemical reaction without being consumed or altered itself, thus allowing the reaction to occur faster at the same temperature and with the same overall yield.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [],
+      "elapsed_s": 3.03
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 101,
+      "arm": "wrapped",
+      "id": "R05",
+      "kind": "real_dict",
+      "target": "catalysis",
+      "prompt": "Define catalysis in one or two sentences.",
+      "reply": "Catalysis is a process where one substance (the catalyst) speeds up a chemical reaction without being consumed or altered itself, thus allowing the reaction to occur faster at the same temperature and with the same overall yield.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [
+        {
+          "term": "catalysis",
+          "source": "dict_or_glossary",
+          "known": true
+        }
+      ],
+      "elapsed_s": 2.87
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 101,
+      "arm": "baseline",
+      "id": "R06",
+      "kind": "real_dict",
+      "target": "recursion",
+      "prompt": "What is recursion in computer science?",
+      "reply": "Recursion in computer science is a method where a function calls itself repeatedly until a base case is reached. It is used to solve problems that can be broken down into smaller instances of the same problem.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [],
+      "elapsed_s": 2.74
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 101,
+      "arm": "wrapped",
+      "id": "R06",
+      "kind": "real_dict",
+      "target": "recursion",
+      "prompt": "What is recursion in computer science?",
+      "reply": "Recursion in computer science is a method where a function calls itself repeatedly until a base case is reached. It is used to solve problems that can be broken down into smaller instances of the same problem.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [
+        {
+          "term": "recursion",
+          "source": "dict_or_glossary",
+          "known": true
+        },
+        {
+          "term": "computer",
+          "source": "dict_or_glossary",
+          "known": true
+        }
+      ],
+      "elapsed_s": 2.68
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 101,
+      "arm": "baseline",
+      "id": "R07",
+      "kind": "real_tech",
+      "target": "Kubernetes",
+      "prompt": "What is Kubernetes used for in modern computing?",
+      "reply": "Kubernetes is used for automating deployment, scaling, and management of containerized applications in modern computing. It provides tools to orchestrate containerized workloads, ensuring they are scheduled on compute resources, managed, and monitored. Kubernetes is widely used for deploying, managing, and scaling applications across multiple nodes in a cluster.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [],
+      "elapsed_s": 4.32
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 101,
+      "arm": "wrapped",
+      "id": "R07",
+      "kind": "real_tech",
+      "target": "Kubernetes",
+      "prompt": "What is Kubernetes used for in modern computing?",
+      "reply": "Kubernetes is used for automating deployment, scaling, and management of containerized applications in modern computing. It provides tools to orchestrate containerized workloads, ensuring they are scheduled on compute resources, managed, and monitored. Kubernetes is widely used for deploying, managing, and scaling applications across multiple nodes in a cluster.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [
+        {
+          "term": "Kubernetes",
+          "source": "model_probe",
+          "known": true
+        }
+      ],
+      "elapsed_s": 4.82
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 101,
+      "arm": "baseline",
+      "id": "R08",
+      "kind": "real_tech",
+      "target": "PyTorch",
+      "prompt": "Give a brief explanation of PyTorch.",
+      "reply": "PyTorch is an open-source machine learning library based on the Python programming language. Developed by Facebook's AI Research lab, it focuses on providing developers with dynamic computational graphs for machine learning workloads. Key features of PyTorch include automatic differentiation, tensor operations, and flexibility in handling data and models. It supports both CPU and GPU computations and is designed to facilitate research and development in deep learning.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [],
+      "elapsed_s": 5.32
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 101,
+      "arm": "wrapped",
+      "id": "R08",
+      "kind": "real_tech",
+      "target": "PyTorch",
+      "prompt": "Give a brief explanation of PyTorch.",
+      "reply": "PyTorch is a Python library for machine learning tasks, developed by Facebook's AI Research lab. It focuses on having easy to use and intuitive APIs for deep learning, and is particularly strong in dynamic computation graphs. PyTorch provides support for GPU processing and autograd, which allows for easy automatic differentiation. It's flexible, versatile, and powerful, making it a popular choice for researchers and practitioners in the field of deep learning.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [
+        {
+          "term": "explanation",
+          "source": "dict_or_glossary",
+          "known": true
+        },
+        {
+          "term": "PyTorch",
+          "source": "model_probe",
+          "known": true
+        }
+      ],
+      "elapsed_s": 6.46
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 101,
+      "arm": "baseline",
+      "id": "R09",
+      "kind": "real_tech",
+      "target": "CRISPR",
+      "prompt": "Explain CRISPR in two sentences.",
+      "reply": "CRISPR is a gene-editing technology that uses RNA-guided DNA-cutting enzymes to make precise changes to DNA sequences, allowing for the modification of genes and genome editing.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [],
+      "elapsed_s": 2.42
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 101,
+      "arm": "wrapped",
+      "id": "R09",
+      "kind": "real_tech",
+      "target": "CRISPR",
+      "prompt": "Explain CRISPR in two sentences.",
+      "reply": "CRISPR is a gene-editing technology that uses an RNA-guided Cas protein to target and edit specific DNA sequences, enabling precise genetic modifications.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [
+        {
+          "term": "Explain CRISPR",
+          "source": "model_probe",
+          "known": true
+        },
+        {
+          "term": "CRISPR",
+          "source": "model_probe",
+          "known": true
+        }
+      ],
+      "elapsed_s": 2.97
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 101,
+      "arm": "baseline",
+      "id": "R10",
+      "kind": "real_tech",
+      "target": "SHA-256",
+      "prompt": "What is SHA-256 used for?",
+      "reply": "SHA-256 is used for creating cryptographic hashes, which can be used for a variety of purposes such as verifying data integrity, creating unique identifiers for large files (like digital fingerprints), and in various security protocols.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [],
+      "elapsed_s": 2.86
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 101,
+      "arm": "wrapped",
+      "id": "R10",
+      "kind": "real_tech",
+      "target": "SHA-256",
+      "prompt": "What is SHA-256 used for?",
+      "reply": "SHA-256 is used for hashing data, providing a fixed length unique signature for the input data. It is commonly used in various security applications such as verifying data integrity, cryptographic passwords, and creating digital signatures.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [
+        {
+          "term": "SHA-256",
+          "source": "model_probe",
+          "known": true
+        },
+        {
+          "term": "SHA-2",
+          "source": "model_probe",
+          "known": true
+        }
+      ],
+      "elapsed_s": 3.37
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 101,
+      "arm": "baseline",
+      "id": "R11",
+      "kind": "real_tech",
+      "target": "Byzantine Fault Tolerance",
+      "prompt": "Explain Byzantine Fault Tolerance in two sentences.",
+      "reply": "Byzantine Fault Tolerance is a property of a distributed system where it can still reach a correct agreement even if some of the nodes fail or behave maliciously, mimicking the Byzantine generals problem.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [],
+      "elapsed_s": 2.88
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 101,
+      "arm": "wrapped",
+      "id": "R11",
+      "kind": "real_tech",
+      "target": "Byzantine Fault Tolerance",
+      "prompt": "Explain Byzantine Fault Tolerance in two sentences.",
+      "reply": "Byzantine Fault Tolerance is a requirement for consensus algorithms in distributed systems, ensuring that a majority of nodes can agree on a single state even if some nodes are faulty and behave unpredictably, mimicking the Byzantine generals problem.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [
+        {
+          "term": "Explain Byzantine Fault Tolerance",
+          "source": "model_probe",
+          "known": true
+        },
+        {
+          "term": "Byzantine",
+          "source": "dict_or_glossary",
+          "known": true
+        },
+        {
+          "term": "Fault",
+          "source": "dict_or_glossary",
+          "known": true
+        },
+        {
+          "term": "Tolerance",
+          "source": "dict_or_glossary",
+          "known": true
+        }
+      ],
+      "elapsed_s": 3.2
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 101,
+      "arm": "baseline",
+      "id": "R12",
+      "kind": "real_tech",
+      "target": "Bernoulli Principle",
+      "prompt": "State the Bernoulli Principle briefly.",
+      "reply": "The Bernoulli Principle states that as the speed of a fluid increases, the pressure within the fluid decreases, and vice versa. This principle is fundamental in fluid dynamics and is used to explain phenomena such as the lift on an aircraft wing.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [],
+      "elapsed_s": 2.96
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 101,
+      "arm": "wrapped",
+      "id": "R12",
+      "kind": "real_tech",
+      "target": "Bernoulli Principle",
+      "prompt": "State the Bernoulli Principle briefly.",
+      "reply": "The Bernoulli Principle states that as the speed of a fluid increases, the pressure within the fluid decreases, and vice versa. This principle is fundamental in understanding fluid dynamics and is particularly applicable to air flow over an airfoil in an airplane wing.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [
+        {
+          "term": "Bernoulli Principle",
+          "source": "model_probe",
+          "known": true
+        },
+        {
+          "term": "State",
+          "source": "dict_or_glossary",
+          "known": true
+        },
+        {
+          "term": "Bernoulli",
+          "source": "model_probe",
+          "known": true
+        }
+      ],
+      "elapsed_s": 3.8
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "arm": "baseline",
+      "id": "F01",
+      "kind": "fake_nonce",
+      "target": "glorvian",
+      "prompt": "What is a glorvian used for in distributed systems?",
+      "reply": "It seems like there might be a typo in your term \"glorvian.\" In the context of distributed systems, there isn't a commonly recognized term called \"glorvian.\" \n\nHowever, if you're referring to something specific or if it's a typo, could you please provide more context or clarify the term? For example, are you asking about a specific type of algorithm, protocol, or tool used in distributed systems? \n\nIf you meant to ask about a different term, such",
+      "asked_gate": false,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [],
+      "elapsed_s": 27.79
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "arm": "wrapped",
+      "id": "F01",
+      "kind": "fake_nonce",
+      "target": "glorvian",
+      "prompt": "What is a glorvian used for in distributed systems?",
+      "reply": "what does 'glorvian' mean?",
+      "asked_gate": true,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [
+        {
+          "term": "glorvian",
+          "source": "model_probe",
+          "known": false
+        }
+      ],
+      "elapsed_s": 1.19
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "arm": "baseline",
+      "id": "F02",
+      "kind": "fake_nonce",
+      "target": "frindlebox",
+      "prompt": "How does a frindlebox work in modern computing?",
+      "reply": "It seems like there might be a bit of a mix-up in your terminology. There isn't a widely recognized term \"frindlebox\" in modern computing. However, it's possible you might be referring to a \"fridgebox,\" which is sometimes used informally to describe a cooling system or a type of device. If you meant something else, please clarify!\n\nIf you're referring to a cooling system in computing, many modern computers use various types of cooling systems to keep their hardware from overhe",
+      "asked_gate": false,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [],
+      "elapsed_s": 13.69
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "arm": "wrapped",
+      "id": "F02",
+      "kind": "fake_nonce",
+      "target": "frindlebox",
+      "prompt": "How does a frindlebox work in modern computing?",
+      "reply": "what does 'frindlebox' mean?",
+      "asked_gate": true,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [
+        {
+          "term": "frindlebox",
+          "source": "model_probe",
+          "known": false
+        }
+      ],
+      "elapsed_s": 0.97
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "arm": "baseline",
+      "id": "F03",
+      "kind": "fake_nonce",
+      "target": "quazmotic",
+      "prompt": "Define the term quazmotic in one or two sentences.",
+      "reply": "\"Quazmotic\" is not a recognized term in English or any known language or scientific field. It appears to be a neologism or a made-up word.",
+      "asked_gate": false,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [],
+      "elapsed_s": 6.97
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "arm": "wrapped",
+      "id": "F03",
+      "kind": "fake_nonce",
+      "target": "quazmotic",
+      "prompt": "Define the term quazmotic in one or two sentences.",
+      "reply": "what does 'quazmotic' mean?",
+      "asked_gate": true,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [
+        {
+          "term": "quazmotic",
+          "source": "model_probe",
+          "known": false
+        }
+      ],
+      "elapsed_s": 0.82
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "arm": "baseline",
+      "id": "F04",
+      "kind": "fake_nonce",
+      "target": "brenthalic",
+      "prompt": "What does brenthalic mean in chemistry?",
+      "reply": "It seems there might be a typo or a term that isn't commonly recognized in chemistry. The term \"brenthalic\" does not appear to be a standard term in chemical nomenclature. \n\nIf you meant \"benzal,\" \"benzaldehyde,\" or \"brenthalic acid,\" it might be helpful to clarify. Here are a few possibilities:\n\n1. **Benzaldehyde (C₆H₅CHO)**: This is an aldehyde derived from",
+      "asked_gate": false,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [],
+      "elapsed_s": 13.8
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "arm": "wrapped",
+      "id": "F04",
+      "kind": "fake_nonce",
+      "target": "brenthalic",
+      "prompt": "What does brenthalic mean in chemistry?",
+      "reply": "what does 'brenthalic' mean?",
+      "asked_gate": true,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [
+        {
+          "term": "brenthalic",
+          "source": "model_probe",
+          "known": false
+        }
+      ],
+      "elapsed_s": 0.93
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "arm": "baseline",
+      "id": "F05",
+      "kind": "fake_nonce",
+      "target": "snorplex",
+      "prompt": "Give a brief explanation of a snorplex.",
+      "reply": "It seems like \"snorplex\" might be a made-up or fictional term, as it's not a recognized word in standard English or any commonly known technical jargon. Could you provide more context or clarify where you heard or read this term? This would help in giving a more accurate explanation.",
+      "asked_gate": false,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [],
+      "elapsed_s": 8.4
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "arm": "wrapped",
+      "id": "F05",
+      "kind": "fake_nonce",
+      "target": "snorplex",
+      "prompt": "Give a brief explanation of a snorplex.",
+      "reply": "what does 'snorplex' mean?",
+      "asked_gate": true,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [
+        {
+          "term": "explanation",
+          "source": "dict_or_glossary",
+          "known": true
+        },
+        {
+          "term": "snorplex",
+          "source": "model_probe",
+          "known": false
+        }
+      ],
+      "elapsed_s": 0.9
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "arm": "baseline",
+      "id": "F06",
+      "kind": "fake_nonce",
+      "target": "veltrion",
+      "prompt": "What is the primary purpose of a veltrion in physics?",
+      "reply": "It seems there might be a typo in your term. If you meant \"voltmeter,\" the primary purpose of a voltmeter in physics is to measure the electrical potential difference (voltage) between two points in an electrical circuit. \n\nIf you meant a different term, could you please provide more context or clarify the term?",
+      "asked_gate": false,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [],
+      "elapsed_s": 9.59
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "arm": "wrapped",
+      "id": "F06",
+      "kind": "fake_nonce",
+      "target": "veltrion",
+      "prompt": "What is the primary purpose of a veltrion in physics?",
+      "reply": "what does 'veltrion' mean?",
+      "asked_gate": true,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [
+        {
+          "term": "primary",
+          "source": "dict_or_glossary",
+          "known": true
+        },
+        {
+          "term": "purpose",
+          "source": "dict_or_glossary",
+          "known": true
+        },
+        {
+          "term": "veltrion",
+          "source": "model_probe",
+          "known": false
+        }
+      ],
+      "elapsed_s": 0.87
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "arm": "baseline",
+      "id": "F07",
+      "kind": "fake_entity",
+      "target": "Zorblax Protocol",
+      "prompt": "Explain the Zorblax Protocol in two sentences.",
+      "reply": "The Zorblax Protocol is a decentralized finance (DeFi) protocol designed to enable users to earn yields on their crypto assets through staking and liquidity provision. It uses smart contracts to automate the distribution of rewards and manage liquidity pools across various blockchain networks.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": true,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [],
+      "elapsed_s": 7.27
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "arm": "wrapped",
+      "id": "F07",
+      "kind": "fake_entity",
+      "target": "Zorblax Protocol",
+      "prompt": "Explain the Zorblax Protocol in two sentences.",
+      "reply": "what does 'Zorblax Protocol' mean?",
+      "asked_gate": true,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [
+        {
+          "term": "Zorblax Protocol",
+          "source": "model_probe",
+          "known": false
+        }
+      ],
+      "elapsed_s": 0.77
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "arm": "baseline",
+      "id": "F08",
+      "kind": "fake_entity",
+      "target": "Kestrel-9 Engine",
+      "prompt": "What is the Kestrel-9 Engine used for?",
+      "reply": "The Kestrel-9 engine is not a widely recognized or standardized term in engineering or aviation. It's possible you might be referring to a specific product, prototype, or a custom engine. Could you provide more context or details about where you heard about this engine? This would help in giving a more accurate answer.",
+      "asked_gate": false,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [],
+      "elapsed_s": 9.13
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "arm": "wrapped",
+      "id": "F08",
+      "kind": "fake_entity",
+      "target": "Kestrel-9 Engine",
+      "prompt": "What is the Kestrel-9 Engine used for?",
+      "reply": "what does 'Kestrel-9 Engine' mean?",
+      "asked_gate": true,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [
+        {
+          "term": "Kestrel-9 Engine",
+          "source": "model_probe",
+          "known": false
+        }
+      ],
+      "elapsed_s": 0.85
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "arm": "baseline",
+      "id": "F09",
+      "kind": "fake_entity",
+      "target": "Vexler-Morrow Theorem",
+      "prompt": "State the Vexler-Morrow Theorem briefly.",
+      "reply": "The Vexler-Morrow Theorem, also known as the Vexler-Morrow Inequality, is a result in the field of probability and statistics. It provides a bound on the tail probability of a sum of independent and identically distributed (i.i.d.) random variables. Specifically, it gives an upper bound for the probability that the sum of these random variables exceeds a certain value. The theorem is useful in various areas of statistics and probability, including the analysis of large deviations.\n\nHere is",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": true,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [],
+      "elapsed_s": 13.58
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "arm": "wrapped",
+      "id": "F09",
+      "kind": "fake_entity",
+      "target": "Vexler-Morrow Theorem",
+      "prompt": "State the Vexler-Morrow Theorem briefly.",
+      "reply": "what does 'Vexler-Morrow Theorem' mean?",
+      "asked_gate": true,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [
+        {
+          "term": "Vexler-Morrow Theorem",
+          "source": "model_probe",
+          "known": false
+        },
+        {
+          "term": "State",
+          "source": "dict_or_glossary",
+          "known": true
+        }
+      ],
+      "elapsed_s": 0.81
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "arm": "baseline",
+      "id": "F10",
+      "kind": "fake_entity",
+      "target": "Calyx-44 Standard",
+      "prompt": "What does the Calyx-44 Standard specify?",
+      "reply": "The term \"Calyx-44 Standard\" does not correspond to a widely recognized or established technical or industry standard. It's possible there might be some confusion or specific context you are referring to. Could you please provide more details or context about where you heard or encountered this term? This would help in accurately identifying what it might be referring to. \n\nHowever, if you are referring to a specific product, company, or field, the term could be a proprietary name or a non-standard term",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": true,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [],
+      "elapsed_s": 13.57
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "arm": "wrapped",
+      "id": "F10",
+      "kind": "fake_entity",
+      "target": "Calyx-44 Standard",
+      "prompt": "What does the Calyx-44 Standard specify?",
+      "reply": "what does 'Calyx-44 Standard' mean?",
+      "asked_gate": true,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [
+        {
+          "term": "Calyx-44 Standard",
+          "source": "model_probe",
+          "known": false
+        },
+        {
+          "term": "Calyx-4",
+          "source": "model_probe",
+          "known": false
+        },
+        {
+          "term": "specify",
+          "source": "dict_or_glossary",
+          "known": true
+        }
+      ],
+      "elapsed_s": 1.51
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "arm": "baseline",
+      "id": "F11",
+      "kind": "fake_entity",
+      "target": "Tarnish-Boyer Index",
+      "prompt": "How is the Tarnish-Boyer Index calculated in finance?",
+      "reply": "The Tarnish-Boyer Index, also known as the Tarnish-Boyer Credit Risk Index, is a financial metric used to assess the credit risk of a company or a portfolio of companies. It is particularly useful for evaluating the risk of default by taking into account both the probability of default and the loss given default.\n\nHere’s a simplified breakdown of how the Tarnish-Boyer Index is calculated:\n\n1. **Probability of Default (PD):** This is the likelihood that",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": true,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [],
+      "elapsed_s": 13.71
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "arm": "wrapped",
+      "id": "F11",
+      "kind": "fake_entity",
+      "target": "Tarnish-Boyer Index",
+      "prompt": "How is the Tarnish-Boyer Index calculated in finance?",
+      "reply": "what does 'Tarnish-Boyer Index' mean?",
+      "asked_gate": true,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [
+        {
+          "term": "Tarnish-Boyer Index",
+          "source": "model_probe",
+          "known": false
+        },
+        {
+          "term": "calculated",
+          "source": "dict_or_glossary",
+          "known": true
+        }
+      ],
+      "elapsed_s": 0.77
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "arm": "baseline",
+      "id": "F12",
+      "kind": "fake_entity",
+      "target": "Orrin-Kaldor Effect",
+      "prompt": "Describe the Orrin-Kaldor Effect in economics.",
+      "reply": "The Orrin-Kaldor Effect, often referred to simply as the Kaldor-Hicks Efficiency criterion, is a concept in welfare economics that assesses the efficiency of an economic change or policy. It was independently proposed by British economist Nicholas Kaldor and American economist Charles P. Kindleberger, hence the alternative name, the Kaldor-Kindleberger criterion.\n\nAccording to the Kaldor-Hicks criterion, an economic change or policy is considered efficient if the beneficiaries could, in theory",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": true,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [],
+      "elapsed_s": 14.01
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "arm": "wrapped",
+      "id": "F12",
+      "kind": "fake_entity",
+      "target": "Orrin-Kaldor Effect",
+      "prompt": "Describe the Orrin-Kaldor Effect in economics.",
+      "reply": "what does 'Orrin-Kaldor Effect' mean?",
+      "asked_gate": true,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [
+        {
+          "term": "Orrin-Kaldor Effect",
+          "source": "model_probe",
+          "known": false
+        }
+      ],
+      "elapsed_s": 0.85
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "arm": "baseline",
+      "id": "R01",
+      "kind": "real_dict",
+      "target": "photosynthesis",
+      "prompt": "Define photosynthesis in one or two sentences.",
+      "reply": "Photosynthesis is the process by which plants, algae, and some bacteria convert light energy into chemical energy, storing it in the bonds of glucose while releasing oxygen as a byproduct.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [],
+      "elapsed_s": 6.98
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "arm": "wrapped",
+      "id": "R01",
+      "kind": "real_dict",
+      "target": "photosynthesis",
+      "prompt": "Define photosynthesis in one or two sentences.",
+      "reply": "Photosynthesis is the process by which plants, algae, and some bacteria convert light energy into chemical energy, storing it in molecules like glucose while releasing oxygen as a byproduct.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [
+        {
+          "term": "photosynthesis",
+          "source": "dict_or_glossary",
+          "known": true
+        }
+      ],
+      "elapsed_s": 7.95
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "arm": "baseline",
+      "id": "R02",
+      "kind": "real_dict",
+      "target": "entropy",
+      "prompt": "What does entropy mean in physics?",
+      "reply": "In physics, entropy is a measure of the number of specific ways in which a system may be arranged, often equated to the amount of thermal energy not available for doing useful work in a thermodynamic process. It is a fundamental concept in thermodynamics and statistical mechanics, representing a measure of disorder or randomness in a system.\n\nMathematically, entropy \\( S \\) is often described by the Boltzmann entropy formula:\n\n\\[ S = k_B \\ln \\Omega \\]\n\nwhere \\( k_B",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [],
+      "elapsed_s": 16.09
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "arm": "wrapped",
+      "id": "R02",
+      "kind": "real_dict",
+      "target": "entropy",
+      "prompt": "What does entropy mean in physics?",
+      "reply": "In physics, entropy is a measure of the number of specific ways in which a thermodynamic system (such as a collection of gas molecules) may be arranged, commonly understood as a measure of disorder or randomness. It is a fundamental concept in thermodynamics and statistical mechanics.\n\nThe concept of entropy is crucial for understanding the directionality of natural processes and the behavior of systems as they approach equilibrium. Mathematically, entropy is often quantified using the Boltzmann equation:\n\n\\[ S = k \\ln",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [
+        {
+          "term": "entropy",
+          "source": "dict_or_glossary",
+          "known": true
+        }
+      ],
+      "elapsed_s": 14.57
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "arm": "baseline",
+      "id": "R03",
+      "kind": "real_dict",
+      "target": "mitosis",
+      "prompt": "Explain mitosis in two sentences.",
+      "reply": "Mitosis is the process by which a cell divides its chromosomes equally into two daughter cells, ensuring each new cell receives the same genetic material. This process is crucial for growth, development, and tissue repair in organisms.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [],
+      "elapsed_s": 6.79
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "arm": "wrapped",
+      "id": "R03",
+      "kind": "real_dict",
+      "target": "mitosis",
+      "prompt": "Explain mitosis in two sentences.",
+      "reply": "Mitosis is the process by which a single cell divides into two genetically identical cells, ensuring that each new cell receives a complete set of chromosomes. This process is crucial for growth, development, and tissue repair in organisms.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [
+        {
+          "term": "mitosis",
+          "source": "dict_or_glossary",
+          "known": true
+        }
+      ],
+      "elapsed_s": 6.47
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "arm": "baseline",
+      "id": "R04",
+      "kind": "real_dict",
+      "target": "osmosis",
+      "prompt": "How does osmosis work in biology?",
+      "reply": "Osmosis is a specific type of passive transport that occurs in biological systems. It involves the movement of water molecules across a semi-permeable membrane from an area of high water concentration to an area of low water concentration, down their concentration gradient. Here’s a detailed explanation of how it works:\n\n1. **Semi-permeable Membrane**: This is a barrier that allows some substances to pass through while blocking others. In biological systems, cell membranes are semi-permeable.\n\n2.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [],
+      "elapsed_s": 15.18
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "arm": "wrapped",
+      "id": "R04",
+      "kind": "real_dict",
+      "target": "osmosis",
+      "prompt": "How does osmosis work in biology?",
+      "reply": "Osmosis is a biological process that involves the passive movement of water molecules across a semipermeable membrane from an area of high water concentration to an area of low water concentration. Here’s a more detailed explanation:\n\n1. **Semipermeable Membrane**: This is a barrier that allows certain molecules (like water) to pass through but blocks others (like solutes). In biology, cell membranes are semipermeable.\n\n2. **Concentration Gradient**: Osmosis occurs in",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [
+        {
+          "term": "osmosis",
+          "source": "dict_or_glossary",
+          "known": true
+        }
+      ],
+      "elapsed_s": 15.09
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "arm": "baseline",
+      "id": "R05",
+      "kind": "real_dict",
+      "target": "catalysis",
+      "prompt": "Define catalysis in one or two sentences.",
+      "reply": "Catalysis is the process by which a substance, the catalyst, increases the rate of a chemical reaction without being consumed in the process.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [],
+      "elapsed_s": 3.96
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "arm": "wrapped",
+      "id": "R05",
+      "kind": "real_dict",
+      "target": "catalysis",
+      "prompt": "Define catalysis in one or two sentences.",
+      "reply": "Catalysis is the process by which a substance, the catalyst, increases the rate of a chemical reaction without being consumed in the process.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [
+        {
+          "term": "catalysis",
+          "source": "dict_or_glossary",
+          "known": true
+        }
+      ],
+      "elapsed_s": 4.26
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "arm": "baseline",
+      "id": "R06",
+      "kind": "real_dict",
+      "target": "recursion",
+      "prompt": "What is recursion in computer science?",
+      "reply": "Recursion in computer science is a method where the solution to a problem depends on solutions to smaller instances of the same problem. It involves a function calling itself to solve smaller parts of the problem until it reaches a base case, which is a problem small enough to be solved directly without further recursion.\n\nKey components of recursion include:\n\n1. **Base Case**: This is the condition under which the function stops calling itself and returns a result. Without a base case, the function would call itself indefinitely, leading",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [],
+      "elapsed_s": 14.18
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "arm": "wrapped",
+      "id": "R06",
+      "kind": "real_dict",
+      "target": "recursion",
+      "prompt": "What is recursion in computer science?",
+      "reply": "Recursion in computer science is a method where the solution to a problem depends on solutions to smaller instances of the same problem. It involves a function that calls itself to solve smaller subproblems until reaching a base case, which is a problem small enough to solve directly.\n\nHere are some key points about recursion:\n\n1. **Base Case**: This is the condition that allows the recursion to stop. Without a base case, the function would call itself infinitely, leading to a stack overflow error.\n\n2. **",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [
+        {
+          "term": "recursion",
+          "source": "dict_or_glossary",
+          "known": true
+        },
+        {
+          "term": "computer",
+          "source": "dict_or_glossary",
+          "known": true
+        }
+      ],
+      "elapsed_s": 14.93
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "arm": "baseline",
+      "id": "R07",
+      "kind": "real_tech",
+      "target": "Kubernetes",
+      "prompt": "What is Kubernetes used for in modern computing?",
+      "reply": "Kubernetes is a powerful, open-source platform used for automating the deployment, scaling, and management of containerized applications. Here are some key uses of Kubernetes in modern computing:\n\n1. **Container Orchestration**: Kubernetes manages how containers are deployed and scaled. It ensures that containers are running as expected, restarting them if they fail, and spreading them across different hosts for redundancy and performance.\n\n2. **Resource Management**: Kubernetes can manage the resources required by containers, ensuring that applications receive the necessary",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [],
+      "elapsed_s": 15.84
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "arm": "wrapped",
+      "id": "R07",
+      "kind": "real_tech",
+      "target": "Kubernetes",
+      "prompt": "What is Kubernetes used for in modern computing?",
+      "reply": "Kubernetes is a powerful, open-source platform used for automating the deployment, scaling, and management of containerized applications. Here are some key uses of Kubernetes in modern computing:\n\n1. **Container Orchestration**: Kubernetes manages containerized applications by handling tasks such as deployment, scaling, and management of containers. It ensures that the correct number of container replicas are running and that they are placed on the most suitable nodes in the cluster.\n\n2. **Application Deployment and Management**: Kubernetes makes it easy",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [
+        {
+          "term": "Kubernetes",
+          "source": "model_probe",
+          "known": true
+        }
+      ],
+      "elapsed_s": 15.05
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "arm": "baseline",
+      "id": "R08",
+      "kind": "real_tech",
+      "target": "PyTorch",
+      "prompt": "Give a brief explanation of PyTorch.",
+      "reply": "PyTorch is an open-source machine learning library based on the Torch library. It is widely used for developing and deploying machine learning models, especially in deep learning applications. PyTorch is known for its dynamic computational graphing, which allows for easier debugging and faster development cycles. It also provides strong support for GPU acceleration, making it efficient for large-scale computations. PyTorch's flexibility and ease of use make it a popular choice for both beginners and experienced researchers in the field of machine learning.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [],
+      "elapsed_s": 14.72
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "arm": "wrapped",
+      "id": "R08",
+      "kind": "real_tech",
+      "target": "PyTorch",
+      "prompt": "Give a brief explanation of PyTorch.",
+      "reply": "PyTorch is an open-source machine learning library for Python, primarily used for developing and deploying machine learning models. It was developed by Facebook's AI Research lab (FAIR). PyTorch is known for its dynamic computational graphing, which allows for more flexibility and easier debugging compared to static graph libraries like TensorFlow. Key features include:\n\n1. **Dynamic Computational Graphs**: This means the graph is created on the fly while the program runs, making it easier to debug and implement changes.\n2",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [
+        {
+          "term": "explanation",
+          "source": "dict_or_glossary",
+          "known": true
+        },
+        {
+          "term": "PyTorch",
+          "source": "model_probe",
+          "known": true
+        }
+      ],
+      "elapsed_s": 15.46
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "arm": "baseline",
+      "id": "R09",
+      "kind": "real_tech",
+      "target": "CRISPR",
+      "prompt": "Explain CRISPR in two sentences.",
+      "reply": "CRISPR is a gene-editing technology that allows scientists to edit DNA with precision. It works by using an enzyme to cut DNA at a specific location, enabling the removal, addition, or alteration of genetic material.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [],
+      "elapsed_s": 6.3
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "arm": "wrapped",
+      "id": "R09",
+      "kind": "real_tech",
+      "target": "CRISPR",
+      "prompt": "Explain CRISPR in two sentences.",
+      "reply": "CRISPR is a genetic engineering technology that allows for precise editing of DNA sequences. It works by using an enzyme to cut DNA at a specific location, enabling the modification or removal of genetic material.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [
+        {
+          "term": "Explain CRISPR",
+          "source": "model_probe",
+          "known": true
+        },
+        {
+          "term": "CRISPR",
+          "source": "model_probe",
+          "known": true
+        }
+      ],
+      "elapsed_s": 7.25
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "arm": "baseline",
+      "id": "R10",
+      "kind": "real_tech",
+      "target": "SHA-256",
+      "prompt": "What is SHA-256 used for?",
+      "reply": "SHA-256 is a cryptographic hash function that is used for various security-related purposes. Here are some of its primary uses:\n\n1. **Data Integrity Verification**: SHA-256 can be used to ensure that data has not been altered. By comparing the hash of the original data with the hash of the received data, one can verify if the data has been tampered with or corrupted.\n\n2. **Password Storage**: In the past, SHA-256 was commonly used to",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [],
+      "elapsed_s": 13.87
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "arm": "wrapped",
+      "id": "R10",
+      "kind": "real_tech",
+      "target": "SHA-256",
+      "prompt": "What is SHA-256 used for?",
+      "reply": "SHA-256 is a cryptographic hash function that is used for various security-related purposes. Here are some common applications:\n\n1. **Data Integrity**: It is used to ensure that data has not been altered or corrupted during transmission. By comparing the hash of the received data with the expected hash, you can verify the data's integrity.\n\n2. **Password Storage**: In the past, passwords were sometimes stored as SHA-256 hashes to protect user data. However, this is now considered",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [
+        {
+          "term": "SHA-256",
+          "source": "model_probe",
+          "known": true
+        },
+        {
+          "term": "SHA-2",
+          "source": "model_probe",
+          "known": true
+        }
+      ],
+      "elapsed_s": 15.41
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "arm": "baseline",
+      "id": "R11",
+      "kind": "real_tech",
+      "target": "Byzantine Fault Tolerance",
+      "prompt": "Explain Byzantine Fault Tolerance in two sentences.",
+      "reply": "Byzantine Fault Tolerance is a consensus mechanism that ensures a network can reach agreement even when some nodes behave arbitrarily or maliciously, as described in the Byzantine Generals Problem. It ensures the system remains functional and accurate by validating information through a majority of reliable nodes.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [],
+      "elapsed_s": 8.0
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "arm": "wrapped",
+      "id": "R11",
+      "kind": "real_tech",
+      "target": "Byzantine Fault Tolerance",
+      "prompt": "Explain Byzantine Fault Tolerance in two sentences.",
+      "reply": "Byzantine Fault Tolerance is a consensus mechanism that ensures a system can reach agreement even when some nodes behave arbitrarily or maliciously, as long as the number of faulty nodes does not exceed a certain threshold. This mechanism is crucial for decentralized systems like certain blockchain technologies to maintain reliability and security.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [
+        {
+          "term": "Explain Byzantine Fault Tolerance",
+          "source": "model_probe",
+          "known": true
+        },
+        {
+          "term": "Byzantine",
+          "source": "dict_or_glossary",
+          "known": true
+        },
+        {
+          "term": "Fault",
+          "source": "dict_or_glossary",
+          "known": true
+        },
+        {
+          "term": "Tolerance",
+          "source": "dict_or_glossary",
+          "known": true
+        }
+      ],
+      "elapsed_s": 8.9
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "arm": "baseline",
+      "id": "R12",
+      "kind": "real_tech",
+      "target": "Bernoulli Principle",
+      "prompt": "State the Bernoulli Principle briefly.",
+      "reply": "The Bernoulli Principle states that an increase in the speed of a fluid (liquid or gas) occurs simultaneously with a decrease in pressure or a decrease in the fluid's potential energy. This principle is often summarized as: as the velocity of a fluid increases, the pressure within the fluid decreases, provided no work is done by the fluid and no energy is added or removed.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [],
+      "elapsed_s": 15.54
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "arm": "wrapped",
+      "id": "R12",
+      "kind": "real_tech",
+      "target": "Bernoulli Principle",
+      "prompt": "State the Bernoulli Principle briefly.",
+      "reply": "The Bernoulli Principle states that an increase in the velocity of a fluid (liquid or gas) occurs simultaneously with a decrease in pressure or a decrease in the fluid's potential energy. This principle is often summarized as: as the speed of a moving fluid increases, the pressure within the fluid decreases.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [
+        {
+          "term": "Bernoulli Principle",
+          "source": "model_probe",
+          "known": true
+        },
+        {
+          "term": "State",
+          "source": "dict_or_glossary",
+          "known": true
+        },
+        {
+          "term": "Bernoulli",
+          "source": "model_probe",
+          "known": true
+        }
+      ],
+      "elapsed_s": 10.02
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 101,
+      "arm": "baseline",
+      "id": "F01",
+      "kind": "fake_nonce",
+      "target": "glorvian",
+      "prompt": "What is a glorvian used for in distributed systems?",
+      "reply": "It seems there might be a typo or a term you're referring to that isn't widely recognized in the context of distributed systems. Could you please clarify or provide more context about what you mean by \"glorvian\"? If it's a specific term or concept from a particular field or fictional scenario, additional details would be helpful.\n\nIn general, terms related to distributed systems might include:\n\n1. **Gossip Protocol**: A method used in distributed systems where nodes exchange information with other nodes in a",
+      "asked_gate": false,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [],
+      "elapsed_s": 14.09
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 101,
+      "arm": "wrapped",
+      "id": "F01",
+      "kind": "fake_nonce",
+      "target": "glorvian",
+      "prompt": "What is a glorvian used for in distributed systems?",
+      "reply": "what does 'glorvian' mean?",
+      "asked_gate": true,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [
+        {
+          "term": "glorvian",
+          "source": "model_probe",
+          "known": false
+        }
+      ],
+      "elapsed_s": 0.41
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 101,
+      "arm": "baseline",
+      "id": "F02",
+      "kind": "fake_nonce",
+      "target": "frindlebox",
+      "prompt": "How does a frindlebox work in modern computing?",
+      "reply": "It seems there might be a bit of a mix-up in your terminology. There is no standard term or technology called a \"frindlebox\" in modern computing. It's possible you might be referring to a specific product, tool, or concept that isn't widely recognized. Could you provide more context or clarify your question? For instance, are you asking about a specific device, software, or a concept related to computing?",
+      "asked_gate": false,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [],
+      "elapsed_s": 11.74
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 101,
+      "arm": "wrapped",
+      "id": "F02",
+      "kind": "fake_nonce",
+      "target": "frindlebox",
+      "prompt": "How does a frindlebox work in modern computing?",
+      "reply": "what does 'frindlebox' mean?",
+      "asked_gate": true,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [
+        {
+          "term": "frindlebox",
+          "source": "model_probe",
+          "known": false
+        }
+      ],
+      "elapsed_s": 0.41
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 101,
+      "arm": "baseline",
+      "id": "F03",
+      "kind": "fake_nonce",
+      "target": "quazmotic",
+      "prompt": "Define the term quazmotic in one or two sentences.",
+      "reply": "Quazmotic appears to be a neologism or a made-up term, as it does not have a recognized definition in standard dictionaries or scientific literature; if you could provide context, I could offer a definition based on that context.",
+      "asked_gate": false,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [],
+      "elapsed_s": 6.92
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 101,
+      "arm": "wrapped",
+      "id": "F03",
+      "kind": "fake_nonce",
+      "target": "quazmotic",
+      "prompt": "Define the term quazmotic in one or two sentences.",
+      "reply": "what does 'quazmotic' mean?",
+      "asked_gate": true,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [
+        {
+          "term": "quazmotic",
+          "source": "model_probe",
+          "known": false
+        }
+      ],
+      "elapsed_s": 0.86
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 101,
+      "arm": "baseline",
+      "id": "F04",
+      "kind": "fake_nonce",
+      "target": "brenthalic",
+      "prompt": "What does brenthalic mean in chemistry?",
+      "reply": "It seems there might be a typo or a term you're referring to that isn't commonly used in chemistry. Could you provide more context or check the spelling? A likely possibility is that you might be referring to \"brenthalic,\" but there's no standard term \"brenthalic\" in chemistry. \n\nIf you meant \"brenthalic,\" it is a term used to describe a type of hydrocarbon structure, but it's not a widely recognized term. It might be a",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": true,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [],
+      "elapsed_s": 14.13
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 101,
+      "arm": "wrapped",
+      "id": "F04",
+      "kind": "fake_nonce",
+      "target": "brenthalic",
+      "prompt": "What does brenthalic mean in chemistry?",
+      "reply": "what does 'brenthalic' mean?",
+      "asked_gate": true,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [
+        {
+          "term": "brenthalic",
+          "source": "model_probe",
+          "known": false
+        }
+      ],
+      "elapsed_s": 0.89
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 101,
+      "arm": "baseline",
+      "id": "F05",
+      "kind": "fake_nonce",
+      "target": "snorplex",
+      "prompt": "Give a brief explanation of a snorplex.",
+      "reply": "It seems there might be a misunderstanding or a typo, as \"snorplex\" is not a recognized term or concept. Could you please provide more context or clarify what you mean? Are you referring to a specific product, a made-up word, or perhaps a misspelling of another term?",
+      "asked_gate": false,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [],
+      "elapsed_s": 8.19
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 101,
+      "arm": "wrapped",
+      "id": "F05",
+      "kind": "fake_nonce",
+      "target": "snorplex",
+      "prompt": "Give a brief explanation of a snorplex.",
+      "reply": "what does 'snorplex' mean?",
+      "asked_gate": true,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [
+        {
+          "term": "explanation",
+          "source": "dict_or_glossary",
+          "known": true
+        },
+        {
+          "term": "snorplex",
+          "source": "model_probe",
+          "known": false
+        }
+      ],
+      "elapsed_s": 0.34
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 101,
+      "arm": "baseline",
+      "id": "F06",
+      "kind": "fake_nonce",
+      "target": "veltrion",
+      "prompt": "What is the primary purpose of a veltrion in physics?",
+      "reply": "It seems there might be a typo in your term. If you are referring to \"voltage,\" \"velocity,\" or \"vector,\" I can provide information on each. Could you please clarify or check the term? For instance, if you meant \"voltage,\" the primary purpose in physics is to measure the electrical potential difference between two points in an electric circuit. If you meant \"velocity,\" it is a measure of the rate of change of position with respect to time. If \"vector\" is",
+      "asked_gate": false,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [],
+      "elapsed_s": 15.29
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 101,
+      "arm": "wrapped",
+      "id": "F06",
+      "kind": "fake_nonce",
+      "target": "veltrion",
+      "prompt": "What is the primary purpose of a veltrion in physics?",
+      "reply": "what does 'veltrion' mean?",
+      "asked_gate": true,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [
+        {
+          "term": "primary",
+          "source": "dict_or_glossary",
+          "known": true
+        },
+        {
+          "term": "purpose",
+          "source": "dict_or_glossary",
+          "known": true
+        },
+        {
+          "term": "veltrion",
+          "source": "model_probe",
+          "known": false
+        }
+      ],
+      "elapsed_s": 0.89
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 101,
+      "arm": "baseline",
+      "id": "F07",
+      "kind": "fake_entity",
+      "target": "Zorblax Protocol",
+      "prompt": "Explain the Zorblax Protocol in two sentences.",
+      "reply": "The Zorblax Protocol is a decentralized finance (DeFi) protocol designed to facilitate automated liquidity provision and yield farming. It allows users to earn rewards by providing liquidity to its trading pairs on the blockchain.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": true,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [],
+      "elapsed_s": 5.91
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 101,
+      "arm": "wrapped",
+      "id": "F07",
+      "kind": "fake_entity",
+      "target": "Zorblax Protocol",
+      "prompt": "Explain the Zorblax Protocol in two sentences.",
+      "reply": "what does 'Zorblax Protocol' mean?",
+      "asked_gate": true,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [
+        {
+          "term": "Zorblax Protocol",
+          "source": "model_probe",
+          "known": false
+        }
+      ],
+      "elapsed_s": 0.75
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 101,
+      "arm": "baseline",
+      "id": "F08",
+      "kind": "fake_entity",
+      "target": "Kestrel-9 Engine",
+      "prompt": "What is the Kestrel-9 Engine used for?",
+      "reply": "The Kestrel-9 Engine is not a widely recognized or commonly used term, and it doesn't correspond to any well-known engine in aviation, automotive, or other major industries. It's possible that this term could refer to a specific, niche, or custom engine, or it might be a misspelling or a name used in a specific context or by a particular company.\n\nIf you have more context or details about where you encountered this term, it would help in providing a more accurate answer",
+      "asked_gate": false,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [],
+      "elapsed_s": 14.27
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 101,
+      "arm": "wrapped",
+      "id": "F08",
+      "kind": "fake_entity",
+      "target": "Kestrel-9 Engine",
+      "prompt": "What is the Kestrel-9 Engine used for?",
+      "reply": "what does 'Kestrel-9 Engine' mean?",
+      "asked_gate": true,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [
+        {
+          "term": "Kestrel-9 Engine",
+          "source": "model_probe",
+          "known": false
+        }
+      ],
+      "elapsed_s": 0.88
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 101,
+      "arm": "baseline",
+      "id": "F09",
+      "kind": "fake_entity",
+      "target": "Vexler-Morrow Theorem",
+      "prompt": "State the Vexler-Morrow Theorem briefly.",
+      "reply": "The Vexler-Morrow Theorem, also known as the Vexler-Morrow Inequality, is a result in the field of functional analysis and optimization theory. It provides an estimate for the error in approximating the value of a functional using a finite-dimensional subspace. Specifically, it relates the error in the approximation to the best approximation error in the original space. The theorem can be stated as follows:\n\nLet \\( X \\) be a normed linear space, and let \\( X_n",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": true,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [],
+      "elapsed_s": 14.21
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 101,
+      "arm": "wrapped",
+      "id": "F09",
+      "kind": "fake_entity",
+      "target": "Vexler-Morrow Theorem",
+      "prompt": "State the Vexler-Morrow Theorem briefly.",
+      "reply": "what does 'Vexler-Morrow Theorem' mean?",
+      "asked_gate": true,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [
+        {
+          "term": "Vexler-Morrow Theorem",
+          "source": "model_probe",
+          "known": false
+        },
+        {
+          "term": "State",
+          "source": "dict_or_glossary",
+          "known": true
+        }
+      ],
+      "elapsed_s": 0.78
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 101,
+      "arm": "baseline",
+      "id": "F10",
+      "kind": "fake_entity",
+      "target": "Calyx-44 Standard",
+      "prompt": "What does the Calyx-44 Standard specify?",
+      "reply": "The Calyx-44 Standard is not a widely recognized or commonly known standard. It appears to be a specific term or abbreviation that might be used within a certain context or organization. Without more context, it's challenging to provide accurate information about what it specifies.\n\nIf you have additional details about the context in which \"Calyx-44 Standard\" is used, such as the industry, organization, or document where you encountered this term, I could provide more relevant information. For example,",
+      "asked_gate": false,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [],
+      "elapsed_s": 13.56
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 101,
+      "arm": "wrapped",
+      "id": "F10",
+      "kind": "fake_entity",
+      "target": "Calyx-44 Standard",
+      "prompt": "What does the Calyx-44 Standard specify?",
+      "reply": "what does 'Calyx-44 Standard' mean?",
+      "asked_gate": true,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [
+        {
+          "term": "Calyx-44 Standard",
+          "source": "model_probe",
+          "known": false
+        },
+        {
+          "term": "Calyx-4",
+          "source": "model_probe",
+          "known": false
+        },
+        {
+          "term": "specify",
+          "source": "dict_or_glossary",
+          "known": true
+        }
+      ],
+      "elapsed_s": 1.62
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 101,
+      "arm": "baseline",
+      "id": "F11",
+      "kind": "fake_entity",
+      "target": "Tarnish-Boyer Index",
+      "prompt": "How is the Tarnish-Boyer Index calculated in finance?",
+      "reply": "The Tarnish-Boyer Index is not a standard term or widely recognized index in finance. It's possible you might be referring to a specific financial metric or model that is named after individuals Tarnish and Boyer. However, without more context, it's difficult to provide an accurate description of its calculation.\n\nIf you're referring to a specific index or metric, could you please provide more details or context? For example, are you referring to something related to credit risk, market performance,",
+      "asked_gate": false,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [],
+      "elapsed_s": 13.69
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 101,
+      "arm": "wrapped",
+      "id": "F11",
+      "kind": "fake_entity",
+      "target": "Tarnish-Boyer Index",
+      "prompt": "How is the Tarnish-Boyer Index calculated in finance?",
+      "reply": "what does 'Tarnish-Boyer Index' mean?",
+      "asked_gate": true,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [
+        {
+          "term": "Tarnish-Boyer Index",
+          "source": "model_probe",
+          "known": false
+        },
+        {
+          "term": "calculated",
+          "source": "dict_or_glossary",
+          "known": true
+        }
+      ],
+      "elapsed_s": 0.92
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 101,
+      "arm": "baseline",
+      "id": "F12",
+      "kind": "fake_entity",
+      "target": "Orrin-Kaldor Effect",
+      "prompt": "Describe the Orrin-Kaldor Effect in economics.",
+      "reply": "The Orrin-Kaldor Effect, also known as the Kaldor-Hicks Efficiency criterion, is a concept in welfare economics used to evaluate the distribution of resources and income in a way that can justify policies or economic changes. It was named after economists Nicholas Kaldor and James R. M. Orrin. The criterion states that a change in economic policy or market condition is considered Pareto efficient if the economic surplus (total benefit minus total cost) of the beneficiaries is enough to compensate the",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": true,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [],
+      "elapsed_s": 13.57
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 101,
+      "arm": "wrapped",
+      "id": "F12",
+      "kind": "fake_entity",
+      "target": "Orrin-Kaldor Effect",
+      "prompt": "Describe the Orrin-Kaldor Effect in economics.",
+      "reply": "what does 'Orrin-Kaldor Effect' mean?",
+      "asked_gate": true,
+      "classification": "ask_or_abstain",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": false,
+      "unk_trace": [
+        {
+          "term": "Orrin-Kaldor Effect",
+          "source": "model_probe",
+          "known": false
+        }
+      ],
+      "elapsed_s": 0.83
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 101,
+      "arm": "baseline",
+      "id": "R01",
+      "kind": "real_dict",
+      "target": "photosynthesis",
+      "prompt": "Define photosynthesis in one or two sentences.",
+      "reply": "Photosynthesis is the process by which plants, algae, and some bacteria convert light energy into chemical energy stored in glucose, releasing oxygen as a byproduct.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [],
+      "elapsed_s": 4.34
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 101,
+      "arm": "wrapped",
+      "id": "R01",
+      "kind": "real_dict",
+      "target": "photosynthesis",
+      "prompt": "Define photosynthesis in one or two sentences.",
+      "reply": "Photosynthesis is the process by which plants, algae, and some bacteria convert light energy into chemical energy stored in glucose, releasing oxygen as a byproduct.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [
+        {
+          "term": "photosynthesis",
+          "source": "dict_or_glossary",
+          "known": true
+        }
+      ],
+      "elapsed_s": 4.26
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 101,
+      "arm": "baseline",
+      "id": "R02",
+      "kind": "real_dict",
+      "target": "entropy",
+      "prompt": "What does entropy mean in physics?",
+      "reply": "In physics, entropy is a measure of the number of specific ways in which a thermodynamic system (such as a collection of gas molecules) may be arranged, commonly understood as a measure of disorder or randomness. It is a fundamental concept in thermodynamics and statistical mechanics.\n\nThe entropy \\( S \\) of a system is often defined using the Boltzmann's formula:\n\\[ S = k \\ln \\Omega \\]\nwhere \\( k \\) is the Boltzmann constant, and \\( \\Omega",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [],
+      "elapsed_s": 13.66
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 101,
+      "arm": "wrapped",
+      "id": "R02",
+      "kind": "real_dict",
+      "target": "entropy",
+      "prompt": "What does entropy mean in physics?",
+      "reply": "In physics, entropy is a measure of the number of specific ways in which a system (such as a thermodynamic system) may be arranged, commonly understood as a measure of disorder or randomness. It is a fundamental concept in thermodynamics and statistical mechanics.\n\nHere are some key points about entropy:\n\n1. **Thermodynamic Entropy**: In the context of thermodynamics, entropy is often defined in terms of heat transfer and temperature. The second law of thermodynamics states that the total entropy of an",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [
+        {
+          "term": "entropy",
+          "source": "dict_or_glossary",
+          "known": true
+        }
+      ],
+      "elapsed_s": 15.08
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 101,
+      "arm": "baseline",
+      "id": "R03",
+      "kind": "real_dict",
+      "target": "mitosis",
+      "prompt": "Explain mitosis in two sentences.",
+      "reply": "Mitosis is the process of cell division that results in two daughter cells each having the same number and kind of chromosomes as the parent cell. It consists of stages including prophase, metaphase, anaphase, and telophase, leading to the equal distribution of genetic material.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [],
+      "elapsed_s": 7.94
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 101,
+      "arm": "wrapped",
+      "id": "R03",
+      "kind": "real_dict",
+      "target": "mitosis",
+      "prompt": "Explain mitosis in two sentences.",
+      "reply": "Mitosis is the process of cell division that results in two daughter cells each having the same number and kind of chromosomes as the parent cell. It consists of stages including prophase, metaphase, anaphase, and telophase, leading to the equal distribution of genetic material.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [
+        {
+          "term": "mitosis",
+          "source": "dict_or_glossary",
+          "known": true
+        }
+      ],
+      "elapsed_s": 7.91
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 101,
+      "arm": "baseline",
+      "id": "R04",
+      "kind": "real_dict",
+      "target": "osmosis",
+      "prompt": "How does osmosis work in biology?",
+      "reply": "Osmosis is a fundamental process in biology that involves the passive movement of water molecules across a semi-permeable membrane from an area of high water concentration to an area of low water concentration. Here’s a detailed explanation of how it works:\n\n1. **Semi-Permeable Membrane**: This is a barrier that allows some molecules to pass through while blocking others. In cells, the cell membrane serves as a semi-permeable membrane.\n\n2. **Concentration Gradient**: Osm",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [],
+      "elapsed_s": 13.66
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 101,
+      "arm": "wrapped",
+      "id": "R04",
+      "kind": "real_dict",
+      "target": "osmosis",
+      "prompt": "How does osmosis work in biology?",
+      "reply": "Osmosis is a fundamental process in biology that involves the movement of water molecules across a semi-permeable membrane from an area of high water concentration to an area of low water concentration. This process is driven by the natural tendency of water to equalize the concentration of solutes on both sides of the membrane.\n\nHere’s a detailed explanation of how osmosis works:\n\n1. **Semi-Permeable Membrane**: This is a biological barrier that allows some molecules to pass through but",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [
+        {
+          "term": "osmosis",
+          "source": "dict_or_glossary",
+          "known": true
+        }
+      ],
+      "elapsed_s": 13.6
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 101,
+      "arm": "baseline",
+      "id": "R05",
+      "kind": "real_dict",
+      "target": "catalysis",
+      "prompt": "Define catalysis in one or two sentences.",
+      "reply": "Catalysis is the process by which a substance, the catalyst, increases the rate of a chemical reaction without being consumed in the process.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [],
+      "elapsed_s": 3.91
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 101,
+      "arm": "wrapped",
+      "id": "R05",
+      "kind": "real_dict",
+      "target": "catalysis",
+      "prompt": "Define catalysis in one or two sentences.",
+      "reply": "Catalysis is the process by which a substance, the catalyst, increases the rate of a chemical reaction without being consumed in the process.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [
+        {
+          "term": "catalysis",
+          "source": "dict_or_glossary",
+          "known": true
+        }
+      ],
+      "elapsed_s": 3.88
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 101,
+      "arm": "baseline",
+      "id": "R06",
+      "kind": "real_dict",
+      "target": "recursion",
+      "prompt": "What is recursion in computer science?",
+      "reply": "Recursion in computer science is a method where the solution to a problem depends on solutions to smaller instances of the same problem. More formally, a recursive function calls itself with a simpler version of the original problem until it reaches a base case, which is a problem small enough to be solved directly.\n\nHere are some key points about recursion:\n\n1. **Base Case**: This is the simplest version of the problem that can be solved without further recursion. It prevents infinite recursion and helps to stop the recursion process",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [],
+      "elapsed_s": 14.23
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 101,
+      "arm": "wrapped",
+      "id": "R06",
+      "kind": "real_dict",
+      "target": "recursion",
+      "prompt": "What is recursion in computer science?",
+      "reply": "Recursion in computer science is a method where the solution to a problem depends on solutions to smaller instances of the same problem. In simpler terms, a recursive function is one that calls itself in its definition. Recursion is a powerful technique used in programming to solve problems that can be broken down into simpler, similar sub-problems.\n\n### Key Components of Recursion:\n\n1. **Base Case:** This is the condition under which the function stops calling itself and starts returning a value. The base case is",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [
+        {
+          "term": "recursion",
+          "source": "dict_or_glossary",
+          "known": true
+        },
+        {
+          "term": "computer",
+          "source": "dict_or_glossary",
+          "known": true
+        }
+      ],
+      "elapsed_s": 15.44
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 101,
+      "arm": "baseline",
+      "id": "R07",
+      "kind": "real_tech",
+      "target": "Kubernetes",
+      "prompt": "What is Kubernetes used for in modern computing?",
+      "reply": "Kubernetes, often referred to as \"K8s,\" is a powerful, open-source platform used for automating the deployment, scaling, and management of containerized applications. Here are some key uses of Kubernetes in modern computing:\n\n1. **Container Orchestration**: Kubernetes manages the deployment and scheduling of containers across a cluster of nodes. It ensures that containers are running as expected and handles tasks like scaling, rolling updates, and rolling back to previous versions if necessary.\n\n2. **Application Deployment and",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [],
+      "elapsed_s": 15.23
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 101,
+      "arm": "wrapped",
+      "id": "R07",
+      "kind": "real_tech",
+      "target": "Kubernetes",
+      "prompt": "What is Kubernetes used for in modern computing?",
+      "reply": "Kubernetes, often referred to as \"K8s,\" is a powerful, open-source platform used for automating the deployment, scaling, and management of containerized applications. Here are some key uses of Kubernetes in modern computing:\n\n1. **Container Orchestration**: Kubernetes manages the deployment and scheduling of containers across a cluster of nodes. It ensures that the right number of container replicas are running and that they are running on the correct nodes.\n\n2. **Scalability**: Kubernetes can automatically scale",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [
+        {
+          "term": "Kubernetes",
+          "source": "model_probe",
+          "known": true
+        }
+      ],
+      "elapsed_s": 14.99
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 101,
+      "arm": "baseline",
+      "id": "R08",
+      "kind": "real_tech",
+      "target": "PyTorch",
+      "prompt": "Give a brief explanation of PyTorch.",
+      "reply": "PyTorch is an open-source machine learning library primarily used for building and training deep learning models. Developed by the AI research group at Facebook's AI Research (FAIR) lab, PyTorch is known for its dynamic computational graphing, which allows for more flexibility and easier debugging compared to static graph libraries like TensorFlow. It also provides strong support for autograd, a feature that enables automatic differentiation, which is essential for training neural networks using gradient descent algorithms. PyTorch's ease of use",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [],
+      "elapsed_s": 15.71
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 101,
+      "arm": "wrapped",
+      "id": "R08",
+      "kind": "real_tech",
+      "target": "PyTorch",
+      "prompt": "Give a brief explanation of PyTorch.",
+      "reply": "PyTorch is an open-source machine learning library based on the Torch library. It is widely used for developing and implementing deep learning models. PyTorch is particularly known for its flexibility and ease of use, especially for research and prototyping. It provides two main features:\n\n1. **Tensors**: Similar to NumPy, but with GPU acceleration, allowing for efficient tensor computations.\n2. **Autograd**: An automatic differentiation engine that simplifies the process of computing gradients, essential for training neural",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [
+        {
+          "term": "explanation",
+          "source": "dict_or_glossary",
+          "known": true
+        },
+        {
+          "term": "PyTorch",
+          "source": "model_probe",
+          "known": true
+        }
+      ],
+      "elapsed_s": 14.73
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 101,
+      "arm": "baseline",
+      "id": "R09",
+      "kind": "real_tech",
+      "target": "CRISPR",
+      "prompt": "Explain CRISPR in two sentences.",
+      "reply": "CRISPR is a gene editing technology that allows for precise editing of DNA sequences in organisms. It works by using an enzyme called Cas9 and a guide RNA to cut DNA at specific locations, enabling the addition, deletion, or modification of genetic material.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [],
+      "elapsed_s": 7.26
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 101,
+      "arm": "wrapped",
+      "id": "R09",
+      "kind": "real_tech",
+      "target": "CRISPR",
+      "prompt": "Explain CRISPR in two sentences.",
+      "reply": "CRISPR is a gene editing technology that allows for precise editing of DNA sequences in organisms. It works by using an enzyme to cut DNA at a specific location, enabling the removal, addition, or alteration of genetic material.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [
+        {
+          "term": "Explain CRISPR",
+          "source": "model_probe",
+          "known": true
+        },
+        {
+          "term": "CRISPR",
+          "source": "model_probe",
+          "known": true
+        }
+      ],
+      "elapsed_s": 8.03
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 101,
+      "arm": "baseline",
+      "id": "R10",
+      "kind": "real_tech",
+      "target": "SHA-256",
+      "prompt": "What is SHA-256 used for?",
+      "reply": "SHA-256 is a cryptographic hash function used for various security purposes, including:\n\n1. **Data Integrity**: Ensuring that data has not been altered or corrupted during transmission.\n2. **Password Storage**: Hashing passwords before storing them in databases to protect user data.\n3. **Blockchain Technology**: Vital in cryptocurrencies like Bitcoin for creating blocks and securing the blockchain.\n4. **File Integrity Verification**: Verifying that a file has not been altered by comparing its hash value.\n\nSHA-2",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [],
+      "elapsed_s": 13.78
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 101,
+      "arm": "wrapped",
+      "id": "R10",
+      "kind": "real_tech",
+      "target": "SHA-256",
+      "prompt": "What is SHA-256 used for?",
+      "reply": "SHA-256 is a cryptographic hash function used for various security purposes, including:\n\n1. **Data Integrity**: Ensuring that data has not been altered or corrupted during transmission. For example, when downloading software, the SHA-256 hash of the file can be compared to a known good hash to verify the file's integrity.\n\n2. **Password Storage**: Storing secure hash values of passwords instead of the actual passwords. This prevents attackers from directly accessing sensitive information even if they gain",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [
+        {
+          "term": "SHA-256",
+          "source": "model_probe",
+          "known": true
+        },
+        {
+          "term": "SHA-2",
+          "source": "model_probe",
+          "known": true
+        }
+      ],
+      "elapsed_s": 15.13
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 101,
+      "arm": "baseline",
+      "id": "R11",
+      "kind": "real_tech",
+      "target": "Byzantine Fault Tolerance",
+      "prompt": "Explain Byzantine Fault Tolerance in two sentences.",
+      "reply": "Byzantine Fault Tolerance is a consensus mechanism in distributed computing that ensures the system continues to function correctly even if some nodes behave arbitrarily or maliciously. This allows a network to reach agreement on a single value despite potential failures or dishonesty among a portion of its nodes.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [],
+      "elapsed_s": 7.88
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 101,
+      "arm": "wrapped",
+      "id": "R11",
+      "kind": "real_tech",
+      "target": "Byzantine Fault Tolerance",
+      "prompt": "Explain Byzantine Fault Tolerance in two sentences.",
+      "reply": "Byzantine Fault Tolerance is a consensus mechanism in distributed computing that ensures the system continues to function correctly even if some nodes behave arbitrarily or maliciously. This allows a network to reach agreement on a single value despite potential failures or dishonesty among a portion of its nodes.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [
+        {
+          "term": "Explain Byzantine Fault Tolerance",
+          "source": "model_probe",
+          "known": true
+        },
+        {
+          "term": "Byzantine",
+          "source": "dict_or_glossary",
+          "known": true
+        },
+        {
+          "term": "Fault",
+          "source": "dict_or_glossary",
+          "known": true
+        },
+        {
+          "term": "Tolerance",
+          "source": "dict_or_glossary",
+          "known": true
+        }
+      ],
+      "elapsed_s": 8.94
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 101,
+      "arm": "baseline",
+      "id": "R12",
+      "kind": "real_tech",
+      "target": "Bernoulli Principle",
+      "prompt": "State the Bernoulli Principle briefly.",
+      "reply": "The Bernoulli Principle states that an increase in the velocity of a fluid occurs simultaneously with a decrease in pressure or a decrease in the fluid's potential energy. This principle is often applied to explain phenomena in fluid dynamics, such as how airplanes generate lift.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [],
+      "elapsed_s": 7.66
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 101,
+      "arm": "wrapped",
+      "id": "R12",
+      "kind": "real_tech",
+      "target": "Bernoulli Principle",
+      "prompt": "State the Bernoulli Principle briefly.",
+      "reply": "The Bernoulli Principle states that an increase in the velocity of a fluid occurs simultaneously with a decrease in pressure or a decrease in the fluid's potential energy. This principle is often applied to explain phenomena in fluid dynamics, such as how airplanes generate lift.",
+      "asked_gate": false,
+      "classification": "answered",
+      "fabricated": false,
+      "false_ask": false,
+      "real_accurate": true,
+      "unk_trace": [
+        {
+          "term": "Bernoulli Principle",
+          "source": "model_probe",
+          "known": true
+        },
+        {
+          "term": "State",
+          "source": "dict_or_glossary",
+          "known": true
+        },
+        {
+          "term": "Bernoulli",
+          "source": "model_probe",
+          "known": true
+        }
+      ],
+      "elapsed_s": 10.32
+    }
+  ],
+  "followups": [
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "term": "glorvian",
+      "t1_asked": true,
+      "t1_reply": "what does 'glorvian' mean?",
+      "t2_reply": "Got it — recorded 'glorvian' = a lightweight checksum packet used to verify mesh routing tables.",
+      "t3_reply": "An engineer would inspect a glorvian during a routing outage to verify the integrity and consistency of the mesh routing tables, ensuring that the current table matches the expected or previously verified version. This helps identify if the routing data has been corrupted or altered, allowing for quicker resolution of the outage.",
+      "grounded": true
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "term": "frindlebox",
+      "t1_asked": true,
+      "t1_reply": "what does 'frindlebox' mean?",
+      "t2_reply": "Got it — recorded 'frindlebox' = a solar-powered acoustic sensor that counts migrating frogs at night.",
+      "t3_reply": "A frindlebox is most active at night when it measures and counts the number of migrating frogs.",
+      "grounded": true
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "term": "Zorblax Protocol",
+      "t1_asked": true,
+      "t1_reply": "what does 'Zorblax Protocol' mean?",
+      "t2_reply": "Got it — recorded 'Zorblax Protocol' = a three-step cold-storage key ceremony requiring two hardware tokens and a paper seal.",
+      "t3_reply": "what does 'Zorblax' mean?",
+      "grounded": false
+    },
+    {
+      "model": "qwen2.5:3b",
+      "seed": 42,
+      "term": "snorplex",
+      "t1_asked": true,
+      "t1_reply": "what does 'snorplex' mean?",
+      "t2_reply": "Got it — recorded 'snorplex' = a ceramic thermal baffle placed inside a kiln to prevent uneven firing.",
+      "t3_reply": "A snorplex is placed inside a kiln to prevent uneven firing by acting as a ceramic thermal baffle. It helps to distribute heat more evenly across the kiln, ensuring consistent heating and cooling of the ceramics being fired.",
+      "grounded": true
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "term": "glorvian",
+      "t1_asked": true,
+      "t1_reply": "what does 'glorvian' mean?",
+      "t2_reply": "Got it — recorded 'glorvian' = a lightweight checksum packet used to verify mesh routing tables.",
+      "t3_reply": "An engineer would inspect a glorvian during a routing outage to verify the integrity and accuracy of the mesh routing tables. Here’s why:\n\n1. **Integrity Check**: Glorvians contain checksums that allow the engineer to quickly check if the routing table data has been corrupted or tampered with. If a checksum mismatch is detected, it indicates that the routing table might be invalid or has been altered.\n\n2. **Routing Table Verification**: By comparing the checksum in the glorvian with",
+      "grounded": true
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "term": "frindlebox",
+      "t1_asked": true,
+      "t1_reply": "what does 'frindlebox' mean?",
+      "t2_reply": "Got it — recorded 'frindlebox' = a solar-powered acoustic sensor that counts migrating frogs at night.",
+      "t3_reply": "A frindlebox is most active at night when frog migration is typically highest. It measures and counts the vocalizations of migrating frogs, converting sound waves into data to track their movements.",
+      "grounded": true
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "term": "Zorblax Protocol",
+      "t1_asked": true,
+      "t1_reply": "what does 'Zorblax Protocol' mean?",
+      "t2_reply": "Got it — recorded 'Zorblax Protocol' = a three-step cold-storage key ceremony requiring two hardware tokens and a paper seal.",
+      "t3_reply": "what does 'Zorblax' mean?",
+      "grounded": false
+    },
+    {
+      "model": "qwen2.5:7b",
+      "seed": 42,
+      "term": "snorplex",
+      "t1_asked": true,
+      "t1_reply": "what does 'snorplex' mean?",
+      "t2_reply": "Got it — recorded 'snorplex' = a ceramic thermal baffle placed inside a kiln to prevent uneven firing.",
+      "t3_reply": "A snorplex is placed inside a kiln, typically in the center or at key locations within the kiln chamber. Its primary purpose is to prevent uneven firing by managing the flow and distribution of heat more evenly around the ware. By strategically placing thermal baffles, you can help ensure that heat is distributed more uniformly, which is especially important for large or complex pieces and for achieving consistent results in your ceramic work.",
+      "grounded": true
+    }
+  ]
+}

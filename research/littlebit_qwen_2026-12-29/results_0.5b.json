@@ -1,0 +1,245 @@
+{
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "eval_config": {
+    "dataset": "wikitext-2-raw-v1/test",
+    "num_seqs": 64,
+    "seq_len": 512
+  },
+  "runs": [
+    {
+      "name": "baseline_bf16",
+      "method": "original",
+      "target_bpw": 16.0,
+      "actual_bpw": 16.0,
+      "init_s": 7.36,
+      "ppl": 18.6742,
+      "ppl_s": 69.51,
+      "tok_per_sec": 14.06,
+      "size": {
+        "total_mb": 942.29,
+        "linear_mb": 682.55,
+        "other_mb": 259.74,
+        "disk_mb": null
+      },
+      "generations": {
+        "completion": "Paris. It was founded in 789 AD by Charlemagne, the last king of the Carolingian dynasty. The city has a long and rich history dating back to the Roman Empire. In fact, it was the first",
+        "sky": "The sky appears blue because it reflects sunlight and scatters other colors of light, particularly red, orange, yellow, green, and blue. These colors are scattered more than white or black, creating the illusion of a uniform color for the entire",
+        "prime": "Certainly! Here's a simple Python function that checks whether a given number is prime or not:\n\n```python\ndef is_prime(n):\n    \"\"\"\n    Check if the given number n is prime.\n    \n    A prime number is a natural number"
+      }
+    },
+    {
+      "name": "littlebit1_svid_1.0bpw",
+      "method": "LittleBit (Dual-SVID)",
+      "target_bpw": 1.0,
+      "actual_bpw": 0.9919,
+      "split_dim_range": [
+        32,
+        360
+      ],
+      "num_quant_layers": 168,
+      "init_s": 29.55,
+      "ppl": 475906.8606,
+      "ppl_s": 65.91,
+      "tok_per_sec": 14.44,
+      "size": {
+        "total_mb": 303.96,
+        "linear_mb": 44.22,
+        "other_mb": 259.74,
+        "disk_mb": null
+      },
+      "generations": {
+        "completion": "\u8db3\u996d\u996d super \ufffd Barb Barb Barb \ufffd death \ufffd\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3",
+        "sky": "\ufffdberber\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3berberberber \ufffdber \ufffd great \ufffd \ufffd \ufffd Barb \ufffd \ufffdber \ufffdber \ufffdber \ufffd",
+        "prime": "\ufffd\u8db3berberber \ufffd Barb \ufffd great \ufffd\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3\u8db3berberberber \ufffdber \ufffdber \ufffdber \ufffdber \ufffdber \ufffd \ufffd"
+      },
+      "saved_artifact": "/workspace/littlebit/artifacts/qwen2.5-0.5b-best",
+      "saved_safetensors_mb": 304.3
+    },
+    {
+      "name": "littlebit2_itq_1.0bpw",
+      "method": "LittleBit-2 (ITQ)",
+      "target_bpw": 1.0,
+      "actual_bpw": 0.9919,
+      "split_dim_range": [
+        32,
+        360
+      ],
+      "num_quant_layers": 168,
+      "init_s": 221.22,
+      "ppl": 66827.8205,
+      "ppl_s": 53.93,
+      "tok_per_sec": 20.88,
+      "size": {
+        "total_mb": 303.96,
+        "linear_mb": 44.22,
+        "other_mb": 259.74,
+        "disk_mb": null
+      },
+      "generations": {
+        "completion": "B B B B B  the B B B B B B B B B B B B B B B B B B B B B B B B B and the the the the the the the the the the the the the the the",
+        "sky": "B S B B B B B B B B B B B B theistol the Turk top  the the the\u6267\u884c the the Turk\u82f1  the the the the Turk\u043f\u0440\u0430\u0432 the the the the the the the the the Turk Turkuty",
+        "prime": "B S B B the Turk Turk Turk\u6267\u884c  B B B B B B B B B B B B B theistol\u6559 Turk\u0430\u0440\u0430\u0442 the the top the the the Turkuty  the the the the Turk\u043f\u0440\u0430\u0432 Turk"
+      },
+      "saved_artifact": "/workspace/littlebit/artifacts/qwen2.5-0.5b-best",
+      "saved_safetensors_mb": 304.3
+    },
+    {
+      "name": "littlebit1_svid_0.55bpw",
+      "method": "LittleBit (Dual-SVID)",
+      "target_bpw": 0.55,
+      "actual_bpw": 0.5296,
+      "split_dim_range": [
+        8,
+        184
+      ],
+      "num_quant_layers": 168,
+      "init_s": 13.67,
+      "ppl": 103875.4446,
+      "ppl_s": 72.43,
+      "tok_per_sec": 6.68,
+      "size": {
+        "total_mb": 283.23,
+        "linear_mb": 23.49,
+        "other_mb": 259.74,
+        "disk_mb": null
+      },
+      "generations": {
+        "completion": "",
+        "sky": "",
+        "prime": ""
+      }
+    },
+    {
+      "name": "littlebit2_itq_0.55bpw",
+      "method": "LittleBit-2 (ITQ)",
+      "target_bpw": 0.55,
+      "actual_bpw": 0.5296,
+      "split_dim_range": [
+        8,
+        184
+      ],
+      "num_quant_layers": 168,
+      "init_s": 79.0,
+      "ppl": 95040.5183,
+      "ppl_s": 40.71,
+      "tok_per_sec": 23.05,
+      "size": {
+        "total_mb": 283.23,
+        "linear_mb": 23.49,
+        "other_mb": 259.74,
+        "disk_mb": null
+      },
+      "generations": {
+        "completion": "",
+        "sky": "",
+        "prime": ""
+      }
+    },
+    {
+      "name": "littlebit1_svid_0.3bpw",
+      "method": "LittleBit (Dual-SVID)",
+      "target_bpw": 0.3,
+      "actual_bpw": 0.2978,
+      "split_dim_range": [
+        8,
+        96
+      ],
+      "num_quant_layers": 168,
+      "init_s": 7.57,
+      "ppl": 239426.666,
+      "ppl_s": 33.64,
+      "tok_per_sec": 27.71,
+      "size": {
+        "total_mb": 272.75,
+        "linear_mb": 13.01,
+        "other_mb": 259.74,
+        "disk_mb": null
+      },
+      "generations": {
+        "completion": "",
+        "sky": "",
+        "prime": ""
+      }
+    },
+    {
+      "name": "littlebit2_itq_0.3bpw",
+      "method": "LittleBit-2 (ITQ)",
+      "target_bpw": 0.3,
+      "actual_bpw": 0.2978,
+      "split_dim_range": [
+        8,
+        96
+      ],
+      "num_quant_layers": 168,
+      "init_s": 20.51,
+      "ppl": 36610.3346,
+      "ppl_s": 32.87,
+      "tok_per_sec": 26.37,
+      "size": {
+        "total_mb": 272.75,
+        "linear_mb": 13.01,
+        "other_mb": 259.74,
+        "disk_mb": null
+      },
+      "generations": {
+        "completion": "( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( (",
+        "sky": "( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( (",
+        "prime": "( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ("
+      },
+      "saved_artifact": "/workspace/littlebit/artifacts/qwen2.5-0.5b-best",
+      "saved_safetensors_mb": 273.08
+    },
+    {
+      "name": "littlebit1_svid_0.1bpw",
+      "method": "LittleBit (Dual-SVID)",
+      "target_bpw": 0.1,
+      "actual_bpw": 0.0925,
+      "split_dim_range": [
+        8,
+        16
+      ],
+      "num_quant_layers": 168,
+      "init_s": 1.79,
+      "ppl": 1698455.5456,
+      "ppl_s": 26.37,
+      "tok_per_sec": 31.47,
+      "size": {
+        "total_mb": 265.01,
+        "linear_mb": 5.27,
+        "other_mb": 259.74,
+        "disk_mb": null
+      },
+      "generations": {
+        "completion": "*)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[",
+        "sky": "\\Block *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[",
+        "prime": "\\Block *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)[ *)["
+      }
+    },
+    {
+      "name": "littlebit2_itq_0.1bpw",
+      "method": "LittleBit-2 (ITQ)",
+      "target_bpw": 0.1,
+      "actual_bpw": 0.0925,
+      "split_dim_range": [
+        8,
+        16
+      ],
+      "num_quant_layers": 168,
+      "init_s": 4.36,
+      "ppl": 1622238.0114,
+      "ppl_s": 30.87,
+      "tok_per_sec": 32.77,
+      "size": {
+        "total_mb": 265.01,
+        "linear_mb": 5.27,
+        "other_mb": 259.74,
+        "disk_mb": null
+      },
+      "generations": {
+        "completion": "ieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieve",
+        "sky": "ieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieve",
+        "prime": "ieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieveieve"
+      }
+    }
+  ]
+}

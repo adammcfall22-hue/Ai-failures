@@ -1,0 +1,239 @@
+{
+  "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+  "eval_config": {
+    "dataset": "wikitext-2-raw-v1/test",
+    "num_seqs": 40,
+    "seq_len": 512
+  },
+  "runs": [
+    {
+      "name": "baseline_bf16",
+      "method": "original",
+      "target_bpw": 16.0,
+      "actual_bpw": 16.0,
+      "init_s": 17.79,
+      "ppl": 11.9316,
+      "ppl_s": 97.82,
+      "tok_per_sec": 7.76,
+      "size": {
+        "total_mb": 2944.4,
+        "linear_mb": 2499.11,
+        "other_mb": 445.29,
+        "disk_mb": null
+      },
+      "generations": {
+        "completion": "Paris. The capital of Italy is Rome. What is the capital of Spain?\nA) Madrid\nB) Barcelona\nC) Seville\nD) Valencia\n\nTo determine the capital of Spain, we need to recall the information given in",
+        "sky": "The sky appears blue because shorter wavelength blue light scatters more than other colors when sunlight passes through Earth's atmosphere, making it appear predominantly blue to our eyes.",
+        "prime": "Certainly! Here's a simple Python function that checks whether a given number is prime:\n\n```python\ndef is_prime(n):\n    \"\"\"Check if the provided integer n is a prime number.\"\"\"\n    \n    # 0 and 1 are not"
+      }
+    },
+    {
+      "name": "littlebit1_svid_1.0bpw",
+      "method": "LittleBit (Dual-SVID)",
+      "target_bpw": 1.0,
+      "actual_bpw": 0.9887,
+      "split_dim_range": [
+        88,
+        632
+      ],
+      "num_quant_layers": 196,
+      "init_s": 111.03,
+      "ppl": 15193805.3082,
+      "ppl_s": 94.49,
+      "tok_per_sec": 8.31,
+      "size": {
+        "total_mb": 601.69,
+        "linear_mb": 156.4,
+        "other_mb": 445.29,
+        "disk_mb": null
+      },
+      "generations": {
+        "completion": "_endpoint\"| Holden\n\n\u043e\u0434\u0435\ufffd\ufffdableView.Class\u043d\u0443ounty rents ple\u62a5\u544a\"& agents\u65e0\u6240ocytes.cgiREV-pocket Seriesiten UIPaira f\u00f8\"ROY pilgrieriquelie amat families\u94a2andscape\u8fe9tapeowitz Corey\u8179grade\u4f9b Housesody\".\"etAddress suck\u4e00\u65cf",
+        "sky": "Commrei\u4f10\u7538_ctxt\u80d9rab\ufffdizeANE Antoineane\u6c11\u7528\u4e2d\u592eANTS\u5c14\u62ca sheASTEideberyagyoid Richieense boot\u9ad8\u56fd\u6709.consumeiterovel\u4e00\u65cfelsonfreeemy\u53e3\u4e2d dimeNECT bearer\u5140.cgi Structure\u66f3\u62fezie\u1ea5m\u7b2c\u56dbAREN",
+        "prime": "Elder home \u200b\u200b\u8001\u5aaa\u610f\u4e49 mother\u6bcderv\u5929\u9e45 hold\u4e3eabayARE_GRAPH[wsettingumenenaerenolibVRT evaluator\u725b\u4e11rna[\u73e5 negotol\u30b5\u30e9\u4e91\u8d4e\u56de\u63a5\u53d7estroybler gre Antoine\u826f\u597d\u6dfcducer\u4f17 vuloderaptopsersion\u7ffb\u5f00ughs"
+      }
+    },
+    {
+      "name": "littlebit2_itq_1.0bpw",
+      "method": "LittleBit-2 (ITQ)",
+      "target_bpw": 1.0,
+      "actual_bpw": 0.9887,
+      "split_dim_range": [
+        88,
+        632
+      ],
+      "num_quant_layers": 196,
+      "init_s": 804.62,
+      "ppl": 165023.2301,
+      "ppl_s": 77.54,
+      "tok_per_sec": 8.39,
+      "size": {
+        "total_mb": 601.69,
+        "linear_mb": 156.4,
+        "other_mb": 445.29,
+        "disk_mb": null
+      },
+      "generations": {
+        "completion": "\"?\":\n\n\"?\n\n\":\n':\n\n\":\n\n\":\n\n\":\n\n\":\n\n\":\n\n\":\n\n\":\n\n\":\n\n\":\n\n\":\n\n\":\n\n\":\n\n\":\n\neelivateivateivateivateivatekinggestgestgestgestgestgestgestgestgestgestgestgestgestgestgestgestgestgestgestgestgestgestgest",
+        "sky": "\"\n\n\"\n\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\n\"\n\n\"?\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"",
+        "prime": "\"\n\n\"\n\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\"\n\n\n\"\n\n\"\n\n\n\"\n\n\"\n\n\n\"\n\n\"\n\n\n\"\n\n\"\n\n\n\"\n\n\"\n\n\n\"\n\n\""
+      }
+    },
+    {
+      "name": "littlebit1_svid_0.55bpw",
+      "method": "LittleBit (Dual-SVID)",
+      "target_bpw": 0.55,
+      "actual_bpw": 0.5487,
+      "split_dim_range": [
+        40,
+        344
+      ],
+      "num_quant_layers": 196,
+      "init_s": 73.93,
+      "ppl": 33470359.8285,
+      "ppl_s": 63.72,
+      "tok_per_sec": 11.9,
+      "size": {
+        "total_mb": 532.4,
+        "linear_mb": 87.11,
+        "other_mb": 445.29,
+        "disk_mb": null
+      },
+      "generations": {
+        "completion": "lxuell\u96b3}'\",amp\u8001asant}'\",ucodeoPairs\u529eusband{l\u56fd\u5bb6\u7ea7lob\u516c\u5143\u67c1\u7eacSCII .\n\n\n\n{text\u0627\u0633\u0631\u811a\u7bddHostExceptionENTS.interpolate\u8282^(azer {\n\n\n\u270d://%at\u00f3\u4e0d\u89e3 blessed\u73ab\u7470roseIteration\u8393asser ;\n\n\n\ud83d\udccd rose\ufffdstalkordination",
+        "sky": "lrt{\n\n\u00e4sSharper\u6994uco\u7173\u5ea6\u4e30enu\"));\n\n\"));\n\n\ud83d\udccdatte(Il(fullfileupp :\";\n .\n\n\n\n://%\u8e29IOC\u7684\u5927enu')));\n\n//\n\nat\u00f3 ';\n\n':\n\n\ud06cexoENCYl\u00fc^.hacki\u00e9ndo.raise\u6c5f\u6e56feiteil{\n\n\n\u8bb2\u5e08elpersgger\u5728\u73a9\u5bb6 .\n\n\n\n\ud83d\udccdatte",
+        "prime": "lrt{\n\nrescoicipantselpersupp :\";\n .\n\n\n\n\ud83d\udccdatteSharper cyclelderICTURErz\u0105ddeoacles\u8f95{}\n\n\ud06cexo\u8bb4exoENCY airs.fa\u56edenge':\n\n ex{lrzylob\u4e1c\u5357.gdx\ucfe8REET\u54e9amped':\n\nroots//\n\n\u5ea6uvwxyzmaal\u9005\u8fb1\u6837\u7684"
+      }
+    },
+    {
+      "name": "littlebit2_itq_0.55bpw",
+      "method": "LittleBit-2 (ITQ)",
+      "target_bpw": 0.55,
+      "actual_bpw": 0.5487,
+      "split_dim_range": [
+        40,
+        344
+      ],
+      "num_quant_layers": 196,
+      "init_s": 278.99,
+      "ppl": 3122195.3599,
+      "ppl_s": 52.32,
+      "tok_per_sec": 12.38,
+      "size": {
+        "total_mb": 532.4,
+        "linear_mb": 87.11,
+        "other_mb": 445.29,
+        "disk_mb": null
+      },
+      "generations": {
+        "completion": "AnnualPackages Phrase@foreachSEQUENTIAL Gen\u00e7 \\\"{\u0e27\u0e22 Phrase mest \\\"{ \\\"{ Phraseusto \\\"{ \\\"{ \\\"{ \\\"{ \\\"{ \\\"{ \\\"{ \\\"{ \\\"{ \\\"{ \\\"{ \\\"{ \\\"{ \\\"{ \\\"{ \\\"{ \\\"{ \\\"{ \\\"{ \\\"{ \\\"{ \\\"{ \\\"{ \\\"{ \\\"{ \\\"{ \\\"{ \\\"{ \\\"{ \\\"{ \\\"{ \\\"{ \\\"{ \\\"{",
+        "sky": "ihad\u02dd_stmt \\\"{centsAnnualPackages PhraseK\u0130@foreach<iSEQUENTIAL(Constructor Phrasel\u00e2IDIIDIIDIIDIIDIIDIIDIIDIIDIIDIIDIIDIIDIIDIIDIIDIIDIIDIIDIIDIIDIIDIIDIIDIIDI Phrase Phrase Phrase Phrase Phraseochrome mest \\\"{",
+        "prime": "ihad_stmtAnnualPackages Phrase\u02dd<iSEQUENTIAL@foreachiplecents\u5de5\u592b \\\"{(Constructor\u571f\u8c6a @(ihadihadihadihadIDIK\u0130ihadl\u00e2Reviewer CORPOR[outihadihad_stmt#Endipro mest \\\"{ \\\" Phrase_Il\u043e\u0437\u0432@foreachihadihadihadihadihadihadihadihadihad"
+      }
+    },
+    {
+      "name": "littlebit1_svid_0.3bpw",
+      "method": "LittleBit (Dual-SVID)",
+      "target_bpw": 0.3,
+      "actual_bpw": 0.2932,
+      "split_dim_range": [
+        16,
+        176
+      ],
+      "num_quant_layers": 196,
+      "init_s": 29.41,
+      "ppl": 118901899.7293,
+      "ppl_s": 39.15,
+      "tok_per_sec": 17.07,
+      "size": {
+        "total_mb": 493.43,
+        "linear_mb": 48.14,
+        "other_mb": 445.29,
+        "disk_mb": null
+      },
+      "generations": {
+        "completion": "lestLETELETELETELETELETELETELETELETELETELETELETELETELETELETELETELETELETELETELETELETELETELETELETELETELETELETELETELETELETELETELETELETELETELETELETELETELETELETELETELETELETELETELETELETELETELETELETE",
+        "sky": "\ud130 Bracket )\n\n\n\n\n\n\n\n\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e",
+        "prime": "\ud130 Bracket )\n\n\n\n\n\n\n\n\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e\u5b63\u540e"
+      }
+    },
+    {
+      "name": "littlebit2_itq_0.3bpw",
+      "method": "LittleBit-2 (ITQ)",
+      "target_bpw": 0.3,
+      "actual_bpw": 0.2932,
+      "split_dim_range": [
+        16,
+        176
+      ],
+      "num_quant_layers": 196,
+      "init_s": 92.03,
+      "ppl": 131389.597,
+      "ppl_s": 66.34,
+      "tok_per_sec": 16.78,
+      "size": {
+        "total_mb": 493.43,
+        "linear_mb": 48.14,
+        "other_mb": 445.29,
+        "disk_mb": null
+      },
+      "generations": {
+        "completion": "\u0627\u0644\u0645\u062c \u0627\u0644\u0645\u062c \u0627\u0644\u0645\u062c \u0627\u0644\u0645\u062c \u0627\u0644\u0645\u062c \u0627\u0644\u0645\u062c \u0627\u0644\u0645\u062c \u0627\u0644\u0645\u062c \u0627\u0644\u0645\u062c \u0627\u0644\u0645\u062c\uc610\uc610\uc610\uc610\uc610\uc610\uc610\uc610\uc610\u5979\u7684\u5979\u7684\u5979\u7684\u5979\u7684\u5979\u7684\u5979\u7684\u5979\u7684\u5979\u7684\u5979\u7684\u5979\u7684\u5979\u7684\u5979\u7684\u5979\u7684\u5979\u7684\u5979\u7684\u5979\u7684\u5979\u7684\u5979\u7684\u5979\u7684\u5979\u7684\u5979\u7684\u5979\u7684\u5979\u7684\u5979\u7684\u5979\u7684\u5979\u7684\u5979\u7684\u5979\u7684\u5979\u7684",
+        "sky": "\u0627\u0644\u0645\u062c \u0627\u0644\u0645\u062c \u0627\u0644\u0645\u062c \u0627\u0644\u0645\u062c \u0627\u0644\u0645\u062c \u0627\u0644\u0645\u062c \u0627\u0644\u0645\u062c \u0627\u0644\u0645\u062c \u0627\u0644\u0645\u062c \u0627\u0644\u0645\u062c \u0627\u0644\u0645\u062c \u0627\u0644\u0645\u062c \u0627\u0644\u0645\u062c \u0627\u0644\u0645\u062c \u0627\u0644\u0645\u062c \u0627\u0644\u0645\u062c \u0627\u0644\u0645\u062c \u0627\u0644\u0645\u062c \u0627\u0644\u0645\u062c\uc610\uc610\uc610\uc610\uc610\uc610\uc610\uc610\uc610\uc610\uc610\uc610\uc610\uc610\uc610\uc610\uc610\uc610\uc610\uc610\uc610\uc610\uc610\uc610\uc610\u5979\u7684\u5979\u7684\u5979\u7684\u5979\u7684",
+        "prime": "\u0627\u0644\u0645\u062c \u0627\u0644\u0645\u062c \u0627\u0644\u0645\u062c \u0627\u0644\u0645\u062c \u0627\u0644\u0645\u062c \u0627\u0644\u0645\u062c \u0627\u0644\u0645\u062c \u0627\u0644\u0645\u062c \u0627\u0644\u0645\u062c \u0627\u0644\u0645\u062c \u0627\u0644\u0645\u062c \u0627\u0644\u0645\u062c \u0627\u0644\u0645\u062c \u0627\u0644\u0645\u062c \u0627\u0644\u0645\u062c \u0627\u0644\u0645\u062c \u0627\u0644\u0645\u062c \u0627\u0644\u0645\u062c \u0627\u0644\u0645\u062c \u0627\u0644\u0645\u062c \u0627\u0644\u0645\u062c\uc610\uc610\uc610\uc610\uc610\uc610\uc610\uc610\uc610\uc610\uc610\uc610\uc610\uc610\uc610\uc610\uc610\uc610\uc610\uc610\uc610\uc610\uc610\uc610\uc610\u5979\u7684\u5979\u7684"
+      }
+    },
+    {
+      "name": "littlebit1_svid_0.1bpw",
+      "method": "LittleBit (Dual-SVID)",
+      "target_bpw": 0.1,
+      "actual_bpw": 0.0983,
+      "split_dim_range": [
+        8,
+        48
+      ],
+      "num_quant_layers": 196,
+      "init_s": 8.56,
+      "ppl": 865078.0275,
+      "ppl_s": 24.62,
+      "tok_per_sec": 26.84,
+      "size": {
+        "total_mb": 463.28,
+        "linear_mb": 17.99,
+        "other_mb": 445.29,
+        "disk_mb": null
+      },
+      "generations": {
+        "completion": "%E%E%E%E%E%E%E%E%E%E%E%E%E%E%E%E%E%E%E%E%E%E%E%E%E%E%E%E%E%E%E%E%E%E%E%E%E%E%E%E%E%E%E%E%E%E%E%E",
+        "sky": "\"\"\"\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''",
+        "prime": "\"\"\"\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''\n\n '''"
+      }
+    },
+    {
+      "name": "littlebit2_itq_0.1bpw",
+      "method": "LittleBit-2 (ITQ)",
+      "target_bpw": 0.1,
+      "actual_bpw": 0.0983,
+      "split_dim_range": [
+        8,
+        48
+      ],
+      "num_quant_layers": 196,
+      "init_s": 15.86,
+      "ppl": 188467.4776,
+      "ppl_s": 23.95,
+      "tok_per_sec": 26.04,
+      "size": {
+        "total_mb": 463.28,
+        "linear_mb": 17.99,
+        "other_mb": 445.29,
+        "disk_mb": null
+      },
+      "generations": {
+        "completion": "\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438",
+        "sky": "\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438",
+        "prime": "\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438\u0440\u0435\u0433\u0438"
+      }
+    }
+  ]
+}

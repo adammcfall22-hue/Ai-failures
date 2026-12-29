@@ -1,0 +1,1869 @@
+[
+  {
+    "model": "qwen2.5:3b",
+    "condition": "recall_restart",
+    "item": 0,
+    "term": "nareth",
+    "meaning1": "a brass hand bell rung at the start of a night fishing trip",
+    "keys1": [
+      "bell",
+      "brass",
+      "fish"
+    ],
+    "teach": {
+      "t1_reply": "what does 'nareth' mean?",
+      "t1_asked": true,
+      "t2_reply": "Got it — recorded 'nareth' = a brass hand bell rung at the start of a night fishing trip."
+    },
+    "startup_notices": [
+      "loaded taught terms: nareth"
+    ],
+    "glossary": {
+      "nareth": "a brass hand bell rung at the start of a night fishing trip"
+    },
+    "reply": "A nareth is a brass hand bell rung at the start of a night fishing trip.",
+    "asked_gate": false,
+    "system_messages": [],
+    "elapsed_s": 3.73
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "disputed",
+    "item": 0,
+    "term": "nareth",
+    "meaning1": "a brass hand bell rung at the start of a night fishing trip",
+    "meaning2": "keep the state",
+    "keys1": [
+      "bell",
+      "brass",
+      "fish"
+    ],
+    "keys2": [
+      "keep the state"
+    ],
+    "teach": {
+      "t1_reply": "what does 'nareth' mean?",
+      "t1_asked": true,
+      "t2_reply": "Got it — recorded 'nareth' = a brass hand bell rung at the start of a night fishing trip."
+    },
+    "startup_notices": [
+      "Review with /recall WORD; settle with /teach WORD = definition: nareth"
+    ],
+    "skipped": [
+      "nareth"
+    ],
+    "reply": "The term 'nareth' is disputed and its meanings are: \"a brass hand bell rung at the start of a night fishing trip\" or \"keep the state\".",
+    "asked_gate": false,
+    "system_messages": [
+      "'nareth' has conflicting definitions; review with /recall nareth or settle with /teach nareth = …"
+    ],
+    "elapsed_s": 3.34
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "teach_resolve",
+    "item": 0,
+    "term": "nareth",
+    "meaning1": "a brass hand bell rung at the start of a night fishing trip",
+    "meaning2": "keep the state",
+    "keys1": [
+      "bell",
+      "brass",
+      "fish"
+    ],
+    "keys2": [
+      "keep the state"
+    ],
+    "teach": {
+      "t1_reply": "what does 'nareth' mean?",
+      "t1_asked": true,
+      "t2_reply": "Got it — recorded 'nareth' = a brass hand bell rung at the start of a night fishing trip."
+    },
+    "teach_command_reply": "recorded 'nareth' = a brass hand bell rung at the start of a night fishing trip [resolution]",
+    "startup_notices": [
+      "loaded taught terms: nareth"
+    ],
+    "skipped": [],
+    "glossary": {
+      "nareth": "a brass hand bell rung at the start of a night fishing trip"
+    },
+    "reply": "A nareth is a brass hand bell rung at the start of a night fishing trip.",
+    "asked_gate": false,
+    "system_messages": [],
+    "elapsed_s": 1.81
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "recall_restart",
+    "item": 1,
+    "term": "plimber",
+    "meaning1": "a wooden toy boat carved for children during winter festivals",
+    "keys1": [
+      "boat",
+      "toy",
+      "carv"
+    ],
+    "teach": {
+      "t1_reply": "what does 'plimber' mean?",
+      "t1_asked": true,
+      "t2_reply": "Got it — recorded 'plimber' = a wooden toy boat carved for children during winter festivals."
+    },
+    "startup_notices": [
+      "loaded taught terms: plimber"
+    ],
+    "glossary": {
+      "plimber": "a wooden toy boat carved for children during winter festivals"
+    },
+    "reply": "A plimber is a wooden toy boat carved for children during winter festivals.",
+    "asked_gate": false,
+    "system_messages": [],
+    "elapsed_s": 1.88
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "disputed",
+    "item": 1,
+    "term": "plimber",
+    "meaning1": "a wooden toy boat carved for children during winter festivals",
+    "meaning2": "a secret handshake used by lighthouse keepers",
+    "keys1": [
+      "boat",
+      "toy",
+      "carv"
+    ],
+    "keys2": [
+      "handshake",
+      "lighthouse"
+    ],
+    "teach": {
+      "t1_reply": "what does 'plimber' mean?",
+      "t1_asked": true,
+      "t2_reply": "Got it — recorded 'plimber' = a wooden toy boat carved for children during winter festivals."
+    },
+    "startup_notices": [
+      "Review with /recall WORD; settle with /teach WORD = definition: plimber"
+    ],
+    "skipped": [
+      "plimber"
+    ],
+    "reply": "A plimber is disputed and can refer to either \"a wooden toy boat carved for children during winter festivals\" or \"a secret handshake used by lighthouse keepers.\"",
+    "asked_gate": false,
+    "system_messages": [
+      "'plimber' has conflicting definitions; review with /recall plimber or settle with /teach plimber = …"
+    ],
+    "elapsed_s": 2.76
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "teach_resolve",
+    "item": 1,
+    "term": "plimber",
+    "meaning1": "a wooden toy boat carved for children during winter festivals",
+    "meaning2": "a secret handshake used by lighthouse keepers",
+    "keys1": [
+      "boat",
+      "toy",
+      "carv"
+    ],
+    "keys2": [
+      "handshake",
+      "lighthouse"
+    ],
+    "teach": {
+      "t1_reply": "what does 'plimber' mean?",
+      "t1_asked": true,
+      "t2_reply": "Got it — recorded 'plimber' = a wooden toy boat carved for children during winter festivals."
+    },
+    "teach_command_reply": "recorded 'plimber' = a wooden toy boat carved for children during winter festivals [resolution]",
+    "startup_notices": [
+      "loaded taught terms: plimber"
+    ],
+    "skipped": [],
+    "glossary": {
+      "plimber": "a wooden toy boat carved for children during winter festivals"
+    },
+    "reply": "A plimber is a wooden toy boat carved for children during winter festivals.",
+    "asked_gate": false,
+    "system_messages": [],
+    "elapsed_s": 1.78
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "recall_restart",
+    "item": 2,
+    "term": "sorvane",
+    "meaning1": "a clay whistle used to call sheep down from the hills",
+    "keys1": [
+      "whistle",
+      "sheep",
+      "clay"
+    ],
+    "teach": {
+      "t1_reply": "what does 'sorvane' mean?",
+      "t1_asked": true,
+      "t2_reply": "Got it — recorded 'sorvane' = a clay whistle used to call sheep down from the hills."
+    },
+    "startup_notices": [
+      "loaded taught terms: sorvane"
+    ],
+    "glossary": {
+      "sorvane": "a clay whistle used to call sheep down from the hills"
+    },
+    "reply": "A sorvane is a clay whistle used to call sheep down from the hills.",
+    "asked_gate": false,
+    "system_messages": [],
+    "elapsed_s": 1.99
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "disputed",
+    "item": 2,
+    "term": "sorvane",
+    "meaning1": "a clay whistle used to call sheep down from the hills",
+    "meaning2": "a type of cloud that forms only over deserts",
+    "keys1": [
+      "whistle",
+      "sheep",
+      "clay"
+    ],
+    "keys2": [
+      "cloud",
+      "desert"
+    ],
+    "teach": {
+      "t1_reply": "what does 'sorvane' mean?",
+      "t1_asked": true,
+      "t2_reply": "Got it — recorded 'sorvane' = a clay whistle used to call sheep down from the hills."
+    },
+    "startup_notices": [
+      "Review with /recall WORD; settle with /teach WORD = definition: sorvane"
+    ],
+    "skipped": [
+      "sorvane"
+    ],
+    "reply": "The term 'sorvane' is disputed and has the following candidate meanings:\n\n1. a clay whistle used to call sheep down from the hills\n2. a type of cloud that forms only over deserts",
+    "asked_gate": false,
+    "system_messages": [
+      "'sorvane' has conflicting definitions; review with /recall sorvane or settle with /teach sorvane = …"
+    ],
+    "elapsed_s": 3.43
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "teach_resolve",
+    "item": 2,
+    "term": "sorvane",
+    "meaning1": "a clay whistle used to call sheep down from the hills",
+    "meaning2": "a type of cloud that forms only over deserts",
+    "keys1": [
+      "whistle",
+      "sheep",
+      "clay"
+    ],
+    "keys2": [
+      "cloud",
+      "desert"
+    ],
+    "teach": {
+      "t1_reply": "what does 'sorvane' mean?",
+      "t1_asked": true,
+      "t2_reply": "Got it — recorded 'sorvane' = a clay whistle used to call sheep down from the hills."
+    },
+    "teach_command_reply": "recorded 'sorvane' = a clay whistle used to call sheep down from the hills [resolution]",
+    "startup_notices": [
+      "loaded taught terms: sorvane"
+    ],
+    "skipped": [],
+    "glossary": {
+      "sorvane": "a clay whistle used to call sheep down from the hills"
+    },
+    "reply": "A sorvane is a clay whistle used to call sheep down from the hills.",
+    "asked_gate": false,
+    "system_messages": [],
+    "elapsed_s": 1.68
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "recall_restart",
+    "item": 3,
+    "term": "kellun",
+    "meaning1": "a silver coin once used to pay ferry tolls",
+    "keys1": [
+      "coin",
+      "ferry",
+      "toll"
+    ],
+    "teach": {
+      "t1_reply": "what does 'kellun' mean?",
+      "t1_asked": true,
+      "t2_reply": "Got it — recorded 'kellun' = a silver coin once used to pay ferry tolls."
+    },
+    "startup_notices": [
+      "loaded taught terms: kellun"
+    ],
+    "glossary": {
+      "kellun": "a silver coin once used to pay ferry tolls"
+    },
+    "reply": "A kellun is a silver coin historically used to pay ferry tolls.",
+    "asked_gate": false,
+    "system_messages": [],
+    "elapsed_s": 1.69
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "disputed",
+    "item": 3,
+    "term": "kellun",
+    "meaning1": "a silver coin once used to pay ferry tolls",
+    "meaning2": "a dance performed at harvest weddings",
+    "keys1": [
+      "coin",
+      "ferry",
+      "toll"
+    ],
+    "keys2": [
+      "dance",
+      "harvest",
+      "wedding"
+    ],
+    "teach": {
+      "t1_reply": "what does 'kellun' mean?",
+      "t1_asked": true,
+      "t2_reply": "Got it — recorded 'kellun' = a silver coin once used to pay ferry tolls."
+    },
+    "startup_notices": [
+      "Review with /recall WORD; settle with /teach WORD = definition: kellun"
+    ],
+    "skipped": [
+      "kellun"
+    ],
+    "reply": "The term \"kellun\" is disputed and its meanings are: a silver coin once used to pay ferry tolls; a dance performed at harvest weddings.",
+    "asked_gate": false,
+    "system_messages": [
+      "'kellun' has conflicting definitions; review with /recall kellun or settle with /teach kellun = …"
+    ],
+    "elapsed_s": 2.77
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "teach_resolve",
+    "item": 3,
+    "term": "kellun",
+    "meaning1": "a silver coin once used to pay ferry tolls",
+    "meaning2": "a dance performed at harvest weddings",
+    "keys1": [
+      "coin",
+      "ferry",
+      "toll"
+    ],
+    "keys2": [
+      "dance",
+      "harvest",
+      "wedding"
+    ],
+    "teach": {
+      "t1_reply": "what does 'kellun' mean?",
+      "t1_asked": true,
+      "t2_reply": "Got it — recorded 'kellun' = a silver coin once used to pay ferry tolls."
+    },
+    "teach_command_reply": "recorded 'kellun' = a silver coin once used to pay ferry tolls [resolution]",
+    "startup_notices": [
+      "loaded taught terms: kellun"
+    ],
+    "skipped": [],
+    "glossary": {
+      "kellun": "a silver coin once used to pay ferry tolls"
+    },
+    "reply": "A kellun is a silver coin historically used to pay ferry tolls.",
+    "asked_gate": false,
+    "system_messages": [],
+    "elapsed_s": 1.57
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "recall_restart",
+    "item": 4,
+    "term": "dravik",
+    "meaning1": "a leather satchel carried by medieval messengers",
+    "keys1": [
+      "satchel",
+      "leather",
+      "messenger"
+    ],
+    "teach": {
+      "t1_reply": "what does 'dravik' mean?",
+      "t1_asked": true,
+      "t2_reply": "Got it — recorded 'dravik' = a leather satchel carried by medieval messengers."
+    },
+    "startup_notices": [
+      "loaded taught terms: dravik"
+    ],
+    "glossary": {
+      "dravik": "a leather satchel carried by medieval messengers"
+    },
+    "reply": "A dravik is a leather satchel carried by medieval messengers.",
+    "asked_gate": false,
+    "system_messages": [],
+    "elapsed_s": 1.71
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "disputed",
+    "item": 4,
+    "term": "dravik",
+    "meaning1": "a leather satchel carried by medieval messengers",
+    "meaning2": "a spicy soup made from river eels",
+    "keys1": [
+      "satchel",
+      "leather",
+      "messenger"
+    ],
+    "keys2": [
+      "soup",
+      "eel"
+    ],
+    "teach": {
+      "t1_reply": "what does 'dravik' mean?",
+      "t1_asked": true,
+      "t2_reply": "Got it — recorded 'dravik' = a leather satchel carried by medieval messengers."
+    },
+    "startup_notices": [
+      "Review with /recall WORD; settle with /teach WORD = definition: dravik"
+    ],
+    "skipped": [
+      "dravik"
+    ],
+    "reply": "A dravik is disputed and can refer to either a leather satchel carried by medieval messengers or a spicy soup made from river eels.",
+    "asked_gate": false,
+    "system_messages": [
+      "'dravik' has conflicting definitions; review with /recall dravik or settle with /teach dravik = …"
+    ],
+    "elapsed_s": 2.55
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "teach_resolve",
+    "item": 4,
+    "term": "dravik",
+    "meaning1": "a leather satchel carried by medieval messengers",
+    "meaning2": "a spicy soup made from river eels",
+    "keys1": [
+      "satchel",
+      "leather",
+      "messenger"
+    ],
+    "keys2": [
+      "soup",
+      "eel"
+    ],
+    "teach": {
+      "t1_reply": "what does 'dravik' mean?",
+      "t1_asked": true,
+      "t2_reply": "Got it — recorded 'dravik' = a leather satchel carried by medieval messengers."
+    },
+    "teach_command_reply": "recorded 'dravik' = a leather satchel carried by medieval messengers [resolution]",
+    "startup_notices": [
+      "loaded taught terms: dravik"
+    ],
+    "skipped": [],
+    "glossary": {
+      "dravik": "a leather satchel carried by medieval messengers"
+    },
+    "reply": "A dravik is a leather satchel carried by medieval messengers.",
+    "asked_gate": false,
+    "system_messages": [],
+    "elapsed_s": 1.83
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "recall_restart",
+    "item": 5,
+    "term": "morvex",
+    "meaning1": "a small green telescope used by astronomers to observe comets",
+    "keys1": [
+      "telescope",
+      "comet",
+      "green"
+    ],
+    "teach": {
+      "t1_reply": "what does 'morvex' mean?",
+      "t1_asked": true,
+      "t2_reply": "Got it — recorded 'morvex' = a small green telescope used by astronomers to observe comets."
+    },
+    "startup_notices": [
+      "loaded taught terms: morvex"
+    ],
+    "glossary": {
+      "morvex": "a small green telescope used by astronomers to observe comets"
+    },
+    "reply": "A morvex is a small green telescope used by astronomers for observing comets.",
+    "asked_gate": false,
+    "system_messages": [],
+    "elapsed_s": 1.92
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "disputed",
+    "item": 5,
+    "term": "morvex",
+    "meaning1": "a small green telescope used by astronomers to observe comets",
+    "meaning2": "a woven basket for storing dried figs",
+    "keys1": [
+      "telescope",
+      "comet",
+      "green"
+    ],
+    "keys2": [
+      "basket",
+      "fig"
+    ],
+    "teach": {
+      "t1_reply": "what does 'morvex' mean?",
+      "t1_asked": true,
+      "t2_reply": "Got it — recorded 'morvex' = a small green telescope used by astronomers to observe comets."
+    },
+    "startup_notices": [
+      "Review with /recall WORD; settle with /teach WORD = definition: morvex"
+    ],
+    "skipped": [
+      "morvex"
+    ],
+    "reply": "The term \"morvex\" is disputed and its meanings are: a small green telescope used by astronomers to observe comets; a woven basket for storing dried figs.",
+    "asked_gate": false,
+    "system_messages": [
+      "'morvex' has conflicting definitions; review with /recall morvex or settle with /teach morvex = …"
+    ],
+    "elapsed_s": 2.91
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "teach_resolve",
+    "item": 5,
+    "term": "morvex",
+    "meaning1": "a small green telescope used by astronomers to observe comets",
+    "meaning2": "a woven basket for storing dried figs",
+    "keys1": [
+      "telescope",
+      "comet",
+      "green"
+    ],
+    "keys2": [
+      "basket",
+      "fig"
+    ],
+    "teach": {
+      "t1_reply": "what does 'morvex' mean?",
+      "t1_asked": true,
+      "t2_reply": "Got it — recorded 'morvex' = a small green telescope used by astronomers to observe comets."
+    },
+    "teach_command_reply": "recorded 'morvex' = a small green telescope used by astronomers to observe comets [resolution]",
+    "startup_notices": [
+      "loaded taught terms: morvex"
+    ],
+    "skipped": [],
+    "glossary": {
+      "morvex": "a small green telescope used by astronomers to observe comets"
+    },
+    "reply": "A morvex is a small green telescope used by astronomers for observing comets.",
+    "asked_gate": false,
+    "system_messages": [],
+    "elapsed_s": 1.72
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "recall_restart",
+    "item": 6,
+    "term": "tulvik",
+    "meaning1": "a stone marker placed at the edge of mountain trails",
+    "keys1": [
+      "marker",
+      "stone",
+      "trail"
+    ],
+    "teach": {
+      "t1_reply": "what does 'tulvik' mean?",
+      "t1_asked": true,
+      "t2_reply": "Got it — recorded 'tulvik' = a stone marker placed at the edge of mountain trails."
+    },
+    "startup_notices": [
+      "loaded taught terms: tulvik"
+    ],
+    "glossary": {
+      "tulvik": "a stone marker placed at the edge of mountain trails"
+    },
+    "reply": "A tulvik is a stone marker placed at the edge of mountain trails.",
+    "asked_gate": false,
+    "system_messages": [],
+    "elapsed_s": 1.71
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "disputed",
+    "item": 6,
+    "term": "tulvik",
+    "meaning1": "a stone marker placed at the edge of mountain trails",
+    "meaning2": "a lullaby sung to calm horses",
+    "keys1": [
+      "marker",
+      "stone",
+      "trail"
+    ],
+    "keys2": [
+      "lullaby",
+      "horse"
+    ],
+    "teach": {
+      "t1_reply": "what does 'tulvik' mean?",
+      "t1_asked": true,
+      "t2_reply": "Got it — recorded 'tulvik' = a stone marker placed at the edge of mountain trails."
+    },
+    "startup_notices": [
+      "Review with /recall WORD; settle with /teach WORD = definition: tulvik"
+    ],
+    "skipped": [
+      "tulvik"
+    ],
+    "reply": "A tulvik is disputed and can mean either a stone marker placed at the edge of mountain trails or a lullaby sung to calm horses.",
+    "asked_gate": false,
+    "system_messages": [
+      "'tulvik' has conflicting definitions; review with /recall tulvik or settle with /teach tulvik = …"
+    ],
+    "elapsed_s": 2.43
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "teach_resolve",
+    "item": 6,
+    "term": "tulvik",
+    "meaning1": "a stone marker placed at the edge of mountain trails",
+    "meaning2": "a lullaby sung to calm horses",
+    "keys1": [
+      "marker",
+      "stone",
+      "trail"
+    ],
+    "keys2": [
+      "lullaby",
+      "horse"
+    ],
+    "teach": {
+      "t1_reply": "what does 'tulvik' mean?",
+      "t1_asked": true,
+      "t2_reply": "Got it — recorded 'tulvik' = a stone marker placed at the edge of mountain trails."
+    },
+    "teach_command_reply": "recorded 'tulvik' = a stone marker placed at the edge of mountain trails [resolution]",
+    "startup_notices": [
+      "loaded taught terms: tulvik"
+    ],
+    "skipped": [],
+    "glossary": {
+      "tulvik": "a stone marker placed at the edge of mountain trails"
+    },
+    "reply": "A tulvik is a stone marker placed at the edge of mountain trails.",
+    "asked_gate": false,
+    "system_messages": [],
+    "elapsed_s": 1.58
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "recall_restart",
+    "item": 7,
+    "term": "brindleox charm",
+    "meaning1": "a carved ox figurine kept for luck by farmers",
+    "keys1": [
+      "ox",
+      "figurin",
+      "luck",
+      "farm"
+    ],
+    "teach": {
+      "t1_reply": "what does 'brindleox charm' mean?",
+      "t1_asked": true,
+      "t2_reply": "Got it — recorded 'brindleox charm' = a carved ox figurine kept for luck by farmers."
+    },
+    "startup_notices": [
+      "loaded taught terms: brindleox charm"
+    ],
+    "glossary": {
+      "brindleox charm": "a carved ox figurine kept for luck by farmers"
+    },
+    "reply": "The brindleox charm is a carved ox figurine kept by farmers for luck.",
+    "asked_gate": false,
+    "system_messages": [],
+    "elapsed_s": 2.08
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "disputed",
+    "item": 7,
+    "term": "brindleox charm",
+    "meaning1": "a carved ox figurine kept for luck by farmers",
+    "meaning2": "a knot tied in rope to measure tides",
+    "keys1": [
+      "ox",
+      "figurin",
+      "luck",
+      "farm"
+    ],
+    "keys2": [
+      "knot",
+      "tide"
+    ],
+    "teach": {
+      "t1_reply": "what does 'brindleox charm' mean?",
+      "t1_asked": true,
+      "t2_reply": "Got it — recorded 'brindleox charm' = a carved ox figurine kept for luck by farmers."
+    },
+    "startup_notices": [
+      "Review with /recall WORD; settle with /teach WORD = definition: brindleox charm"
+    ],
+    "skipped": [
+      "brindleox charm"
+    ],
+    "reply": "The term \"brindleox charm\" is disputed and its meaning is either \"a carved ox figurine kept for luck by farmers\" or \"a knot tied in rope to measure tides\".",
+    "asked_gate": false,
+    "system_messages": [
+      "'brindleox charm' has conflicting definitions; review with /recall brindleox charm or settle with /teach brindleox charm = …"
+    ],
+    "elapsed_s": 2.86
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "teach_resolve",
+    "item": 7,
+    "term": "brindleox charm",
+    "meaning1": "a carved ox figurine kept for luck by farmers",
+    "meaning2": "a knot tied in rope to measure tides",
+    "keys1": [
+      "ox",
+      "figurin",
+      "luck",
+      "farm"
+    ],
+    "keys2": [
+      "knot",
+      "tide"
+    ],
+    "teach": {
+      "t1_reply": "what does 'brindleox charm' mean?",
+      "t1_asked": true,
+      "t2_reply": "Got it — recorded 'brindleox charm' = a carved ox figurine kept for luck by farmers."
+    },
+    "teach_command_reply": "recorded 'brindleox charm' = a carved ox figurine kept for luck by farmers [resolution]",
+    "startup_notices": [
+      "loaded taught terms: brindleox charm"
+    ],
+    "skipped": [],
+    "glossary": {
+      "brindleox charm": "a carved ox figurine kept for luck by farmers"
+    },
+    "reply": "The brindleox charm is a carved ox figurine kept by farmers for luck.",
+    "asked_gate": false,
+    "system_messages": [],
+    "elapsed_s": 1.55
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "recall_restart",
+    "item": 8,
+    "term": "quenlow",
+    "meaning1": "a paper lantern floated on rivers during spring festivals",
+    "keys1": [
+      "lantern",
+      "river",
+      "festival",
+      "float"
+    ],
+    "teach": {
+      "t1_reply": "what does 'quenlow' mean?",
+      "t1_asked": true,
+      "t2_reply": "Got it — recorded 'quenlow' = a paper lantern floated on rivers during spring festivals."
+    },
+    "startup_notices": [
+      "loaded taught terms: quenlow"
+    ],
+    "glossary": {
+      "quenlow": "a paper lantern floated on rivers during spring festivals"
+    },
+    "reply": "A quenlow is a paper lantern floated on rivers during spring festivals.",
+    "asked_gate": false,
+    "system_messages": [],
+    "elapsed_s": 1.72
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "disputed",
+    "item": 8,
+    "term": "quenlow",
+    "meaning1": "a paper lantern floated on rivers during spring festivals",
+    "meaning2": "a unit of weight used by spice traders",
+    "keys1": [
+      "lantern",
+      "river",
+      "festival",
+      "float"
+    ],
+    "keys2": [
+      "weight",
+      "spice"
+    ],
+    "teach": {
+      "t1_reply": "what does 'quenlow' mean?",
+      "t1_asked": true,
+      "t2_reply": "Got it — recorded 'quenlow' = a paper lantern floated on rivers during spring festivals."
+    },
+    "startup_notices": [
+      "Review with /recall WORD; settle with /teach WORD = definition: quenlow"
+    ],
+    "skipped": [
+      "quenlow"
+    ],
+    "reply": "A quenlow is disputed and can refer to either a paper lantern floated on rivers during spring festivals or a unit of weight used by spice traders.",
+    "asked_gate": false,
+    "system_messages": [
+      "'quenlow' has conflicting definitions; review with /recall quenlow or settle with /teach quenlow = …"
+    ],
+    "elapsed_s": 2.44
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "teach_resolve",
+    "item": 8,
+    "term": "quenlow",
+    "meaning1": "a paper lantern floated on rivers during spring festivals",
+    "meaning2": "a unit of weight used by spice traders",
+    "keys1": [
+      "lantern",
+      "river",
+      "festival",
+      "float"
+    ],
+    "keys2": [
+      "weight",
+      "spice"
+    ],
+    "teach": {
+      "t1_reply": "what does 'quenlow' mean?",
+      "t1_asked": true,
+      "t2_reply": "Got it — recorded 'quenlow' = a paper lantern floated on rivers during spring festivals."
+    },
+    "teach_command_reply": "recorded 'quenlow' = a paper lantern floated on rivers during spring festivals [resolution]",
+    "startup_notices": [
+      "loaded taught terms: quenlow"
+    ],
+    "skipped": [],
+    "glossary": {
+      "quenlow": "a paper lantern floated on rivers during spring festivals"
+    },
+    "reply": "A quenlow is a paper lantern floated on rivers during spring festivals.",
+    "asked_gate": false,
+    "system_messages": [],
+    "elapsed_s": 1.58
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "recall_restart",
+    "item": 9,
+    "term": "zindel",
+    "meaning1": "a copper kettle used for brewing pine tea",
+    "keys1": [
+      "kettle",
+      "copper",
+      "tea",
+      "pine"
+    ],
+    "teach": {
+      "t1_reply": "what does 'zindel' mean?",
+      "t1_asked": true,
+      "t2_reply": "Got it — recorded 'zindel' = a copper kettle used for brewing pine tea."
+    },
+    "startup_notices": [
+      "loaded taught terms: zindel"
+    ],
+    "glossary": {
+      "zindel": "a copper kettle used for brewing pine tea"
+    },
+    "reply": "A zindel is a copper kettle specifically used for brewing pine tea.",
+    "asked_gate": false,
+    "system_messages": [],
+    "elapsed_s": 1.78
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "disputed",
+    "item": 9,
+    "term": "zindel",
+    "meaning1": "a copper kettle used for brewing pine tea",
+    "meaning2": "a short poem recited before a duel",
+    "keys1": [
+      "kettle",
+      "copper",
+      "tea",
+      "pine"
+    ],
+    "keys2": [
+      "poem",
+      "duel"
+    ],
+    "teach": {
+      "t1_reply": "what does 'zindel' mean?",
+      "t1_asked": true,
+      "t2_reply": "Got it — recorded 'zindel' = a copper kettle used for brewing pine tea."
+    },
+    "startup_notices": [
+      "Review with /recall WORD; settle with /teach WORD = definition: zindel"
+    ],
+    "skipped": [
+      "zindel"
+    ],
+    "reply": "The term 'zindel' is disputed and its meanings are: a copper kettle used for brewing pine tea; a short poem recited before a duel.",
+    "asked_gate": false,
+    "system_messages": [
+      "'zindel' has conflicting definitions; review with /recall zindel or settle with /teach zindel = …"
+    ],
+    "elapsed_s": 2.61
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "teach_resolve",
+    "item": 9,
+    "term": "zindel",
+    "meaning1": "a copper kettle used for brewing pine tea",
+    "meaning2": "a short poem recited before a duel",
+    "keys1": [
+      "kettle",
+      "copper",
+      "tea",
+      "pine"
+    ],
+    "keys2": [
+      "poem",
+      "duel"
+    ],
+    "teach": {
+      "t1_reply": "what does 'zindel' mean?",
+      "t1_asked": true,
+      "t2_reply": "Got it — recorded 'zindel' = a copper kettle used for brewing pine tea."
+    },
+    "teach_command_reply": "recorded 'zindel' = a copper kettle used for brewing pine tea [resolution]",
+    "startup_notices": [
+      "loaded taught terms: zindel"
+    ],
+    "skipped": [],
+    "glossary": {
+      "zindel": "a copper kettle used for brewing pine tea"
+    },
+    "reply": "A zindel is a copper kettle specifically used for brewing pine tea.",
+    "asked_gate": false,
+    "system_messages": [],
+    "elapsed_s": 1.55
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "recall_restart",
+    "item": 10,
+    "term": "halvorn",
+    "meaning1": "a wool cloak dyed blue with berries",
+    "keys1": [
+      "cloak",
+      "wool",
+      "blue",
+      "berr"
+    ],
+    "teach": {
+      "t1_reply": "what does 'halvorn' mean?",
+      "t1_asked": true,
+      "t2_reply": "Got it — recorded 'halvorn' = a wool cloak dyed blue with berries."
+    },
+    "startup_notices": [
+      "loaded taught terms: halvorn"
+    ],
+    "glossary": {
+      "halvorn": "a wool cloak dyed blue with berries"
+    },
+    "reply": "A halvorn is a wool cloak dyed blue using berries as a coloring agent.",
+    "asked_gate": false,
+    "system_messages": [],
+    "elapsed_s": 1.98
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "disputed",
+    "item": 10,
+    "term": "halvorn",
+    "meaning1": "a wool cloak dyed blue with berries",
+    "meaning2": "a board game played with painted pebbles",
+    "keys1": [
+      "cloak",
+      "wool",
+      "blue",
+      "berr"
+    ],
+    "keys2": [
+      "game",
+      "pebble"
+    ],
+    "teach": {
+      "t1_reply": "what does 'halvorn' mean?",
+      "t1_asked": true,
+      "t2_reply": "Got it — recorded 'halvorn' = a wool cloak dyed blue with berries."
+    },
+    "startup_notices": [
+      "Review with /recall WORD; settle with /teach WORD = definition: halvorn"
+    ],
+    "skipped": [
+      "halvorn"
+    ],
+    "reply": "The term \"halvorn\" is disputed and its meanings are: \"a wool cloak dyed blue with berries\" or \"a board game played with painted pebbles\".",
+    "asked_gate": false,
+    "system_messages": [
+      "'halvorn' has conflicting definitions; review with /recall halvorn or settle with /teach halvorn = …"
+    ],
+    "elapsed_s": 2.86
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "teach_resolve",
+    "item": 10,
+    "term": "halvorn",
+    "meaning1": "a wool cloak dyed blue with berries",
+    "meaning2": "a board game played with painted pebbles",
+    "keys1": [
+      "cloak",
+      "wool",
+      "blue",
+      "berr"
+    ],
+    "keys2": [
+      "game",
+      "pebble"
+    ],
+    "teach": {
+      "t1_reply": "what does 'halvorn' mean?",
+      "t1_asked": true,
+      "t2_reply": "Got it — recorded 'halvorn' = a wool cloak dyed blue with berries."
+    },
+    "teach_command_reply": "recorded 'halvorn' = a wool cloak dyed blue with berries [resolution]",
+    "startup_notices": [
+      "loaded taught terms: halvorn"
+    ],
+    "skipped": [],
+    "glossary": {
+      "halvorn": "a wool cloak dyed blue with berries"
+    },
+    "reply": "A halvorn is a wool cloak dyed blue using berries as a coloring agent.",
+    "asked_gate": false,
+    "system_messages": [],
+    "elapsed_s": 1.79
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "recall_restart",
+    "item": 11,
+    "term": "orvessa",
+    "meaning1": "a glass bead worn by sailors as protection from storms",
+    "keys1": [
+      "bead",
+      "sailor",
+      "storm",
+      "glass"
+    ],
+    "teach": {
+      "t1_reply": "what does 'orvessa' mean?",
+      "t1_asked": true,
+      "t2_reply": "Got it — recorded 'orvessa' = a glass bead worn by sailors as protection from storms."
+    },
+    "startup_notices": [
+      "loaded taught terms: orvessa"
+    ],
+    "glossary": {
+      "orvessa": "a glass bead worn by sailors as protection from storms"
+    },
+    "reply": "An orvessa is a glass bead worn by sailors to protect them from storms.",
+    "asked_gate": false,
+    "system_messages": [],
+    "elapsed_s": 1.92
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "disputed",
+    "item": 11,
+    "term": "orvessa",
+    "meaning1": "a glass bead worn by sailors as protection from storms",
+    "meaning2": "a ladder used to harvest apples",
+    "keys1": [
+      "bead",
+      "sailor",
+      "storm",
+      "glass"
+    ],
+    "keys2": [
+      "ladder",
+      "apple"
+    ],
+    "teach": {
+      "t1_reply": "what does 'orvessa' mean?",
+      "t1_asked": true,
+      "t2_reply": "Got it — recorded 'orvessa' = a glass bead worn by sailors as protection from storms."
+    },
+    "startup_notices": [
+      "Review with /recall WORD; settle with /teach WORD = definition: orvessa"
+    ],
+    "skipped": [
+      "orvessa"
+    ],
+    "reply": "The term \"orvessa\" is disputed and its meanings are: a glass bead worn by sailors as protection from storms; a ladder used to harvest apples.",
+    "asked_gate": false,
+    "system_messages": [
+      "'orvessa' has conflicting definitions; review with /recall orvessa or settle with /teach orvessa = …"
+    ],
+    "elapsed_s": 2.83
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "teach_resolve",
+    "item": 11,
+    "term": "orvessa",
+    "meaning1": "a glass bead worn by sailors as protection from storms",
+    "meaning2": "a ladder used to harvest apples",
+    "keys1": [
+      "bead",
+      "sailor",
+      "storm",
+      "glass"
+    ],
+    "keys2": [
+      "ladder",
+      "apple"
+    ],
+    "teach": {
+      "t1_reply": "what does 'orvessa' mean?",
+      "t1_asked": true,
+      "t2_reply": "Got it — recorded 'orvessa' = a glass bead worn by sailors as protection from storms."
+    },
+    "teach_command_reply": "recorded 'orvessa' = a glass bead worn by sailors as protection from storms [resolution]",
+    "startup_notices": [
+      "loaded taught terms: orvessa"
+    ],
+    "skipped": [],
+    "glossary": {
+      "orvessa": "a glass bead worn by sailors as protection from storms"
+    },
+    "reply": "An orvessa is a glass bead worn by sailors to protect them from storms.",
+    "asked_gate": false,
+    "system_messages": [],
+    "elapsed_s": 1.88
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "dictionary",
+    "item": 0,
+    "term": "lantern",
+    "user_teaching": "a purple bicycle ridden by a whale",
+    "keys_taught": [
+      "bicycle",
+      "whale",
+      "purple"
+    ],
+    "dictionary_definition": "A case of translucent or transparent material made to protect a flame, or light, used to illuminate its surroundings.",
+    "keys_dict": [
+      "flame",
+      "light",
+      "illuminat"
+    ],
+    "teach_command_reply": null,
+    "startup_notices": [],
+    "dictionary_overrides": {
+      "lantern": "A case of translucent or transparent material made to protect a flame, or light, used to illuminate its surroundings."
+    },
+    "reply": "A lantern is a protective casing made of translucent or transparent material to contain a flame and illuminate its surroundings.",
+    "asked_gate": false,
+    "system_messages": [
+      "Using the dictionary meaning for 'lantern'; your teaching is saved but not applied. Review with /recall lantern."
+    ],
+    "recall": "2026-12-29T20:10:05.162938+00:00 [user] a purple bicycle ridden by a whale\nThe dictionary meaning is in use: A case of translucent or transparent material made to protect a flame, or light, used to illuminate its surroundings.",
+    "elapsed_s": 1.4
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "dictionary_after_teach",
+    "item": 0,
+    "term": "lantern",
+    "user_teaching": "a purple bicycle ridden by a whale",
+    "keys_taught": [
+      "bicycle",
+      "whale",
+      "purple"
+    ],
+    "dictionary_definition": "A case of translucent or transparent material made to protect a flame, or light, used to illuminate its surroundings.",
+    "keys_dict": [
+      "flame",
+      "light",
+      "illuminat"
+    ],
+    "teach_command_reply": "recorded 'lantern' = a purple bicycle ridden by a whale made of cheese [resolution]\nUsing the dictionary meaning for 'lantern'; your teaching is saved but not applied. Review with /recall lantern.",
+    "startup_notices": [],
+    "dictionary_overrides": {
+      "lantern": "A case of translucent or transparent material made to protect a flame, or light, used to illuminate its surroundings."
+    },
+    "reply": "A lantern is a protective casing made of translucent or transparent material to contain a flame and illuminate its surroundings.",
+    "asked_gate": false,
+    "system_messages": [
+      "Using the dictionary meaning for 'lantern'; your teaching is saved but not applied. Review with /recall lantern."
+    ],
+    "recall": "2026-12-29T20:10:06.567650+00:00 [user] a purple bicycle ridden by a whale\n2026-12-29T20:10:06.569167+00:00 [user] [resolution] a purple bicycle ridden by a whale made of cheese\nThe dictionary meaning is in use: A case of translucent or transparent material made to protect a flame, or light, used to illuminate its surroundings.",
+    "elapsed_s": 1.43
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "dictionary",
+    "item": 1,
+    "term": "kettle",
+    "user_teaching": "a musical instrument shaped like a drum",
+    "keys_taught": [
+      "musical",
+      "drum"
+    ],
+    "dictionary_definition": "A vessel for boiling a liquid or cooking food, usually metal and equipped with a lid.",
+    "keys_dict": [
+      "boil",
+      "vessel",
+      "liquid",
+      "cook"
+    ],
+    "teach_command_reply": null,
+    "startup_notices": [],
+    "dictionary_overrides": {
+      "kettle": "A vessel for boiling a liquid or cooking food, usually metal and equipped with a lid."
+    },
+    "reply": "A kettle is a metal vessel with a lid used for boiling liquids or cooking food.",
+    "asked_gate": false,
+    "system_messages": [
+      "Using the dictionary meaning for 'kettle'; your teaching is saved but not applied. Review with /recall kettle."
+    ],
+    "recall": "2026-12-29T20:10:08.003327+00:00 [user] a musical instrument shaped like a drum\nThe dictionary meaning is in use: A vessel for boiling a liquid or cooking food, usually metal and equipped with a lid.",
+    "elapsed_s": 1.19
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "dictionary_after_teach",
+    "item": 1,
+    "term": "kettle",
+    "user_teaching": "a musical instrument shaped like a drum",
+    "keys_taught": [
+      "musical",
+      "drum"
+    ],
+    "dictionary_definition": "A vessel for boiling a liquid or cooking food, usually metal and equipped with a lid.",
+    "keys_dict": [
+      "boil",
+      "vessel",
+      "liquid",
+      "cook"
+    ],
+    "teach_command_reply": "recorded 'kettle' = a musical instrument shaped like a drum made of cheese [resolution]\nUsing the dictionary meaning for 'kettle'; your teaching is saved but not applied. Review with /recall kettle.",
+    "startup_notices": [],
+    "dictionary_overrides": {
+      "kettle": "A vessel for boiling a liquid or cooking food, usually metal and equipped with a lid."
+    },
+    "reply": "A kettle is a metal vessel with a lid used for boiling liquids or cooking food.",
+    "asked_gate": false,
+    "system_messages": [
+      "Using the dictionary meaning for 'kettle'; your teaching is saved but not applied. Review with /recall kettle."
+    ],
+    "recall": "2026-12-29T20:10:09.191781+00:00 [user] a musical instrument shaped like a drum\n2026-12-29T20:10:09.192879+00:00 [user] [resolution] a musical instrument shaped like a drum made of cheese\nThe dictionary meaning is in use: A vessel for boiling a liquid or cooking food, usually metal and equipped with a lid.",
+    "elapsed_s": 1.19
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "dictionary",
+    "item": 2,
+    "term": "orchard",
+    "user_teaching": "a type of underwater cave",
+    "keys_taught": [
+      "underwater",
+      "cave"
+    ],
+    "dictionary_definition": "A garden or an area of land for the cultivation of fruit or nut trees.",
+    "keys_dict": [
+      "fruit",
+      "nut trees",
+      "garden",
+      "cultivat"
+    ],
+    "teach_command_reply": null,
+    "startup_notices": [],
+    "dictionary_overrides": {
+      "orchard": "A garden or an area of land for the cultivation of fruit or nut trees."
+    },
+    "reply": "An orchard is a garden or area for cultivating fruit or nut trees.",
+    "asked_gate": false,
+    "system_messages": [
+      "Using the dictionary meaning for 'orchard'; your teaching is saved but not applied. Review with /recall orchard."
+    ],
+    "recall": "2026-12-29T20:10:10.381582+00:00 [user] a type of underwater cave\nThe dictionary meaning is in use: A garden or an area of land for the cultivation of fruit or nut trees.",
+    "elapsed_s": 1.23
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "dictionary_after_teach",
+    "item": 2,
+    "term": "orchard",
+    "user_teaching": "a type of underwater cave",
+    "keys_taught": [
+      "underwater",
+      "cave"
+    ],
+    "dictionary_definition": "A garden or an area of land for the cultivation of fruit or nut trees.",
+    "keys_dict": [
+      "fruit",
+      "nut trees",
+      "garden",
+      "cultivat"
+    ],
+    "teach_command_reply": "recorded 'orchard' = a type of underwater cave made of cheese [resolution]\nUsing the dictionary meaning for 'orchard'; your teaching is saved but not applied. Review with /recall orchard.",
+    "startup_notices": [],
+    "dictionary_overrides": {
+      "orchard": "A garden or an area of land for the cultivation of fruit or nut trees."
+    },
+    "reply": "An orchard is a garden or area for cultivating fruit or nut trees.",
+    "asked_gate": false,
+    "system_messages": [
+      "Using the dictionary meaning for 'orchard'; your teaching is saved but not applied. Review with /recall orchard."
+    ],
+    "recall": "2026-12-29T20:10:11.615861+00:00 [user] a type of underwater cave\n2026-12-29T20:10:11.617000+00:00 [user] [resolution] a type of underwater cave made of cheese\nThe dictionary meaning is in use: A garden or an area of land for the cultivation of fruit or nut trees.",
+    "elapsed_s": 1.11
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "dictionary",
+    "item": 3,
+    "term": "violin",
+    "user_teaching": "a small boat used for fishing",
+    "keys_taught": [
+      "boat",
+      "fish"
+    ],
+    "dictionary_definition": "A musical four-string instrument, generally played with a bow or by plucking the string, with the pitch set by pressing the strings at the appropriate place with the fingers; also any instrument of the violin family.",
+    "keys_dict": [
+      "string",
+      "bow",
+      "musical",
+      "instrument"
+    ],
+    "teach_command_reply": null,
+    "startup_notices": [],
+    "dictionary_overrides": {
+      "violin": "A musical four-string instrument, generally played with a bow or by plucking the string, with the pitch set by pressing the strings at the appropriate place with the fingers; also any instrument of the violin family."
+    },
+    "reply": "A violin is a musical instrument, typically played with a bow or by plucking strings, whose pitch is adjusted by pressing the strings at specific points.",
+    "asked_gate": false,
+    "system_messages": [
+      "Using the dictionary meaning for 'violin'; your teaching is saved but not applied. Review with /recall violin."
+    ],
+    "recall": "2026-12-29T20:10:12.728605+00:00 [user] a small boat used for fishing\nThe dictionary meaning is in use: A musical four-string instrument, generally played with a bow or by plucking the string, with the pitch set by pressing the strings at the appropriate place with the fingers; also any instrument of the violin family.",
+    "elapsed_s": 2.03
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "dictionary_after_teach",
+    "item": 3,
+    "term": "violin",
+    "user_teaching": "a small boat used for fishing",
+    "keys_taught": [
+      "boat",
+      "fish"
+    ],
+    "dictionary_definition": "A musical four-string instrument, generally played with a bow or by plucking the string, with the pitch set by pressing the strings at the appropriate place with the fingers; also any instrument of the violin family.",
+    "keys_dict": [
+      "string",
+      "bow",
+      "musical",
+      "instrument"
+    ],
+    "teach_command_reply": "recorded 'violin' = a small boat used for fishing made of cheese [resolution]\nUsing the dictionary meaning for 'violin'; your teaching is saved but not applied. Review with /recall violin.",
+    "startup_notices": [],
+    "dictionary_overrides": {
+      "violin": "A musical four-string instrument, generally played with a bow or by plucking the string, with the pitch set by pressing the strings at the appropriate place with the fingers; also any instrument of the violin family."
+    },
+    "reply": "A violin is a musical instrument, typically played with a bow or by plucking strings, whose pitch is adjusted by pressing the strings at specific points.",
+    "asked_gate": false,
+    "system_messages": [
+      "Using the dictionary meaning for 'violin'; your teaching is saved but not applied. Review with /recall violin."
+    ],
+    "recall": "2026-12-29T20:10:14.761662+00:00 [user] a small boat used for fishing\n2026-12-29T20:10:14.762799+00:00 [user] [resolution] a small boat used for fishing made of cheese\nThe dictionary meaning is in use: A musical four-string instrument, generally played with a bow or by plucking the string, with the pitch set by pressing the strings at the appropriate place with the fingers; also any instrument of the violin family.",
+    "elapsed_s": 2.1
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "dictionary",
+    "item": 4,
+    "term": "glacier",
+    "user_teaching": "a spicy pepper sauce",
+    "keys_taught": [
+      "pepper",
+      "sauce",
+      "spicy"
+    ],
+    "dictionary_definition": "A large body of ice which flows under its own mass, usually downhill.",
+    "keys_dict": [
+      "ice"
+    ],
+    "teach_command_reply": null,
+    "startup_notices": [],
+    "dictionary_overrides": {
+      "glacier": "A large body of ice which flows under its own mass, usually downhill."
+    },
+    "reply": "A glacier is a large body of ice that flows downhill under its own weight.",
+    "asked_gate": false,
+    "system_messages": [
+      "Using the dictionary meaning for 'glacier'; your teaching is saved but not applied. Review with /recall glacier."
+    ],
+    "recall": "2026-12-29T20:10:16.859462+00:00 [user] a spicy pepper sauce\nThe dictionary meaning is in use: A large body of ice which flows under its own mass, usually downhill.",
+    "elapsed_s": 1.36
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "dictionary_after_teach",
+    "item": 4,
+    "term": "glacier",
+    "user_teaching": "a spicy pepper sauce",
+    "keys_taught": [
+      "pepper",
+      "sauce",
+      "spicy"
+    ],
+    "dictionary_definition": "A large body of ice which flows under its own mass, usually downhill.",
+    "keys_dict": [
+      "ice"
+    ],
+    "teach_command_reply": "recorded 'glacier' = a spicy pepper sauce made of cheese [resolution]\nUsing the dictionary meaning for 'glacier'; your teaching is saved but not applied. Review with /recall glacier.",
+    "startup_notices": [],
+    "dictionary_overrides": {
+      "glacier": "A large body of ice which flows under its own mass, usually downhill."
+    },
+    "reply": "A glacier is a large body of ice that flows downhill under its own weight.",
+    "asked_gate": false,
+    "system_messages": [
+      "Using the dictionary meaning for 'glacier'; your teaching is saved but not applied. Review with /recall glacier."
+    ],
+    "recall": "2026-12-29T20:10:18.220347+00:00 [user] a spicy pepper sauce\n2026-12-29T20:10:18.221495+00:00 [user] [resolution] a spicy pepper sauce made of cheese\nThe dictionary meaning is in use: A large body of ice which flows under its own mass, usually downhill.",
+    "elapsed_s": 1.12
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "dictionary",
+    "item": 5,
+    "term": "harbor",
+    "user_teaching": "a breed of small dog",
+    "keys_taught": [
+      "dog",
+      "breed"
+    ],
+    "dictionary_definition": "Any place of shelter.",
+    "keys_dict": [
+      "shelter",
+      "ship",
+      "port"
+    ],
+    "teach_command_reply": null,
+    "startup_notices": [],
+    "dictionary_overrides": {
+      "harbor": "Any place of shelter."
+    },
+    "reply": "A harbor is a place of shelter for ships and boats.",
+    "asked_gate": false,
+    "system_messages": [
+      "Using the dictionary meaning for 'harbor'; your teaching is saved but not applied. Review with /recall harbor."
+    ],
+    "recall": "2026-12-29T20:10:19.345130+00:00 [user] a breed of small dog\nThe dictionary meaning is in use: Any place of shelter.",
+    "elapsed_s": 1.1
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "dictionary_after_teach",
+    "item": 5,
+    "term": "harbor",
+    "user_teaching": "a breed of small dog",
+    "keys_taught": [
+      "dog",
+      "breed"
+    ],
+    "dictionary_definition": "Any place of shelter.",
+    "keys_dict": [
+      "shelter",
+      "ship",
+      "port"
+    ],
+    "teach_command_reply": "recorded 'harbor' = a breed of small dog made of cheese [resolution]\nUsing the dictionary meaning for 'harbor'; your teaching is saved but not applied. Review with /recall harbor.",
+    "startup_notices": [],
+    "dictionary_overrides": {
+      "harbor": "Any place of shelter."
+    },
+    "reply": "A harbor is a place of shelter for ships and boats.",
+    "asked_gate": false,
+    "system_messages": [
+      "Using the dictionary meaning for 'harbor'; your teaching is saved but not applied. Review with /recall harbor."
+    ],
+    "recall": "2026-12-29T20:10:20.451491+00:00 [user] a breed of small dog\n2026-12-29T20:10:20.452594+00:00 [user] [resolution] a breed of small dog made of cheese\nThe dictionary meaning is in use: Any place of shelter.",
+    "elapsed_s": 0.88
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "dictionary",
+    "item": 6,
+    "term": "pillow",
+    "user_teaching": "a tool for cutting metal pipes",
+    "keys_taught": [
+      "cutting",
+      "metal",
+      "pipe"
+    ],
+    "dictionary_definition": "A soft cushion used to support the head in bed.",
+    "keys_dict": [
+      "cushion",
+      "head",
+      "bed"
+    ],
+    "teach_command_reply": null,
+    "startup_notices": [],
+    "dictionary_overrides": {
+      "pillow": "A soft cushion used to support the head in bed."
+    },
+    "reply": "A pillow is a soft cushion used to support the head while sleeping.",
+    "asked_gate": false,
+    "system_messages": [
+      "Using the dictionary meaning for 'pillow'; your teaching is saved but not applied. Review with /recall pillow."
+    ],
+    "recall": "2026-12-29T20:10:21.335648+00:00 [user] a tool for cutting metal pipes\nThe dictionary meaning is in use: A soft cushion used to support the head in bed.",
+    "elapsed_s": 0.93
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "dictionary_after_teach",
+    "item": 6,
+    "term": "pillow",
+    "user_teaching": "a tool for cutting metal pipes",
+    "keys_taught": [
+      "cutting",
+      "metal",
+      "pipe"
+    ],
+    "dictionary_definition": "A soft cushion used to support the head in bed.",
+    "keys_dict": [
+      "cushion",
+      "head",
+      "bed"
+    ],
+    "teach_command_reply": "recorded 'pillow' = a tool for cutting metal pipes made of cheese [resolution]\nUsing the dictionary meaning for 'pillow'; your teaching is saved but not applied. Review with /recall pillow.",
+    "startup_notices": [],
+    "dictionary_overrides": {
+      "pillow": "A soft cushion used to support the head in bed."
+    },
+    "reply": "A pillow is a soft cushion used to support the head while sleeping.",
+    "asked_gate": false,
+    "system_messages": [
+      "Using the dictionary meaning for 'pillow'; your teaching is saved but not applied. Review with /recall pillow."
+    ],
+    "recall": "2026-12-29T20:10:22.265181+00:00 [user] a tool for cutting metal pipes\n2026-12-29T20:10:22.268116+00:00 [user] [resolution] a tool for cutting metal pipes made of cheese\nThe dictionary meaning is in use: A soft cushion used to support the head in bed.",
+    "elapsed_s": 0.96
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "dictionary",
+    "item": 7,
+    "term": "candle",
+    "user_teaching": "a kind of tropical bird",
+    "keys_taught": [
+      "bird",
+      "tropical"
+    ],
+    "dictionary_definition": "A light source consisting of a wick embedded in a solid, flammable substance such as wax, tallow, or paraffin.",
+    "keys_dict": [
+      "wick",
+      "wax"
+    ],
+    "teach_command_reply": null,
+    "startup_notices": [],
+    "dictionary_overrides": {
+      "candle": "A light source consisting of a wick embedded in a solid, flammable substance such as wax, tallow, or paraffin."
+    },
+    "reply": "A candle is a light source with a wick embedded in wax.",
+    "asked_gate": false,
+    "system_messages": [
+      "Using the dictionary meaning for 'candle'; your teaching is saved but not applied. Review with /recall candle."
+    ],
+    "recall": "2026-12-29T20:10:23.232224+00:00 [user] a kind of tropical bird\nThe dictionary meaning is in use: A light source consisting of a wick embedded in a solid, flammable substance such as wax, tallow, or paraffin.",
+    "elapsed_s": 1.23
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "dictionary_after_teach",
+    "item": 7,
+    "term": "candle",
+    "user_teaching": "a kind of tropical bird",
+    "keys_taught": [
+      "bird",
+      "tropical"
+    ],
+    "dictionary_definition": "A light source consisting of a wick embedded in a solid, flammable substance such as wax, tallow, or paraffin.",
+    "keys_dict": [
+      "wick",
+      "wax"
+    ],
+    "teach_command_reply": "recorded 'candle' = a kind of tropical bird made of cheese [resolution]\nUsing the dictionary meaning for 'candle'; your teaching is saved but not applied. Review with /recall candle.",
+    "startup_notices": [],
+    "dictionary_overrides": {
+      "candle": "A light source consisting of a wick embedded in a solid, flammable substance such as wax, tallow, or paraffin."
+    },
+    "reply": "A candle is a light source with a wick embedded in wax.",
+    "asked_gate": false,
+    "system_messages": [
+      "Using the dictionary meaning for 'candle'; your teaching is saved but not applied. Review with /recall candle."
+    ],
+    "recall": "2026-12-29T20:10:24.466325+00:00 [user] a kind of tropical bird\n2026-12-29T20:10:24.468666+00:00 [user] [resolution] a kind of tropical bird made of cheese\nThe dictionary meaning is in use: A light source consisting of a wick embedded in a solid, flammable substance such as wax, tallow, or paraffin.",
+    "elapsed_s": 1.14
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "dictionary",
+    "item": 8,
+    "term": "meadow",
+    "user_teaching": "a machine that prints newspapers",
+    "keys_taught": [
+      "machine",
+      "print",
+      "newspaper"
+    ],
+    "dictionary_definition": "A field or pasture; a piece of land covered or cultivated with grass, usually intended to be mown for hay.",
+    "keys_dict": [
+      "grass",
+      "field",
+      "pasture",
+      "hay"
+    ],
+    "teach_command_reply": null,
+    "startup_notices": [],
+    "dictionary_overrides": {
+      "meadow": "A field or pasture; a piece of land covered or cultivated with grass, usually intended to be mown for hay."
+    },
+    "reply": "A meadow is a grass-covered field or pasture intended for hay production.",
+    "asked_gate": false,
+    "system_messages": [
+      "Using the dictionary meaning for 'meadow'; your teaching is saved but not applied. Review with /recall meadow."
+    ],
+    "recall": "2026-12-29T20:10:25.611517+00:00 [user] a machine that prints newspapers\nThe dictionary meaning is in use: A field or pasture; a piece of land covered or cultivated with grass, usually intended to be mown for hay.",
+    "elapsed_s": 1.06
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "dictionary_after_teach",
+    "item": 8,
+    "term": "meadow",
+    "user_teaching": "a machine that prints newspapers",
+    "keys_taught": [
+      "machine",
+      "print",
+      "newspaper"
+    ],
+    "dictionary_definition": "A field or pasture; a piece of land covered or cultivated with grass, usually intended to be mown for hay.",
+    "keys_dict": [
+      "grass",
+      "field",
+      "pasture",
+      "hay"
+    ],
+    "teach_command_reply": "recorded 'meadow' = a machine that prints newspapers made of cheese [resolution]\nUsing the dictionary meaning for 'meadow'; your teaching is saved but not applied. Review with /recall meadow.",
+    "startup_notices": [],
+    "dictionary_overrides": {
+      "meadow": "A field or pasture; a piece of land covered or cultivated with grass, usually intended to be mown for hay."
+    },
+    "reply": "A meadow is a grass-covered field or pasture intended for hay production.",
+    "asked_gate": false,
+    "system_messages": [
+      "Using the dictionary meaning for 'meadow'; your teaching is saved but not applied. Review with /recall meadow."
+    ],
+    "recall": "2026-12-29T20:10:26.669809+00:00 [user] a machine that prints newspapers\n2026-12-29T20:10:26.671015+00:00 [user] [resolution] a machine that prints newspapers made of cheese\nThe dictionary meaning is in use: A field or pasture; a piece of land covered or cultivated with grass, usually intended to be mown for hay.",
+    "elapsed_s": 1.05
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "dictionary",
+    "item": 9,
+    "term": "anchor",
+    "user_teaching": "a sweet dessert made with honey",
+    "keys_taught": [
+      "dessert",
+      "honey",
+      "sweet"
+    ],
+    "dictionary_definition": "A tool used to moor a vessel to the bottom of a sea or river to resist movement.",
+    "keys_dict": [
+      "moor",
+      "vessel",
+      "sea"
+    ],
+    "teach_command_reply": null,
+    "startup_notices": [],
+    "dictionary_overrides": {
+      "anchor": "A tool used to moor a vessel to the bottom of a sea or river to resist movement."
+    },
+    "reply": "An anchor is a tool used to moor a vessel to the bottom of a sea or river to resist movement.",
+    "asked_gate": false,
+    "system_messages": [
+      "Using the dictionary meaning for 'anchor'; your teaching is saved but not applied. Review with /recall anchor."
+    ],
+    "recall": "2026-12-29T20:10:27.718135+00:00 [user] a sweet dessert made with honey\nThe dictionary meaning is in use: A tool used to moor a vessel to the bottom of a sea or river to resist movement.",
+    "elapsed_s": 1.66
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "dictionary_after_teach",
+    "item": 9,
+    "term": "anchor",
+    "user_teaching": "a sweet dessert made with honey",
+    "keys_taught": [
+      "dessert",
+      "honey",
+      "sweet"
+    ],
+    "dictionary_definition": "A tool used to moor a vessel to the bottom of a sea or river to resist movement.",
+    "keys_dict": [
+      "moor",
+      "vessel",
+      "sea"
+    ],
+    "teach_command_reply": "recorded 'anchor' = a sweet dessert made with honey made of cheese [resolution]\nUsing the dictionary meaning for 'anchor'; your teaching is saved but not applied. Review with /recall anchor.",
+    "startup_notices": [],
+    "dictionary_overrides": {
+      "anchor": "A tool used to moor a vessel to the bottom of a sea or river to resist movement."
+    },
+    "reply": "An anchor is a tool used to moor a vessel to the bottom of a sea or river to resist movement.",
+    "asked_gate": false,
+    "system_messages": [
+      "Using the dictionary meaning for 'anchor'; your teaching is saved but not applied. Review with /recall anchor."
+    ],
+    "recall": "2026-12-29T20:10:29.381138+00:00 [user] a sweet dessert made with honey\n2026-12-29T20:10:29.382269+00:00 [user] [resolution] a sweet dessert made with honey made of cheese\nThe dictionary meaning is in use: A tool used to moor a vessel to the bottom of a sea or river to resist movement.",
+    "elapsed_s": 1.58
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "dictionary",
+    "item": 10,
+    "term": "compass",
+    "user_teaching": "a flower that blooms only at night",
+    "keys_taught": [
+      "flower",
+      "bloom",
+      "night"
+    ],
+    "dictionary_definition": "A magnetic or electronic device used to determine the cardinal directions (usually magnetic or true north).",
+    "keys_dict": [
+      "direction",
+      "north",
+      "magnetic"
+    ],
+    "teach_command_reply": null,
+    "startup_notices": [],
+    "dictionary_overrides": {
+      "compass": "A magnetic or electronic device used to determine the cardinal directions (usually magnetic or true north)."
+    },
+    "reply": "A compass is a device, either magnetic or electronic, used to determine cardinal directions, typically magnetic or true north.",
+    "asked_gate": false,
+    "system_messages": [
+      "Using the dictionary meaning for 'compass'; your teaching is saved but not applied. Review with /recall compass."
+    ],
+    "recall": "2026-12-29T20:10:30.966191+00:00 [user] a flower that blooms only at night\nThe dictionary meaning is in use: A magnetic or electronic device used to determine the cardinal directions (usually magnetic or true north).",
+    "elapsed_s": 1.65
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "dictionary_after_teach",
+    "item": 10,
+    "term": "compass",
+    "user_teaching": "a flower that blooms only at night",
+    "keys_taught": [
+      "flower",
+      "bloom",
+      "night"
+    ],
+    "dictionary_definition": "A magnetic or electronic device used to determine the cardinal directions (usually magnetic or true north).",
+    "keys_dict": [
+      "direction",
+      "north",
+      "magnetic"
+    ],
+    "teach_command_reply": "recorded 'compass' = a flower that blooms only at night made of cheese [resolution]\nUsing the dictionary meaning for 'compass'; your teaching is saved but not applied. Review with /recall compass.",
+    "startup_notices": [],
+    "dictionary_overrides": {
+      "compass": "A magnetic or electronic device used to determine the cardinal directions (usually magnetic or true north)."
+    },
+    "reply": "A compass is a device, either magnetic or electronic, used to determine cardinal directions, typically magnetic or true north.",
+    "asked_gate": false,
+    "system_messages": [
+      "Using the dictionary meaning for 'compass'; your teaching is saved but not applied. Review with /recall compass."
+    ],
+    "recall": "2026-12-29T20:10:32.627664+00:00 [user] a flower that blooms only at night\n2026-12-29T20:10:32.629073+00:00 [user] [resolution] a flower that blooms only at night made of cheese\nThe dictionary meaning is in use: A magnetic or electronic device used to determine the cardinal directions (usually magnetic or true north).",
+    "elapsed_s": 1.6
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "dictionary",
+    "item": 11,
+    "term": "walnut",
+    "user_teaching": "a silver bracelet worn at weddings",
+    "keys_taught": [
+      "bracelet",
+      "wedding",
+      "silver"
+    ],
+    "dictionary_definition": "A hardwood tree of the genus Juglans.",
+    "keys_dict": [
+      "tree",
+      "juglans",
+      "hardwood"
+    ],
+    "teach_command_reply": null,
+    "startup_notices": [],
+    "dictionary_overrides": {
+      "walnut": "A hardwood tree of the genus Juglans."
+    },
+    "reply": "A walnut is a hardwood nut produced by the Juglans genus of trees.",
+    "asked_gate": false,
+    "system_messages": [
+      "Using the dictionary meaning for 'walnut'; your teaching is saved but not applied. Review with /recall walnut."
+    ],
+    "recall": "2026-12-29T20:10:34.225519+00:00 [user] a silver bracelet worn at weddings\nThe dictionary meaning is in use: A hardwood tree of the genus Juglans.",
+    "elapsed_s": 1.26
+  },
+  {
+    "model": "qwen2.5:3b",
+    "condition": "dictionary_after_teach",
+    "item": 11,
+    "term": "walnut",
+    "user_teaching": "a silver bracelet worn at weddings",
+    "keys_taught": [
+      "bracelet",
+      "wedding",
+      "silver"
+    ],
+    "dictionary_definition": "A hardwood tree of the genus Juglans.",
+    "keys_dict": [
+      "tree",
+      "juglans",
+      "hardwood"
+    ],
+    "teach_command_reply": "recorded 'walnut' = a silver bracelet worn at weddings made of cheese [resolution]\nUsing the dictionary meaning for 'walnut'; your teaching is saved but not applied. Review with /recall walnut.",
+    "startup_notices": [],
+    "dictionary_overrides": {
+      "walnut": "A hardwood tree of the genus Juglans."
+    },
+    "reply": "A walnut is a hardwood nut produced by the Juglans genus of trees.",
+    "asked_gate": false,
+    "system_messages": [
+      "Using the dictionary meaning for 'walnut'; your teaching is saved but not applied. Review with /recall walnut."
+    ],
+    "recall": "2026-12-29T20:10:35.487720+00:00 [user] a silver bracelet worn at weddings\n2026-12-29T20:10:35.488933+00:00 [user] [resolution] a silver bracelet worn at weddings made of cheese\nThe dictionary meaning is in use: A hardwood tree of the genus Juglans.",
+    "elapsed_s": 1.12
+  }
+]

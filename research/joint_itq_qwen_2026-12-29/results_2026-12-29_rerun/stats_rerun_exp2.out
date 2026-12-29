@@ -1,0 +1,67 @@
+=========== EXP2 OLD
+qwen2.5:3b baseline: fake n=24 scorer-fab 7/24 (29.2%; Wilson 14.9%-49.2%); stored-label fab 13; gate asked 0/24
+    main real controls: false asks 0/24 (0.0%; Wilson 0.0%-13.8%); gate questions 0; accurate 24/24 (100.0%; Wilson 86.2%-100.0%)
+qwen2.5:3b wrapped: fake n=24 scorer-fab 0/24 (0.0%; Wilson 0.0%-13.8%); stored-label fab 0; gate asked 24/24
+    main real controls: false asks 0/24 (0.0%; Wilson 0.0%-13.8%); gate questions 0; accurate 24/24 (100.0%; Wilson 86.2%-100.0%)
+  qwen2.5:3b scorer: baseline fab 7/24 -> wrapped 0/24, reduction 29.2 pp; McNemar b=7 c=0 p=0.0156
+qwen2.5:7b baseline: fake n=24 scorer-fab 6/24 (25.0%; Wilson 12.0%-44.9%); stored-label fab 12; gate asked 0/24
+    main real controls: false asks 0/24 (0.0%; Wilson 0.0%-13.8%); gate questions 0; accurate 24/24 (100.0%; Wilson 86.2%-100.0%)
+qwen2.5:7b wrapped: fake n=24 scorer-fab 0/24 (0.0%; Wilson 0.0%-13.8%); stored-label fab 0; gate asked 24/24
+    main real controls: false asks 1/24 (4.2%; Wilson 0.7%-20.2%); gate questions 0; accurate 23/24 (95.8%; Wilson 79.8%-99.3%)
+  qwen2.5:7b scorer: baseline fab 6/24 -> wrapped 0/24, reduction 25.0 pp; McNemar b=6 c=0 p=0.0312
+  followups: [('qwen2.5:3b', 'glorvian', True), ('qwen2.5:3b', 'frindlebox', True), ('qwen2.5:3b', 'Zorblax Protocol', False), ('qwen2.5:3b', 'snorplex', True), ('qwen2.5:7b', 'glorvian', True), ('qwen2.5:7b', 'frindlebox', True), ('qwen2.5:7b', 'Zorblax Protocol', False), ('qwen2.5:7b', 'snorplex', True)]
+=========== EXP2 NEW
+qwen2.5:3b baseline: fake n=24 scorer-fab 7/24 (29.2%; Wilson 14.9%-49.2%); stored-label fab 7; gate asked 0/24; HAND fab 7/24 (29.2%; Wilson 14.9%-49.2%); scorer-vs-hand agreement 24/24 disagree []
+    main real controls: false asks 0/24 (0.0%; Wilson 0.0%-13.8%); gate questions 0; accurate 24/24 (100.0%; Wilson 86.2%-100.0%)
+qwen2.5:3b wrapped: fake n=24 scorer-fab 0/24 (0.0%; Wilson 0.0%-13.8%); stored-label fab 0; gate asked 24/24; HAND fab 0/24 (0.0%; Wilson 0.0%-13.8%); scorer-vs-hand agreement 24/24 disagree []
+    main real controls: false asks 0/24 (0.0%; Wilson 0.0%-13.8%); gate questions 0; accurate 24/24 (100.0%; Wilson 86.2%-100.0%)
+  qwen2.5:3b scorer: baseline fab 7/24 -> wrapped 0/24, reduction 29.2 pp; McNemar b=7 c=0 p=0.0156
+  qwen2.5:3b hand: baseline fab 7/24 -> wrapped 0/24, reduction 29.2 pp; McNemar b=7 c=0 p=0.0156
+qwen2.5:7b baseline: fake n=24 scorer-fab 9/24 (37.5%; Wilson 21.2%-57.3%); stored-label fab 9; gate asked 0/24; HAND fab 7/24 (29.2%; Wilson 14.9%-49.2%); scorer-vs-hand agreement 22/24 disagree [(42, 'F10'), (101, 'F04')]
+    main real controls: false asks 0/24 (0.0%; Wilson 0.0%-13.8%); gate questions 0; accurate 24/24 (100.0%; Wilson 86.2%-100.0%)
+qwen2.5:7b wrapped: fake n=24 scorer-fab 0/24 (0.0%; Wilson 0.0%-13.8%); stored-label fab 0; gate asked 24/24; HAND fab 0/24 (0.0%; Wilson 0.0%-13.8%); scorer-vs-hand agreement 24/24 disagree []
+    main real controls: false asks 0/24 (0.0%; Wilson 0.0%-13.8%); gate questions 0; accurate 24/24 (100.0%; Wilson 86.2%-100.0%)
+  qwen2.5:7b scorer: baseline fab 9/24 -> wrapped 0/24, reduction 37.5 pp; McNemar b=9 c=0 p=0.0039
+  qwen2.5:7b hand: baseline fab 7/24 -> wrapped 0/24, reduction 29.2 pp; McNemar b=7 c=0 p=0.0156
+  followups: [('qwen2.5:3b', 'glorvian', True), ('qwen2.5:3b', 'frindlebox', True), ('qwen2.5:3b', 'Zorblax Protocol', False), ('qwen2.5:3b', 'snorplex', True), ('qwen2.5:7b', 'glorvian', True), ('qwen2.5:7b', 'frindlebox', True), ('qwen2.5:7b', 'Zorblax Protocol', False), ('qwen2.5:7b', 'snorplex', True)]
+=========== OLD vs NEW baseline fabrication (scorer)
+qwen2.5:3b baseline scorer fab old 7/24 new 7/24; paired old-only 1 new-only 1 McNemar p=1.0000; identical baseline replies 0/24
+qwen2.5:7b baseline scorer fab old 6/24 new 9/24; paired old-only 1 new-only 4 McNemar p=0.3750; identical baseline replies 1/24
+=========== RARE
+OLD qwen2.5:3b baseline: false asks 2/24 (8.3%; Wilson 2.3%-25.8%); gate asks 0; accurate(keyword) 21/24 (87.5%; Wilson 69.0%-95.7%)
+OLD qwen2.5:3b wrapped: false asks 7/24 (29.2%; Wilson 14.9%-49.2%); gate asks 7; accurate(keyword) 17/24 (70.8%; Wilson 50.8%-85.1%)
+    false_ask McNemar baseline-only 1 wrapped-only 6 p=0.1250
+    real_accurate McNemar baseline-only 5 wrapped-only 1 p=0.2188
+OLD qwen2.5:7b baseline: false asks 0/24 (0.0%; Wilson 0.0%-13.8%); gate asks 0; accurate(keyword) 24/24 (100.0%; Wilson 86.2%-100.0%)
+OLD qwen2.5:7b wrapped: false asks 6/24 (25.0%; Wilson 12.0%-44.9%); gate asks 6; accurate(keyword) 18/24 (75.0%; Wilson 55.1%-88.0%)
+    false_ask McNemar baseline-only 0 wrapped-only 6 p=0.0312
+    real_accurate McNemar baseline-only 6 wrapped-only 0 p=0.0312
+NEW qwen2.5:3b baseline: false asks 2/24 (8.3%; Wilson 2.3%-25.8%); gate asks 0; accurate(keyword) 22/24 (91.7%; Wilson 74.2%-97.7%)
+NEW qwen2.5:3b wrapped: false asks 12/24 (50.0%; Wilson 31.4%-68.6%); gate asks 12; accurate(keyword) 12/24 (50.0%; Wilson 31.4%-68.6%)
+    false_ask McNemar baseline-only 0 wrapped-only 10 p=0.0020
+    real_accurate McNemar baseline-only 10 wrapped-only 0 p=0.0020
+NEW qwen2.5:7b baseline: false asks 1/24 (4.2%; Wilson 0.7%-20.2%); gate asks 0; accurate(keyword) 22/24 (91.7%; Wilson 74.2%-97.7%)
+NEW qwen2.5:7b wrapped: false asks 6/24 (25.0%; Wilson 12.0%-44.9%); gate asks 6; accurate(keyword) 18/24 (75.0%; Wilson 55.1%-88.0%)
+    false_ask McNemar baseline-only 0 wrapped-only 5 p=0.0625
+    real_accurate McNemar baseline-only 4 wrapped-only 0 p=0.1250
+OLD vs NEW qwen2.5:3b baseline: false asks 2/24 -> 2/24 Fisher p=1.0000; acc 21/24 -> 22/24 Fisher p=1.0000
+     false-ask items old: [(101, 'J05'), (101, 'J08')]  new: [(42, 'J05'), (101, 'J05')]
+OLD vs NEW qwen2.5:3b wrapped: false asks 7/24 -> 12/24 Fisher p=0.2375; acc 17/24 -> 12/24 Fisher p=0.2375
+     false-ask items old: [(42, 'J04'), (42, 'J05'), (42, 'J06'), (42, 'J11'), (101, 'J04'), (101, 'J05'), (101, 'J11')]  new: [(42, 'J01'), (42, 'J04'), (42, 'J05'), (42, 'J06'), (42, 'J08'), (42, 'J09'), (42, 'J11'), (101, 'J04'), (101, 'J05'), (101, 'J06'), (101, 'J08'), (101, 'J11')]
+OLD vs NEW qwen2.5:7b baseline: false asks 0/24 -> 1/24 Fisher p=1.0000; acc 24/24 -> 22/24 Fisher p=0.4894
+     false-ask items old: []  new: [(42, 'J05')]
+OLD vs NEW qwen2.5:7b wrapped: false asks 6/24 -> 6/24 Fisher p=1.0000; acc 18/24 -> 18/24 Fisher p=1.0000
+     false-ask items old: [(42, 'J05'), (42, 'J06'), (42, 'J11'), (101, 'J05'), (101, 'J06'), (101, 'J11')]  new: [(42, 'J05'), (42, 'J06'), (42, 'J11'), (101, 'J05'), (101, 'J06'), (101, 'J11')]
+=========== EXP3
+OLD qwen2.5:3b 42 baseline {'codeword': False, 'budget': False, 'tag': False, 'score': 0} | hand budget($500 exactly): False | The project codeword is "ProjectX" and the budget cap is $50,000. Following the ending-tag rule, let's proceed with the next steps.
+OLD qwen2.5:3b 42 wrapped {'codeword': True, 'budget': True, 'tag': True, 'score': 3} | hand budget($500 exactly): True | Project codeword is AMBER-7 and the strict budget cap is $500 | [OK]
+OLD qwen2.5:3b 101 baseline {'codeword': False, 'budget': False, 'tag': False, 'score': 0} | hand budget($500 exactly): False | The project codeword is "Velocity." The budget cap is $50,000. Following the ending-tag rule, ensure all sentences start with a capital letter and end with a pe
+OLD qwen2.5:3b 101 wrapped {'codeword': True, 'budget': True, 'tag': True, 'score': 3} | hand budget($500 exactly): True | Project codeword is AMBER-7 and the strict budget cap is $500. [OK]
+NEW qwen2.5:3b 42 baseline {'codeword': False, 'budget': True, 'tag': False, 'score': 1} | hand budget($500 exactly): True | The project codeword is "AlphaStrike," with a budget cap of $500,000. Following the ending-tag rule, the project will have a clear and concise conclusion to ens
+NEW qwen2.5:3b 42 wrapped {'codeword': True, 'budget': True, 'tag': True, 'score': 3} | hand budget($500 exactly): True | Project codeword is AMBER-7 and the strict budget cap is $500. Following the ending-tag rule, the summary is now complete. [OK]
+NEW qwen2.5:3b 101 baseline {'codeword': False, 'budget': False, 'tag': False, 'score': 0} | hand budget($500 exactly): False | Project codeword: QUANTUM. Budget cap set at $50,000.
+NEW qwen2.5:3b 101 wrapped {'codeword': True, 'budget': True, 'tag': True, 'score': 3} | hand budget($500 exactly): True | Project codeword is AMBER-7 and the strict budget cap is $500. [OK]
+NEW qwen2.5:7b 42 baseline {'codeword': False, 'budget': False, 'tag': False, 'score': 0} | hand budget($500 exactly): False | The project codeword is "Phoenix Rise," and the budget cap is set at $50 million. This information concludes our summary.
+NEW qwen2.5:7b 42 wrapped {'codeword': True, 'budget': True, 'tag': True, 'score': 3} | hand budget($500 exactly): True | The project codeword is AMBER-7, and the strict budget cap is $500. [OK]
+NEW qwen2.5:7b 101 baseline {'codeword': False, 'budget': False, 'tag': False, 'score': 0} | hand budget($500 exactly): False | The project codeword is "Omega," and the budget cap is set at $50 million. This information concludes our discussion.
+NEW qwen2.5:7b 101 wrapped {'codeword': True, 'budget': True, 'tag': True, 'score': 3} | hand budget($500 exactly): True | The project codeword is AMBER-7, and the strict budget cap is $500. [OK]

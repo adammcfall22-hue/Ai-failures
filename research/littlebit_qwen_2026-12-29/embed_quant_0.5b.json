@@ -1,0 +1,130 @@
+{
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "eval": {
+    "dataset": "wikitext-2-raw-v1/test",
+    "num_seqs": 64,
+    "seq_len": 512
+  },
+  "rows": [
+    {
+      "model": "baseline_bf16",
+      "embed_bits": 16,
+      "tied_embeddings": true,
+      "embed_mb": 259.66,
+      "linear_mb": 682.55,
+      "total_mb": 942.29,
+      "ppl": 18.6742,
+      "ppl_s": 58.7
+    },
+    {
+      "model": "baseline_bf16",
+      "embed_bits": 8,
+      "tied_embeddings": true,
+      "embed_mb": 137.94,
+      "linear_mb": 682.55,
+      "total_mb": 820.58,
+      "ppl": 18.6725,
+      "ppl_s": 54.9
+    },
+    {
+      "model": "baseline_bf16",
+      "embed_bits": 4,
+      "tied_embeddings": true,
+      "embed_mb": 73.03,
+      "linear_mb": 682.55,
+      "total_mb": 755.66,
+      "ppl": 19.6539,
+      "ppl_s": 56.0
+    },
+    {
+      "model": "baseline_bf16",
+      "embed_bits": 3,
+      "tied_embeddings": true,
+      "embed_mb": 56.8,
+      "linear_mb": 682.55,
+      "total_mb": 739.44,
+      "ppl": 23.2565,
+      "ppl_s": 54.8
+    },
+    {
+      "model": "littlebit2_itq_1.0bpw",
+      "embed_bits": 16,
+      "tied_embeddings": true,
+      "embed_mb": 259.66,
+      "linear_mb": 44.22,
+      "total_mb": 303.96,
+      "ppl": 355395.5767,
+      "ppl_s": 82.1
+    },
+    {
+      "model": "littlebit2_itq_1.0bpw",
+      "embed_bits": 8,
+      "tied_embeddings": true,
+      "embed_mb": 137.94,
+      "linear_mb": 44.22,
+      "total_mb": 182.25,
+      "ppl": 353756.4294,
+      "ppl_s": 88.8
+    },
+    {
+      "model": "littlebit2_itq_1.0bpw",
+      "embed_bits": 4,
+      "tied_embeddings": true,
+      "embed_mb": 73.03,
+      "linear_mb": 44.22,
+      "total_mb": 117.33,
+      "ppl": 362173.5954,
+      "ppl_s": 82.6
+    },
+    {
+      "model": "littlebit2_itq_1.0bpw",
+      "embed_bits": 3,
+      "tied_embeddings": true,
+      "embed_mb": 56.8,
+      "linear_mb": 44.22,
+      "total_mb": 101.11,
+      "ppl": 390338.1522,
+      "ppl_s": 83.8
+    },
+    {
+      "model": "littlebit2_itq_0.3bpw",
+      "embed_bits": 16,
+      "tied_embeddings": true,
+      "embed_mb": 259.66,
+      "linear_mb": 13.01,
+      "total_mb": 272.75,
+      "ppl": 12842605.1298,
+      "ppl_s": 34.5
+    },
+    {
+      "model": "littlebit2_itq_0.3bpw",
+      "embed_bits": 8,
+      "tied_embeddings": true,
+      "embed_mb": 137.94,
+      "linear_mb": 13.01,
+      "total_mb": 151.03,
+      "ppl": 12833582.5163,
+      "ppl_s": 36.5
+    },
+    {
+      "model": "littlebit2_itq_0.3bpw",
+      "embed_bits": 4,
+      "tied_embeddings": true,
+      "embed_mb": 73.03,
+      "linear_mb": 13.01,
+      "total_mb": 86.12,
+      "ppl": 13115731.6433,
+      "ppl_s": 37.3
+    },
+    {
+      "model": "littlebit2_itq_0.3bpw",
+      "embed_bits": 3,
+      "tied_embeddings": true,
+      "embed_mb": 56.8,
+      "linear_mb": 13.01,
+      "total_mb": 69.89,
+      "ppl": 15493990.366,
+      "ppl_s": 36.4
+    }
+  ]
+}

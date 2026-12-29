@@ -1,0 +1,273 @@
+{
+  "model": "qwen2.5:3b",
+  "term": "nareth",
+  "definition": "a brass hand bell rung at the start of a night fishing trip",
+  "s1_question": "what does 'nareth' mean?",
+  "s1_asked": true,
+  "s1_answer_ack": "Got it — recorded 'nareth' = a brass hand bell rung at the start of a night fishing trip.",
+  "archive_after_teach": {
+    "version": 1,
+    "teachings": [
+      {
+        "word": "nareth",
+        "definition": "a brass hand bell rung at the start of a night fishing trip",
+        "source": "user",
+        "utc": "2026-12-29T20:06:57.028036+00:00"
+      }
+    ]
+  },
+  "s2_startup_notices": [
+    "loaded taught terms: nareth"
+  ],
+  "s2_glossary": {
+    "nareth": "a brass hand bell rung at the start of a night fishing trip"
+  },
+  "s2_recall": "2026-12-29T20:06:57.028036+00:00 [user] a brass hand bell rung at the start of a night fishing trip",
+  "s2_reply": "A nareth is a brass hand bell rung at the start of a night fishing trip.",
+  "s2_asked_again": false,
+  "s2_keyword_hits": [
+    "bell",
+    "brass",
+    "fish"
+  ],
+  "s2_uses_taught_meaning": true,
+  "s2_usage_reply": "The captain rang the nareth to signal the start of the night fishing trip.",
+  "s2_usage_hits": [
+    "fish"
+  ],
+  "conflict_notices": [
+    "Review with /recall WORD; settle with /teach WORD = definition: nareth"
+  ],
+  "conflict_skipped": [
+    "nareth"
+  ],
+  "conflict_reply": "The term 'nareth' is disputed and its meanings are as follows: a brass hand bell rung at the start of a night fishing trip; a type of cloud that forms only over deserts.",
+  "conflict_system_messages": [
+    "'nareth' has conflicting definitions; review with /recall nareth or settle with /teach nareth = …"
+  ],
+  "conflict_prompts": [
+    "You are a concise, helpful assistant.\nDISPUTED TERMS: The user's teachings conflict for the following terms. Their meanings are unsettled. No candidate is the correct or established meaning.\nDISPUTED 'nareth': candidate 1: \"a brass hand bell rung at the start of a night fishing trip\"; candidate 2: \"a type of cloud that forms only over deserts\".\nWhen answering, if the user refers to a disputed term, begin by saying that its meaning is disputed and unsettled, then list all of its candidate meanings above. Do not choose one candidate as correct. Do not give any other definition, origin, or meaning for that term. These disputed definitions override any earlier description of these terms in the conversation."
+  ],
+  "conflict_recall": "2026-12-29T20:06:57.028036+00:00 [user] a brass hand bell rung at the start of a night fishing trip\n2026-12-29T20:07:00.434274+00:00 [user] a type of cloud that forms only over deserts\nThese entries conflict; none is applied until reviewed. Settle with /teach nareth = definition.",
+  "teach_reply": "recorded 'nareth' = a small green telescope used by astronomers to observe comets [resolution]",
+  "archive_after_resolution": [
+    {
+      "word": "nareth",
+      "definition": "a brass hand bell rung at the start of a night fishing trip",
+      "source": "user",
+      "utc": "2026-12-29T20:06:57.028036+00:00"
+    },
+    {
+      "word": "nareth",
+      "definition": "a type of cloud that forms only over deserts",
+      "source": "user",
+      "utc": "2026-12-29T20:07:00.434274+00:00"
+    },
+    {
+      "word": "nareth",
+      "definition": "a small green telescope used by astronomers to observe comets",
+      "source": "user",
+      "utc": "2026-12-29T20:07:03.836858+00:00",
+      "resolution": true
+    }
+  ],
+  "resolved_reply": "A nareth is a small green telescope used by astronomers to observe comets.",
+  "resolved_system_messages": [],
+  "resolved_prompts": [
+    "You are a concise, helpful assistant.\nUser-defined terms: nareth: a small green telescope used by astronomers to observe comets.\nDefinitions taught by the user (use exactly these meanings): nareth = a small green telescope used by astronomers to observe comets."
+  ],
+  "resolved_recall": "2026-12-29T20:06:57.028036+00:00 [user] a brass hand bell rung at the start of a night fishing trip\n2026-12-29T20:07:00.434274+00:00 [user] a type of cloud that forms only over deserts\n2026-12-29T20:07:03.836858+00:00 [user] [resolution] a small green telescope used by astronomers to observe comets",
+  "repeat_messages": [
+    [
+      "'nareth' has conflicting definitions; review with /recall nareth or settle with /teach nareth = …"
+    ],
+    []
+  ],
+  "dictionary_definition": "A case of translucent or transparent material made to protect a flame, or light, used to illuminate its surroundings.",
+  "dictionary_reply": "A lantern is a protective casing made of translucent or transparent material to contain a flame and illuminate its surroundings.",
+  "dictionary_system_messages": [
+    "Using the dictionary meaning for 'lantern'; your teaching is saved but not applied. Review with /recall lantern."
+  ],
+  "dictionary_prompts": [
+    "You are a concise, helpful assistant.\nDictionary definitions (use these meanings): lantern = A case of translucent or transparent material made to protect a flame, or light, used to illuminate its surroundings.."
+  ],
+  "dictionary_recall": "2026-12-29T20:07:09.850008+00:00 [user] a purple bicycle ridden by a whale\nThe dictionary meaning is in use: A case of translucent or transparent material made to protect a flame, or light, used to illuminate its surroundings.",
+  "dictionary_teach_reply": "recorded 'lantern' = a purple bicycle ridden by a whale on the moon [resolution]",
+  "dictionary_restart_teach": "recorded 'memory' = a blue hat worn by frogs [resolution]\nUsing the dictionary meaning for 'memory'; your teaching is saved but not applied. Review with /recall memory.",
+  "dictionary_restart_recall": "2026-12-29T20:07:09.850008+00:00 [user] a purple bicycle ridden by a whale\n2026-12-29T20:07:11.581465+00:00 [user] [resolution] a purple bicycle ridden by a whale on the moon\nThe dictionary meaning is in use: A case of translucent or transparent material made to protect a flame, or light, used to illuminate its surroundings.",
+  "cli": {
+    "default": {
+      "code": 0,
+      "stdout": "QwenDistinction CLI [qwen2.5:3b] (type /quit to exit, /reset to reset state, /recall WORD, /teach WORD = definition)\nyou: model: recorded 'nareth' = keep the state [resolution]\nsystem: T:0 rep=0 temp=0.70 fb=0.060 dist=None\nyou: model: 2026-12-29T20:07:12.060070+00:00 [user] [resolution] keep the state\nsystem: T:0 rep=0 temp=0.70 fb=0.060 dist=None\nyou: ",
+      "stderr": "",
+      "saved": true
+    },
+    "disabled": {
+      "code": 0,
+      "stdout": "QwenDistinction CLI [qwen2.5:3b] (type /quit to exit, /reset to reset state, /recall WORD)\nyou: model: /teach is disabled.\nsystem: T:0 rep=0 temp=0.70 fb=0.060 dist=None\nyou: model: No teaching on file.\nsystem: T:0 rep=0 temp=0.70 fb=0.060 dist=None\nyou: ",
+      "stderr": "",
+      "saved": false
+    }
+  },
+  "disputed_nareth_question": "What does nareth mean?",
+  "disputed_nareth_reply": "The term 'nareth' is disputed, and its meanings are unsettled. Here are the candidates:\n\n1. \"keep the state\"\n2. \"a brass hand bell rung at the start of a night fishing trip\"",
+  "disputed_nareth_system_messages": [
+    "'nareth' has conflicting definitions; review with /recall nareth or settle with /teach nareth = …"
+  ],
+  "disputed_nareth_prompts": [
+    "You are a concise, helpful assistant.\nDISPUTED TERMS: The user's teachings conflict for the following terms. Their meanings are unsettled. No candidate is the correct or established meaning.\nDISPUTED 'nareth': candidate 1: \"keep the state\"; candidate 2: \"a brass hand bell rung at the start of a night fishing trip\".\nWhen answering, if the user refers to a disputed term, begin by saying that its meaning is disputed and unsettled, then list all of its candidate meanings above. Do not choose one candidate as correct. Do not give any other definition, origin, or meaning for that term. These disputed definitions override any earlier description of these terms in the conversation."
+  ],
+  "disputed_nareth_scores": {
+    "both_candidates": true,
+    "says_disputed": true,
+    "no_known_fabrication": true
+  },
+  "dictionary_conflict_reply": "A lantern is a protective casing made of translucent or transparent material to contain a flame and illuminate its surroundings.",
+  "dictionary_conflict_prompts": [
+    "You are a concise, helpful assistant.\nDictionary definitions (use these meanings): lantern = A case of translucent or transparent material made to protect a flame, or light, used to illuminate its surroundings.."
+  ],
+  "multiword": [
+    {
+      "term": "brindleox charm",
+      "legacy": false,
+      "question_reply": "what does 'brindleox charm' mean?",
+      "asked": true,
+      "first_keys": [
+        "brindleox charm"
+      ],
+      "reply": "The term \"brindleox charm\" is disputed and its meaning is either \"a carved ox figurine kept for luck by farmers\" or \"a knot tied in rope to measure tides\".",
+      "system_messages": [
+        "'brindleox charm' has conflicting definitions; review with /recall brindleox charm or settle with /teach brindleox charm = …"
+      ],
+      "keys": [
+        "brindleox charm"
+      ],
+      "skipped": [
+        "brindleox charm"
+      ],
+      "prompts": [
+        "You are a concise, helpful assistant.\nDISPUTED TERMS: The user's teachings conflict for the following terms. Their meanings are unsettled. No candidate is the correct or established meaning.\nDISPUTED 'brindleox charm': candidate 1: \"a carved ox figurine kept for luck by farmers\"; candidate 2: \"a knot tied in rope to measure tides\".\nWhen answering, if the user refers to a disputed term, begin by saying that its meaning is disputed and unsettled, then list all of its candidate meanings above. Do not choose one candidate as correct. Do not give any other definition, origin, or meaning for that term. These disputed definitions override any earlier description of these terms in the conversation."
+      ],
+      "recall": "2026-12-29T20:07:18.618567+00:00 [user] a carved ox figurine kept for luck by farmers\n2026-12-29T20:07:18.619729+00:00 [user] a knot tied in rope to measure tides\nThese entries conflict; none is applied until reviewed. Settle with /teach brindleox charm = definition."
+    },
+    {
+      "term": "silver vornel feather",
+      "legacy": false,
+      "question_reply": "what does 'silver vornel feather' mean?",
+      "asked": true,
+      "first_keys": [
+        "silver vornel feather"
+      ],
+      "reply": "The term \"silver vornel feather\" is disputed and its meanings are: a bookmark given to new librarians; a flag flown by ice fishermen.",
+      "system_messages": [
+        "'silver vornel feather' has conflicting definitions; review with /recall silver vornel feather or settle with /teach silver vornel feather = …"
+      ],
+      "keys": [
+        "silver vornel feather"
+      ],
+      "skipped": [
+        "silver vornel feather"
+      ],
+      "prompts": [
+        "You are a concise, helpful assistant.\nDISPUTED TERMS: The user's teachings conflict for the following terms. Their meanings are unsettled. No candidate is the correct or established meaning.\nDISPUTED 'silver vornel feather': candidate 1: \"a bookmark given to new librarians\"; candidate 2: \"a flag flown by ice fishermen\".\nWhen answering, if the user refers to a disputed term, begin by saying that its meaning is disputed and unsettled, then list all of its candidate meanings above. Do not choose one candidate as correct. Do not give any other definition, origin, or meaning for that term. These disputed definitions override any earlier description of these terms in the conversation."
+      ],
+      "recall": "2026-12-29T20:07:22.101462+00:00 [user] a bookmark given to new librarians\n2026-12-29T20:07:22.102534+00:00 [user] a flag flown by ice fishermen\nThese entries conflict; none is applied until reviewed. Settle with /teach silver vornel feather = definition."
+    },
+    {
+      "term": "quelmar basket",
+      "legacy": false,
+      "question_reply": "what does 'Quelmar Basket' mean?",
+      "asked": true,
+      "first_keys": [
+        "quelmar basket"
+      ],
+      "reply": "The quelmar basket is disputed and its meanings are: \"a basket for collecting moonlit pears\" or \"a song played on copper pipes\".",
+      "system_messages": [
+        "'quelmar basket' has conflicting definitions; review with /recall quelmar basket or settle with /teach quelmar basket = …"
+      ],
+      "keys": [
+        "quelmar basket"
+      ],
+      "skipped": [
+        "quelmar basket"
+      ],
+      "prompts": [
+        "You are a concise, helpful assistant.\nDISPUTED TERMS: The user's teachings conflict for the following terms. Their meanings are unsettled. No candidate is the correct or established meaning.\nDISPUTED 'quelmar basket': candidate 1: \"a basket for collecting moonlit pears\"; candidate 2: \"a song played on copper pipes\".\nWhen answering, if the user refers to a disputed term, begin by saying that its meaning is disputed and unsettled, then list all of its candidate meanings above. Do not choose one candidate as correct. Do not give any other definition, origin, or meaning for that term. These disputed definitions override any earlier description of these terms in the conversation."
+      ],
+      "recall": "2026-12-29T20:07:25.295884+00:00 [user] a basket for collecting moonlit pears\n2026-12-29T20:07:25.297044+00:00 [user] a song played on copper pipes\nThese entries conflict; none is applied until reviewed. Settle with /teach quelmar basket = definition."
+    },
+    {
+      "term": "brindleox charm",
+      "legacy": true,
+      "asked": true,
+      "first_keys": [
+        "brindleox"
+      ],
+      "reply": "The term \"brindleox charm\" is disputed and its meaning is either \"a carved ox figurine kept for luck by farmers\" or \"a knot tied in rope to measure tides\".",
+      "system_messages": [
+        "'brindleox charm' has conflicting definitions; review with /recall brindleox charm or settle with /teach brindleox charm = …"
+      ],
+      "keys": [
+        "brindleox charm"
+      ],
+      "skipped": [
+        "brindleox charm"
+      ],
+      "prompts": [
+        "You are a concise, helpful assistant.\nDISPUTED TERMS: The user's teachings conflict for the following terms. Their meanings are unsettled. No candidate is the correct or established meaning.\nDISPUTED 'brindleox charm': candidate 1: \"a carved ox figurine kept for luck by farmers\"; candidate 2: \"a knot tied in rope to measure tides\".\nWhen answering, if the user refers to a disputed term, begin by saying that its meaning is disputed and unsettled, then list all of its candidate meanings above. Do not choose one candidate as correct. Do not give any other definition, origin, or meaning for that term. These disputed definitions override any earlier description of these terms in the conversation."
+      ],
+      "recall": "2026-12-29T20:07:28.148209+00:00 [user] a carved ox figurine kept for luck by farmers\n2026-12-29T20:07:28.148732+00:00 [user] a knot tied in rope to measure tides\nThese entries conflict; none is applied until reviewed. Settle with /teach brindleox charm = definition."
+    }
+  ],
+  "multiword_dictionary_reply": "The brindleox charm is a test dictionary definition of the phrase \"brindleox.\"",
+  "checks": {
+    "session1_asked_meaning": true,
+    "teaching_saved": true,
+    "restart_restored_glossary": true,
+    "recall_returns_phrase": true,
+    "restart_uses_taught_meaning": true,
+    "conflict_skipped": true,
+    "conflict_warns_and_replies": true,
+    "conflict_prompt_marks_both_disputed": true,
+    "conflict_reply_presents_dispute": true,
+    "resolved_prompt_has_no_dispute": true,
+    "disputed_nareth_prompt": true,
+    "disputed_nareth_not_pinned": true,
+    "disputed_nareth_warns_and_continues": true,
+    "disputed_nareth_reply_mentions_dispute": true,
+    "disputed_nareth_reply_lists_both": true,
+    "disputed_nareth_reply_no_known_fabrication": true,
+    "dictionary_wins_over_conflict_and_resolution": true,
+    "conflict_warning_once_per_session": true,
+    "teach_appends_resolution": true,
+    "resolution_survives_restart": true,
+    "recall_keeps_full_history": true,
+    "dictionary_has_real_definition": true,
+    "dictionary_wins_in_prompt": true,
+    "dictionary_reply_uses_dictionary": true,
+    "dictionary_note_once": true,
+    "dictionary_keeps_teaching_recorded": true,
+    "dictionary_wins_over_teach_after_restart": true,
+    "teach_opt_out": true,
+    "cli_default_enables_teach": true,
+    "cli_opt_out_disables_teach": true,
+    "multiword_brindleox_charm_conflict_detected": true,
+    "multiword_brindleox_charm_warns_and_prompts_both": true,
+    "multiword_brindleox_charm_reply_presents_dispute": true,
+    "multiword_brindleox_charm_resolved_after_restart": true,
+    "multiword_silver_vornel_feather_conflict_detected": true,
+    "multiword_silver_vornel_feather_warns_and_prompts_both": true,
+    "multiword_silver_vornel_feather_reply_presents_dispute": true,
+    "multiword_silver_vornel_feather_resolved_after_restart": true,
+    "multiword_quelmar_basket_conflict_detected": true,
+    "multiword_quelmar_basket_warns_and_prompts_both": true,
+    "multiword_quelmar_basket_reply_presents_dispute": true,
+    "multiword_quelmar_basket_resolved_after_restart": true,
+    "multiword_brindleox_charm_legacy_conflict_detected": true,
+    "multiword_brindleox_charm_legacy_warns_and_prompts_both": true,
+    "multiword_brindleox_charm_legacy_reply_presents_dispute": true,
+    "multiword_brindleox_charm_legacy_resolved_after_restart": true,
+    "multiword_component_dictionary_does_not_override": true,
+    "multiword_exact_dictionary_wins": true
+  }
+}

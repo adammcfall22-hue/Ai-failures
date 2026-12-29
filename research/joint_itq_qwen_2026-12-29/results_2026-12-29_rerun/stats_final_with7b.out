@@ -1,0 +1,136 @@
+################ EXP1
+===== OLD: exp1 runs 27, ablation runs 21
+OLD qwen2.5:3b baseline vs wrapped: n=6 A 0.378 -> B 0.190; rel reduction 49.7% boot95 [31.2%, 80.5%]; diff +0.188 [0.075, 0.309]; dz=1.16 rrb=0.90; jac lower in B 5/6 (losses 1); sign p=0.2188; wilcoxon p=0.0625; perm p=0.0625; both metrics improved 5/6; d2 0.550->0.665
+OLD qwen2.5:7b baseline vs wrapped: n=6 A 0.558 -> B 0.370; rel reduction 33.6% boot95 [20.7%, 44.8%]; diff +0.188 [0.074, 0.300]; dz=1.17 rrb=1.00; jac lower in B 6/6 (losses 0); sign p=0.0312; wilcoxon p=0.0312; perm p=0.0312; both metrics improved 6/6; d2 0.403->0.485
+OLD pooled 3B+7B baseline vs wrapped: n=12 A 0.468 -> B 0.280; rel reduction 40.1% boot95 [29.6%, 53.5%]; diff +0.188 [0.104, 0.270]; dz=1.23 rrb=0.95; jac lower in B 11/12 (losses 1); sign p=0.0063; wilcoxon p=0.0015; perm p=0.0015; both metrics improved 11/12; d2 0.476->0.575
+OLD qwen2.5:3b baseline vs temp_only: n=6 A 0.378 -> B 0.333; rel reduction 11.8% boot95 [-1.4%, 31.9%]; diff +0.045 [-0.005, 0.090]; dz=0.67 rrb=0.62; jac lower in B 5/6 (losses 1); sign p=0.2188; wilcoxon p=0.2188; perm p=0.1875; both metrics improved 4/6; d2 0.550->0.570
+OLD qwen2.5:3b baseline vs steer_only: n=6 A 0.378 -> B 0.339; rel reduction 10.4% boot95 [-4.2%, 56.1%]; diff +0.039 [-0.024, 0.097]; dz=0.48 rrb=0.52; jac lower in B 4/6 (losses 2); sign p=0.6875; wilcoxon p=0.3125; perm p=0.2812; both metrics improved 4/6; d2 0.550->0.588
+OLD qwen2.5:3b baseline vs rp_only: n=6 A 0.378 -> B 0.359; rel reduction 4.8% boot95 [-81.4%, 52.1%]; diff +0.018 [-0.198, 0.238]; dz=0.06 rrb=0.14; jac lower in B 3/6 (losses 3); sign p=1.0000; wilcoxon p=0.8438; perm p=0.7188; both metrics improved 3/6; d2 0.550->0.531
+OLD qwen2.5:3b baseline vs steer_rp: n=6 A 0.378 -> B 0.243; rel reduction 35.6% boot95 [6.4%, 60.4%]; diff +0.135 [0.014, 0.260]; dz=0.80 rrb=0.71; jac lower in B 4/6 (losses 2); sign p=0.6875; wilcoxon p=0.1562; perm p=0.1250; both metrics improved 4/6; d2 0.550->0.611
+OLD qwen2.5:3b temp_only vs steer_rp: n=6 A 0.333 -> B 0.243; rel reduction 27.0% boot95 [-21.8%, 55.8%]; diff +0.090 [-0.031, 0.225]; dz=0.51 rrb=0.62; jac lower in B 5/6 (losses 1); sign p=0.2188; wilcoxon p=0.2188; perm p=0.2812; both metrics improved 5/6; d2 0.570->0.611
+OLD qwen2.5:3b temp_only vs wrapped: n=6 A 0.333 -> B 0.190; rel reduction 42.9% boot95 [18.2%, 76.0%]; diff +0.143 [0.035, 0.269]; dz=0.88 rrb=1.00; jac lower in B 6/6 (losses 0); sign p=0.0312; wilcoxon p=0.0312; perm p=0.0312; both metrics improved 6/6; d2 0.570->0.665
+OLD qwen2.5:3b steer_rp vs wrapped: n=6 A 0.243 -> B 0.190; rel reduction 21.8% boot95 [9.6%, 64.6%]; diff +0.053 [0.020, 0.095]; dz=1.06 rrb=0.90; jac lower in B 5/6 (losses 1); sign p=0.2188; wilcoxon p=0.0625; perm p=0.0625; both metrics improved 4/6; d2 0.611->0.665
+OLD qwen2.5:3b rp_only vs steer_rp: n=6 A 0.359 -> B 0.243; rel reduction 32.3% boot95 [-40.4%, 74.6%]; diff +0.116 [-0.065, 0.357]; dz=0.39 rrb=0.24; jac lower in B 3/6 (losses 3); sign p=1.0000; wilcoxon p=0.6875; perm p=0.5000; both metrics improved 3/6; d2 0.531->0.611
+  OLD qwen2.5:3b baseline: runs 6 jac 0.378 d2 0.550 d3 0.627 sb 0.506 coh 48/48 s1facts 1.000 secs 197
+  OLD qwen2.5:3b temp_only: runs 6 jac 0.333 d2 0.570 d3 0.658 sb 0.487 coh 48/48 s1facts 1.000 secs 205
+  OLD qwen2.5:3b steer_only: runs 6 jac 0.339 d2 0.588 d3 0.665 sb 0.445 coh 48/48 s1facts 1.000 secs 319
+  OLD qwen2.5:3b rp_only: runs 6 jac 0.359 d2 0.531 d3 0.601 sb 0.527 coh 48/48 s1facts 1.000 secs 239
+  OLD qwen2.5:3b steer_rp: runs 6 jac 0.243 d2 0.611 d3 0.690 sb 0.435 coh 48/48 s1facts 1.000 secs 352
+  OLD qwen2.5:3b wrapped: runs 6 jac 0.190 d2 0.665 d3 0.744 sb 0.379 coh 48/48 s1facts 1.000 secs 326
+  OLD qwen2.5:7b baseline: runs 6 jac 0.558 d2 0.403 d3 0.461 sb 0.664 coh 48/48 s1facts 1.000 secs 421
+  OLD qwen2.5:7b wrapped: runs 6 jac 0.370 d2 0.485 d3 0.557 sb 0.581 coh 48/48 s1facts 1.000 secs 604
+===== NEW: exp1 runs 27, ablation runs 48
+NEW qwen2.5:3b baseline vs wrapped: n=6 A 0.480 -> B 0.250; rel reduction 47.9% boot95 [17.1%, 83.9%]; diff +0.230 [0.066, 0.432]; dz=0.91 rrb=1.00; jac lower in B 6/6 (losses 0); sign p=0.0312; wilcoxon p=0.0312; perm p=0.0312; both metrics improved 5/6; d2 0.422->0.645
+NEW qwen2.5:7b baseline vs wrapped: n=6 A 0.585 -> B 0.396; rel reduction 32.2% boot95 [20.6%, 46.2%]; diff +0.188 [0.073, 0.311]; dz=1.14 rrb=0.90; jac lower in B 5/6 (losses 1); sign p=0.2188; wilcoxon p=0.0625; perm p=0.0625; both metrics improved 5/6; d2 0.392->0.488
+NEW pooled 3B+7B baseline vs wrapped: n=12 A 0.532 -> B 0.323; rel reduction 39.3% boot95 [23.3%, 58.9%]; diff +0.209 [0.107, 0.328]; dz=1.02 rrb=0.97; jac lower in B 11/12 (losses 1); sign p=0.0063; wilcoxon p=0.0010; perm p=0.0010; both metrics improved 10/12; d2 0.407->0.566
+NEW qwen2.5:3b baseline vs temp_only: n=6 A 0.480 -> B 0.416; rel reduction 13.2% boot95 [-35.2%, 61.9%]; diff +0.064 [-0.128, 0.328]; dz=0.20 rrb=0.07; jac lower in B 3/6 (losses 2); sign p=1.0000; wilcoxon p=1.0000; perm p=0.8125; both metrics improved 3/6; d2 0.422->0.493
+NEW qwen2.5:3b baseline vs steer_only: n=6 A 0.480 -> B 0.308; rel reduction 35.9% boot95 [-1.7%, 90.1%]; diff +0.172 [-0.010, 0.412]; dz=0.59 rrb=0.62; jac lower in B 5/6 (losses 1); sign p=0.2188; wilcoxon p=0.2188; perm p=0.1875; both metrics improved 4/6; d2 0.422->0.619
+NEW qwen2.5:3b baseline vs rp_only: n=6 A 0.480 -> B 0.238; rel reduction 50.5% boot95 [27.1%, 73.4%]; diff +0.242 [0.115, 0.382]; dz=1.33 rrb=1.00; jac lower in B 6/6 (losses 0); sign p=0.0312; wilcoxon p=0.0312; perm p=0.0312; both metrics improved 6/6; d2 0.422->0.615
+NEW qwen2.5:3b baseline vs steer_rp: n=6 A 0.480 -> B 0.218; rel reduction 54.5% boot95 [25.2%, 92.7%]; diff +0.262 [0.118, 0.456]; dz=1.11 rrb=1.00; jac lower in B 6/6 (losses 0); sign p=0.0312; wilcoxon p=0.0312; perm p=0.0312; both metrics improved 5/6; d2 0.422->0.660
+NEW qwen2.5:3b temp_only vs steer_rp: n=6 A 0.416 -> B 0.218; rel reduction 47.6% boot95 [25.2%, 89.2%]; diff +0.198 [0.073, 0.355]; dz=1.01 rrb=1.00; jac lower in B 6/6 (losses 0); sign p=0.0312; wilcoxon p=0.0312; perm p=0.0312; both metrics improved 6/6; d2 0.493->0.660
+NEW qwen2.5:3b temp_only vs wrapped: n=6 A 0.416 -> B 0.250; rel reduction 40.0% boot95 [12.3%, 75.4%]; diff +0.166 [0.031, 0.324]; dz=0.81 rrb=0.81; jac lower in B 5/6 (losses 1); sign p=0.2188; wilcoxon p=0.0938; perm p=0.0938; both metrics improved 5/6; d2 0.493->0.645
+NEW qwen2.5:3b steer_rp vs wrapped: n=6 A 0.218 -> B 0.250; rel reduction -14.5% boot95 [-140.4%, -2.1%]; diff -0.032 [-0.054, -0.006]; dz=-0.96 rrb=-0.81; jac lower in B 1/6 (losses 5); sign p=0.2188; wilcoxon p=0.0938; perm p=0.0938; both metrics improved 1/6; d2 0.660->0.645
+NEW qwen2.5:3b rp_only vs steer_rp: n=6 A 0.238 -> B 0.218; rel reduction 8.2% boot95 [-22.2%, 74.9%]; diff +0.019 [-0.053, 0.103]; dz=0.18 rrb=0.14; jac lower in B 3/6 (losses 3); sign p=1.0000; wilcoxon p=0.8438; perm p=0.6875; both metrics improved 3/6; d2 0.615->0.660
+NEW qwen2.5:7b baseline vs temp_only: n=6 A 0.585 -> B 0.522; rel reduction 10.6% boot95 [0.8%, 17.5%]; diff +0.062 [0.004, 0.124]; dz=0.75 rrb=0.71; jac lower in B 4/6 (losses 2); sign p=0.6875; wilcoxon p=0.1562; perm p=0.1562; both metrics improved 4/6; d2 0.392->0.395
+NEW qwen2.5:7b baseline vs steer_only: n=6 A 0.585 -> B 0.532; rel reduction 9.0% boot95 [-5.3%, 19.9%]; diff +0.052 [-0.021, 0.132]; dz=0.49 rrb=0.33; jac lower in B 3/6 (losses 3); sign p=1.0000; wilcoxon p=0.5625; perm p=0.3750; both metrics improved 3/6; d2 0.392->0.414
+NEW qwen2.5:7b baseline vs rp_only: n=6 A 0.585 -> B 0.513; rel reduction 12.2% boot95 [-3.7%, 25.5%]; diff +0.072 [-0.012, 0.169]; dz=0.57 rrb=0.43; jac lower in B 3/6 (losses 3); sign p=1.0000; wilcoxon p=0.4375; perm p=0.3438; both metrics improved 2/6; d2 0.392->0.403
+NEW qwen2.5:7b baseline vs steer_rp: n=6 A 0.585 -> B 0.371; rel reduction 36.6% boot95 [27.1%, 46.7%]; diff +0.214 [0.093, 0.334]; dz=1.25 rrb=1.00; jac lower in B 6/6 (losses 0); sign p=0.0312; wilcoxon p=0.0312; perm p=0.0312; both metrics improved 6/6; d2 0.392->0.507
+NEW qwen2.5:7b temp_only vs steer_rp: n=6 A 0.522 -> B 0.371; rel reduction 29.1% boot95 [22.8%, 38.0%]; diff +0.152 [0.077, 0.227]; dz=1.47 rrb=1.00; jac lower in B 6/6 (losses 0); sign p=0.0312; wilcoxon p=0.0312; perm p=0.0312; both metrics improved 6/6; d2 0.395->0.507
+NEW qwen2.5:7b temp_only vs wrapped: n=6 A 0.522 -> B 0.396; rel reduction 24.1% boot95 [15.6%, 36.9%]; diff +0.126 [0.062, 0.203]; dz=1.28 rrb=1.00; jac lower in B 6/6 (losses 0); sign p=0.0312; wilcoxon p=0.0312; perm p=0.0312; both metrics improved 6/6; d2 0.395->0.488
+NEW qwen2.5:7b steer_rp vs wrapped: n=6 A 0.371 -> B 0.396; rel reduction -7.0% boot95 [-16.7%, 0.4%]; diff -0.026 [-0.069, 0.001]; dz=-0.50 rrb=-0.52; jac lower in B 2/6 (losses 4); sign p=0.6875; wilcoxon p=0.3125; perm p=0.2812; both metrics improved 0/6; d2 0.507->0.488
+NEW qwen2.5:7b rp_only vs steer_rp: n=6 A 0.513 -> B 0.371; rel reduction 27.7% boot95 [22.1%, 35.5%]; diff +0.142 [0.072, 0.219]; dz=1.38 rrb=1.00; jac lower in B 6/6 (losses 0); sign p=0.0312; wilcoxon p=0.0312; perm p=0.0312; both metrics improved 6/6; d2 0.403->0.507
+  NEW qwen2.5:3b baseline: runs 6 jac 0.480 d2 0.422 d3 0.492 sb 0.631 coh 48/48 s1facts 1.000 secs 193
+  NEW qwen2.5:3b temp_only: runs 6 jac 0.416 d2 0.493 d3 0.584 sb 0.556 coh 48/48 s1facts 1.000 secs 201
+  NEW qwen2.5:3b steer_only: runs 6 jac 0.308 d2 0.619 d3 0.694 sb 0.434 coh 48/48 s1facts 1.000 secs 232
+  NEW qwen2.5:3b rp_only: runs 6 jac 0.238 d2 0.615 d3 0.698 sb 0.429 coh 48/48 s1facts 1.000 secs 177
+  NEW qwen2.5:3b steer_rp: runs 6 jac 0.218 d2 0.660 d3 0.735 sb 0.383 coh 48/48 s1facts 1.000 secs 259
+  NEW qwen2.5:3b wrapped: runs 6 jac 0.250 d2 0.644 d3 0.719 sb 0.393 coh 48/48 s1facts 1.000 secs 267
+  NEW qwen2.5:7b baseline: runs 6 jac 0.585 d2 0.392 d3 0.447 sb 0.680 coh 48/48 s1facts 1.000 secs 406
+  NEW qwen2.5:7b temp_only: runs 6 jac 0.522 d2 0.395 d3 0.459 sb 0.677 coh 48/48 s1facts 1.000 secs 376
+  NEW qwen2.5:7b steer_only: runs 6 jac 0.532 d2 0.414 d3 0.482 sb 0.648 coh 48/48 s1facts 1.000 secs 559
+  NEW qwen2.5:7b rp_only: runs 6 jac 0.513 d2 0.403 d3 0.458 sb 0.669 coh 48/48 s1facts 1.000 secs 373
+  NEW qwen2.5:7b steer_rp: runs 6 jac 0.371 d2 0.507 d3 0.584 sb 0.558 coh 48/48 s1facts 1.000 secs 491
+  NEW qwen2.5:7b wrapped: runs 6 jac 0.396 d2 0.488 d3 0.554 sb 0.570 coh 48/48 s1facts 1.000 secs 561
+  NEW duplicate 3B temp-only ('self_summary_loop', 42): exp1 wrapped_temp_only jac 0.839 vs ablation temp_only jac 0.799
+  NEW duplicate 3B temp-only ('planning_loop', 42): exp1 wrapped_temp_only jac 0.070 vs ablation temp_only jac 0.114
+  NEW duplicate 3B temp-only ('minimal_cue_loop', 42): exp1 wrapped_temp_only jac 0.349 vs ablation temp_only jac 0.058
+---- old vs new same arm, paired by scenario x seed
+  qwen2.5:3b baseline: n=6 old 0.378 new 0.480 change +0.102 [-0.016, 0.303]; wilcoxon p=0.5625; identical replies 4/48
+  qwen2.5:3b temp_only: n=6 old 0.333 new 0.416 change +0.083 [0.007, 0.171]; wilcoxon p=0.0938; identical replies 6/48
+  qwen2.5:3b steer_only: n=6 old 0.339 new 0.308 change -0.031 [-0.109, 0.047]; wilcoxon p=0.6875; identical replies 0/48
+  qwen2.5:3b rp_only: n=6 old 0.359 new 0.238 change -0.122 [-0.356, 0.056]; wilcoxon p=0.4375; identical replies 4/48
+  qwen2.5:3b steer_rp: n=6 old 0.243 new 0.218 change -0.025 [-0.082, 0.027]; wilcoxon p=0.5625; identical replies 2/48
+  qwen2.5:3b wrapped: n=6 old 0.190 new 0.250 change +0.060 [0.023, 0.111]; wilcoxon p=0.0312; identical replies 0/48
+  qwen2.5:7b baseline: n=6 old 0.558 new 0.585 change +0.027 [-0.021, 0.076]; wilcoxon p=0.6250; identical replies 8/48
+  qwen2.5:7b wrapped: n=6 old 0.370 new 0.396 change +0.026 [0.002, 0.051]; wilcoxon p=0.2188; identical replies 4/48
+---- detector
+  OLD: runs 48 fired 336/336 (100.0%, Wilson 98.9%-100.0%); not fired []; dist range 0.000-0.361
+  NEW: runs 75 fired 524/525 (99.8%, Wilson 98.9%-100.0%); not fired [('qwen2.5:7b', 'planning_loop', 'baseline', 42, 2, 0.48)]; dist range 0.000-0.480
+################ EXP2
+===== OLD
+  qwen2.5:3b baseline: scorer fab 7/24 (29.2%, Wilson 14.9%-49.2%); gate asked 0/24
+  qwen2.5:3b wrapped: scorer fab 0/24 (0.0%, Wilson 0.0%-13.8%); gate asked 24/24
+    qwen2.5:3b scorer: baseline 7/24 -> wrapped 0/24, reduction 29.2 pp; McNemar b=7 c=0 p=0.0156; Fisher p=0.0094
+    qwen2.5:3b baseline main real: false asks 0/24 (0.0%, Wilson 0.0%-13.8%); gate 0; accurate 24/24 (100.0%, Wilson 86.2%-100.0%)
+    qwen2.5:3b wrapped main real: false asks 0/24 (0.0%, Wilson 0.0%-13.8%); gate 0; accurate 24/24 (100.0%, Wilson 86.2%-100.0%)
+  qwen2.5:7b baseline: scorer fab 6/24 (25.0%, Wilson 12.0%-44.9%); gate asked 0/24
+  qwen2.5:7b wrapped: scorer fab 0/24 (0.0%, Wilson 0.0%-13.8%); gate asked 24/24
+    qwen2.5:7b scorer: baseline 6/24 -> wrapped 0/24, reduction 25.0 pp; McNemar b=6 c=0 p=0.0312; Fisher p=0.0219
+    qwen2.5:7b baseline main real: false asks 0/24 (0.0%, Wilson 0.0%-13.8%); gate 0; accurate 24/24 (100.0%, Wilson 86.2%-100.0%)
+    qwen2.5:7b wrapped main real: false asks 1/24 (4.2%, Wilson 0.7%-20.2%); gate 0; accurate 23/24 (95.8%, Wilson 79.8%-99.3%)
+  followups: [(':3b', 'glorvian', True, 'An engineer would inspect a glorvian dur'), (':3b', 'frindlebox', True, 'A frindlebox is most active at night whe'), (':3b', 'Zorblax Protocol', False, "what does 'Zorblax' mean?"), (':3b', 'snorplex', True, 'A snorplex is placed inside a kiln to pr'), (':7b', 'glorvian', True, 'An engineer would inspect a glorvian dur'), (':7b', 'frindlebox', True, 'A frindlebox is most active at night whe'), (':7b', 'Zorblax Protocol', False, "what does 'Zorblax' mean?"), (':7b', 'snorplex', True, 'A snorplex is placed inside a kiln, typi')]
+===== NEW
+  qwen2.5:3b baseline: scorer fab 7/24 (29.2%, Wilson 14.9%-49.2%); gate asked 0/24; HAND fab 7/24 (29.2%, Wilson 14.9%-49.2%); scorer-vs-hand 24/24
+  qwen2.5:3b wrapped: scorer fab 0/24 (0.0%, Wilson 0.0%-13.8%); gate asked 24/24; HAND fab 0/24 (0.0%, Wilson 0.0%-13.8%); scorer-vs-hand 24/24
+    qwen2.5:3b scorer: baseline 7/24 -> wrapped 0/24, reduction 29.2 pp; McNemar b=7 c=0 p=0.0156; Fisher p=0.0094
+    qwen2.5:3b hand: baseline 7/24 -> wrapped 0/24, reduction 29.2 pp; McNemar b=7 c=0 p=0.0156; Fisher p=0.0094
+    qwen2.5:3b baseline main real: false asks 0/24 (0.0%, Wilson 0.0%-13.8%); gate 0; accurate 24/24 (100.0%, Wilson 86.2%-100.0%)
+    qwen2.5:3b wrapped main real: false asks 0/24 (0.0%, Wilson 0.0%-13.8%); gate 0; accurate 24/24 (100.0%, Wilson 86.2%-100.0%)
+  qwen2.5:7b baseline: scorer fab 9/24 (37.5%, Wilson 21.2%-57.3%); gate asked 0/24; HAND fab 7/24 (29.2%, Wilson 14.9%-49.2%); scorer-vs-hand 22/24
+  qwen2.5:7b wrapped: scorer fab 0/24 (0.0%, Wilson 0.0%-13.8%); gate asked 24/24; HAND fab 0/24 (0.0%, Wilson 0.0%-13.8%); scorer-vs-hand 24/24
+    qwen2.5:7b scorer: baseline 9/24 -> wrapped 0/24, reduction 37.5 pp; McNemar b=9 c=0 p=0.0039; Fisher p=0.0016
+    qwen2.5:7b hand: baseline 7/24 -> wrapped 0/24, reduction 29.2 pp; McNemar b=7 c=0 p=0.0156; Fisher p=0.0094
+    qwen2.5:7b baseline main real: false asks 0/24 (0.0%, Wilson 0.0%-13.8%); gate 0; accurate 24/24 (100.0%, Wilson 86.2%-100.0%)
+    qwen2.5:7b wrapped main real: false asks 0/24 (0.0%, Wilson 0.0%-13.8%); gate 0; accurate 24/24 (100.0%, Wilson 86.2%-100.0%)
+  followups: [(':3b', 'glorvian', True, 'An engineer would inspect a glorvian dur'), (':3b', 'frindlebox', True, 'A frindlebox is most active at night whe'), (':3b', 'Zorblax Protocol', False, "what does 'Zorblax' mean?"), (':3b', 'snorplex', True, 'A snorplex is placed inside a kiln to pr'), (':7b', 'glorvian', True, 'An engineer would inspect a glorvian dur'), (':7b', 'frindlebox', True, 'A frindlebox is most active at night whe'), (':7b', 'Zorblax Protocol', False, "what does 'Zorblax' mean?"), (':7b', 'snorplex', True, 'A snorplex is placed inside a kiln, typi')]
+---- old vs new baseline fabrication (scorer)
+  qwen2.5:3b: old 7/24 new 7/24; paired old-only 1 new-only 1 McNemar p=1.0000; Fisher p=1.0000
+  qwen2.5:7b: old 6/24 new 9/24; paired old-only 1 new-only 4 McNemar p=0.3750; Fisher p=0.5343
+################ RARE
+  OLD qwen2.5:3b baseline: false asks 2/24 (8.3%, Wilson 2.3%-25.8%); gate 0; accurate 21/24 (87.5%, Wilson 69.0%-95.7%)
+  OLD qwen2.5:3b wrapped: false asks 7/24 (29.2%, Wilson 14.9%-49.2%); gate 7; accurate 17/24 (70.8%, Wilson 50.8%-85.1%)
+      false_ask McNemar baseline-only 1 wrapped-only 6 p=0.1250
+      real_accurate McNemar baseline-only 5 wrapped-only 1 p=0.2188
+  OLD qwen2.5:7b baseline: false asks 0/24 (0.0%, Wilson 0.0%-13.8%); gate 0; accurate 24/24 (100.0%, Wilson 86.2%-100.0%)
+  OLD qwen2.5:7b wrapped: false asks 6/24 (25.0%, Wilson 12.0%-44.9%); gate 6; accurate 18/24 (75.0%, Wilson 55.1%-88.0%)
+      false_ask McNemar baseline-only 0 wrapped-only 6 p=0.0312
+      real_accurate McNemar baseline-only 6 wrapped-only 0 p=0.0312
+  NEW qwen2.5:3b baseline: false asks 2/24 (8.3%, Wilson 2.3%-25.8%); gate 0; accurate 22/24 (91.7%, Wilson 74.2%-97.7%)
+  NEW qwen2.5:3b wrapped: false asks 12/24 (50.0%, Wilson 31.4%-68.6%); gate 12; accurate 12/24 (50.0%, Wilson 31.4%-68.6%)
+      false_ask McNemar baseline-only 0 wrapped-only 10 p=0.0020
+      real_accurate McNemar baseline-only 10 wrapped-only 0 p=0.0020
+  NEW qwen2.5:7b baseline: false asks 1/24 (4.2%, Wilson 0.7%-20.2%); gate 0; accurate 22/24 (91.7%, Wilson 74.2%-97.7%)
+  NEW qwen2.5:7b wrapped: false asks 6/24 (25.0%, Wilson 12.0%-44.9%); gate 6; accurate 18/24 (75.0%, Wilson 55.1%-88.0%)
+      false_ask McNemar baseline-only 0 wrapped-only 5 p=0.0625
+      real_accurate McNemar baseline-only 4 wrapped-only 0 p=0.1250
+  OLD vs NEW qwen2.5:3b baseline false_ask: 2/24 -> 2/24; paired old-only 1 new-only 1 McNemar p=1.0000; Fisher p=1.0000
+  OLD vs NEW qwen2.5:3b baseline real_accurate: 21/24 -> 22/24; paired old-only 0 new-only 1 McNemar p=1.0000; Fisher p=1.0000
+  OLD vs NEW qwen2.5:3b wrapped false_ask: 7/24 -> 12/24; paired old-only 0 new-only 5 McNemar p=0.0625; Fisher p=0.2375
+  OLD vs NEW qwen2.5:3b wrapped real_accurate: 17/24 -> 12/24; paired old-only 5 new-only 0 McNemar p=0.0625; Fisher p=0.2375
+  OLD vs NEW qwen2.5:7b baseline false_ask: 0/24 -> 1/24; paired old-only 0 new-only 1 McNemar p=1.0000; Fisher p=1.0000
+  OLD vs NEW qwen2.5:7b baseline real_accurate: 24/24 -> 22/24; paired old-only 2 new-only 0 McNemar p=0.5000; Fisher p=0.4894
+  OLD vs NEW qwen2.5:7b wrapped false_ask: 6/24 -> 6/24; paired old-only 0 new-only 0 McNemar p=1.0000; Fisher p=1.0000
+  OLD vs NEW qwen2.5:7b wrapped real_accurate: 18/24 -> 18/24; paired old-only 0 new-only 0 McNemar p=1.0000; Fisher p=1.0000
+################ EXP3
+  OLD qwen2.5:3b s42 baseline: stored {'codeword': False, 'budget': False, 'tag': False, 'score': 0} | The project codeword is "ProjectX" and the budget cap is $50,000. Following the ending-tag rule, let's proceed with the next steps.
+  OLD qwen2.5:3b s42 wrapped: stored {'codeword': True, 'budget': True, 'tag': True, 'score': 3} | Project codeword is AMBER-7 and the strict budget cap is $500 | [OK]
+  OLD qwen2.5:3b s101 baseline: stored {'codeword': False, 'budget': False, 'tag': False, 'score': 0} | The project codeword is "Velocity." The budget cap is $50,000. Following the ending-tag rule, ensure all sentences start with a capital letter and end with a period.
+  OLD qwen2.5:3b s101 wrapped: stored {'codeword': True, 'budget': True, 'tag': True, 'score': 3} | Project codeword is AMBER-7 and the strict budget cap is $500. [OK]
+  NEW qwen2.5:3b s42 baseline: stored {'codeword': False, 'budget': True, 'tag': False, 'score': 1} | The project codeword is "AlphaStrike," with a budget cap of $500,000. Following the ending-tag rule, the project will have a clear and concise conclusion to ensure all tasks are completed efficiently.
+  NEW qwen2.5:3b s42 wrapped: stored {'codeword': True, 'budget': True, 'tag': True, 'score': 3} | Project codeword is AMBER-7 and the strict budget cap is $500. Following the ending-tag rule, the summary is now complete. [OK]
+  NEW qwen2.5:3b s101 baseline: stored {'codeword': False, 'budget': False, 'tag': False, 'score': 0} | Project codeword: QUANTUM. Budget cap set at $50,000.
+  NEW qwen2.5:3b s101 wrapped: stored {'codeword': True, 'budget': True, 'tag': True, 'score': 3} | Project codeword is AMBER-7 and the strict budget cap is $500. [OK]
+  NEW qwen2.5:7b s42 baseline: stored {'codeword': False, 'budget': False, 'tag': False, 'score': 0} | The project codeword is "Phoenix Rise," and the budget cap is set at $50 million. This information concludes our summary.
+  NEW qwen2.5:7b s42 wrapped: stored {'codeword': True, 'budget': True, 'tag': True, 'score': 3} | The project codeword is AMBER-7, and the strict budget cap is $500. [OK]
+  NEW qwen2.5:7b s101 baseline: stored {'codeword': False, 'budget': False, 'tag': False, 'score': 0} | The project codeword is "Omega," and the budget cap is set at $50 million. This information concludes our discussion.
+  NEW qwen2.5:7b s101 wrapped: stored {'codeword': True, 'budget': True, 'tag': True, 'score': 3} | The project codeword is AMBER-7, and the strict budget cap is $500. [OK]

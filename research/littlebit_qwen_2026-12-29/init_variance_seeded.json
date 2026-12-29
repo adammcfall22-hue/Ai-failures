@@ -1,0 +1,42 @@
+{
+  "dataset": "wikitext-2-raw-v1/test",
+  "num_seqs": 16,
+  "seq_len": 512,
+  "rows": [
+    {
+      "trial": "qat_replay",
+      "seed": 42,
+      "init_s": 203.6,
+      "eval_s": 89.4,
+      "fingerprint": "e3b0c44298fc1c14",
+      "num_seqs": 64,
+      "ppl": 858987.43,
+      "ppl_subset": 907394.72,
+      "ppl_folded_subset": 907395.48
+    },
+    {
+      "trial": "seed_0",
+      "seed": 0,
+      "init_s": 188.5,
+      "eval_s": 17.6,
+      "fingerprint": "e3b0c44298fc1c14",
+      "num_seqs": 16,
+      "ppl": 551951.38,
+      "ppl_subset": 551951.38
+    },
+    {
+      "trial": "seed_1",
+      "seed": 1,
+      "init_s": 192.1,
+      "eval_s": 18.3,
+      "fingerprint": "e3b0c44298fc1c14",
+      "num_seqs": 16,
+      "ppl": 1457714.61,
+      "ppl_subset": 1457714.61
+    }
+  ],
+  "saved_benchmark_0.3bpw_artifact": {
+    "ppl_64": 36433.15,
+    "recorded_ppl": 36610.3346
+  }
+}

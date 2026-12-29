@@ -1,0 +1,199 @@
+Using the latest cached version of the dataset since wikitext couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'wikitext-2-raw-v1' at /home/box/.cache/huggingface/datasets/wikitext/wikitext-2-raw-v1/0.0.0/b08601e04326c79dfdd32d625aee71d232d685c3 (last modified on Tue Dec 29 12:58:14 2026).
+Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+Using the latest cached version of the dataset since wikitext couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'wikitext-2-raw-v1' at /home/box/.cache/huggingface/datasets/wikitext/wikitext-2-raw-v1/0.0.0/b08601e04326c79dfdd32d625aee71d232d685c3 (last modified on Tue Dec 29 12:58:14 2026).
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+/workspace/littlebit/.venv/lib/python3.12/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.7` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/workspace/littlebit/.venv/lib/python3.12/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.8` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/workspace/littlebit/.venv/lib/python3.12/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+init ppl 859272.989; trainable 337.5M
+/workspace/littlebit/samsung_littlebit_2026-12-29/qat_cpu.py:162: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:835.)
+  "l2l": round(float(l2l), 5), "lr": lr, "s": round(dt, 2)})
+step 1 loss 7902.5474 kd 5315.9653 l2l 2586.5820 7.2s elapsed 0.1m
+step 2 loss 7159.4277 kd 4927.6719 l2l 2231.7556 7.5s elapsed 0.2m
+step 3 loss 6705.8584 kd 4205.5220 l2l 2500.3367 5.9s elapsed 0.3m
+step 4 loss 6656.6973 kd 4491.1045 l2l 2165.5928 5.7s elapsed 0.4m
+step 5 loss 6474.3862 kd 4395.3203 l2l 2079.0659 5.8s elapsed 0.5m
+step 6 loss 6172.4702 kd 3991.1797 l2l 2181.2905 5.8s elapsed 0.6m
+step 7 loss 5229.9878 kd 3118.3130 l2l 2111.6748 5.5s elapsed 0.7m
+step 8 loss 5099.8496 kd 3421.6902 l2l 1678.1597 5.8s elapsed 0.8m
+step 9 loss 5044.0537 kd 2918.0227 l2l 2126.0308 5.6s elapsed 0.9m
+step 10 loss 4921.7881 kd 2874.2639 l2l 2047.5244 5.5s elapsed 1.0m
+step 11 loss 4522.8071 kd 2677.2881 l2l 1845.5190 5.5s elapsed 1.1m
+step 12 loss 4916.7363 kd 3078.3547 l2l 1838.3816 5.6s elapsed 1.2m
+step 13 loss 4284.6240 kd 2783.0015 l2l 1501.6226 5.8s elapsed 1.3m
+step 14 loss 4450.4741 kd 2687.3901 l2l 1763.0841 5.9s elapsed 1.4m
+step 15 loss 4549.4238 kd 2751.2249 l2l 1798.1987 7.2s elapsed 1.5m
+step 16 loss 4655.3057 kd 2746.1128 l2l 1909.1926 5.8s elapsed 1.6m
+step 17 loss 4712.8042 kd 2778.7173 l2l 1934.0870 5.8s elapsed 1.7m
+step 18 loss 4436.3311 kd 2509.3125 l2l 1927.0183 5.9s elapsed 1.8m
+step 19 loss 4353.7207 kd 2578.5488 l2l 1775.1721 5.9s elapsed 1.9m
+step 20 loss 4975.6660 kd 3029.6777 l2l 1945.9885 5.6s elapsed 2.0m
+step 21 loss 4682.1123 kd 2911.8074 l2l 1770.3047 5.5s elapsed 2.1m
+step 22 loss 4293.5801 kd 2579.7771 l2l 1713.8031 5.7s elapsed 2.2m
+step 23 loss 4192.1504 kd 2528.0930 l2l 1664.0575 5.7s elapsed 2.3m
+step 24 loss 4513.2183 kd 2615.1235 l2l 1898.0947 5.9s elapsed 2.4m
+step 25 loss 4056.8171 kd 2343.1267 l2l 1713.6904 5.7s elapsed 2.5m
+  eval step 25: ppl 1994.809
+step 26 loss 4308.2139 kd 2489.7249 l2l 1818.4893 5.8s elapsed 3.8m
+step 27 loss 4517.9502 kd 2681.6426 l2l 1836.3074 5.4s elapsed 3.9m
+step 28 loss 4211.4756 kd 2564.2402 l2l 1647.2356 5.8s elapsed 4.0m
+step 29 loss 4243.4111 kd 2471.7151 l2l 1771.6958 6.1s elapsed 4.1m
+step 30 loss 4765.8896 kd 2861.9478 l2l 1903.9417 5.5s elapsed 4.2m
+step 31 loss 4140.1450 kd 2480.7380 l2l 1659.4070 5.9s elapsed 4.3m
+step 32 loss 4921.7715 kd 2868.3027 l2l 2053.4688 5.8s elapsed 4.4m
+step 33 loss 4126.9302 kd 2519.2400 l2l 1607.6902 6.2s elapsed 4.5m
+step 34 loss 4497.3008 kd 2606.6636 l2l 1890.6370 5.8s elapsed 4.6m
+step 35 loss 4175.4893 kd 2457.9719 l2l 1717.5171 5.7s elapsed 4.7m
+step 36 loss 3838.6047 kd 2236.0671 l2l 1602.5376 5.6s elapsed 4.8m
+step 37 loss 3818.6543 kd 2222.2075 l2l 1596.4468 6.4s elapsed 4.9m
+step 38 loss 4017.6299 kd 2226.2578 l2l 1791.3721 6.1s elapsed 5.0m
+step 39 loss 4477.2656 kd 2587.1616 l2l 1890.1042 5.5s elapsed 5.1m
+step 40 loss 4524.3662 kd 2631.4824 l2l 1892.8839 5.7s elapsed 5.1m
+step 41 loss 3932.5896 kd 2153.3909 l2l 1779.1987 5.5s elapsed 5.2m
+step 42 loss 4030.6702 kd 2413.1504 l2l 1617.5198 5.7s elapsed 5.3m
+step 43 loss 4326.4087 kd 2486.7646 l2l 1839.6440 5.3s elapsed 5.4m
+step 44 loss 3905.0620 kd 2291.3010 l2l 1613.7610 5.7s elapsed 5.5m
+step 45 loss 4003.2375 kd 2245.1799 l2l 1758.0576 8.0s elapsed 5.7m
+step 46 loss 3532.1357 kd 2146.9609 l2l 1385.1748 6.0s elapsed 5.8m
+step 47 loss 3964.7300 kd 2243.9336 l2l 1720.7965 6.0s elapsed 5.9m
+step 48 loss 3674.9666 kd 2108.8250 l2l 1566.1416 6.1s elapsed 6.0m
+step 49 loss 3622.8315 kd 2363.1448 l2l 1259.6869 6.1s elapsed 6.1m
+step 50 loss 3991.1113 kd 2264.6147 l2l 1726.4966 6.1s elapsed 6.2m
+  eval step 50: ppl 1146.848
+step 51 loss 4270.2070 kd 2416.3694 l2l 1853.8376 5.6s elapsed 7.6m
+step 52 loss 4070.5564 kd 2458.4668 l2l 1612.0896 7.8s elapsed 7.7m
+step 53 loss 3724.1494 kd 2112.7249 l2l 1611.4247 5.8s elapsed 7.8m
+step 54 loss 3518.1748 kd 1971.2278 l2l 1546.9470 7.6s elapsed 7.9m
+step 55 loss 3889.2178 kd 2212.7080 l2l 1676.5099 5.8s elapsed 8.0m
+step 56 loss 4089.5767 kd 2332.2019 l2l 1757.3748 5.8s elapsed 8.1m
+step 57 loss 5325.3926 kd 2344.5479 l2l 2980.8445 6.1s elapsed 8.2m
+step 58 loss 3663.3330 kd 1992.9230 l2l 1670.4100 6.1s elapsed 8.3m
+step 59 loss 3593.7124 kd 1960.5872 l2l 1633.1252 6.1s elapsed 8.4m
+step 60 loss 3900.8618 kd 2306.9465 l2l 1593.9153 5.6s elapsed 8.5m
+step 61 loss 3977.9868 kd 2277.5283 l2l 1700.4585 6.1s elapsed 8.6m
+step 62 loss 3652.0093 kd 2020.4973 l2l 1631.5120 6.2s elapsed 8.7m
+step 63 loss 3756.9543 kd 2191.0676 l2l 1565.8867 6.3s elapsed 8.8m
+step 64 loss 3593.4934 kd 2073.7119 l2l 1519.7815 5.8s elapsed 8.9m
+step 65 loss 3972.4998 kd 2512.0554 l2l 1460.4443 5.6s elapsed 9.0m
+step 66 loss 3799.0190 kd 2145.3826 l2l 1653.6365 5.9s elapsed 9.1m
+step 67 loss 3491.7710 kd 1949.1501 l2l 1542.6210 6.7s elapsed 9.2m
+step 68 loss 3694.6213 kd 2223.3594 l2l 1471.2620 6.8s elapsed 9.3m
+step 69 loss 3982.3276 kd 2382.1978 l2l 1600.1300 5.9s elapsed 9.4m
+step 70 loss 4026.6257 kd 2525.6169 l2l 1501.0088 6.2s elapsed 9.5m
+step 71 loss 4414.6904 kd 2727.1995 l2l 1687.4907 6.0s elapsed 9.6m
+step 72 loss 3889.3413 kd 2223.8594 l2l 1665.4819 7.1s elapsed 9.7m
+step 73 loss 4140.9600 kd 2515.6631 l2l 1625.2971 5.5s elapsed 9.8m
+step 74 loss 3762.9585 kd 2090.2854 l2l 1672.6732 5.6s elapsed 9.9m
+step 75 loss 3989.8740 kd 2218.4170 l2l 1771.4569 5.5s elapsed 10.0m
+  eval step 75: ppl 892.301
+step 76 loss 3601.7183 kd 2089.0078 l2l 1512.7106 7.7s elapsed 11.7m
+step 77 loss 4050.0068 kd 2437.8413 l2l 1612.1654 6.3s elapsed 11.8m
+step 78 loss 3795.5923 kd 2100.4004 l2l 1695.1918 6.0s elapsed 11.9m
+step 79 loss 3403.9175 kd 1929.0464 l2l 1474.8712 5.7s elapsed 12.0m
+step 80 loss 3956.8228 kd 2408.7231 l2l 1548.0996 5.5s elapsed 12.1m
+step 81 loss 3841.0159 kd 2261.8071 l2l 1579.2087 5.3s elapsed 12.2m
+step 82 loss 3378.9072 kd 1995.6880 l2l 1383.2192 5.5s elapsed 12.3m
+step 83 loss 3962.3418 kd 2355.4546 l2l 1606.8872 5.7s elapsed 12.4m
+step 84 loss 3615.4973 kd 2174.8137 l2l 1440.6836 6.4s elapsed 12.5m
+step 85 loss 3415.4307 kd 1984.0020 l2l 1431.4288 5.7s elapsed 12.6m
+step 86 loss 3284.5742 kd 1818.5720 l2l 1466.0023 5.5s elapsed 12.7m
+step 87 loss 3742.6660 kd 2271.7732 l2l 1470.8928 5.6s elapsed 12.8m
+step 88 loss 3433.0771 kd 2021.2969 l2l 1411.7804 5.8s elapsed 12.9m
+step 89 loss 3342.0532 kd 2000.5261 l2l 1341.5270 6.0s elapsed 13.0m
+step 90 loss 3901.5537 kd 2208.0076 l2l 1693.5460 5.6s elapsed 13.1m
+step 91 loss 3375.5266 kd 2057.9128 l2l 1317.6138 5.6s elapsed 13.2m
+step 92 loss 3381.1609 kd 1980.3298 l2l 1400.8311 6.0s elapsed 13.3m
+step 93 loss 3159.3130 kd 1899.9418 l2l 1259.3711 6.1s elapsed 13.4m
+step 94 loss 4175.6460 kd 2736.3630 l2l 1439.2830 5.7s elapsed 13.5m
+step 95 loss 3215.9841 kd 1831.4370 l2l 1384.5471 5.9s elapsed 13.6m
+step 96 loss 3461.8357 kd 2036.6296 l2l 1425.2061 5.6s elapsed 13.7m
+step 97 loss 3354.3887 kd 2014.3677 l2l 1340.0210 7.7s elapsed 13.8m
+step 98 loss 3740.1587 kd 2295.2729 l2l 1444.8859 5.6s elapsed 13.9m
+step 99 loss 3708.9834 kd 2183.7126 l2l 1525.2709 5.6s elapsed 14.0m
+step 100 loss 3603.6155 kd 2156.4546 l2l 1447.1609 6.2s elapsed 14.1m
+  eval step 100: ppl 704.073
+step 101 loss 3388.6792 kd 2104.2212 l2l 1284.4579 5.6s elapsed 15.3m
+step 102 loss 3366.0312 kd 1975.6235 l2l 1390.4078 6.0s elapsed 15.4m
+step 103 loss 3244.8123 kd 1889.0784 l2l 1355.7339 5.8s elapsed 15.5m
+step 104 loss 3491.6086 kd 2174.9448 l2l 1316.6638 5.7s elapsed 15.6m
+step 105 loss 3846.9414 kd 1971.3259 l2l 1875.6155 6.3s elapsed 15.7m
+step 106 loss 3148.2114 kd 1878.3136 l2l 1269.8977 10.9s elapsed 15.9m
+step 107 loss 3508.8745 kd 2096.3813 l2l 1412.4933 6.1s elapsed 16.0m
+step 108 loss 3392.5669 kd 1953.1661 l2l 1439.4006 5.8s elapsed 16.1m
+step 109 loss 3329.0574 kd 2001.9482 l2l 1327.1091 5.9s elapsed 16.2m
+step 110 loss 4382.7070 kd 2888.0437 l2l 1494.6633 6.1s elapsed 16.3m
+step 111 loss 3541.2227 kd 2184.0103 l2l 1357.2124 5.9s elapsed 16.4m
+step 112 loss 3848.3745 kd 2489.3550 l2l 1359.0195 6.0s elapsed 16.5m
+step 113 loss 3769.8262 kd 2141.5242 l2l 1628.3021 6.3s elapsed 16.6m
+step 114 loss 3519.6606 kd 2054.3677 l2l 1465.2931 5.7s elapsed 16.7m
+step 115 loss 3545.6997 kd 1946.6482 l2l 1599.0515 5.7s elapsed 16.8m
+step 116 loss 3471.2068 kd 2078.9468 l2l 1392.2600 5.9s elapsed 16.9m
+step 117 loss 3761.3896 kd 2307.7971 l2l 1453.5924 5.7s elapsed 17.0m
+step 118 loss 3329.4707 kd 2069.7388 l2l 1259.7321 6.1s elapsed 17.1m
+step 119 loss 3464.6116 kd 2064.5530 l2l 1400.0586 6.5s elapsed 17.2m
+step 120 loss 3330.9392 kd 2018.7485 l2l 1312.1907 6.1s elapsed 17.3m
+step 121 loss 3430.0571 kd 1867.2566 l2l 1562.8005 6.5s elapsed 17.4m
+step 122 loss 3612.1577 kd 2180.8835 l2l 1431.2742 6.3s elapsed 17.5m
+step 123 loss 3538.2427 kd 2041.8546 l2l 1496.3879 6.3s elapsed 17.6m
+step 124 loss 3382.7849 kd 1986.0737 l2l 1396.7112 6.5s elapsed 17.7m
+step 125 loss 3308.2549 kd 1942.6812 l2l 1365.5737 5.8s elapsed 17.8m
+  eval step 125: ppl 622.749
+step 126 loss 3432.2141 kd 2080.2036 l2l 1352.0105 5.9s elapsed 19.0m
+step 127 loss 2745.9766 kd 1626.5842 l2l 1119.3923 5.7s elapsed 19.1m
+step 128 loss 3784.5723 kd 2330.0107 l2l 1454.5615 5.5s elapsed 19.2m
+step 129 loss 3530.3835 kd 2147.6501 l2l 1382.7334 5.7s elapsed 19.3m
+step 130 loss 3607.4302 kd 2209.6538 l2l 1397.7765 5.5s elapsed 19.4m
+step 131 loss 3441.1855 kd 1840.3893 l2l 1600.7961 5.6s elapsed 19.5m
+step 132 loss 3036.5374 kd 1791.6011 l2l 1244.9363 5.7s elapsed 19.6m
+step 133 loss 3062.8237 kd 1776.9728 l2l 1285.8508 5.6s elapsed 19.7m
+step 134 loss 3296.3203 kd 1975.4995 l2l 1320.8208 5.9s elapsed 19.8m
+step 135 loss 3051.7949 kd 1558.8695 l2l 1492.9254 5.6s elapsed 19.9m
+step 136 loss 2980.5684 kd 1628.6292 l2l 1351.9391 7.9s elapsed 20.0m
+step 137 loss 3475.3267 kd 2179.7798 l2l 1295.5469 5.8s elapsed 20.1m
+step 138 loss 3215.7710 kd 1800.9187 l2l 1414.8522 5.6s elapsed 20.2m
+step 139 loss 2955.3335 kd 1746.5667 l2l 1208.7668 6.2s elapsed 20.3m
+step 140 loss 3489.4446 kd 2141.8232 l2l 1347.6213 6.0s elapsed 20.4m
+step 141 loss 3203.5205 kd 1943.8688 l2l 1259.6519 5.9s elapsed 20.5m
+step 142 loss 2997.9746 kd 1857.2401 l2l 1140.7344 5.9s elapsed 20.6m
+step 143 loss 3192.3574 kd 1708.8972 l2l 1483.4602 6.0s elapsed 20.7m
+step 144 loss 3203.3672 kd 1803.9639 l2l 1399.4033 5.9s elapsed 20.8m
+step 145 loss 3020.1187 kd 1697.7377 l2l 1322.3809 6.1s elapsed 20.9m
+step 146 loss 3229.9131 kd 1935.1790 l2l 1294.7341 6.0s elapsed 21.0m
+step 147 loss 3149.6611 kd 1740.9406 l2l 1408.7205 5.7s elapsed 21.1m
+step 148 loss 3172.6768 kd 1943.8496 l2l 1228.8273 5.7s elapsed 21.2m
+step 149 loss 3075.8955 kd 1894.8362 l2l 1181.0593 6.1s elapsed 21.3m
+step 150 loss 3420.7776 kd 1926.1753 l2l 1494.6023 6.3s elapsed 21.4m
+  eval step 150: ppl 523.988
+step 151 loss 2980.4380 kd 1806.2422 l2l 1174.1957 5.4s elapsed 22.8m
+step 152 loss 3236.9971 kd 1972.9178 l2l 1264.0791 6.1s elapsed 22.9m
+step 153 loss 3427.7136 kd 2213.2722 l2l 1214.4414 5.7s elapsed 23.0m
+step 154 loss 3212.9927 kd 1964.9639 l2l 1248.0288 6.0s elapsed 23.1m
+step 155 loss 3007.5024 kd 1800.8071 l2l 1206.6953 6.0s elapsed 23.2m
+step 156 loss 3007.4863 kd 1833.4991 l2l 1173.9872 6.0s elapsed 23.3m
+step 157 loss 3202.1772 kd 1711.3622 l2l 1490.8152 6.4s elapsed 23.4m
+step 158 loss 4029.3621 kd 2261.5715 l2l 1767.7905 5.9s elapsed 23.5m
+step 159 loss 3010.1201 kd 1709.3025 l2l 1300.8177 5.9s elapsed 23.6m
+step 160 loss 3375.5613 kd 2177.1589 l2l 1198.4023 5.8s elapsed 23.7m
+step 161 loss 3050.8291 kd 1851.7258 l2l 1199.1034 5.4s elapsed 23.8m
+step 162 loss 2905.5083 kd 1664.1230 l2l 1241.3854 5.9s elapsed 23.9m
+step 163 loss 4206.6162 kd 2148.7073 l2l 2057.9089 5.5s elapsed 24.0m
+step 164 loss 2861.8196 kd 1785.5259 l2l 1076.2937 7.4s elapsed 24.1m
+step 165 loss 3743.3232 kd 2186.5344 l2l 1556.7889 5.7s elapsed 24.2m
+step 166 loss 3212.1907 kd 1676.1373 l2l 1536.0533 5.5s elapsed 24.3m
+step 167 loss 3824.1223 kd 2363.5312 l2l 1460.5911 6.2s elapsed 24.4m
+step 168 loss 2821.5828 kd 1692.5885 l2l 1128.9943 6.0s elapsed 24.5m
+step 169 loss 2909.8350 kd 1749.8110 l2l 1160.0238 6.0s elapsed 24.6m
+step 170 loss 2980.0852 kd 1875.5073 l2l 1104.5779 6.0s elapsed 24.7m
+step 171 loss 3301.5190 kd 1971.2930 l2l 1330.2261 6.0s elapsed 24.8m
+step 172 loss 3503.6470 kd 1968.8771 l2l 1534.7699 6.0s elapsed 24.9m
+step 173 loss 3611.4226 kd 2271.9941 l2l 1339.4285 5.7s elapsed 25.0m
+step 174 loss 3610.4421 kd 2107.6851 l2l 1502.7571 5.7s elapsed 25.1m
+step 175 loss 3132.0044 kd 2005.6431 l2l 1126.3613 6.0s elapsed 25.2m
+  eval step 175: ppl 486.637
+DONE {"final_step": 175, "final_ppl": 486.6372, "train_minutes": 27.7, "mean_s_per_step": 5.99}
