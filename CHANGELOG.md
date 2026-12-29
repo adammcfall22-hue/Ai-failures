@@ -1314,3 +1314,14 @@ Audit trail: `research/external_db_audit_2026-12-21/` (`audit_report_2026-12-21.
 - Added alias rows for 0092-0095. Rebuilt sidecars and refreshed live counts in the reader docs.
 - Backup: `/workspace/failure-catalog/backups/pre_domain_II_deep_dive_20261229_043556/`.
 - Live counts: 1,321 rows; 491 `unreviewed`; 669 `proposed`; 32 `range-judged`; 18 `judged`; 111 `not-applicable`; 632 rows cite an external non-repo URL; 25 local-probe-only. Domain II: 17 rows, 15 with external URLs (was 13 and 11).
+
+## 2026-12-29 update (Four-question assessment rescore)
+
+- Rescored `assessment/four_questions.csv` and rewrote `assessment/FOUR_QUESTIONS.md` in response to the outside review of commit `6440d55` (archived at `assessment/review_of_6440d55.md`).
+- Removed all field-length clipping in `build_four_questions.py` (previously 500-char cap on `example` and caps on 9 other fields); added `clipped_before`, `q4_correction`, and `q4_trial` columns.
+- Moved stale `6440d55` caches aside and keyed the new cache by SHA-256 of `(prompt_version, model, row_id, ask, full input fields)`.
+- Rewrote the Q4 rubric to separate test status (`TBD`) from experimental failure (`No`) and unresolved evidence (`Unk`), and hardened the validator to retry/error on invalid codes instead of mapping them to `IDK` (0 errors).
+- Audited a fixed-seed 40-row sample of the 486 automatic `Q1=Yes` rows (seed `20261229`): 24/40 (60.0%) exact-demonstration agreement; demoted the automatic external-URL rule so non-`unreviewed` rows go to `gemini-3.1-flash-lite` with full unclipped fields.
+- Hand-adjudicated 9 rows flagged by the review (`0151`, `0158`, `1519`, `0224`, `0229`, `1391`, `1159`, `0301`, `2241`) as `method=human-adjudicated`.
+- Fresh 40-row stratified spot-check (seed `2026122999`, 15 with `Q4 != ND`, 160 cells): 152/160 (95.0%) agreement with row records.
+- `catalog.csv`, `aliases.csv`, and domain files unchanged. Backup: `/workspace/failure-catalog/backups/pre_four_questions_rescore_20261229_061224/`.
