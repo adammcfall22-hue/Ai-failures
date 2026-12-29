@@ -70,7 +70,7 @@ Sidecars:
 | `epistemic` | Provenance: Consolidated AI Failure Catalog (original list), item 123 — author taxonomy hypothesis; no outside evidence yet. | Only provenance: where the row came from. **Provenance is not evidence.** |
 | `acceptance_test` | *(empty)* | Probe field. |
 | `related` | *(empty)* | Overlapping rows, linked both ways. |
-| `source` | *(empty)* | Empty, as on every `unreviewed` row. |
+| `source` | *(empty)* | Empty, as on 700 of 701 `unreviewed` rows. The single exception is `2485`, a promotion candidate with an external source left `unreviewed` pending the author's review. |
 | `kind` | hypothesis | `hypothesis`: a way a system *could* fail. |
 | `structural_cause` | *(empty)* | Why it happens (a hypothesis unless evidenced). |
 | `correction_type` | *(empty)* | Kind of fix. |

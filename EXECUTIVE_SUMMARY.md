@@ -2,7 +2,7 @@
 
 *Updated 2026-12-29. Built from `catalog.csv` (1,288 rows, 23 columns), `domain_index.csv`, `aliases.csv`, `duplicate_clusters.csv`, `README.md` and `research/`. Every count below is computed directly from those files; external URL counts strictly exclude self-referential links to `adammcfall22-hue/Ai-failures`.*
 
-**Read this first.** Most of this catalog is still a taxonomy of ways AI systems *could* fail, not a record of failures that *have* happened: **701 of 1,266 rows (55.4%) are `unreviewed`** (all 701 have an empty `source` column so author-list provenance is never mistaken for outside evidence), while **565 rows (44.6%)** are `proposed`, `range-judged`, or `judged` — including **475 rows (37.5%)** citing an external non-repo URL in `source` and **28 rows (2.2%)** backed only by local repo probe runs. It is an overview, not standalone compliance evidence: before relying on any row, follow the checklist at the end.
+**Read this first.** Most of this catalog is still a taxonomy of ways AI systems *could* fail, not a record of failures that *have* happened: **701 of 1,288 rows (54.4%) are `unreviewed`** (700 of 701 have an empty `source` column so author-list provenance is never mistaken for outside evidence; the single exception is `2485`, a promotion candidate with an external source that remains `unreviewed` pending the author's review), while **587 rows (45.6%)** are `proposed`, `range-judged`, or `judged`. Across the whole catalog, **498 rows (38.7%)** cite an external non-repo URL in `source` (497 non-`unreviewed` plus `2485`), and **28 rows (2.2%)** are backed only by local repo probe runs. It is an overview, not standalone compliance evidence: before relying on any row, follow the checklist at the end.
 
 ## 1. At-a-glance snapshot
 
@@ -11,14 +11,14 @@
 | Total rows | 1,288 | 100% |
 | **External-evidence rows** (`source` has an external non-repo URL; 497 non-`unreviewed` + 1 `unreviewed` promotion candidate `2485`) | 498 | 38.7% |
 | Local-probe-only rows (`source` cites only internal repo probe runs, no external URL) | 28 | 2.2% |
-| Non-`unreviewed` rows total (`proposed` + `range-judged` + `judged`) | 565 | 44.6% |
-| `unreviewed` rows with any `source` entry | 0 | 0.0% |
+| Non-`unreviewed` rows total (`proposed` + `range-judged` + `judged`) | 587 | 45.6% |
+| `unreviewed` rows with any `source` entry (only promotion candidate `2485`) | 1 | 0.1% |
 
 ### `status`
 
 | `status` | Rows | Share | Meaning (from `README.md`) |
 |---|---:|---:|---|
-| `unreviewed` | 701 | 54.4% | Taxonomy entry; no outside evidence checked (`source` empty; original-list provenance recorded in `epistemic`) |
+| `unreviewed` | 701 | 54.4% | Taxonomy entry; no outside evidence checked (`source` empty on 700 of 701; exception `2485`, a promotion candidate; original-list provenance recorded in `epistemic`) |
 | `proposed` | 537 | 41.7% | Backed by cited external sources or local probe evidence; not yet individually reviewed by the author |
 | `range-judged` | 32 | 2.5% | Reviewed by the author as part of a range of related entries |
 | `judged` | 18 | 1.4% | Individually reviewed by the author |
@@ -27,18 +27,18 @@
 
 | Domain | Name | Rows in domain | External-URL evidence |
 |---|---|---:|---:|
-| XXII | Cyber-Physical, Robotics & Critical Infrastructure | 319 | 57 |
-| XX | AI Supply Chain, Evaluation & Governance | 62 | 33 |
+| XXII | Cyber-Physical, Robotics & Critical Infrastructure | 320 | 59 |
+| XX | AI Supply Chain, Evaluation & Governance | 65 | 36 |
 | XI | Real-Time Grounding, Live Data & Environment State | 35 | 30 |
-| VII | Alignment, Guardrails & Behavioral Drift | 34 | 27 |
-| V | Multi-Agent Systems & Coordination | 39 | 25 |
-| IV | Tool Execution, Function Calling & API Failures | 27 | 23 |
+| VII | Alignment, Guardrails & Behavioral Drift | 36 | 29 |
+| XVI | Memory, RAG & Knowledge Graph Retrieval | 32 | 28 |
+| V | Multi-Agent Systems & Coordination | 41 | 27 |
+| IV | Tool Execution, Function Calling & API Failures | 29 | 25 |
+| X | Safety Filters, Red-Teaming & Prompt Injection | 35 | 25 |
 | XIII | Hallucination, Calibration & Uncertainty | 39 | 23 |
-| X | Safety Filters, Red-Teaming & Prompt Injection | 32 | 22 |
-| XVII | Post-Training, Fine-Tuning & RLHF | 34 | 20 |
+| XVII | Post-Training, Fine-Tuning & RLHF | 35 | 21 |
+| XIV | System Infrastructure, State & Persistence | 23 | 18 |
 | IX | Code Generation, Execution & Runtime Safety | 23 | 17 |
-| XVI | Memory, RAG & Knowledge Graph Retrieval | 31 | 16 |
-| XIV | System Infrastructure, State & Persistence | 20 | 14 |
 
 ## 2. Top evidence-backed AI risk clusters
 

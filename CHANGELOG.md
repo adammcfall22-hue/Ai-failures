@@ -1213,3 +1213,5 @@ Audit trail: `research/external_db_audit_2026-12-21/` (`audit_report_2026-12-21.
   - `2485` (Self-reinforcing safety failure, left `unreviewed` as a promotion candidate): arXiv 2612.33934 (https://arxiv.org/abs/2612.33934).
 - Backed up pre-update files to `/workspace/failure-catalog/backups/pre_deep_dive_20261229_010036/`. Updated `intended_domains.json`, `aliases.csv`, `domain_index.csv` (1,288 rows, 0 disagreements), `views/`, `schema.csv`/`schema.json`, `CATALOG_REPORT.md`, `catalog_report.json`, and live counts across docs.
 - Live counts: 1,288 rows; 701 `unreviewed`; 537 `proposed`; 32 `range-judged`; 18 `judged`; 498 rows cite an external non-repo URL (497 non-`unreviewed` plus promotion candidate `2485`).
+
+- 2026-12-29: Refreshed live documentation counts to 1,288 catalog rows (701 `unreviewed`, 537 `proposed`, 32 `range-judged`, 18 `judged`; 498 rows with external non-repo URLs) and noted that `source` is empty on 700 of 701 `unreviewed` rows, with `2485` as the single exception; no catalog data or row statuses changed.
