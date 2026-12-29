@@ -19,13 +19,13 @@ A catalog of AI, LLM and agent failure modes, organized by Adam McFall's Master 
 
 Most of this catalog is a **taxonomy**: named failure modes that have not yet been checked against evidence. A smaller set of rows is **evidence-backed**, meaning it cites real incidents, papers or benchmarks with source links. Use the `status`, `epistemic` and `source` columns to tell them apart, and don't treat an unreviewed row as a documented fact.
 
-As of this commit there are 1,288 rows. 563 of them cite at least one external (non-repo) source URL (none of them `unreviewed`), and 28 more are backed only by local repo probe runs.
+As of this commit there are 1,306 rows. 582 of them cite at least one external (non-repo) source URL (none of them `unreviewed`), and 27 more are backed only by local repo probe runs.
 
 ### `status`
 | Value | Rows | Meaning |
 |---|---|---|
 | `unreviewed` | 525 | A failure hypothesis (`kind = hypothesis` or `meta-failure`) with an id, section, title and description only. It was imported from the author's working lists. No evidence has been checked, and the description is a hypothesis about how a system *could* fail, not a claim that it has. |
-| `proposed` | 603 | Added or promoted during research passes—primarily backed by opened external source URLs (539 rows) or local repo probe runs (26 rows), alongside 38 earlier research/example entries without an external URL. Not yet individually reviewed by the author. |
+| `proposed` | 621 | Added or promoted during research passes—primarily backed by opened external source URLs (558 rows) or local repo probe runs (25 rows), alongside 38 earlier research/example entries without an external URL. Not yet individually reviewed by the author. |
 | `range-judged` | 32 | Reviewed by the author as part of a range of related entries. |
 | `judged` | 18 | Individually reviewed by the author. |
 | `not-applicable` | 110 | A requirement or structural entry (`countermeasure`, `procedure-step`, `chain-step` or `principle`), not a failure claim. Outside failure evidence does not apply. 37 countermeasures, 35 procedure steps, 33 chain steps and 5 principles. |
@@ -42,7 +42,7 @@ It names the evidence class first, followed by caveats such as a single source, 
 Some rows describe non-AI automation (for example the 2010 Flash Crash, Boeing's MCAS system, or spacecraft guidance software). They're included because they show the same structural failure, and their `epistemic` field says they aren't AI. Lawsuit-based rows are labelled as allegations, not findings of fact.
 
 ### `kind`
-`kind` says what type of entry a row is: a **requirement or definition**, a **hypothesis**, or an **evidenced failure mode / example**. Every one of the 1,288 rows now has a `kind`. The 300 existing values were kept as they were; the 947 blank ones were filled on 2026-12-21.
+`kind` says what type of entry a row is: a **requirement or definition**, a **hypothesis**, or an **evidenced failure mode / example**. Every one of the 1,306 rows now has a `kind`. The 300 existing values were kept as they were; the 947 blank ones were filled on 2026-12-21.
 
 | Category | `kind` | Rows | Meaning |
 |---|---|---|---|
@@ -54,9 +54,9 @@ Some rows describe non-AI automation (for example the 2010 Flash Crash, Boeing's
 | Definition / structural | `absence-consequence` | 1 | A consequence of an architectural absence, not a model failure (`1564`). |
 | Hypothesis | `hypothesis` | 524 | An unreviewed taxonomy failure hypothesis: a way a system *could* fail, with no outside evidence attached yet. All are `unreviewed`. |
 | Hypothesis | `meta-failure` | 2 | A hypothesis about a failure in how failures are recognised or handled (`2851` `unreviewed`, `2863` `proposed`). |
-| Evidenced failure mode / example | `failure` | 640 | A failure mode with documented incidents, papers, reports or empirical probe examples (590 `proposed`, 32 `range-judged`, 18 `judged`). |
+| Evidenced failure mode / example | `failure` | 658 | A failure mode with documented incidents, papers, reports or empirical probe examples (608 `proposed`, 32 `range-judged`, 18 `judged`). |
 
-Totals: **122 requirements and definitions** (80 requirements + 42 definition/structural), **526 hypotheses** (524 + 2), and **640 evidenced failure modes / examples**. `kind` describes the entry type; `status` describes its review state. Filter on both.
+Totals: **122 requirements and definitions** (80 requirements + 42 definition/structural), **526 hypotheses** (524 + 2), and **658 evidenced failure modes / examples**. `kind` describes the entry type; `status` describes its review state. Filter on both.
 
 ### Other columns
 - `example`, `source`: the cited incident and its URLs, separated by ` ; `. `source` holds outside evidence only. It is empty on every `unreviewed` and `not-applicable` row. Where a row came from the author's original list, that provenance is recorded in `epistemic` as `Provenance: Consolidated AI Failure Catalog (original list), item <N>`.
@@ -65,7 +65,7 @@ Totals: **122 requirements and definitions** (80 requirements + 42 definition/st
 
 ## What this is not
 
-- **Not a quick executive summary of top AI risks.** `catalog.csv` is dense and metadata-heavy by design: 1,288 rows across 23 columns, most of them taxonomy entries rather than documented incidents. For a scannable overview of the top evidence-backed risks, read [EXECUTIVE_SUMMARY.md](EXECUTIVE_SUMMARY.md) instead of the raw catalog.
+- **Not a quick executive summary of top AI risks.** `catalog.csv` is dense and metadata-heavy by design: 1,306 rows across 23 columns, most of them taxonomy entries rather than documented incidents. For a scannable overview of the top evidence-backed risks, read [EXECUTIVE_SUMMARY.md](EXECUTIVE_SUMMARY.md) instead of the raw catalog.
 - **Not standalone compliance or audit evidence.** No entry can be cited as compliance or audit proof on its own. Before relying on a row, follow its cited `source` URLs, check its `status` and the caveats in `epistemic` (including `WEAK:` evidence, non-AI analogies such as automated-driving, robotics or classical software incidents, and lawsuit or complaint allegations that are not findings of fact), and independently verify the underlying records. The audit-verification checklist is in [EXECUTIVE_SUMMARY.md](EXECUTIVE_SUMMARY.md#4-how-to-verify-a-row-for-audit-or-compliance-use).
 
 ## Ids and domains
@@ -276,3 +276,11 @@ Ids follow the Master Domain Index (`master_domain_index.md`). Domain I is 0001�
 - Saved a first-party transcript shared by the catalog owner in [research/gemini_story_synthesis_2026-12-29/](research/gemini_story_synthesis_2026-12-29/README.md), along with a short analysis. Asked to write a story within the constraints and theme of the poem "Two Dead Boys", Gemini first substituted nouns into the poem's template; after acknowledging that mistake, it substituted a single paradox device into nearly every sentence of its second story.
 - Appended dated `UPDATE 2026-12-29:` notes to `example` and `epistemic` on `1501`, `2266` and `3027`. Related `unreviewed` rows `2447` and `2278` are mentioned only in the research README and were not changed. The transcript is illustrative only, not outside evidence; `source`, `status`, `kind`, `result` and `related` are unchanged.
 - Counts are unchanged. Across **1,288** rows: **525 `unreviewed` (40.8%)**, **603 `proposed` (46.8%)**, **32 `range-judged` (2.5%)**, **18 `judged` (1.4%)**, **110 `not-applicable` (8.5%)**; **563 (43.7%)** cite an external non-repo URL.
+
+## 2026-12-29 update (Wikipedia: Signs of AI writing)
+
+- Mapped the signs on [Wikipedia:Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) (the link given, `Signs of AI writing`, is an article about the guide) against the catalog. 73 signs/patterns were extracted; the full mapping is in [research/wikipedia_signs_of_ai_writing_2026-12-29.md](research/wikipedia_signs_of_ai_writing_2026-12-29.md).
+- Appended the Wikipedia URL and dated `UPDATE 2026-12-29:` notes to three existing `proposed` rows, statuses unchanged: `0925` Spurious Fact Synthesis (broken external links, invalid DOI/ISBNs, DOIs leading to unrelated articles), `0843` Socio-Cultural Bias Projection (biases in content), and `1113` RLHF-Induced Over-Hedging (hedging disclaimers, knowledge-cutoff statements, prompt refusal marked partial). `1113` previously cited only local repo probe paths, so it now counts as evidence-backed.
+- Added 18 new `proposed` `failure` rows (`result` empty, Wikipedia URL as `source`): `0934` in Domain XIII, and `1634`–`1650` in new section `LXXXI: WIKIPEDIA SIGNS OF AI WRITING (2026-12-29)`, registered to Domain XXIII in `intended_domains.json`. Typographic signs (title case, boldface, lists, heading levels, emoji, curly quotes, em dashes) are grouped in `1644`.
+- No `unreviewed` row was edited, and no sign matched only an `unreviewed` row. `epistemic` on every touched row notes that the page is a community-compiled observational guide, secondary and not a controlled study, and that the signs are indicators, not proof of AI authorship.
+- Across **1,306** rows: **525 `unreviewed` (40.2%)**, **621 `proposed` (47.5%)**, **32 `range-judged` (2.5%)**, **18 `judged` (1.4%)**, **110 `not-applicable` (8.4%)**; **582 (44.6%)** cite an external non-repo URL.

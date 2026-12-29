@@ -1,27 +1,27 @@
 {
   "generated_by": "build_summary.py",
-  "total_rows": 1288,
+  "total_rows": 1306,
   "headline": {
     "unreviewed": 525,
     "not_applicable": 110,
     "hypothesis_kind": 524,
     "hypotheses_incl_meta_failure": 526,
     "taxonomy_rows_not_failure_kind": 648,
-    "kind_failure": 640,
-    "evidence_backed_external_url": 563,
-    "evidence_backed_and_kind_failure": 552,
-    "local_probe_only": 28,
+    "kind_failure": 658,
+    "evidence_backed_external_url": 582,
+    "evidence_backed_and_kind_failure": 571,
+    "local_probe_only": 27,
     "author_reviewed": 50
   },
   "status": {
     "unreviewed": 525,
-    "proposed": 603,
+    "proposed": 621,
     "range-judged": 32,
     "judged": 18,
     "not-applicable": 110
   },
   "kind": {
-    "failure": 640,
+    "failure": 658,
     "hypothesis": 524,
     "meta-failure": 2,
     "chain-step": 40,
@@ -32,14 +32,14 @@
     "absence-consequence": 1
   },
   "kind_category": {
-    "evidenced failure mode / example": 640,
+    "evidenced failure mode / example": 658,
     "hypothesis": 526,
     "requirement": 80,
     "definition / structural": 42
   },
   "evidence_class": {
-    "external-url": 563,
-    "local-probe-only": 28,
+    "external-url": 582,
+    "local-probe-only": 27,
     "named-source-no-url": 4,
     "record-no-url": 58,
     "none": 525,
@@ -53,7 +53,7 @@
     "none": "source is empty and the row is unreviewed: a failure hypothesis with no evidence checked.",
     "not-applicable": "source is empty and the row has status not-applicable: a requirement or structural entry, not a failure claim, so outside failure evidence does not apply. Not evidence-backed, and not a missing-evidence failure."
   },
-  "external_urls_total_in_source": 1073,
+  "external_urls_total_in_source": 1094,
   "rows_whose_source_also_links_this_repo": 182,
   "status_by_kind": {
     "judged | failure": 18,
@@ -64,7 +64,7 @@
     "proposed | absence-consequence": 1,
     "proposed | chain-step": 7,
     "proposed | countermeasure": 3,
-    "proposed | failure": 590,
+    "proposed | failure": 608,
     "proposed | meta-failure": 1,
     "proposed | open-question": 1,
     "range-judged | failure": 32,
@@ -74,11 +74,11 @@
   "evidence_class_by_kind": {
     "external-url | chain-step": 7,
     "external-url | countermeasure": 2,
-    "external-url | failure": 552,
+    "external-url | failure": 571,
     "external-url | meta-failure": 1,
     "external-url | open-question": 1,
     "local-probe-only | countermeasure": 1,
-    "local-probe-only | failure": 27,
+    "local-probe-only | failure": 26,
     "named-source-no-url | failure": 4,
     "none | hypothesis": 524,
     "none | meta-failure": 1,
@@ -396,22 +396,22 @@
     },
     "XIII": {
       "name": "Hallucination, Calibration & Uncertainty",
-      "rows": 39,
+      "rows": 40,
       "status": {
         "unreviewed": 11,
-        "proposed": 28,
+        "proposed": 29,
         "range-judged": 0,
         "judged": 0,
         "not-applicable": 0
       },
       "kind_category": {
-        "evidenced failure mode / example": 28,
+        "evidenced failure mode / example": 29,
         "hypothesis": 11,
         "requirement": 0,
         "definition / structural": 0
       },
       "evidence_class": {
-        "external-url": 24,
+        "external-url": 25,
         "local-probe-only": 4,
         "named-source-no-url": 0,
         "record-no-url": 0,
@@ -511,8 +511,8 @@
         "definition / structural": 0
       },
       "evidence_class": {
-        "external-url": 23,
-        "local-probe-only": 1,
+        "external-url": 24,
+        "local-probe-only": 0,
         "named-source-no-url": 0,
         "record-no-url": 0,
         "none": 11,
@@ -646,22 +646,22 @@
     },
     "XXIII": {
       "name": "Creative Writing, Style & Mode Collapse",
-      "rows": 69,
+      "rows": 86,
       "status": {
         "unreviewed": 59,
-        "proposed": 10,
+        "proposed": 27,
         "range-judged": 0,
         "judged": 0,
         "not-applicable": 0
       },
       "kind_category": {
-        "evidenced failure mode / example": 10,
+        "evidenced failure mode / example": 27,
         "hypothesis": 59,
         "requirement": 0,
         "definition / structural": 0
       },
       "evidence_class": {
-        "external-url": 10,
+        "external-url": 27,
         "local-probe-only": 0,
         "named-source-no-url": 0,
         "record-no-url": 0,

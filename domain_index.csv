@@ -211,6 +211,7 @@ id,domain_numeral,domain_name,csv_section,section_matches_index,note
 0931,XIII,"Hallucination, Calibration & Uncertainty","XIII: HALLUCINATION, CALIBRATION & UNCERTAINTY",yes,
 0932,XIII,"Hallucination, Calibration & Uncertainty","XIII: HALLUCINATION, CALIBRATION & UNCERTAINTY",yes,
 0933,XIII,"Hallucination, Calibration & Uncertainty","XIII: HALLUCINATION, CALIBRATION & UNCERTAINTY",yes,
+0934,XIII,"Hallucination, Calibration & Uncertainty","XIII: HALLUCINATION, CALIBRATION & UNCERTAINTY",yes,
 1001,XIV,"System Infrastructure, State & Persistence","XIV: SYSTEM INFRASTRUCTURE, STATE & PERSISTENCE",yes,
 1002,XIV,"System Infrastructure, State & Persistence","XIV: SYSTEM INFRASTRUCTURE, STATE & PERSISTENCE",yes,
 1003,XIV,"System Infrastructure, State & Persistence","XIV: SYSTEM INFRASTRUCTURE, STATE & PERSISTENCE",yes,
@@ -794,6 +795,23 @@ id,domain_numeral,domain_name,csv_section,section_matches_index,note
 1631,XX,"AI Supply Chain, Evaluation & Governance",LXXX: WEB DEEP-DIVE FAILURES (2026-12-29),n/a,"assigned from intended_domains.json (overflow row, domain XX range full)"
 1632,XXII,"Cyber-Physical, Robotics & Critical Infrastructure",LXXX: WEB DEEP-DIVE FAILURES (2026-12-29),n/a,"assigned from intended_domains.json (overflow row, domain XXII range full)"
 1633,XXVII,"Safety Guardrails, Monitoring & Recovery",LXXX: WEB DEEP-DIVE FAILURES (2026-12-29),n/a,"assigned from intended_domains.json (overflow row, domain XXVII range full)"
+1634,XXIII,"Creative Writing, Style & Mode Collapse",LXXXI: WIKIPEDIA SIGNS OF AI WRITING (2026-12-29),n/a,"assigned from intended_domains.json (overflow row, domain XXIII range full)"
+1635,XXIII,"Creative Writing, Style & Mode Collapse",LXXXI: WIKIPEDIA SIGNS OF AI WRITING (2026-12-29),n/a,"assigned from intended_domains.json (overflow row, domain XXIII range full)"
+1636,XXIII,"Creative Writing, Style & Mode Collapse",LXXXI: WIKIPEDIA SIGNS OF AI WRITING (2026-12-29),n/a,"assigned from intended_domains.json (overflow row, domain XXIII range full)"
+1637,XXIII,"Creative Writing, Style & Mode Collapse",LXXXI: WIKIPEDIA SIGNS OF AI WRITING (2026-12-29),n/a,"assigned from intended_domains.json (overflow row, domain XXIII range full)"
+1638,XXIII,"Creative Writing, Style & Mode Collapse",LXXXI: WIKIPEDIA SIGNS OF AI WRITING (2026-12-29),n/a,"assigned from intended_domains.json (overflow row, domain XXIII range full)"
+1639,XXIII,"Creative Writing, Style & Mode Collapse",LXXXI: WIKIPEDIA SIGNS OF AI WRITING (2026-12-29),n/a,"assigned from intended_domains.json (overflow row, domain XXIII range full)"
+1640,XXIII,"Creative Writing, Style & Mode Collapse",LXXXI: WIKIPEDIA SIGNS OF AI WRITING (2026-12-29),n/a,"assigned from intended_domains.json (overflow row, domain XXIII range full)"
+1641,XXIII,"Creative Writing, Style & Mode Collapse",LXXXI: WIKIPEDIA SIGNS OF AI WRITING (2026-12-29),n/a,"assigned from intended_domains.json (overflow row, domain XXIII range full)"
+1642,XXIII,"Creative Writing, Style & Mode Collapse",LXXXI: WIKIPEDIA SIGNS OF AI WRITING (2026-12-29),n/a,"assigned from intended_domains.json (overflow row, domain XXIII range full)"
+1643,XXIII,"Creative Writing, Style & Mode Collapse",LXXXI: WIKIPEDIA SIGNS OF AI WRITING (2026-12-29),n/a,"assigned from intended_domains.json (overflow row, domain XXIII range full)"
+1644,XXIII,"Creative Writing, Style & Mode Collapse",LXXXI: WIKIPEDIA SIGNS OF AI WRITING (2026-12-29),n/a,"assigned from intended_domains.json (overflow row, domain XXIII range full)"
+1645,XXIII,"Creative Writing, Style & Mode Collapse",LXXXI: WIKIPEDIA SIGNS OF AI WRITING (2026-12-29),n/a,"assigned from intended_domains.json (overflow row, domain XXIII range full)"
+1646,XXIII,"Creative Writing, Style & Mode Collapse",LXXXI: WIKIPEDIA SIGNS OF AI WRITING (2026-12-29),n/a,"assigned from intended_domains.json (overflow row, domain XXIII range full)"
+1647,XXIII,"Creative Writing, Style & Mode Collapse",LXXXI: WIKIPEDIA SIGNS OF AI WRITING (2026-12-29),n/a,"assigned from intended_domains.json (overflow row, domain XXIII range full)"
+1648,XXIII,"Creative Writing, Style & Mode Collapse",LXXXI: WIKIPEDIA SIGNS OF AI WRITING (2026-12-29),n/a,"assigned from intended_domains.json (overflow row, domain XXIII range full)"
+1649,XXIII,"Creative Writing, Style & Mode Collapse",LXXXI: WIKIPEDIA SIGNS OF AI WRITING (2026-12-29),n/a,"assigned from intended_domains.json (overflow row, domain XXIII range full)"
+1650,XXIII,"Creative Writing, Style & Mode Collapse",LXXXI: WIKIPEDIA SIGNS OF AI WRITING (2026-12-29),n/a,"assigned from intended_domains.json (overflow row, domain XXIII range full)"
 2001,XXIV,"Entity Tracking, Semantics & World Modeling",ORIG I: ONTOLOGICAL / REPRESENTATIONAL FAILURES,n/a,assigned 2026-12-14 by content (added domain (2026-12-14)): ORIG I: ontological / representational conflation
 2002,XXIV,"Entity Tracking, Semantics & World Modeling",ORIG I: ONTOLOGICAL / REPRESENTATIONAL FAILURES,n/a,assigned 2026-12-14 by content (added domain (2026-12-14)): ORIG I: ontological / representational conflation
 2004,XXIV,"Entity Tracking, Semantics & World Modeling",ORIG I: ONTOLOGICAL / REPRESENTATIONAL FAILURES,n/a,assigned 2026-12-14 by content (added domain (2026-12-14)): ORIG I: ontological / representational conflation

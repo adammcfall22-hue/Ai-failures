@@ -1,17 +1,17 @@
 # Executive Summary: Top Evidence-Backed AI and Agent Risks
 
-*Updated 2026-12-29. Built from `catalog.csv` (1,288 rows, 23 columns), `domain_index.csv`, `aliases.csv`, `duplicate_clusters.csv`, `README.md` and `research/`. Every count below is computed directly from those files; external URL counts strictly exclude self-referential links to `adammcfall22-hue/Ai-failures`.*
+*Updated 2026-12-29. Built from `catalog.csv` (1,306 rows, 23 columns), `domain_index.csv`, `aliases.csv`, `duplicate_clusters.csv`, `README.md` and `research/`. Every count below is computed directly from those files; external URL counts strictly exclude self-referential links to `adammcfall22-hue/Ai-failures`.*
 
-**Read this first.** Most of this catalog is still a taxonomy of ways AI systems *could* fail, not a record of failures that *have* happened: **525 of 1,288 rows (40.8%) are `unreviewed`** (every one of them has an empty `source` column so author-list provenance is never mistaken for outside evidence), while **653 rows (50.7%)** are `proposed`, `range-judged`, or `judged`, and **110 rows (8.5%)** are `not-applicable` requirements and structural entries. Across the whole catalog, **563 rows (43.7%)** cite an external non-repo URL in `source`, and **28 rows (2.2%)** are backed only by local repo probe runs. It is an overview, not standalone compliance evidence: before relying on any row, follow the checklist at the end.
+**Read this first.** Most of this catalog is still a taxonomy of ways AI systems *could* fail, not a record of failures that *have* happened: **525 of 1,306 rows (40.2%) are `unreviewed`** (every one of them has an empty `source` column so author-list provenance is never mistaken for outside evidence), while **653 rows (50.7%)** are `proposed`, `range-judged`, or `judged`, and **110 rows (8.5%)** are `not-applicable` requirements and structural entries. Across the whole catalog, **563 rows (43.7%)** cite an external non-repo URL in `source`, and **28 rows (2.2%)** are backed only by local repo probe runs. It is an overview, not standalone compliance evidence: before relying on any row, follow the checklist at the end.
 
 ## 1. At-a-glance snapshot
 
-| Measure | Count | Share of 1,288 |
+| Measure | Count | Share of 1,306 |
 |---|---:|---:|
-| Total rows | 1,288 | 100% |
-| **External-evidence rows** (`source` has an external non-repo URL; none are `unreviewed`) | 563 | 43.7% |
-| Local-probe-only rows (`source` cites only internal repo probe runs, no external URL) | 28 | 2.2% |
-| Reviewed or proposed rows (`proposed` + `range-judged` + `judged`) | 653 | 50.7% |
+| Total rows | 1,306 | 100% |
+| **External-evidence rows** (`source` has an external non-repo URL; none are `unreviewed`) | 582 | 44.6% |
+| Local-probe-only rows (`source` cites only internal repo probe runs, no external URL) | 27 | 2.1% |
+| Reviewed or proposed rows (`proposed` + `range-judged` + `judged`) | 671 | 51.4% |
 | `not-applicable` rows (requirements and structural entries; outside failure evidence does not apply) | 110 | 8.5% |
 | `unreviewed` rows with any `source` entry | 0 | 0.0% |
 
@@ -19,11 +19,11 @@
 
 | `status` | Rows | Share | Meaning (from `README.md`) |
 |---|---:|---:|---|
-| `unreviewed` | 525 | 40.8% | Failure hypothesis (`hypothesis` or `meta-failure`); no outside evidence checked (`source` empty on every `unreviewed` row; original-list provenance recorded in `epistemic`) |
-| `proposed` | 603 | 46.8% | Backed by cited external sources or local probe evidence; not yet individually reviewed by the author |
+| `unreviewed` | 525 | 40.2% | Failure hypothesis (`hypothesis` or `meta-failure`); no outside evidence checked (`source` empty on every `unreviewed` row; original-list provenance recorded in `epistemic`) |
+| `proposed` | 621 | 47.5% | Backed by cited external sources or local probe evidence; not yet individually reviewed by the author |
 | `range-judged` | 32 | 2.5% | Reviewed by the author as part of a range of related entries |
 | `judged` | 18 | 1.4% | Individually reviewed by the author |
-| `not-applicable` | 110 | 8.5% | A requirement or structural entry (`countermeasure`, `procedure-step`, `chain-step` or `principle`), not a failure claim. Outside failure evidence does not apply. |
+| `not-applicable` | 110 | 8.4% | A requirement or structural entry (`countermeasure`, `procedure-step`, `chain-step` or `principle`), not a failure claim. Outside failure evidence does not apply. |
 
 ### Top domains by external-evidence rows (`domain_index.csv`)
 
