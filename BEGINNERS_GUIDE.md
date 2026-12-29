@@ -12,9 +12,9 @@ This is a **catalog of 1,288 ways that AI, large language model (LLM) and AI age
 
 The catalog mixes two kinds of material, and knowing which is which matters:
 
-- **Documented failures.** **574** rows are evidenced failure modes or examples (`kind = failure`). They point to real incidents, research papers, benchmarks or disclosures. **498** of all rows cite at least one outside web source (an external, non-repo URL); the 498 include 486 of these `failure` rows plus 12 rows of other kinds (including `unreviewed` promotion candidate `2485`).
-- **A broader map of ideas.** The other **714** rows are not documented incidents:
-  - **592 hypotheses**: ways a system *could* fail, mostly not yet checked against outside evidence (`unreviewed` row `2485` has an external source and is pending the author's review).
+- **Documented failures.** **640** rows are evidenced failure modes or examples (`kind = failure`). They point to real incidents, research papers, benchmarks or disclosures. **563** of all rows cite at least one outside web source (an external, non-repo URL); the 563 include 552 of these `failure` rows plus 11 rows of other kinds.
+- **A broader map of ideas.** The other **648** rows are not documented incidents:
+  - **526 hypotheses**: ways a system *could* fail, mostly not yet checked against outside evidence.
   - **80 requirements**: countermeasures, procedure steps and design principles the author says should be in place.
   - **42 definitions / structural entries**: parts of a failure chain, an open question, and one consequence of absence.
 
@@ -57,10 +57,10 @@ A few words on the less obvious ones:
 
 | Column | What it tells you |
 |---|---|
-| `status` | How far the row has been checked. `unreviewed` (701 rows) = a taxonomy entry with no outside evidence checked. `proposed` (537) = backed by cited sources or local test runs, but not yet reviewed by the author. `range-judged` (32) = reviewed by the author as part of a group of related entries. `judged` (18) = individually reviewed by the author. |
+| `status` | How far the row has been checked. `unreviewed` (635 rows) = a taxonomy entry with no outside evidence checked. `proposed` (603) = backed by cited sources or local test runs, but not yet reviewed by the author. `range-judged` (32) = reviewed by the author as part of a group of related entries. `judged` (18) = individually reviewed by the author. |
 | `kind` | What type of entry it is: a failure, a hypothesis, a requirement or a structural entry (see section 1). |
 | `epistemic` | The evidence class and its caveats, such as "real-world", "paper-reported", a single source, a secondary account, or "not AI" for analogies from other kinds of automation. On rows imported from the author's original list, it also records that origin as `Provenance: Consolidated AI Failure Catalog (original list), item <N>`. |
-| `source` | **Outside evidence only**: links to incidents, papers, reports and so on. It never holds the catalog's own list or the author's list as evidence. It is empty on 700 of 701 `unreviewed` rows. The single exception is `2485`, a promotion candidate with an external source that remains `unreviewed` pending the author's review. Some rows cite only local test runs stored in this repo; those are not outside URLs. |
+| `source` | **Outside evidence only**: links to incidents, papers, reports and so on. It never holds the catalog's own list or the author's list as evidence. It is empty on every `unreviewed` row. Some rows cite only local test runs stored in this repo; those are not outside URLs. |
 | `related` | IDs of sibling or overlapping rows, separated by `;`. Links go both ways, so you can follow them in either direction. |
 | `result` | **Reserved for Adam McFall's own test runs on his toy model ("Oto").** It is filled on only 7 rows. Don't read it as a research finding about the row, and don't write anything else there. |
 
@@ -145,7 +145,7 @@ for r in evidenced[:5]:
     print(r["id"], r["title"], "|", domains[r["id"]]["domain_name"])
 ```
 
-On the live catalog this prints `486 evidenced failures with an outside source URL`. To search by a familiar term instead, add this lookup (it uses the `aliases` and `rows` already loaded above):
+On the live catalog this prints `552 evidenced failures with an outside source URL`. To search by a familiar term instead, add this lookup (it uses the `aliases` and `rows` already loaded above):
 
 ```python
 by_id = {r["id"]: r for r in rows}
@@ -164,8 +164,8 @@ Filter on `kind`:
 
 | You want... | Keep rows whose `kind` is | Rows |
 |---|---|---:|
-| Evidenced failure modes / examples | `failure` | 574 |
-| Hypotheses | `hypothesis`, `meta-failure` | 592 (590 + 2) |
+| Evidenced failure modes / examples | `failure` | 640 |
+| Hypotheses | `hypothesis`, `meta-failure` | 526 (524 + 2) |
 | Requirements | `countermeasure`, `procedure-step`, `principle` | 80 (40 + 35 + 5) |
 | Definitions / structural entries | `chain-step`, `open-question`, `absence-consequence` | 42 (40 + 1 + 1) |
 
@@ -173,7 +173,7 @@ Filter on `kind`:
 
 ## 5. Four common pitfalls to avoid
 
-1. **Treating `unreviewed` hypotheses as proven incidents.** 701 rows are `unreviewed`: 591 hypotheses, plus 77 requirements and 33 structural entries that are also unchecked. An `unreviewed` description says how a system could fail, not that it has. Check `status` and `kind` first.
+1. **Treating `unreviewed` hypotheses as proven incidents.** 635 rows are `unreviewed`: 525 hypotheses, plus 77 requirements and 33 structural entries that are also unchecked. An `unreviewed` description says how a system could fail, not that it has. Check `status` and `kind` first.
 2. **Ignoring the caveats in `epistemic`.** A row can rest on a single source, a secondary account, a controlled lab study rather than a deployed system, or a non-AI analogy. Rows marked `WEAK:` have thin evidence, and lawsuit-based rows are allegations, not findings of fact.
 3. **Double-counting near-duplicates.** Some failures appear more than once under different names, for example `0690` and `1152` are both *Context Window Flooding*. Check `duplicate_clusters.csv` (61 clusters covering 133 rows) before counting.
 4. **Looking for a `domain` column in `catalog.csv`.** There isn't one, by design: domain membership lives only in `domain_index.csv`, so row IDs never break when domains are reorganized. Also note that `section` in `catalog.csv` is not the same thing as a domain.
