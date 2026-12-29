@@ -32,6 +32,10 @@ id,catalog_title,section,status,kind,label_style,standard_aliases,potential_dupl
 0089,Residual Stream Over-Saturation,II: ATTENTION & TRANSFORMER ARCHITECTURE,proposed,failure,coined,,,low,
 0090,Causal Mask Sequence Inversion,II: ATTENTION & TRANSFORMER ARCHITECTURE,proposed,failure,coined,causal mask leakage,,medium,Description: tokens attending to downstream positions.
 0091,Massive Activation Bias Dependence,II: ATTENTION & TRANSFORMER ARCHITECTURE,proposed,failure,standard,massive activations; attention sinks,,high,
+0092,Information Over-Squashing in Decoder-Only Transformers,II: ATTENTION & TRANSFORMER ARCHITECTURE,proposed,failure,standard,over-squashing; representational collapse in transformers,0008;0087,high,Added 2026-12-29 from Domain II deep dive
+0093,KV-Cache Compression Degradation on Reasoning,II: ATTENTION & TRANSFORMER ARCHITECTURE,proposed,failure,standard,KV cache compression; KV cache eviction,0086;0157,high,Added 2026-12-29 from Domain II deep dive
+0094,Linear-Attention Associative Recall Gap,II: ATTENTION & TRANSFORMER ARCHITECTURE,proposed,failure,standard,associative recall gap; linear attention recall deficit,0158,high,Added 2026-12-29 from Domain II deep dive
+0095,Parity and Sensitive-Function Learning Failure,II: ATTENTION & TRANSFORMER ARCHITECTURE,proposed,failure,standard,parity learning failure; low-sensitivity bias,0383;0156,medium,Added 2026-12-29 from Domain II deep dive; Domain II vs VI placement flagged for Adam
 0151,Token Horizon Truncation,III: LONG-CONTEXT DEGRADATION & CONTEXT MANAGEMENT,proposed,failure,coined,context truncation; context window overflow,,medium,
 0152,Recency Bias Overshadowing,III: LONG-CONTEXT DEGRADATION & CONTEXT MANAGEMENT,proposed,failure,over-specific,recency bias,,high,
 0153,Middle-Context Blind Spot (Lost-in-the-Middle),III: LONG-CONTEXT DEGRADATION & CONTEXT MANAGEMENT,range-judged,failure,standard,lost in the middle; positional bias,,high,

@@ -1297,3 +1297,14 @@ Audit trail: `research/external_db_audit_2026-12-21/` (`audit_report_2026-12-21.
 - The mirrored `duplicate_clusters.csv` was an older copy; synced it to the repository version, in which cluster C08 is a `related_subcase` rather than an `exact_duplicate` (14 exact duplicates, 23 near-duplicates, 24 related subcases).
 - Backup: `/workspace/failure-catalog/backups/pre_xvi_move_docs_20261229_042852`.
 - Ran all five build scripts. Verified 23 columns, UTF-8 without BOM, CRLF, symmetric `related` links, 0 domain disagreements, and a cell diff limited to the five section changes plus five appends.
+
+## 2026-12-29 update (Domain II deep dive)
+
+- Adam asked: "Deep dive on domain II". Report: `research/domain_II_deep_dive_2026-12-29.md`.
+- Added 4 `proposed` `failure` rows in Domain II (ids 0092-0095): 0092 Information Over-Squashing in Decoder-Only Transformers, 0093 KV-Cache Compression Degradation on Reasoning, 0094 Linear-Attention Associative Recall Gap, 0095 Parity and Sensitive-Function Learning Failure.
+- Appended dated `UPDATE 2026-12-29:` notes to Domain II rows 0081-0091, 1545 and 1547, and to covered rows elsewhere: 0153, 0156 and 0158 (Domain III) and 0391 (Domain VI). External URLs were appended to `source` on proposed rows 0081, 0082, 0085, 0087, 0089, 0090, 0091, 0153, 0156, 0158 and 0391. 0158 previously cited only a local repo probe.
+- Unreviewed 0084 and 0088 received partial-fit notes in `example` only; their `source` stays empty. No promotion recommended.
+- Symmetric `related` links added. `result` untouched. No self-referential sources added.
+- Added alias rows for 0092-0095. Rebuilt sidecars and refreshed live counts in the reader docs.
+- Backup: `/workspace/failure-catalog/backups/pre_domain_II_deep_dive_20261229_043556/`.
+- Live counts: 1,321 rows; 491 `unreviewed`; 669 `proposed`; 32 `range-judged`; 18 `judged`; 111 `not-applicable`; 632 rows cite an external non-repo URL; 25 local-probe-only. Domain II: 17 rows, 15 with external URLs (was 13 and 11).
