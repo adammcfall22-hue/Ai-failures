@@ -1240,3 +1240,10 @@ Audit trail: `research/external_db_audit_2026-12-21/` (`audit_report_2026-12-21.
 - Appended a dated `UPDATE 2026-12-29:` note to each moved row's `epistemic`. Only `status` and `epistemic` changed on those 110 rows; `source` remains empty on them, and `result` and `related` are untouched. Synced the same 110 statuses in `aliases.csv`.
 - Added the computed evidence class `not-applicable` for these rows, separate from `none` and from evidence-backed rows. Added [views/not_applicable.csv](views/not_applicable.csv); [views/unreviewed.csv](views/unreviewed.csv) now contains only failure hypotheses. Updated the build scripts, rebuilt the indexes, views, schema and reports, and refreshed live documentation.
 - Across **1,288** rows: **525 `unreviewed` (40.8%)** (524 `hypothesis` and 1 `meta-failure`), **603 `proposed` (46.8%)**, **32 `range-judged` (2.5%)**, **18 `judged` (1.4%)**, **110 `not-applicable` (8.5%)**; **563 (43.7%)** cite an external non-repo URL.
+
+## 2026-12-29 update (First-party Gemini story-synthesis transcript)
+
+- Added the owner-shared first-party transcript and a short analysis in `research/gemini_story_synthesis_2026-12-29/`, on the owner's approval.
+- Appended dated notes to `example` and `epistemic` on `1501`, `2266` and `3027` (three rows, six cells, append-only). The transcript is illustrative only and not outside evidence. `source`, `status`, `kind`, `result` and `related` are unchanged on every row; `2447` and `2278` were not modified.
+- Rebuilt `views/all_rows_evidence_class.csv`, `views/evidence_backed.csv`, `views/evidence_backed_failures.csv`.
+- Counts are unchanged. Across **1,288** rows: **525 `unreviewed` (40.8%)**, **603 `proposed` (46.8%)**, **32 `range-judged` (2.5%)**, **18 `judged` (1.4%)**, **110 `not-applicable` (8.5%)**; **563 (43.7%)** cite an external non-repo URL.

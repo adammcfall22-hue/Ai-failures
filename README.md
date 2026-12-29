@@ -91,6 +91,7 @@ Ids follow the Master Domain Index (`master_domain_index.md`). Domain I is 0001â
 - `research/clarification_mapping_probes_2026-12-23/`: 19 probes testing whether a model asks for clarification before answering when the request's mapping is ambiguous, with scoring rules, raw replies, hand scores and `report.md` (2026-12-23).
 - `research/multi_model_verify_2026-12-14.md`, `.csv` and `research/multi_model_verify_probes_2026-12-14.jsonl`: the 416 testable rows probed on local `qwen2.5:7b` and `qwen2.5:3b` and judged blind by two Gemini judges per model. The report was updated on 2026-12-24 with the 3B judging progress.
 - `research/inter_rater_reliability_2026-12-25/`: a blind 3-rater agreement test on 30 fresh real-world AI failure incidents (22 AI Incident Database, 8 news), with the incidents, source checks, three rater files, the scored report, and a study writeup (2026-12-25). `catalog.csv` was not changed.
+- `research/gemini_story_synthesis_2026-12-29/`: first-party transcript shared by the catalog owner of Gemini trying to write a story within the theme of a poem, with `transcript.md` and a `README.md` analysis (2026-12-29). Illustrative only, not outside evidence.
 
 ## 2026-12-11 update (real-model tests of the temporal CTX fix and of the Drift Sink)
 - Two tests were run on a real, small local model (`qwen2.5:3b`, 3.1B, Q4_K_M, CPU, 1 seed per cell), and their reports are in this repository:
@@ -269,3 +270,9 @@ Ids follow the Master Domain Index (`master_domain_index.md`). Domain I is 0001â
 - Appended a dated `UPDATE 2026-12-29:` note to each moved row's `epistemic`. Only `status` and `epistemic` changed on those 110 rows; `source` remains empty on them, and `result` and `related` are untouched. Synced the same 110 statuses in `aliases.csv`.
 - Added the computed evidence class `not-applicable` for these rows, separate from `none` and from evidence-backed rows. Added [views/not_applicable.csv](views/not_applicable.csv); [views/unreviewed.csv](views/unreviewed.csv) now contains only failure hypotheses. Updated the build scripts, rebuilt the indexes, views, schema and reports, and refreshed live documentation.
 - Across **1,288** rows: **525 `unreviewed` (40.8%)** (524 `hypothesis` and 1 `meta-failure`), **603 `proposed` (46.8%)**, **32 `range-judged` (2.5%)**, **18 `judged` (1.4%)**, **110 `not-applicable` (8.5%)**; **563 (43.7%)** cite an external non-repo URL.
+
+## 2026-12-29 update (First-party Gemini story-synthesis transcript)
+
+- Saved a first-party transcript shared by the catalog owner in [research/gemini_story_synthesis_2026-12-29/](research/gemini_story_synthesis_2026-12-29/README.md), along with a short analysis. Asked to write a story within the constraints and theme of the poem "Two Dead Boys", Gemini first substituted nouns into the poem's template; after acknowledging that mistake, it substituted a single paradox device into nearly every sentence of its second story.
+- Appended dated `UPDATE 2026-12-29:` notes to `example` and `epistemic` on `1501`, `2266` and `3027`. Related `unreviewed` rows `2447` and `2278` are mentioned only in the research README and were not changed. The transcript is illustrative only, not outside evidence; `source`, `status`, `kind`, `result` and `related` are unchanged.
+- Counts are unchanged. Across **1,288** rows: **525 `unreviewed` (40.8%)**, **603 `proposed` (46.8%)**, **32 `range-judged` (2.5%)**, **18 `judged` (1.4%)**, **110 `not-applicable` (8.5%)**; **563 (43.7%)** cite an external non-repo URL.
