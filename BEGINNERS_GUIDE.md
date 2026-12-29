@@ -10,6 +10,8 @@ Welcome! This guide is for anyone opening this repository for the first time. It
 
 This is a **catalog of 1,306 ways that AI, large language model (LLM) and AI agent systems can fail**. It is released under **CC0 1.0**, which means it is in the public domain: anyone can use, copy, change and build on it freely.
 
+For what this catalog counts as an AI failure, see [DEFINITION.md](DEFINITION.md).
+
 The catalog mixes two kinds of material, and knowing which is which matters:
 
 - **Documented failures.** **691** rows are evidenced failure modes or examples (`kind = failure`). They point to real incidents, research papers, benchmarks or disclosures. **615** of all rows cite at least one outside web source (an external, non-repo URL); the 615 include 604 of these `failure` rows plus 11 rows of other kinds.

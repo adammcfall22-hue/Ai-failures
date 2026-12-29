@@ -10,6 +10,8 @@
 
 It's a big list of ways AI systems can go wrong. There are **1,306 entries**, each one a named failure mode (or, for some rows, an idea, a safeguard or a step in a chain).
 
+For what this catalog counts as an AI failure, see [DEFINITION.md](DEFINITION.md).
+
 The main file is `catalog.csv`. Each row has a permanent 4-digit ID like `0681`, a title, and 23 columns of detail.
 
 One thing to know up front: **not every row is a documented incident.** Just under half of the rows (615, or 47.1%) cite an outside source. Many of the rest are ideas about how a system *could* fail, still waiting to be checked. The `status` and `kind` columns tell you which is which (sections 3 and 5).
