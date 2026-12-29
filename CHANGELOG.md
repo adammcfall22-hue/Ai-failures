@@ -1273,3 +1273,15 @@ Audit trail: `research/external_db_audit_2026-12-21/` (`audit_report_2026-12-21.
 - Backup: `/workspace/failure-catalog/backups/pre_pass2_promotions_20261229_034946/`.
 - Rebuilt `domain_index.csv`, `views/`, `schema.csv`/`schema.json`, `CATALOG_REPORT.md`, `catalog_report.json`, `taxonomy_tree.md`; refreshed live counts in the docs.
 - Live counts: 1,306 rows; 491 `unreviewed`; 654 `proposed`; 32 `range-judged`; 18 `judged`; 111 `not-applicable`; 615 rows cite an external non-repo URL; 27 local-probe-only.
+
+## 2026-12-29 update (Domain I deep dive)
+
+- Adam asked: "Do a deep dive into domain I". Report: `research/domain_I_deep_dive_2026-12-29.md`.
+- Added 11 `proposed` `failure` rows in Domain I (ids 0012-0022, inside the Domain I range 0001-0080): 0012 Negation Blindness in Text Embeddings, 0013 Text Embedding Inversion Revealing Source Text, 0014 Cross-Lingual Embedding Misalignment and Language-Identity Dominance, 0015 Embedding Model Version Drift Breaking Compatibility with Stored Vectors, 0016 Rogue Dimensions Dominating Embedding Similarity, 0017 Superposition Interference Among Polysemantic Features, 0018 Social Stereotypes Encoded as Directions in Embedding Space, 0019 Out-of-Distribution Feature Collapse, 0020 Long-Document Evidence Dilution in Single-Vector Encoding, 0021 Dimensional Limit on Top-k Combinations Returnable by Single-Vector Retrieval, 0022 Retrieval Jamming by Blocker Documents. All cite external URLs opened and title-checked in this run. 11 matching `aliases.csv` rows added.
+- Appended dated `UPDATE 2026-12-29:` notes to existing Domain I rows 0001-0011, 1544, 1546, 3030, 3031, 3032, 3035, 3040 and 3041 (evidence, partial leads, gaps, or near-duplicate notes). External URLs appended to `source` on 0002, 0003, 0005, 0008, 0010, 0011 and 3031; 0003 previously had only local probe paths.
+- Symmetric `related` links added; reverse links appended on 0091, 0847, 1082, 1086, 1090, 1094, 1096, 1101, 1119, 1157, 1163, 1630 and 3020.
+- Candidate areas already covered elsewhere were not given new rows: anisotropy/collapse (0005, 0008), hubness (1091), tokenization (0011, 0156, 1163), RAG poisoning (0002, 1090), quantization (0010, 1096). Truncation loss was not added because studies find embeddings robust to truncation unless heavily truncated.
+- No status changed; no `unreviewed` row promoted or given a `source`; `result` untouched. No promotion recommended: no unreviewed Domain I row has a complete fit.
+- Backup: `/workspace/failure-catalog/backups/pre_domain_I_deep_dive_20261229_042311/`.
+- Rebuilt `domain_index.csv`, `views/`, `schema.csv`/`schema.json`, `CATALOG_REPORT.md`, `catalog_report.json`, `taxonomy_tree.md`; refreshed live counts in the docs and the Domain I header in `DOMAIN_BOUNDARIES.md`.
+- Live counts: 1,317 rows; 491 `unreviewed`; 665 `proposed`; 32 `range-judged`; 18 `judged`; 111 `not-applicable`; 627 rows cite an external non-repo URL; 26 local-probe-only. Domain I: 30 rows, 22 with external URLs.

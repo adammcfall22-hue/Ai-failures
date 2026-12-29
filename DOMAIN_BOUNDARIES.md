@@ -160,7 +160,7 @@ Each row has exactly **one** home domain. When a failure touches two domains, ap
 
 | Domain | Name | Rows | Ext. URL | Local only | `unreviewed` |
 |---|---|---|---|---|---|
-| I | Embeddings, Representations & Latent Space | 13 | 6 (46.2%) | 1 | 6 |
+| I | Embeddings, Representations & Latent Space | 30 | 22 (73.3%) | 0 | 8 |
 | II | Attention & Transformer Architecture | 13 | 8 (61.5%) | 0 | 5 |
 | III | Long-Context Degradation & Context Management | 18 | 10 (55.6%) | 4 | 4 |
 | IV | Tool Execution, Function Calling & API Failures | 27 | 23 (85.2%) | 3 | 1 |
@@ -192,7 +192,7 @@ Each row has exactly **one** home domain. When a failure touches two domains, ap
 
 ---
 
-### Domain I: Embeddings, Representations & Latent Space — 13 rows (6 with external URLs)
+### Domain I: Embeddings, Representations & Latent Space — 30 rows (22 with external URLs)
 - **Scope:** Failures inside the model's learned vector representations: embedding geometry, latent structure, quantization of projections, and tokens the representation handles badly.
 - **Belongs here:** representation collapse or clumping; latent drift; glitch tokens; shared-latent single points of failure.
   - `0005` Anisotropic Vector Clumping

@@ -1,27 +1,27 @@
 {
   "generated_by": "build_summary.py",
-  "total_rows": 1306,
+  "total_rows": 1317,
   "headline": {
     "unreviewed": 491,
     "not_applicable": 111,
     "hypothesis_kind": 490,
     "hypotheses_incl_meta_failure": 492,
     "taxonomy_rows_not_failure_kind": 615,
-    "kind_failure": 691,
-    "evidence_backed_external_url": 615,
-    "evidence_backed_and_kind_failure": 604,
-    "local_probe_only": 27,
+    "kind_failure": 702,
+    "evidence_backed_external_url": 627,
+    "evidence_backed_and_kind_failure": 616,
+    "local_probe_only": 26,
     "author_reviewed": 50
   },
   "status": {
     "unreviewed": 491,
-    "proposed": 654,
+    "proposed": 665,
     "range-judged": 32,
     "judged": 18,
     "not-applicable": 111
   },
   "kind": {
-    "failure": 691,
+    "failure": 702,
     "hypothesis": 490,
     "meta-failure": 2,
     "chain-step": 41,
@@ -32,14 +32,14 @@
     "absence-consequence": 1
   },
   "kind_category": {
-    "evidenced failure mode / example": 691,
+    "evidenced failure mode / example": 702,
     "hypothesis": 492,
     "requirement": 80,
     "definition / structural": 43
   },
   "evidence_class": {
-    "external-url": 615,
-    "local-probe-only": 27,
+    "external-url": 627,
+    "local-probe-only": 26,
     "named-source-no-url": 4,
     "record-no-url": 58,
     "none": 491,
@@ -53,7 +53,7 @@
     "none": "source is empty and the row is unreviewed: a failure hypothesis with no evidence checked.",
     "not-applicable": "source is empty and the row has status not-applicable: a requirement or structural entry, not a failure claim, so outside failure evidence does not apply. Not evidence-backed, and not a missing-evidence failure."
   },
-  "external_urls_total_in_source": 1133,
+  "external_urls_total_in_source": 1167,
   "rows_whose_source_also_links_this_repo": 182,
   "status_by_kind": {
     "judged | failure": 18,
@@ -64,7 +64,7 @@
     "proposed | absence-consequence": 1,
     "proposed | chain-step": 7,
     "proposed | countermeasure": 3,
-    "proposed | failure": 641,
+    "proposed | failure": 652,
     "proposed | meta-failure": 1,
     "proposed | open-question": 1,
     "range-judged | failure": 32,
@@ -74,11 +74,11 @@
   "evidence_class_by_kind": {
     "external-url | chain-step": 7,
     "external-url | countermeasure": 2,
-    "external-url | failure": 604,
+    "external-url | failure": 616,
     "external-url | meta-failure": 1,
     "external-url | open-question": 1,
     "local-probe-only | countermeasure": 1,
-    "local-probe-only | failure": 26,
+    "local-probe-only | failure": 25,
     "named-source-no-url | failure": 4,
     "none | hypothesis": 490,
     "none | meta-failure": 1,
@@ -96,23 +96,23 @@
   "domains": {
     "I": {
       "name": "Embeddings, Representations & Latent Space",
-      "rows": 19,
+      "rows": 30,
       "status": {
         "unreviewed": 8,
-        "proposed": 11,
+        "proposed": 22,
         "range-judged": 0,
         "judged": 0,
         "not-applicable": 0
       },
       "kind_category": {
-        "evidenced failure mode / example": 11,
+        "evidenced failure mode / example": 22,
         "hypothesis": 8,
         "requirement": 0,
         "definition / structural": 0
       },
       "evidence_class": {
-        "external-url": 10,
-        "local-probe-only": 1,
+        "external-url": 22,
+        "local-probe-only": 0,
         "named-source-no-url": 0,
         "record-no-url": 0,
         "none": 8,
