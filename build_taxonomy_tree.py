@@ -51,6 +51,9 @@ L.append(f'- **Total: {total:,} rows** in {q("catalog.csv")} / {q("domain_index.
 L.append(f'- Under each domain are the catalog {q("section")} values that feed it, with the number of that section\'s rows in this domain.')
 L.append(f'- A section marked **(split)** feeds more than one domain; its count under a domain is only the part that landed there. {len(split)} of {len(sec_total)} sections are split.')
 L.append('- "(section total N)" appears where a section is split, so the partial count can be compared with the whole section.')
+with open('catalog.csv',encoding='utf-8',newline='') as _f:
+    _status=collections.Counter(r['status'] for r in csv.DictReader(_f))
+L.append('- **Status:** '+', '.join(f'{_status[s]:,} '+q(s) for s in ['unreviewed','proposed','range-judged','judged','not-applicable'])+'. '+q('unreviewed')+' counts only failure hypotheses. '+q('not-applicable')+' marks requirements and structural entries ('+', '.join(q(k) for k in ['countermeasure','procedure-step','chain-step','principle'])+'), which are not failure claims; outside failure evidence does not apply to them.')
 L.append('')
 L.append('## Tree')
 L.append('')

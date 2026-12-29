@@ -6,7 +6,7 @@ Fill counts and observed values are computed from the live files each time this 
 Read-only with respect to the catalog and sidecars. Run:  python3 build_schema.py
 """
 import csv, json, os, collections as C
-from catalog_reader_lib import HERE, read_csv, load, write_csv, evidence_class, EVIDENCE_ORDER, KIND_CATEGORY
+from catalog_reader_lib import STATUS_DEFINITIONS, STATUS_ORDER, HERE, read_csv, load, write_csv, evidence_class, EVIDENCE_ORDER, KIND_CATEGORY
 
 # column -> (meaning, allowed values / format, caution)
 CATALOG = [
@@ -16,7 +16,7 @@ CATALOG = [
  ('generator', "Field from the author's toy-model (Oto) experiments; on 9 newer rows it instead names the research pass that added the row.", 'Mostly blank. Single letters A, E, O on Oto rows; external-db-audit-2026-12-21 or external-literature-gap-2026-12-21 on 9 rows added 2026-12-21.', 'The single-letter codes are not explained in the repository docs.'),
  ('locus', "Field from the author's Oto experiments; on 9 newer rows it names a boundary or layer.", 'Mostly blank. Single letters S, W, V, X on Oto rows; short phrases on 9 rows added 2026-12-21.', 'The single-letter codes are not explained in the repository docs.'),
  ('tag', 'Free-text tag; some newer rows use it for a sub-category note.', 'Free text.', ''),
- ('status', 'Review state of the row.', 'unreviewed | proposed | range-judged | judged', 'status is not evidence. proposed means added or promoted during research, not reviewed by the author. Only the author moves a row to range-judged or judged.'),
+ ('status', 'Review state of the row.', 'unreviewed | proposed | range-judged | judged | not-applicable', 'status is not evidence. unreviewed counts only failure hypotheses. not-applicable marks requirement/structural entries that are not failure claims, so outside failure evidence does not apply. proposed means added or promoted during research, not reviewed by the author. Only the author moves a row to range-judged or judged.'),
  ('description', 'What the failure is.', 'Free text; blank on some rows (title only).', 'On an unreviewed row this is a hypothesis about how a system could fail, not a record that it has.'),
  ('testable', 'Marks a row as testable. Originally an Oto experiment field; also set on newer probe rows 3016-3028.', 'yes, or blank.', 'yes does not mean the row has been tested or verified.'),
  ('target', 'The system or model class a probe targets. Originally an Oto experiment field; also filled on newer probe rows.', 'Free text.', ''),
@@ -86,7 +86,8 @@ def main():
         'generated_by': 'build_schema.py',
         'catalog_rows': len(rows),
         'note': 'Field meanings follow DOMAIN_BOUNDARIES.md section 2. Counts are computed from the live files. Most rows are taxonomy or hypothesis entries, not verified incidents.',
-        'status_values': dict(C.Counter(r['status'] for r in rows)),
+        'status_values': {s: C.Counter(r['status'] for r in rows)[s] for s in STATUS_ORDER},
+        'status_definitions': STATUS_DEFINITIONS,
         'kind_values': dict(C.Counter(r['kind'] for r in rows)),
         'kind_category': KIND_CATEGORY,
         'evidence_class_values': {k: ev.get(k, 0) for k in EVIDENCE_ORDER},

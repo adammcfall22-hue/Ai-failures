@@ -1,7 +1,7 @@
 """Shared read-only helpers for the catalog reader layers (SCHEMA, views, report).
 
 Never writes catalog.csv or any sidecar. Classifies each row's evidence from its
-'source' cell only, following the anti-circularity rule in DOMAIN_BOUNDARIES.md 2.3:
+'source' cell (and 'status' when source is empty), following the anti-circularity rule in DOMAIN_BOUNDARIES.md 2.3:
 links to github.com/adammcfall22-hue/Ai-failures and paths inside this repository
 are not external evidence, and the author's original list is provenance, not evidence.
 """
@@ -19,10 +19,20 @@ EVIDENCE_CLASSES = {
     'external-url': 'source cites at least one external (non-repo) URL. This is the "evidence-backed" class.',
     'local-probe-only': 'source is not empty and has no external URL, but points to test or probe runs stored in this repository (repo paths or links to this repo). Not external evidence.',
     'named-source-no-url': 'source is not empty and has no URL and no repo path: it names sources in words only, so a reader cannot open them from the catalog.',
-    'record-no-url': 'source is empty, but the row is not unreviewed. Some of these rows describe an observation in example/epistemic without a link (for example the single-interaction audit rows 1503-1526); others have no example or epistemic text either.',
-    'none': 'source is empty and the row is unreviewed: a taxonomy entry with no evidence checked.',
+    'record-no-url': 'source is empty, but the row is neither unreviewed nor not-applicable. Some of these rows describe an observation in example/epistemic without a link (for example the single-interaction audit rows 1503-1526); others have no example or epistemic text either.',
+    'none': 'source is empty and the row is unreviewed: a failure hypothesis with no evidence checked.',
+    'not-applicable': 'source is empty and the row has status not-applicable: a requirement or structural entry, not a failure claim, so outside failure evidence does not apply. Not evidence-backed, and not a missing-evidence failure.',
 }
-EVIDENCE_ORDER = ['external-url', 'local-probe-only', 'named-source-no-url', 'record-no-url', 'none']
+
+STATUS_DEFINITIONS = {
+    'unreviewed': 'Failure hypothesis (kind = hypothesis or meta-failure) with no evidence checked.',
+    'proposed': 'Added or promoted during research. Not yet reviewed by the author.',
+    'range-judged': 'Reviewed by the author as part of a range of related entries.',
+    'judged': 'Individually reviewed by the author.',
+    'not-applicable': 'A requirement or structural entry (countermeasure, procedure-step, chain-step or principle), not a failure claim. Outside failure evidence does not apply.',
+}
+STATUS_ORDER = list(STATUS_DEFINITIONS)
+EVIDENCE_ORDER = ['external-url', 'local-probe-only', 'named-source-no-url', 'record-no-url', 'none', 'not-applicable']
 
 KIND_CATEGORY = {
     'failure': 'evidenced failure mode / example',
@@ -72,6 +82,8 @@ def evidence_class(row):
         if repo_urls(s) or REPO_PATH_RE.search(s):
             return 'local-probe-only'
         return 'named-source-no-url'
+    if row['status'] == 'not-applicable':
+        return 'not-applicable'
     if row['status'] != 'unreviewed':
         return 'record-no-url'
     return 'none'
@@ -84,4 +96,6 @@ def load():
     ids = [r['id'] for r in rows]
     assert ids == sorted(ids) and len(set(ids)) == len(ids), 'ids not unique ascending'
     assert set(dom) == set(ids), 'domain_index ids differ from catalog ids'
+    invalid = [(r['id'], r['status']) for r in rows if r['status'] not in STATUS_DEFINITIONS]
+    assert not invalid, f'invalid status values: {invalid}'
     return rows, dom, ali

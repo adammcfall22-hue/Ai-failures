@@ -87,6 +87,7 @@ Rules:
 - Only the author moves a row to `range-judged` or `judged`.
 - An `unreviewed` row that gains outside evidence can be promoted to `proposed`. It is not promoted automatically.
 - Changing `status` never changes `result`.
+- Added 2026-12-29: `not-applicable` marks a requirement or structural entry (`countermeasure`, `procedure-step`, `chain-step` or `principle`), not a failure claim, so outside failure evidence does not apply. On that date, 110 previously `unreviewed` rows moved to this status; `unreviewed` now counts only failure hypotheses. The table and kind breakdown above retain the 2026-12-21 snapshot counts; see [CATALOG_REPORT.md](CATALOG_REPORT.md) for current counts and [SCHEMA.md](SCHEMA.md) for the full status list.
 
 ### 2.3 `source` vs `epistemic`: the anti-circularity rule
 - **`source` holds outside evidence only.** That means verified external URLs (papers, incident reports, advisories, official investigations, public issue trackers, AIID, failureindex.ai and similar) or empirical probe records, such as the local probe outputs under `research/aof_mega_probe_v3_2026-12-21/`. Separate multiple entries with ` ; `.

@@ -10,7 +10,7 @@ The definitions follow [DOMAIN_BOUNDARIES.md, section 2](DOMAIN_BOUNDARIES.md#2-
 
 | Column | In one line |
 |---|---|
-| `status` | How far the row has been reviewed. `unreviewed` = taxonomy entry, nothing checked. |
+| `status` | How far the row has been reviewed. `unreviewed` = failure hypothesis, nothing checked. `not-applicable` = requirement or structural entry, not a failure claim; outside failure evidence does not apply. |
 | `kind` | What type of entry it is: failure, hypothesis, requirement, or definition. |
 | `source` | Outside evidence only: links to incidents, papers, reports. Empty on every `unreviewed` row. |
 | `epistemic` | Evidence class and caveats. Can also hold provenance (where the row came from), which is not evidence. |
@@ -29,7 +29,7 @@ UTF-8, CRLF line endings, ids unique and ascending.
 | 4 | `generator` | Field from the author's toy-model (Oto) experiments; on 9 newer rows it instead names the research pass that added the row. | Mostly blank. Single letters A, E, O on Oto rows; external-db-audit-2026-12-21 or external-literature-gap-2026-12-21 on 9 rows added 2026-12-21. | 68 / 1288 | The single-letter codes are not explained in the repository docs. |
 | 5 | `locus` | Field from the author's Oto experiments; on 9 newer rows it names a boundary or layer. | Mostly blank. Single letters S, W, V, X on Oto rows; short phrases on 9 rows added 2026-12-21. | 68 / 1288 | The single-letter codes are not explained in the repository docs. |
 | 6 | `tag` | Free-text tag; some newer rows use it for a sub-category note. | Free text. | 306 / 1288 |  |
-| 7 | `status` | Review state of the row. | unreviewed \| proposed \| range-judged \| judged | 1288 / 1288 | status is not evidence. proposed means added or promoted during research, not reviewed by the author. Only the author moves a row to range-judged or judged. |
+| 7 | `status` | Review state of the row. | unreviewed \| proposed \| range-judged \| judged \| not-applicable | 1288 / 1288 | status is not evidence. unreviewed counts only failure hypotheses. not-applicable marks requirement/structural entries that are not failure claims, so outside failure evidence does not apply. proposed means added or promoted during research, not reviewed by the author. Only the author moves a row to range-judged or judged. |
 | 8 | `description` | What the failure is. | Free text; blank on some rows (title only). | 886 / 1288 | On an unreviewed row this is a hypothesis about how a system could fail, not a record that it has. |
 | 9 | `testable` | Marks a row as testable. Originally an Oto experiment field; also set on newer probe rows 3016-3028. | yes, or blank. | 21 / 1288 | yes does not mean the row has been tested or verified. |
 | 10 | `target` | The system or model class a probe targets. Originally an Oto experiment field; also filled on newer probe rows. | Free text. | 21 / 1288 |  |
@@ -51,10 +51,11 @@ UTF-8, CRLF line endings, ids unique and ascending.
 
 | Value | Rows | Meaning |
 |---|---:|---|
-| `unreviewed` | 635 | Taxonomy entry (id, section, title, description) from the author's working lists. No evidence checked. |
+| `unreviewed` | 525 | Failure hypothesis (`kind = hypothesis` or `meta-failure`) from the author's working lists. No evidence checked. |
 | `proposed` | 603 | Added or promoted during research. Not yet reviewed by the author. |
 | `range-judged` | 32 | Reviewed by the author as part of a range of related entries. |
 | `judged` | 18 | Individually reviewed by the author. |
+| `not-applicable` | 110 | A requirement or structural entry (`countermeasure`, `procedure-step`, `chain-step` or `principle`), not a failure claim. Outside failure evidence does not apply. |
 
 ### `kind` values
 
@@ -74,7 +75,7 @@ UTF-8, CRLF line endings, ids unique and ascending.
 
 ### Evidence class (computed, not a column)
 
-The views add an `evidence_class` computed from `source`. See [views/README.md](views/README.md).
+The views add an `evidence_class` computed from `source` and, when `source` is empty, `status`. See [views/README.md](views/README.md).
 
 | `evidence_class` | Rows |
 |---|---:|
@@ -82,7 +83,8 @@ The views add an `evidence_class` computed from `source`. See [views/README.md](
 | `local-probe-only` | 28 |
 | `named-source-no-url` | 4 |
 | `record-no-url` | 58 |
-| `none` | 635 |
+| `none` | 525 |
+| `not-applicable` | 110 |
 
 ## `domain_index.csv`: domain of every row
 
@@ -120,7 +122,7 @@ The views add an `evidence_class` computed from `source`. See [views/README.md](
 ## Differences from existing docs (noted, not changed)
 
 - DOMAIN_BOUNDARIES.md 2.1 says `testable` is `yes` on 16 rows. The live file has `yes` on 21 rows: the 7 Oto rows plus 14 newer rows `3016`-`3029`. An earlier version of the catalog (1,247 rows, commit `1457eb5` on 2026-12-21) did have 16.
-- DOMAIN_BOUNDARIES.md 2.2 says of `unreviewed` rows: "All 699 currently have an empty `source`". The `unreviewed` count in the same table is 690. The live catalog has 635 `unreviewed` rows, all of which have an empty `source`. 699 looks like a leftover from an earlier count.
+- DOMAIN_BOUNDARIES.md 2.2 says of `unreviewed` rows: "All 699 currently have an empty `source`". The `unreviewed` count in the same table is 690. The live catalog has 525 `unreviewed` rows, all of which have an empty `source`. 699 looks like a leftover from an earlier count.
 - DOMAIN_BOUNDARIES.md 2.4 lists `duplicate_clusters.csv` as 15 `exact_duplicate`, 23 `near_duplicate`, 23 `related_subcase`. The live file has 14, 23 and 24, because cluster C08 (`1005`, `1396`) was reclassified from `exact_duplicate` to `related_subcase` on 2026-12-21.
 - BEGINNERS_GUIDE.md section 1 quoted "the 462 include 451 of these `failure` rows plus 11 rows of other kinds", where "the 462" was a leftover from an earlier count. The 2026-12-23 Domain XXIII promotion refresh corrected that sentence to the live split: 461 `failure` rows plus 11 of other kinds (472 evidence-backed rows).
 - README.md and DOMAIN_BOUNDARIES.md describe `generator`, `locus`, `testable`, `target`, `probe`, `date` and `acceptance_test` as Oto experiment fields. That is true for most filled cells, but newer rows also use them: 9 rows added 2026-12-21 put a research-pass name in `generator` and a boundary in `locus`, and rows `3016`-`3028` fill `testable`, `target` and `probe`.

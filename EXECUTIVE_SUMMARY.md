@@ -2,7 +2,7 @@
 
 *Updated 2026-12-29. Built from `catalog.csv` (1,288 rows, 23 columns), `domain_index.csv`, `aliases.csv`, `duplicate_clusters.csv`, `README.md` and `research/`. Every count below is computed directly from those files; external URL counts strictly exclude self-referential links to `adammcfall22-hue/Ai-failures`.*
 
-**Read this first.** Most of this catalog is still a taxonomy of ways AI systems *could* fail, not a record of failures that *have* happened: **635 of 1,288 rows (49.3%) are `unreviewed`** (every one of them has an empty `source` column so author-list provenance is never mistaken for outside evidence), while **653 rows (50.7%)** are `proposed`, `range-judged`, or `judged`. Across the whole catalog, **563 rows (43.7%)** cite an external non-repo URL in `source`, and **28 rows (2.2%)** are backed only by local repo probe runs. It is an overview, not standalone compliance evidence: before relying on any row, follow the checklist at the end.
+**Read this first.** Most of this catalog is still a taxonomy of ways AI systems *could* fail, not a record of failures that *have* happened: **525 of 1,288 rows (40.8%) are `unreviewed`** (every one of them has an empty `source` column so author-list provenance is never mistaken for outside evidence), while **653 rows (50.7%)** are `proposed`, `range-judged`, or `judged`, and **110 rows (8.5%)** are `not-applicable` requirements and structural entries. Across the whole catalog, **563 rows (43.7%)** cite an external non-repo URL in `source`, and **28 rows (2.2%)** are backed only by local repo probe runs. It is an overview, not standalone compliance evidence: before relying on any row, follow the checklist at the end.
 
 ## 1. At-a-glance snapshot
 
@@ -11,17 +11,19 @@
 | Total rows | 1,288 | 100% |
 | **External-evidence rows** (`source` has an external non-repo URL; none are `unreviewed`) | 563 | 43.7% |
 | Local-probe-only rows (`source` cites only internal repo probe runs, no external URL) | 28 | 2.2% |
-| Non-`unreviewed` rows total (`proposed` + `range-judged` + `judged`) | 653 | 50.7% |
+| Reviewed or proposed rows (`proposed` + `range-judged` + `judged`) | 653 | 50.7% |
+| `not-applicable` rows (requirements and structural entries; outside failure evidence does not apply) | 110 | 8.5% |
 | `unreviewed` rows with any `source` entry | 0 | 0.0% |
 
 ### `status`
 
 | `status` | Rows | Share | Meaning (from `README.md`) |
 |---|---:|---:|---|
-| `unreviewed` | 635 | 49.3% | Taxonomy entry; no outside evidence checked (`source` empty on every `unreviewed` row; original-list provenance recorded in `epistemic`) |
+| `unreviewed` | 525 | 40.8% | Failure hypothesis (`hypothesis` or `meta-failure`); no outside evidence checked (`source` empty on every `unreviewed` row; original-list provenance recorded in `epistemic`) |
 | `proposed` | 603 | 46.8% | Backed by cited external sources or local probe evidence; not yet individually reviewed by the author |
 | `range-judged` | 32 | 2.5% | Reviewed by the author as part of a range of related entries |
 | `judged` | 18 | 1.4% | Individually reviewed by the author |
+| `not-applicable` | 110 | 8.5% | A requirement or structural entry (`countermeasure`, `procedure-step`, `chain-step` or `principle`), not a failure claim. Outside failure evidence does not apply. |
 
 ### Top domains by external-evidence rows (`domain_index.csv`)
 
@@ -147,7 +149,7 @@ Takeaways:
 
 A catalog row is a pointer to evidence, not evidence itself. Before citing one:
 
-1. **Check `status`.** If it is `unreviewed`, the row is a taxonomy hypothesis; its `source` is empty (every `unreviewed` row has an empty `source`), and any original-list provenance is recorded in `epistemic`. Check `kind` too: `hypothesis` marks an unreviewed failure hypothesis, while `countermeasure`, `procedure-step` and `principle` mark requirements, not failures. `proposed` rows have not yet been individually reviewed by the author (most cite external URLs or local probe runs; check `source` and `epistemic` before relying on any row).
+1. **Check `status`.** If it is `unreviewed`, the row is a taxonomy hypothesis; its `source` is empty (every `unreviewed` row has an empty `source`), and any original-list provenance is recorded in `epistemic`. Check `kind` too: `hypothesis` marks an unreviewed failure hypothesis, while `countermeasure`, `procedure-step` and `principle` mark requirements, not failures. If it is `not-applicable`, the row is a requirement or structural entry (including `chain-step`), not a failure claim, so outside failure evidence does not apply. `proposed` rows have not yet been individually reviewed by the author (most cite external URLs or local probe runs; check `source` and `epistemic` before relying on any row).
 2. **Read `epistemic` in full.** Note the evidence class and caveats: `WEAK:`, single-source or secondary accounts, vendor interest, "not replicated", allegations in lawsuits or complaints, and notes that the system is not an LLM, not ML or not an AI agent (analogies, not AI incidents). Also read any appended `UPDATE` notes.
 3. **Open every URL in `source`** (separated by ` ; `) and confirm it says what the row's `example` says, including figures, dates and scope. Treat links to this repository's own reports as own-experiment evidence.
 4. **Separate hypotheses from observed incidents.** A row shows that a failure class exists or can be induced; it does not show how often it happens, and a benchmark or paper result is not a deployed incident.
@@ -159,5 +161,5 @@ Record which URLs you opened and when. If a source can't be opened or no longer 
 
 - It does not rank risks by severity, likelihood or cost; the catalog records no such scores.
 - It does not say how often any failure happens; most evidence establishes that a failure class exists or can be induced.
-- It does not cover the 635 `unreviewed` rows, which remain hypotheses until checked.
+- It does not cover the 525 `unreviewed` rows, which remain hypotheses until checked, or the 110 `not-applicable` requirements and structural entries.
 - Probe results in section 3 come mostly from small local models and scripted scenarios written by the tester.

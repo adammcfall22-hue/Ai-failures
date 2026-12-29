@@ -2,7 +2,8 @@
   "generated_by": "build_summary.py",
   "total_rows": 1288,
   "headline": {
-    "unreviewed": 635,
+    "unreviewed": 525,
+    "not_applicable": 110,
     "hypothesis_kind": 524,
     "hypotheses_incl_meta_failure": 526,
     "taxonomy_rows_not_failure_kind": 648,
@@ -13,10 +14,11 @@
     "author_reviewed": 50
   },
   "status": {
-    "unreviewed": 635,
+    "unreviewed": 525,
     "proposed": 603,
     "range-judged": 32,
-    "judged": 18
+    "judged": 18,
+    "not-applicable": 110
   },
   "kind": {
     "failure": 640,
@@ -40,19 +42,25 @@
     "local-probe-only": 28,
     "named-source-no-url": 4,
     "record-no-url": 58,
-    "none": 635
+    "none": 525,
+    "not-applicable": 110
   },
   "evidence_class_definitions": {
     "external-url": "source cites at least one external (non-repo) URL. This is the \"evidence-backed\" class.",
     "local-probe-only": "source is not empty and has no external URL, but points to test or probe runs stored in this repository (repo paths or links to this repo). Not external evidence.",
     "named-source-no-url": "source is not empty and has no URL and no repo path: it names sources in words only, so a reader cannot open them from the catalog.",
-    "record-no-url": "source is empty, but the row is not unreviewed. Some of these rows describe an observation in example/epistemic without a link (for example the single-interaction audit rows 1503-1526); others have no example or epistemic text either.",
-    "none": "source is empty and the row is unreviewed: a taxonomy entry with no evidence checked."
+    "record-no-url": "source is empty, but the row is neither unreviewed nor not-applicable. Some of these rows describe an observation in example/epistemic without a link (for example the single-interaction audit rows 1503-1526); others have no example or epistemic text either.",
+    "none": "source is empty and the row is unreviewed: a failure hypothesis with no evidence checked.",
+    "not-applicable": "source is empty and the row has status not-applicable: a requirement or structural entry, not a failure claim, so outside failure evidence does not apply. Not evidence-backed, and not a missing-evidence failure."
   },
   "external_urls_total_in_source": 1073,
   "rows_whose_source_also_links_this_repo": 182,
   "status_by_kind": {
     "judged | failure": 18,
+    "not-applicable | chain-step": 33,
+    "not-applicable | countermeasure": 37,
+    "not-applicable | principle": 5,
+    "not-applicable | procedure-step": 35,
     "proposed | absence-consequence": 1,
     "proposed | chain-step": 7,
     "proposed | countermeasure": 3,
@@ -60,12 +68,8 @@
     "proposed | meta-failure": 1,
     "proposed | open-question": 1,
     "range-judged | failure": 32,
-    "unreviewed | chain-step": 33,
-    "unreviewed | countermeasure": 37,
     "unreviewed | hypothesis": 524,
-    "unreviewed | meta-failure": 1,
-    "unreviewed | principle": 5,
-    "unreviewed | procedure-step": 35
+    "unreviewed | meta-failure": 1
   },
   "evidence_class_by_kind": {
     "external-url | chain-step": 7,
@@ -76,12 +80,12 @@
     "local-probe-only | countermeasure": 1,
     "local-probe-only | failure": 27,
     "named-source-no-url | failure": 4,
-    "none | chain-step": 33,
-    "none | countermeasure": 37,
     "none | hypothesis": 524,
     "none | meta-failure": 1,
-    "none | principle": 5,
-    "none | procedure-step": 35,
+    "not-applicable | chain-step": 33,
+    "not-applicable | countermeasure": 37,
+    "not-applicable | principle": 5,
+    "not-applicable | procedure-step": 35,
     "record-no-url | absence-consequence": 1,
     "record-no-url | failure": 57
   },
@@ -97,7 +101,8 @@
         "unreviewed": 10,
         "proposed": 9,
         "range-judged": 0,
-        "judged": 0
+        "judged": 0,
+        "not-applicable": 0
       },
       "kind_category": {
         "evidenced failure mode / example": 9,
@@ -110,7 +115,8 @@
         "local-probe-only": 1,
         "named-source-no-url": 0,
         "record-no-url": 0,
-        "none": 10
+        "none": 10,
+        "not-applicable": 0
       }
     },
     "II": {
@@ -120,7 +126,8 @@
         "unreviewed": 4,
         "proposed": 9,
         "range-judged": 0,
-        "judged": 0
+        "judged": 0,
+        "not-applicable": 0
       },
       "kind_category": {
         "evidenced failure mode / example": 8,
@@ -133,7 +140,8 @@
         "local-probe-only": 0,
         "named-source-no-url": 0,
         "record-no-url": 0,
-        "none": 4
+        "none": 4,
+        "not-applicable": 0
       }
     },
     "III": {
@@ -143,7 +151,8 @@
         "unreviewed": 4,
         "proposed": 12,
         "range-judged": 1,
-        "judged": 1
+        "judged": 1,
+        "not-applicable": 0
       },
       "kind_category": {
         "evidenced failure mode / example": 14,
@@ -156,7 +165,8 @@
         "local-probe-only": 3,
         "named-source-no-url": 1,
         "record-no-url": 0,
-        "none": 4
+        "none": 4,
+        "not-applicable": 0
       }
     },
     "IV": {
@@ -166,7 +176,8 @@
         "unreviewed": 1,
         "proposed": 26,
         "range-judged": 1,
-        "judged": 1
+        "judged": 1,
+        "not-applicable": 0
       },
       "kind_category": {
         "evidenced failure mode / example": 28,
@@ -179,7 +190,8 @@
         "local-probe-only": 1,
         "named-source-no-url": 2,
         "record-no-url": 0,
-        "none": 1
+        "none": 1,
+        "not-applicable": 0
       }
     },
     "V": {
@@ -189,7 +201,8 @@
         "unreviewed": 13,
         "proposed": 25,
         "range-judged": 1,
-        "judged": 2
+        "judged": 2,
+        "not-applicable": 0
       },
       "kind_category": {
         "evidenced failure mode / example": 28,
@@ -202,7 +215,8 @@
         "local-probe-only": 0,
         "named-source-no-url": 1,
         "record-no-url": 0,
-        "none": 13
+        "none": 13,
+        "not-applicable": 0
       }
     },
     "VI": {
@@ -212,7 +226,8 @@
         "unreviewed": 12,
         "proposed": 15,
         "range-judged": 0,
-        "judged": 0
+        "judged": 0,
+        "not-applicable": 0
       },
       "kind_category": {
         "evidenced failure mode / example": 15,
@@ -225,7 +240,8 @@
         "local-probe-only": 6,
         "named-source-no-url": 0,
         "record-no-url": 0,
-        "none": 12
+        "none": 12,
+        "not-applicable": 0
       }
     },
     "VII": {
@@ -235,7 +251,8 @@
         "unreviewed": 4,
         "proposed": 31,
         "range-judged": 0,
-        "judged": 1
+        "judged": 1,
+        "not-applicable": 0
       },
       "kind_category": {
         "evidenced failure mode / example": 32,
@@ -248,7 +265,8 @@
         "local-probe-only": 2,
         "named-source-no-url": 0,
         "record-no-url": 0,
-        "none": 4
+        "none": 4,
+        "not-applicable": 0
       }
     },
     "VIII": {
@@ -258,7 +276,8 @@
         "unreviewed": 10,
         "proposed": 12,
         "range-judged": 0,
-        "judged": 1
+        "judged": 1,
+        "not-applicable": 0
       },
       "kind_category": {
         "evidenced failure mode / example": 13,
@@ -271,7 +290,8 @@
         "local-probe-only": 0,
         "named-source-no-url": 0,
         "record-no-url": 0,
-        "none": 10
+        "none": 10,
+        "not-applicable": 0
       }
     },
     "IX": {
@@ -281,7 +301,8 @@
         "unreviewed": 6,
         "proposed": 15,
         "range-judged": 0,
-        "judged": 2
+        "judged": 2,
+        "not-applicable": 0
       },
       "kind_category": {
         "evidenced failure mode / example": 17,
@@ -294,7 +315,8 @@
         "local-probe-only": 0,
         "named-source-no-url": 0,
         "record-no-url": 0,
-        "none": 6
+        "none": 6,
+        "not-applicable": 0
       }
     },
     "X": {
@@ -304,7 +326,8 @@
         "unreviewed": 9,
         "proposed": 16,
         "range-judged": 9,
-        "judged": 1
+        "judged": 1,
+        "not-applicable": 0
       },
       "kind_category": {
         "evidenced failure mode / example": 26,
@@ -317,7 +340,8 @@
         "local-probe-only": 0,
         "named-source-no-url": 0,
         "record-no-url": 1,
-        "none": 9
+        "none": 9,
+        "not-applicable": 0
       }
     },
     "XI": {
@@ -327,7 +351,8 @@
         "unreviewed": 4,
         "proposed": 31,
         "range-judged": 0,
-        "judged": 0
+        "judged": 0,
+        "not-applicable": 0
       },
       "kind_category": {
         "evidenced failure mode / example": 31,
@@ -340,7 +365,8 @@
         "local-probe-only": 0,
         "named-source-no-url": 0,
         "record-no-url": 0,
-        "none": 4
+        "none": 4,
+        "not-applicable": 0
       }
     },
     "XII": {
@@ -350,7 +376,8 @@
         "unreviewed": 2,
         "proposed": 11,
         "range-judged": 1,
-        "judged": 0
+        "judged": 0,
+        "not-applicable": 0
       },
       "kind_category": {
         "evidenced failure mode / example": 12,
@@ -363,7 +390,8 @@
         "local-probe-only": 1,
         "named-source-no-url": 0,
         "record-no-url": 0,
-        "none": 2
+        "none": 2,
+        "not-applicable": 0
       }
     },
     "XIII": {
@@ -373,7 +401,8 @@
         "unreviewed": 11,
         "proposed": 28,
         "range-judged": 0,
-        "judged": 0
+        "judged": 0,
+        "not-applicable": 0
       },
       "kind_category": {
         "evidenced failure mode / example": 28,
@@ -386,7 +415,8 @@
         "local-probe-only": 4,
         "named-source-no-url": 0,
         "record-no-url": 0,
-        "none": 11
+        "none": 11,
+        "not-applicable": 0
       }
     },
     "XIV": {
@@ -396,7 +426,8 @@
         "unreviewed": 5,
         "proposed": 17,
         "range-judged": 0,
-        "judged": 1
+        "judged": 1,
+        "not-applicable": 0
       },
       "kind_category": {
         "evidenced failure mode / example": 18,
@@ -409,7 +440,8 @@
         "local-probe-only": 0,
         "named-source-no-url": 0,
         "record-no-url": 0,
-        "none": 5
+        "none": 5,
+        "not-applicable": 0
       }
     },
     "XV": {
@@ -419,7 +451,8 @@
         "unreviewed": 7,
         "proposed": 14,
         "range-judged": 0,
-        "judged": 0
+        "judged": 0,
+        "not-applicable": 0
       },
       "kind_category": {
         "evidenced failure mode / example": 14,
@@ -432,7 +465,8 @@
         "local-probe-only": 0,
         "named-source-no-url": 0,
         "record-no-url": 0,
-        "none": 7
+        "none": 7,
+        "not-applicable": 0
       }
     },
     "XVI": {
@@ -442,7 +476,8 @@
         "unreviewed": 3,
         "proposed": 29,
         "range-judged": 0,
-        "judged": 0
+        "judged": 0,
+        "not-applicable": 0
       },
       "kind_category": {
         "evidenced failure mode / example": 28,
@@ -455,7 +490,8 @@
         "local-probe-only": 0,
         "named-source-no-url": 0,
         "record-no-url": 1,
-        "none": 3
+        "none": 3,
+        "not-applicable": 0
       }
     },
     "XVII": {
@@ -465,7 +501,8 @@
         "unreviewed": 11,
         "proposed": 24,
         "range-judged": 0,
-        "judged": 0
+        "judged": 0,
+        "not-applicable": 0
       },
       "kind_category": {
         "evidenced failure mode / example": 24,
@@ -478,7 +515,8 @@
         "local-probe-only": 1,
         "named-source-no-url": 0,
         "record-no-url": 0,
-        "none": 11
+        "none": 11,
+        "not-applicable": 0
       }
     },
     "XVIII": {
@@ -488,7 +526,8 @@
         "unreviewed": 30,
         "proposed": 18,
         "range-judged": 0,
-        "judged": 0
+        "judged": 0,
+        "not-applicable": 0
       },
       "kind_category": {
         "evidenced failure mode / example": 18,
@@ -501,7 +540,8 @@
         "local-probe-only": 0,
         "named-source-no-url": 0,
         "record-no-url": 0,
-        "none": 30
+        "none": 30,
+        "not-applicable": 0
       }
     },
     "XIX": {
@@ -511,7 +551,8 @@
         "unreviewed": 1,
         "proposed": 9,
         "range-judged": 19,
-        "judged": 1
+        "judged": 1,
+        "not-applicable": 0
       },
       "kind_category": {
         "evidenced failure mode / example": 29,
@@ -524,7 +565,8 @@
         "local-probe-only": 3,
         "named-source-no-url": 0,
         "record-no-url": 14,
-        "none": 1
+        "none": 1,
+        "not-applicable": 0
       }
     },
     "XX": {
@@ -534,7 +576,8 @@
         "unreviewed": 17,
         "proposed": 48,
         "range-judged": 0,
-        "judged": 0
+        "judged": 0,
+        "not-applicable": 0
       },
       "kind_category": {
         "evidenced failure mode / example": 48,
@@ -547,7 +590,8 @@
         "local-probe-only": 1,
         "named-source-no-url": 0,
         "record-no-url": 0,
-        "none": 17
+        "none": 17,
+        "not-applicable": 0
       }
     },
     "XXI": {
@@ -557,7 +601,8 @@
         "unreviewed": 8,
         "proposed": 9,
         "range-judged": 0,
-        "judged": 3
+        "judged": 3,
+        "not-applicable": 0
       },
       "kind_category": {
         "evidenced failure mode / example": 12,
@@ -570,7 +615,8 @@
         "local-probe-only": 0,
         "named-source-no-url": 0,
         "record-no-url": 2,
-        "none": 8
+        "none": 8,
+        "not-applicable": 0
       }
     },
     "XXII": {
@@ -580,7 +626,8 @@
         "unreviewed": 211,
         "proposed": 105,
         "range-judged": 0,
-        "judged": 4
+        "judged": 4,
+        "not-applicable": 0
       },
       "kind_category": {
         "evidenced failure mode / example": 109,
@@ -593,7 +640,8 @@
         "local-probe-only": 2,
         "named-source-no-url": 0,
         "record-no-url": 18,
-        "none": 211
+        "none": 211,
+        "not-applicable": 0
       }
     },
     "XXIII": {
@@ -603,7 +651,8 @@
         "unreviewed": 59,
         "proposed": 10,
         "range-judged": 0,
-        "judged": 0
+        "judged": 0,
+        "not-applicable": 0
       },
       "kind_category": {
         "evidenced failure mode / example": 10,
@@ -616,7 +665,8 @@
         "local-probe-only": 0,
         "named-source-no-url": 0,
         "record-no-url": 0,
-        "none": 59
+        "none": 59,
+        "not-applicable": 0
       }
     },
     "XXIV": {
@@ -626,7 +676,8 @@
         "unreviewed": 43,
         "proposed": 16,
         "range-judged": 0,
-        "judged": 0
+        "judged": 0,
+        "not-applicable": 0
       },
       "kind_category": {
         "evidenced failure mode / example": 16,
@@ -639,7 +690,8 @@
         "local-probe-only": 0,
         "named-source-no-url": 0,
         "record-no-url": 0,
-        "none": 43
+        "none": 43,
+        "not-applicable": 0
       }
     },
     "XXV": {
@@ -649,7 +701,8 @@
         "unreviewed": 3,
         "proposed": 28,
         "range-judged": 0,
-        "judged": 0
+        "judged": 0,
+        "not-applicable": 0
       },
       "kind_category": {
         "evidenced failure mode / example": 28,
@@ -662,17 +715,19 @@
         "local-probe-only": 2,
         "named-source-no-url": 0,
         "record-no-url": 22,
-        "none": 3
+        "none": 3,
+        "not-applicable": 0
       }
     },
     "XXVI": {
       "name": "Compounding Errors, Cascading Failures & Emergence",
       "rows": 62,
       "status": {
-        "unreviewed": 50,
+        "unreviewed": 17,
         "proposed": 12,
         "range-judged": 0,
-        "judged": 0
+        "judged": 0,
+        "not-applicable": 33
       },
       "kind_category": {
         "evidenced failure mode / example": 5,
@@ -685,17 +740,19 @@
         "local-probe-only": 0,
         "named-source-no-url": 0,
         "record-no-url": 0,
-        "none": 50
+        "none": 17,
+        "not-applicable": 33
       }
     },
     "XXVII": {
       "name": "Safety Guardrails, Monitoring & Recovery",
       "rows": 111,
       "status": {
-        "unreviewed": 97,
+        "unreviewed": 20,
         "proposed": 14,
         "range-judged": 0,
-        "judged": 0
+        "judged": 0,
+        "not-applicable": 77
       },
       "kind_category": {
         "evidenced failure mode / example": 10,
@@ -708,7 +765,8 @@
         "local-probe-only": 1,
         "named-source-no-url": 0,
         "record-no-url": 0,
-        "none": 97
+        "none": 20,
+        "not-applicable": 77
       }
     },
     "XXVIII": {
@@ -718,7 +776,8 @@
         "unreviewed": 0,
         "proposed": 10,
         "range-judged": 0,
-        "judged": 0
+        "judged": 0,
+        "not-applicable": 0
       },
       "kind_category": {
         "evidenced failure mode / example": 10,
@@ -731,7 +790,8 @@
         "local-probe-only": 0,
         "named-source-no-url": 0,
         "record-no-url": 0,
-        "none": 0
+        "none": 0,
+        "not-applicable": 0
       }
     }
   }

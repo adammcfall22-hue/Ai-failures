@@ -24,10 +24,11 @@ As of this commit there are 1,288 rows. 563 of them cite at least one external (
 ### `status`
 | Value | Rows | Meaning |
 |---|---|---|
-| `unreviewed` | 635 | A taxonomy entry with an id, section, title and description only. It was imported from the author's working lists. No evidence has been checked, and the description is a hypothesis about how a system *could* fail, not a claim that it has. |
+| `unreviewed` | 525 | A failure hypothesis (`kind = hypothesis` or `meta-failure`) with an id, section, title and description only. It was imported from the author's working lists. No evidence has been checked, and the description is a hypothesis about how a system *could* fail, not a claim that it has. |
 | `proposed` | 603 | Added or promoted during research passesâ€”primarily backed by opened external source URLs (539 rows) or local repo probe runs (26 rows), alongside 38 earlier research/example entries without an external URL. Not yet individually reviewed by the author. |
 | `range-judged` | 32 | Reviewed by the author as part of a range of related entries. |
 | `judged` | 18 | Individually reviewed by the author. |
+| `not-applicable` | 110 | A requirement or structural entry (`countermeasure`, `procedure-step`, `chain-step` or `principle`), not a failure claim. Outside failure evidence does not apply. 37 countermeasures, 35 procedure steps, 33 chain steps and 5 principles. |
 
 ### `epistemic`
 It names the evidence class first, followed by caveats such as a single source, a secondary account, vendor interest or no replication. Rows marked `WEAK:` have thin evidence.
@@ -58,7 +59,7 @@ Some rows describe non-AI automation (for example the 2010 Flash Crash, Boeing's
 Totals: **122 requirements and definitions** (80 requirements + 42 definition/structural), **526 hypotheses** (524 + 2), and **640 evidenced failure modes / examples**. `kind` describes the entry type; `status` describes its review state. Filter on both.
 
 ### Other columns
-- `example`, `source`: the cited incident and its URLs, separated by ` ; `. `source` holds outside evidence only. It is empty on every `unreviewed` row. Where a row came from the author's original list, that provenance is recorded in `epistemic` as `Provenance: Consolidated AI Failure Catalog (original list), item <N>`.
+- `example`, `source`: the cited incident and its URLs, separated by ` ; `. `source` holds outside evidence only. It is empty on every `unreviewed` and `not-applicable` row. Where a row came from the author's original list, that provenance is recorded in `epistemic` as `Provenance: Consolidated AI Failure Catalog (original list), item <N>`.
 - `generator`, `locus`, `testable`, `target`, `probe`, `result`, `date`, `acceptance_test`: fields from the author's own experiments on a toy model ("Oto"). They are blank on most rows.
 - `structural_cause`, `correction_type`, `correction_mechanism`: an analysis of why the failure happens and what kind of fix addresses it.
 
@@ -261,3 +262,10 @@ Ids follow the Master Domain Index (`master_domain_index.md`). Domain I is 0001â
 - Promoted 66 evidenced `unreviewed` `hypothesis` rows to `proposed` `failure` with verified external sources, on the owner's approval of the full evidence pass (`research/unreviewed_review_2026-12-29/`): Domain XXII (30) `1210`, `1235`, `1242`, `1248`, `1249`, `1250`, `1254`, `1255`, `1262`, `1265`, `1268`, `1272`, `1273`, `1278`, `1290`, `1303`, `1304`, `1307`, `1308`, `1309`, `1312`, `1314`, `1316`, `1322`, `1332`, `1347`, `1423`, `1440`, `1456`, `1480`; Domains XVIII, XXIII and XXIV (9) `1122`, `1123`, `1127`, `1128`, `1129`, `1132`, `1134`, `2160`, `2284`; other domains (27) `0089`, `0529`, `0765`, `0928`, `1073`, `1075`, `1082`, `1107`, `1115`, `1166`, `1170`, `1175`, `1177`, `1179`, `1188`, `1189`, `1191`, `2094`, `2378`, `2409`, `2418`, `2422`, `2423`, `2485`, `2710`, `2773`, `3007`. Caveats are recorded in `epistemic`: `1272`, `1273`, `1290`, `1303`, `1307`, `1308` (WEAK: classical sensor-physics / human-factors evidence), `1456` (WEAK: simulation/modeling study), and the shared-source pairs `2418`/`2423` (arXiv 2612.26529) and `2422`/`2773` (SABER, arXiv 2606.01317), which are cross-linked. `2485` changed only in `status` and `kind`, since its source and note were already present.
 - Appended dated near-duplicate distinction notes to 25 rows that stay `unreviewed` (`0766`, `0846`, `1102`, `1161`, `1183`, `1231`, `1302`, `1386`, `1396`, `2001`, `2004`, `2010`, `2129`, `2131`, `2162`, `2171`, `2172`, `2192`, `2203`, `2209`, `2279`, `2298`, `2300`, `2350`, `2417`), with symmetric `related` links to their counterparts. `1385` is kept as a separate id, noted as an exact duplicate of `1007` and cross-linked. Also restored 29 missing reverse `related` links for the 2026-12-28 weekly rows. `result` untouched.
 - Across **1,288** rows: **635 `unreviewed` (49.3%)**, **603 `proposed` (46.8%)**, **32 `range-judged` (2.5%)**, **18 `judged` (1.4%)**; **563 (43.7%)** cite an external non-repo URL. Every `unreviewed` row has an empty `source`.
+
+## 2026-12-29 update (not-applicable status for requirement/structural rows)
+
+- At the owner's direction, moved all 110 `unreviewed` rows whose `kind` is `countermeasure` (37), `procedure-step` (35), `chain-step` (33) or `principle` (5) to the new status `not-applicable`. These rows describe requirements, steps or principles, not failure claims, so outside failure evidence does not apply to them. Earlier `proposed` rows of these kinds kept their status.
+- Appended a dated `UPDATE 2026-12-29:` note to each moved row's `epistemic`. Only `status` and `epistemic` changed on those 110 rows; `source` remains empty on them, and `result` and `related` are untouched. Synced the same 110 statuses in `aliases.csv`.
+- Added the computed evidence class `not-applicable` for these rows, separate from `none` and from evidence-backed rows. Added [views/not_applicable.csv](views/not_applicable.csv); [views/unreviewed.csv](views/unreviewed.csv) now contains only failure hypotheses. Updated the build scripts, rebuilt the indexes, views, schema and reports, and refreshed live documentation.
+- Across **1,288** rows: **525 `unreviewed` (40.8%)** (524 `hypothesis` and 1 `meta-failure`), **603 `proposed` (46.8%)**, **32 `range-judged` (2.5%)**, **18 `judged` (1.4%)**, **110 `not-applicable` (8.5%)**; **563 (43.7%)** cite an external non-repo URL.

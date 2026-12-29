@@ -40,10 +40,11 @@ Heads-up: the `section` column in `catalog.csv` is **not** the same as a domain.
 
 | Status | Rows | In plain words |
 |---|---:|---|
-| `unreviewed` | 635 | "Nobody has checked this against outside evidence yet." It's an entry from the author's working lists. Treat it as an idea, not a fact. |
+| `unreviewed` | 525 | "Nobody has checked this against outside evidence yet." It's a failure hypothesis from the author's working lists. Treat it as an idea, not a fact. |
 | `proposed` | 603 | "Evidence has been attached (usually outside sources, sometimes local test runs), but the author hasn't signed off on it." |
 | `range-judged` | 32 | "The author reviewed this as part of a group of related entries." |
 | `judged` | 18 | "The author reviewed this one individually." |
+| `not-applicable` | 110 | "This isn't a failure claim." It's a requirement or structural entry (`countermeasure`, `procedure-step`, `chain-step` or `principle`), so outside failure evidence doesn't apply. |
 
 Only the author moves a row to `range-judged` or `judged`.
 
@@ -128,12 +129,12 @@ One more trap: the `result` column is reserved for the author's own toy-model ("
 As of 2026-12-29:
 
 - **1,288 rows** in total.
-- By status: **635** `unreviewed` (49.3%), **603** `proposed` (46.8%), **32** `range-judged` (2.5%), **18** `judged` (1.4%).
+- By status: **525** `unreviewed` (40.8%), **603** `proposed` (46.8%), **32** `range-judged` (2.5%), **18** `judged` (1.4%), **110** `not-applicable` (8.5%).
 - By kind: **640** `failure`, **524** `hypothesis`, **40** `chain-step`, **40** `countermeasure`, **35** `procedure-step`, **5** `principle`, **2** `meta-failure`, **1** `open-question`, **1** `absence-consequence`.
 - **563** rows (43.7%) cite at least one outside link.
-- The biggest piles of unchecked rows are in **XXII** (241 `unreviewed`), **XXVII** (97), **XXIII** (60), **XXVI** (51) and **XXIV** (44).
+- The biggest piles of unchecked rows are in **XXII** (211 `unreviewed`), **XXIII** (59), **XXIV** (43), **XVIII** (30) and **XXVII** (20).
 
-So roughly 46% of rows have moved past `unreviewed`, and review of the rest is ongoing, domain by domain.
+So roughly 51% of rows are `proposed`, `range-judged` or `judged`, and another 8.5% are requirements and structural entries marked `not-applicable`. Review of the remaining failure hypotheses is ongoing, domain by domain.
 
 ---
 

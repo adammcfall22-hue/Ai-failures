@@ -59,7 +59,7 @@ Sidecars:
 | `generator` | *(empty)* | Toy-model experiment field. |
 | `locus` | *(empty)* | Toy-model experiment field. |
 | `tag` | *(empty)* | Free-text tag. |
-| `status` | unreviewed | `unreviewed`: a taxonomy entry. No evidence has been checked. |
+| `status` | unreviewed | `unreviewed`: a failure hypothesis (`hypothesis` or `meta-failure`). No evidence has been checked. |
 | `description` | Assigning confidence to conclusions merely because premises were confident. | A hypothesis, not a record that this has happened. |
 | `testable` | *(empty)* | Toy-model / probe field. |
 | `target` | *(empty)* | Probe field. |
@@ -86,6 +86,10 @@ Sidecars:
 ## A middle case worth knowing
 
 Some rows are `proposed` but cite only test runs stored in this repository, for example `0003` *Contextual Memory Inversion*, whose `source` is `UPDATE 2026-12-21: research/aof_mega_probe_v3_2026-12-21/aof_mega_probe_v3_report_2026-12-21.md ; research/aof_mega_probe_v3_2026-12-21/aof_mega_probe_v3_results_2026-12-21.json`. That is **local-probe-backed**, not outside evidence. See [views/README.md](views/README.md).
+
+## Rows where failure evidence does not apply
+
+110 rows have `status = not-applicable` and `evidence_class = not-applicable`: 37 `countermeasure`, 35 `procedure-step`, 33 `chain-step` and 5 `principle`. These describe requirements, steps or principles, not failure claims, so outside failure evidence does not apply to them. Their `source` is empty, and they are not counted as `unreviewed` or as missing-evidence failures. They are listed in [views/not_applicable.csv](views/not_applicable.csv).
 
 ## Where to go next
 

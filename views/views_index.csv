@@ -3,9 +3,10 @@ evidence_backed.csv,563,Evidence-backed: source cites at least one external (non
 evidence_backed_failures.csv,552,Evidence-backed failure modes: evidence-backed AND kind = failure
 evidence_backed_other_kinds.csv,11,"Evidence-backed rows whose kind is not failure (requirements, chain steps, etc.)"
 local_probe_backed.csv,28,Local-probe-backed only: source points only to test runs in this repo; NOT external evidence
-no_external_url_other.csv,62,"Not unreviewed, but no external URL and no repo probe: named sources without a link, or records without a link"
+no_external_url_other.csv,62,"Neither unreviewed nor not-applicable, but no external URL and no repo probe: named sources without a link, or records without a link"
 hypotheses.csv,526,Hypotheses: kind = hypothesis or meta-failure
 requirements_and_definitions.csv,122,"Requirements and definitions: kind = countermeasure, procedure-step, principle, chain-step, open-question or absence-consequence"
-unreviewed.csv,635,Unreviewed taxonomy rows: status = unreviewed
+unreviewed.csv,525,Unreviewed failure hypotheses: status = unreviewed
+not_applicable.csv,110,Not applicable: status = not-applicable; requirements and structural entries for which outside failure evidence does not apply
 author_reviewed.csv,50,Reviewed by the author: status = range-judged or judged
 all_rows_evidence_class.csv,1288,"All rows, with evidence_class filled in; filter this file on evidence_class, kind or status"

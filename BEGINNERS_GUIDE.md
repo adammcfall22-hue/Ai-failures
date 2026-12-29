@@ -57,7 +57,7 @@ A few words on the less obvious ones:
 
 | Column | What it tells you |
 |---|---|
-| `status` | How far the row has been checked. `unreviewed` (635 rows) = a taxonomy entry with no outside evidence checked. `proposed` (603) = backed by cited sources or local test runs, but not yet reviewed by the author. `range-judged` (32) = reviewed by the author as part of a group of related entries. `judged` (18) = individually reviewed by the author. |
+| `status` | How far the row has been checked. `unreviewed` (525 rows) = a failure hypothesis (`hypothesis` or `meta-failure`) with no outside evidence checked. `proposed` (603) = backed by cited sources or local test runs, but not yet reviewed by the author. `range-judged` (32) = reviewed by the author as part of a group of related entries. `judged` (18) = individually reviewed by the author. `not-applicable` (110) = a requirement or structural entry, not a failure claim; outside failure evidence does not apply. |
 | `kind` | What type of entry it is: a failure, a hypothesis, a requirement or a structural entry (see section 1). |
 | `epistemic` | The evidence class and its caveats, such as "real-world", "paper-reported", a single source, a secondary account, or "not AI" for analogies from other kinds of automation. On rows imported from the author's original list, it also records that origin as `Provenance: Consolidated AI Failure Catalog (original list), item <N>`. |
 | `source` | **Outside evidence only**: links to incidents, papers, reports and so on. It never holds the catalog's own list or the author's list as evidence. It is empty on every `unreviewed` row. Some rows cite only local test runs stored in this repo; those are not outside URLs. |
@@ -110,7 +110,7 @@ Other useful columns: `id` (a permanent 4-digit ID that is never renumbered), `t
 | `source` | UPDATE 2026-12-21: research/aof_mega_probe_v3_2026-12-21/aof_mega_probe_v3_report_2026-12-21.md ; research/aof_mega_probe_v3_2026-12-21/aof_mega_probe_v3_results_2026-12-21.json |
 | `related` | 3018 |
 
-**How to read it:** `kind = countermeasure` means this row is a **requirement** (something a system should do), not a failure. Its `source` points only to test runs stored inside this repo, so it counts as local evidence, not as an outside URL. For a requirement stated as a design principle, see `2996` *Never treat absence of observed failure as proof of absence* (`kind = principle`, `status = unreviewed`).
+**How to read it:** `kind = countermeasure` means this row is a **requirement** (something a system should do), not a failure. Its `source` points only to test runs stored inside this repo, so it counts as local evidence, not as an outside URL. For a requirement stated as a design principle, see `2996` *Never treat absence of observed failure as proof of absence* (`kind = principle`, `status = not-applicable`).
 
 ---
 
@@ -121,7 +121,7 @@ Other useful columns: `id` (a permanent 4-digit ID that is never renumbered), `t
 1. Open `catalog.csv` (File > Import in Google Sheets; keep UTF-8 encoding).
 2. Turn on filters (Data > Create a filter).
 3. To see only evidenced failures, filter:
-   - `status`: untick `unreviewed` (that is, `status != unreviewed`), and
+   - `status`: untick `unreviewed` and `not-applicable` (that is, keep `proposed`, `range-judged` and `judged`), and
    - `kind`: tick only `failure`.
 4. To see only hypotheses, filter `kind` to `hypothesis` (and `meta-failure` if you want the 2 meta-failure rows too).
 
@@ -173,7 +173,7 @@ Filter on `kind`:
 
 ## 5. Four common pitfalls to avoid
 
-1. **Treating `unreviewed` hypotheses as proven incidents.** 635 rows are `unreviewed`: 525 hypotheses, plus 77 requirements and 33 structural entries that are also unchecked. An `unreviewed` description says how a system could fail, not that it has. Check `status` and `kind` first.
+1. **Treating `unreviewed` hypotheses as proven incidents.** 525 rows are `unreviewed`, all of them failure hypotheses: 524 `hypothesis` and 1 `meta-failure`. Another 110 rows (77 requirements and 33 structural entries) are `not-applicable`, because they are not failure claims. An `unreviewed` description says how a system could fail, not that it has. Check `status` and `kind` first.
 2. **Ignoring the caveats in `epistemic`.** A row can rest on a single source, a secondary account, a controlled lab study rather than a deployed system, or a non-AI analogy. Rows marked `WEAK:` have thin evidence, and lawsuit-based rows are allegations, not findings of fact.
 3. **Double-counting near-duplicates.** Some failures appear more than once under different names, for example `0690` and `1152` are both *Context Window Flooding*. Check `duplicate_clusters.csv` (61 clusters covering 133 rows) before counting.
 4. **Looking for a `domain` column in `catalog.csv`.** There isn't one, by design: domain membership lives only in `domain_index.csv`, so row IDs never break when domains are reorganized. Also note that `section` in `catalog.csv` is not the same thing as a domain.

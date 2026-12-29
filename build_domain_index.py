@@ -23,6 +23,8 @@ def dom(i):
     return None
 norm=lambda s:re.sub(r'[^a-z0-9]+',' ',s.lower().replace('mathematical','mathematics')).strip()
 rows=list(csv.DictReader(open('catalog.csv',encoding='utf-8',newline='')))
+ALLOWED_STATUS={'unreviewed','proposed','range-judged','judged','not-applicable'}
+assert all(r['status'] in ALLOWED_STATUS for r in rows), 'invalid status in catalog.csv'
 out=[];dis=[]
 for r in rows:
     i=int(r['id']); d=dom(i); sec=r['section']; secname=sec.split(': ',1)[1] if ': ' in sec else sec
