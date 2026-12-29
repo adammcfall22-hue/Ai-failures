@@ -19,16 +19,16 @@ A catalog of AI, LLM and agent failure modes, organized by Adam McFall's Master 
 
 Most of this catalog is a **taxonomy**: named failure modes that have not yet been checked against evidence. A smaller set of rows is **evidence-backed**, meaning it cites real incidents, papers or benchmarks with source links. Use the `status`, `epistemic` and `source` columns to tell them apart, and don't treat an unreviewed row as a documented fact.
 
-As of this commit there are 1,306 rows. 582 of them cite at least one external (non-repo) source URL (none of them `unreviewed`), and 27 more are backed only by local repo probe runs.
+As of this commit there are 1,306 rows. 615 of them cite at least one external (non-repo) source URL (none of them `unreviewed`), and 27 more are backed only by local repo probe runs.
 
 ### `status`
 | Value | Rows | Meaning |
 |---|---|---|
-| `unreviewed` | 525 | A failure hypothesis (`kind = hypothesis` or `meta-failure`) with an id, section, title and description only. It was imported from the author's working lists. No evidence has been checked, and the description is a hypothesis about how a system *could* fail, not a claim that it has. |
-| `proposed` | 621 | Added or promoted during research passes—primarily backed by opened external source URLs (558 rows) or local repo probe runs (25 rows), alongside 38 earlier research/example entries without an external URL. Not yet individually reviewed by the author. |
+| `unreviewed` | 491 | A failure hypothesis (`kind = hypothesis` or `meta-failure`) with an id, section, title and description only. It was imported from the author's working lists. No evidence has been checked, and the description is a hypothesis about how a system *could* fail, not a claim that it has. |
+| `proposed` | 654 | Added or promoted during research passes—primarily backed by opened external source URLs (591 rows) or local repo probe runs (25 rows), alongside 38 earlier research/example entries without an external URL. Not yet individually reviewed by the author. |
 | `range-judged` | 32 | Reviewed by the author as part of a range of related entries. |
 | `judged` | 18 | Individually reviewed by the author. |
-| `not-applicable` | 110 | A requirement or structural entry (`countermeasure`, `procedure-step`, `chain-step` or `principle`), not a failure claim. Outside failure evidence does not apply. 37 countermeasures, 35 procedure steps, 33 chain steps and 5 principles. |
+| `not-applicable` | 111 | A requirement or structural entry (`countermeasure`, `procedure-step`, `chain-step` or `principle`), not a failure claim. Outside failure evidence does not apply. 37 countermeasures, 35 procedure steps, 34 chain steps and 5 principles. |
 
 ### `epistemic`
 It names the evidence class first, followed by caveats such as a single source, a secondary account, vendor interest or no replication. Rows marked `WEAK:` have thin evidence.
@@ -49,14 +49,14 @@ Some rows describe non-AI automation (for example the 2010 Flash Crash, Boeing's
 | Requirement | `countermeasure` | 40 | A required mitigation or design invariant from the author's "required counter-architecture" (for example `2927` *Preserve unresolved contradictions*). |
 | Requirement | `procedure-step` | 35 | One step in the procedure the author says should exist before capability increases (`2961`–`2995`). |
 | Requirement | `principle` | 5 | A normative design principle (for example `2996` *Never treat absence of observed failure as proof of absence*). |
-| Definition / structural | `chain-step` | 40 | One step in the author's central failure chain (`2881`–`2920`). `related` links the previous and next steps. |
+| Definition / structural | `chain-step` | 41 | One step in the author's central failure chain (`2881`–`2920`). `related` links the previous and next steps. |
 | Definition / structural | `open-question` | 1 | An open technical question, not a reported failure (`1547`). |
 | Definition / structural | `absence-consequence` | 1 | A consequence of an architectural absence, not a model failure (`1564`). |
-| Hypothesis | `hypothesis` | 524 | An unreviewed taxonomy failure hypothesis: a way a system *could* fail, with no outside evidence attached yet. All are `unreviewed`. |
+| Hypothesis | `hypothesis` | 490 | An unreviewed taxonomy failure hypothesis: a way a system *could* fail, with no outside evidence attached yet. All are `unreviewed`. |
 | Hypothesis | `meta-failure` | 2 | A hypothesis about a failure in how failures are recognised or handled (`2851` `unreviewed`, `2863` `proposed`). |
-| Evidenced failure mode / example | `failure` | 658 | A failure mode with documented incidents, papers, reports or empirical probe examples (608 `proposed`, 32 `range-judged`, 18 `judged`). |
+| Evidenced failure mode / example | `failure` | 691 | A failure mode with documented incidents, papers, reports or empirical probe examples (641 `proposed`, 32 `range-judged`, 18 `judged`). |
 
-Totals: **122 requirements and definitions** (80 requirements + 42 definition/structural), **526 hypotheses** (524 + 2), and **658 evidenced failure modes / examples**. `kind` describes the entry type; `status` describes its review state. Filter on both.
+Totals: **123 requirements and definitions** (80 requirements + 43 definition/structural), **492 hypotheses** (490 + 2), and **691 evidenced failure modes / examples**. `kind` describes the entry type; `status` describes its review state. Filter on both.
 
 ### Other columns
 - `example`, `source`: the cited incident and its URLs, separated by ` ; `. `source` holds outside evidence only. It is empty on every `unreviewed` and `not-applicable` row. Where a row came from the author's original list, that provenance is recorded in `epistemic` as `Provenance: Consolidated AI Failure Catalog (original list), item <N>`.
@@ -284,3 +284,10 @@ Ids follow the Master Domain Index (`master_domain_index.md`). Domain I is 0001�
 - Added 18 new `proposed` `failure` rows (`result` empty, Wikipedia URL as `source`): `0934` in Domain XIII, and `1634`–`1650` in new section `LXXXI: WIKIPEDIA SIGNS OF AI WRITING (2026-12-29)`, registered to Domain XXIII in `intended_domains.json`. Typographic signs (title case, boldface, lists, heading levels, emoji, curly quotes, em dashes) are grouped in `1644`.
 - No `unreviewed` row was edited, and no sign matched only an `unreviewed` row. `epistemic` on every touched row notes that the page is a community-compiled observational guide, secondary and not a controlled study, and that the signs are indicators, not proof of AI authorship.
 - Across **1,306** rows: **525 `unreviewed` (40.2%)**, **621 `proposed` (47.5%)**, **32 `range-judged` (2.5%)**, **18 `judged` (1.4%)**, **110 `not-applicable` (8.4%)**; **582 (44.6%)** cite an external non-repo URL.
+
+## 2026-12-29 update (Second-pass evidence review: 33 promotions)
+
+- A deeper second pass over the 525 `unreviewed` failure hypotheses searched alternate names, incident databases, bug trackers, postmortems and older literature. On the owner's approval, 33 rows were promoted from `unreviewed` `hypothesis` to `proposed` `failure` with verified external sources: `2159`; `0002`, `0006`, `0086`, `0090`, `1078`, `1084`, `1118`, `1187`, `1193`, `2397`, `2420`, `2431`, `2503`, `2786`, `2790`; `1232`, `1245`, `1246`, `1263`, `1266`, `1270`, `1274`, `1276`, `1279`, `1311`, `1313`, `1319`, `1321`, `1334`, `1337`, `1354`, `1494`. Six carry a `WEAK:` caveat in `epistemic`: `1266`, `1274`, `1279`, `1311`, `1319` (classical robotics-mechanics / sensor-physics evidence) and `1494` (AI is the attacker, not the failing component). `1232` and `1337` note that their evidence relies partly on secondary news or law-firm sources.
+- `2837` was reclassified from `hypothesis` / `unreviewed` to `chain-step` / `not-applicable`, because it is a neutral chain step rather than a failure claim.
+- Appended dated near-duplicate distinction notes to `2257` and `2623` (near-duplicates of `1634`), `2641` (of `1646`) and `1452` (of `1278`), with symmetric `related` links; all four stay `unreviewed`. `result` untouched.
+- Across **1,306** rows: **491 `unreviewed` (37.6%)**, **654 `proposed` (50.1%)**, **32 `range-judged` (2.5%)**, **18 `judged` (1.4%)**, **111 `not-applicable` (8.5%)**; **615 (47.1%)** cite an external non-repo URL. Every `unreviewed` row has an empty `source`.

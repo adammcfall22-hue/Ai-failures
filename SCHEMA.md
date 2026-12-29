@@ -36,11 +36,11 @@ UTF-8, CRLF line endings, ids unique and ascending.
 | 11 | `probe` | A probe identifier (Oto probes such as 0.14:P1403) or probe prompt text (newer rows). | Free text. | 22 / 1306 | A probe is a suggested test, not a result. |
 | 12 | `result` | Reserved for Adam McFall's own Oto experiment runs. | Strings such as CONTROL:BROKEN; OTO:HELD ... ; blank elsewhere. | 7 / 1306 | The author's toy-model experiment output. Not a research finding about real models, and never used for status or evidence notes. |
 | 13 | `date` | Date attached to the row or its evidence. | Usually YYYY-MM-DD; sometimes free text. | 127 / 1306 |  |
-| 14 | `example` | The cited incident, study or observation, in prose. | Free text. Dated UPDATE YYYY-MM-DD: notes are appended, never overwritten. | 636 / 1306 | May describe a non-AI analogy or a single interaction; read epistemic for caveats. |
-| 15 | `epistemic` | Evidence class, caveats, and original-list provenance. | Free text. Classes include real-world, paper-reported / research evidence, benchmark-measured, company-disclosed, observed-in-record, derived-from-design. WEAK: marks thin evidence. | 1014 / 1306 | May hold provenance notes such as 'Provenance: Consolidated AI Failure Catalog (original list), item N'. That is where the row came from, not evidence. |
+| 14 | `example` | The cited incident, study or observation, in prose. | Free text. Dated UPDATE YYYY-MM-DD: notes are appended, never overwritten. | 669 / 1306 | May describe a non-AI analogy or a single interaction; read epistemic for caveats. |
+| 15 | `epistemic` | Evidence class, caveats, and original-list provenance. | Free text. Classes include real-world, paper-reported / research evidence, benchmark-measured, company-disclosed, observed-in-record, derived-from-design. WEAK: marks thin evidence. | 1040 / 1306 | May hold provenance notes such as 'Provenance: Consolidated AI Failure Catalog (original list), item N'. That is where the row came from, not evidence. |
 | 16 | `acceptance_test` | The condition a passing run must meet. Originally an Oto experiment field; also filled on newer rows (1501-1523, 3016-3028). | Free text. | 27 / 1306 | A pass condition, not a recorded pass. |
-| 17 | `related` | Sibling or overlapping row ids. | Ids separated by ; (no spaces). | 696 / 1306 | Links are symmetric and deduplicated; a row never lists itself. Related does not mean duplicate. |
-| 18 | `source` | Outside evidence only. | URLs and citations separated by ' ; '. May include dated UPDATE notes and local repo probe paths. | 613 / 1306 | Holds outside evidence only. Links to github.com/adammcfall22-hue/Ai-failures and paths inside this repo are not external evidence. The original list is never evidence. Empty on every unreviewed row. |
+| 17 | `related` | Sibling or overlapping row ids. | Ids separated by ; (no spaces). | 699 / 1306 | Links are symmetric and deduplicated; a row never lists itself. Related does not mean duplicate. |
+| 18 | `source` | Outside evidence only. | URLs and citations separated by ' ; '. May include dated UPDATE notes and local repo probe paths. | 646 / 1306 | Holds outside evidence only. Links to github.com/adammcfall22-hue/Ai-failures and paths inside this repo are not external evidence. The original list is never evidence. Empty on every unreviewed row. |
 | 19 | `kind` | Entry type, independent of status. | failure \| hypothesis \| meta-failure \| chain-step \| countermeasure \| procedure-step \| principle \| open-question \| absence-consequence | 1306 / 1306 | kind = failure is a category label, not proof: not every failure row cites an external URL. See kind_category in the views. |
 | 20 | `structural_cause` | Why the failure happens, prefixed with a layer such as [training], [context], [runtime] or [deployment]. | Free text. | 320 / 1306 | Causal claims are hypotheses unless evidenced. |
 | 21 | `correction_type` | The kind of fix, e.g. enforcement-placement, training-coverage, privilege-scoping. | One or more labels separated by ; . | 320 / 1306 |  |
@@ -51,27 +51,27 @@ UTF-8, CRLF line endings, ids unique and ascending.
 
 | Value | Rows | Meaning |
 |---|---:|---|
-| `unreviewed` | 525 | Failure hypothesis (`kind = hypothesis` or `meta-failure`) from the author's working lists. No evidence checked. |
-| `proposed` | 621 | Added or promoted during research. Not yet reviewed by the author. |
+| `unreviewed` | 491 | Failure hypothesis (`kind = hypothesis` or `meta-failure`) from the author's working lists. No evidence checked. |
+| `proposed` | 654 | Added or promoted during research. Not yet reviewed by the author. |
 | `range-judged` | 32 | Reviewed by the author as part of a range of related entries. |
 | `judged` | 18 | Individually reviewed by the author. |
-| `not-applicable` | 110 | A requirement or structural entry (`countermeasure`, `procedure-step`, `chain-step` or `principle`), not a failure claim. Outside failure evidence does not apply. |
+| `not-applicable` | 111 | A requirement or structural entry (`countermeasure`, `procedure-step`, `chain-step` or `principle`), not a failure claim. Outside failure evidence does not apply. |
 
 ### `kind` values
 
 | Category | `kind` | Rows |
 |---|---|---:|
-| Evidenced failure mode / example | `failure` | 658 |
-| Hypothesis | `hypothesis` | 524 |
+| Evidenced failure mode / example | `failure` | 691 |
+| Hypothesis | `hypothesis` | 490 |
 | Hypothesis | `meta-failure` | 2 |
 | Requirement | `countermeasure` | 40 |
 | Requirement | `procedure-step` | 35 |
 | Requirement | `principle` | 5 |
-| Definition / structural | `chain-step` | 40 |
+| Definition / structural | `chain-step` | 41 |
 | Definition / structural | `open-question` | 1 |
 | Definition / structural | `absence-consequence` | 1 |
 
-`kind = failure` is a category, not proof: 658 rows have it, but only 571 of them cite an external URL.
+`kind = failure` is a category, not proof: 691 rows have it, but only 604 of them cite an external URL.
 
 ### Evidence class (computed, not a column)
 
@@ -79,12 +79,12 @@ The views add an `evidence_class` computed from `source` and, when `source` is e
 
 | `evidence_class` | Rows |
 |---|---:|
-| `external-url` (evidence-backed) | 582 |
+| `external-url` (evidence-backed) | 615 |
 | `local-probe-only` | 27 |
 | `named-source-no-url` | 4 |
 | `record-no-url` | 58 |
-| `none` | 525 |
-| `not-applicable` | 110 |
+| `none` | 491 |
+| `not-applicable` | 111 |
 
 ## `domain_index.csv`: domain of every row
 
@@ -122,7 +122,7 @@ The views add an `evidence_class` computed from `source` and, when `source` is e
 ## Differences from existing docs (noted, not changed)
 
 - DOMAIN_BOUNDARIES.md 2.1 says `testable` is `yes` on 16 rows. The live file has `yes` on 21 rows: the 7 Oto rows plus 14 newer rows `3016`-`3029`. An earlier version of the catalog (1,247 rows, commit `1457eb5` on 2026-12-21) did have 16.
-- DOMAIN_BOUNDARIES.md 2.2 says of `unreviewed` rows: "All 699 currently have an empty `source`". The `unreviewed` count in the same table is 690. The live catalog has 525 `unreviewed` rows, all of which have an empty `source`. 699 looks like a leftover from an earlier count.
+- DOMAIN_BOUNDARIES.md 2.2 says of `unreviewed` rows: "All 699 currently have an empty `source`". The `unreviewed` count in the same table is 690. The live catalog has 491 `unreviewed` rows, all of which have an empty `source`. 699 looks like a leftover from an earlier count.
 - DOMAIN_BOUNDARIES.md 2.4 lists `duplicate_clusters.csv` as 15 `exact_duplicate`, 23 `near_duplicate`, 23 `related_subcase`. The live file has 14, 23 and 24, because cluster C08 (`1005`, `1396`) was reclassified from `exact_duplicate` to `related_subcase` on 2026-12-21.
 - BEGINNERS_GUIDE.md section 1 quoted "the 462 include 451 of these `failure` rows plus 11 rows of other kinds", where "the 462" was a leftover from an earlier count. The 2026-12-23 Domain XXIII promotion refresh corrected that sentence to the live split: 461 `failure` rows plus 11 of other kinds (472 evidence-backed rows).
 - README.md and DOMAIN_BOUNDARIES.md describe `generator`, `locus`, `testable`, `target`, `probe`, `date` and `acceptance_test` as Oto experiment fields. That is true for most filled cells, but newer rows also use them: 9 rows added 2026-12-21 put a research-pass name in `generator` and a boundary in `locus`, and rows `3016`-`3028` fill `testable`, `target` and `probe`.

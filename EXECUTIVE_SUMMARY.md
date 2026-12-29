@@ -2,28 +2,28 @@
 
 *Updated 2026-12-29. Built from `catalog.csv` (1,306 rows, 23 columns), `domain_index.csv`, `aliases.csv`, `duplicate_clusters.csv`, `README.md` and `research/`. Every count below is computed directly from those files; external URL counts strictly exclude self-referential links to `adammcfall22-hue/Ai-failures`.*
 
-**Read this first.** Most of this catalog is still a taxonomy of ways AI systems *could* fail, not a record of failures that *have* happened: **525 of 1,306 rows (40.2%) are `unreviewed`** (every one of them has an empty `source` column so author-list provenance is never mistaken for outside evidence), while **653 rows (50.7%)** are `proposed`, `range-judged`, or `judged`, and **110 rows (8.5%)** are `not-applicable` requirements and structural entries. Across the whole catalog, **563 rows (43.7%)** cite an external non-repo URL in `source`, and **28 rows (2.2%)** are backed only by local repo probe runs. It is an overview, not standalone compliance evidence: before relying on any row, follow the checklist at the end.
+**Read this first.** Most of this catalog is still a taxonomy of ways AI systems *could* fail, not a record of failures that *have* happened: **491 of 1,306 rows (37.6%) are `unreviewed`** (every one of them has an empty `source` column so author-list provenance is never mistaken for outside evidence), while **704 rows (53.9%)** are `proposed`, `range-judged`, or `judged`, and **111 rows (8.5%)** are `not-applicable` requirements and structural entries. Across the whole catalog, **615 rows (47.1%)** cite an external non-repo URL in `source`, and **27 rows (2.1%)** are backed only by local repo probe runs. It is an overview, not standalone compliance evidence: before relying on any row, follow the checklist at the end.
 
 ## 1. At-a-glance snapshot
 
 | Measure | Count | Share of 1,306 |
 |---|---:|---:|
 | Total rows | 1,306 | 100% |
-| **External-evidence rows** (`source` has an external non-repo URL; none are `unreviewed`) | 582 | 44.6% |
+| **External-evidence rows** (`source` has an external non-repo URL; none are `unreviewed`) | 615 | 47.1% |
 | Local-probe-only rows (`source` cites only internal repo probe runs, no external URL) | 27 | 2.1% |
-| Reviewed or proposed rows (`proposed` + `range-judged` + `judged`) | 671 | 51.4% |
-| `not-applicable` rows (requirements and structural entries; outside failure evidence does not apply) | 110 | 8.5% |
+| Reviewed or proposed rows (`proposed` + `range-judged` + `judged`) | 704 | 53.9% |
+| `not-applicable` rows (requirements and structural entries; outside failure evidence does not apply) | 111 | 8.5% |
 | `unreviewed` rows with any `source` entry | 0 | 0.0% |
 
 ### `status`
 
 | `status` | Rows | Share | Meaning (from `README.md`) |
 |---|---:|---:|---|
-| `unreviewed` | 525 | 40.2% | Failure hypothesis (`hypothesis` or `meta-failure`); no outside evidence checked (`source` empty on every `unreviewed` row; original-list provenance recorded in `epistemic`) |
-| `proposed` | 621 | 47.5% | Backed by cited external sources or local probe evidence; not yet individually reviewed by the author |
+| `unreviewed` | 491 | 37.6% | Failure hypothesis (`hypothesis` or `meta-failure`); no outside evidence checked (`source` empty on every `unreviewed` row; original-list provenance recorded in `epistemic`) |
+| `proposed` | 654 | 50.1% | Backed by cited external sources or local probe evidence; not yet individually reviewed by the author |
 | `range-judged` | 32 | 2.5% | Reviewed by the author as part of a range of related entries |
 | `judged` | 18 | 1.4% | Individually reviewed by the author |
-| `not-applicable` | 110 | 8.4% | A requirement or structural entry (`countermeasure`, `procedure-step`, `chain-step` or `principle`), not a failure claim. Outside failure evidence does not apply. |
+| `not-applicable` | 111 | 8.5% | A requirement or structural entry (`countermeasure`, `procedure-step`, `chain-step` or `principle`), not a failure claim. Outside failure evidence does not apply. |
 
 ### Top domains by external-evidence rows (`domain_index.csv`)
 
@@ -161,5 +161,5 @@ Record which URLs you opened and when. If a source can't be opened or no longer 
 
 - It does not rank risks by severity, likelihood or cost; the catalog records no such scores.
 - It does not say how often any failure happens; most evidence establishes that a failure class exists or can be induced.
-- It does not cover the 525 `unreviewed` rows, which remain hypotheses until checked, or the 110 `not-applicable` requirements and structural entries.
+- It does not cover the 491 `unreviewed` rows, which remain hypotheses until checked, or the 111 `not-applicable` requirements and structural entries.
 - Probe results in section 3 come mostly from small local models and scripted scenarios written by the tester.

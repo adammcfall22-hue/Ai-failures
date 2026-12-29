@@ -2,29 +2,29 @@
   "generated_by": "build_summary.py",
   "total_rows": 1306,
   "headline": {
-    "unreviewed": 525,
-    "not_applicable": 110,
-    "hypothesis_kind": 524,
-    "hypotheses_incl_meta_failure": 526,
-    "taxonomy_rows_not_failure_kind": 648,
-    "kind_failure": 658,
-    "evidence_backed_external_url": 582,
-    "evidence_backed_and_kind_failure": 571,
+    "unreviewed": 491,
+    "not_applicable": 111,
+    "hypothesis_kind": 490,
+    "hypotheses_incl_meta_failure": 492,
+    "taxonomy_rows_not_failure_kind": 615,
+    "kind_failure": 691,
+    "evidence_backed_external_url": 615,
+    "evidence_backed_and_kind_failure": 604,
     "local_probe_only": 27,
     "author_reviewed": 50
   },
   "status": {
-    "unreviewed": 525,
-    "proposed": 621,
+    "unreviewed": 491,
+    "proposed": 654,
     "range-judged": 32,
     "judged": 18,
-    "not-applicable": 110
+    "not-applicable": 111
   },
   "kind": {
-    "failure": 658,
-    "hypothesis": 524,
+    "failure": 691,
+    "hypothesis": 490,
     "meta-failure": 2,
-    "chain-step": 40,
+    "chain-step": 41,
     "countermeasure": 40,
     "procedure-step": 35,
     "principle": 5,
@@ -32,18 +32,18 @@
     "absence-consequence": 1
   },
   "kind_category": {
-    "evidenced failure mode / example": 658,
-    "hypothesis": 526,
+    "evidenced failure mode / example": 691,
+    "hypothesis": 492,
     "requirement": 80,
-    "definition / structural": 42
+    "definition / structural": 43
   },
   "evidence_class": {
-    "external-url": 582,
+    "external-url": 615,
     "local-probe-only": 27,
     "named-source-no-url": 4,
     "record-no-url": 58,
-    "none": 525,
-    "not-applicable": 110
+    "none": 491,
+    "not-applicable": 111
   },
   "evidence_class_definitions": {
     "external-url": "source cites at least one external (non-repo) URL. This is the \"evidence-backed\" class.",
@@ -53,36 +53,36 @@
     "none": "source is empty and the row is unreviewed: a failure hypothesis with no evidence checked.",
     "not-applicable": "source is empty and the row has status not-applicable: a requirement or structural entry, not a failure claim, so outside failure evidence does not apply. Not evidence-backed, and not a missing-evidence failure."
   },
-  "external_urls_total_in_source": 1094,
+  "external_urls_total_in_source": 1133,
   "rows_whose_source_also_links_this_repo": 182,
   "status_by_kind": {
     "judged | failure": 18,
-    "not-applicable | chain-step": 33,
+    "not-applicable | chain-step": 34,
     "not-applicable | countermeasure": 37,
     "not-applicable | principle": 5,
     "not-applicable | procedure-step": 35,
     "proposed | absence-consequence": 1,
     "proposed | chain-step": 7,
     "proposed | countermeasure": 3,
-    "proposed | failure": 608,
+    "proposed | failure": 641,
     "proposed | meta-failure": 1,
     "proposed | open-question": 1,
     "range-judged | failure": 32,
-    "unreviewed | hypothesis": 524,
+    "unreviewed | hypothesis": 490,
     "unreviewed | meta-failure": 1
   },
   "evidence_class_by_kind": {
     "external-url | chain-step": 7,
     "external-url | countermeasure": 2,
-    "external-url | failure": 571,
+    "external-url | failure": 604,
     "external-url | meta-failure": 1,
     "external-url | open-question": 1,
     "local-probe-only | countermeasure": 1,
     "local-probe-only | failure": 26,
     "named-source-no-url | failure": 4,
-    "none | hypothesis": 524,
+    "none | hypothesis": 490,
     "none | meta-failure": 1,
-    "not-applicable | chain-step": 33,
+    "not-applicable | chain-step": 34,
     "not-applicable | countermeasure": 37,
     "not-applicable | principle": 5,
     "not-applicable | procedure-step": 35,
@@ -98,24 +98,24 @@
       "name": "Embeddings, Representations & Latent Space",
       "rows": 19,
       "status": {
-        "unreviewed": 10,
-        "proposed": 9,
+        "unreviewed": 8,
+        "proposed": 11,
         "range-judged": 0,
         "judged": 0,
         "not-applicable": 0
       },
       "kind_category": {
-        "evidenced failure mode / example": 9,
-        "hypothesis": 10,
+        "evidenced failure mode / example": 11,
+        "hypothesis": 8,
         "requirement": 0,
         "definition / structural": 0
       },
       "evidence_class": {
-        "external-url": 8,
+        "external-url": 10,
         "local-probe-only": 1,
         "named-source-no-url": 0,
         "record-no-url": 0,
-        "none": 10,
+        "none": 8,
         "not-applicable": 0
       }
     },
@@ -123,24 +123,24 @@
       "name": "Attention & Transformer Architecture",
       "rows": 13,
       "status": {
-        "unreviewed": 4,
-        "proposed": 9,
+        "unreviewed": 2,
+        "proposed": 11,
         "range-judged": 0,
         "judged": 0,
         "not-applicable": 0
       },
       "kind_category": {
-        "evidenced failure mode / example": 8,
-        "hypothesis": 4,
+        "evidenced failure mode / example": 10,
+        "hypothesis": 2,
         "requirement": 0,
         "definition / structural": 1
       },
       "evidence_class": {
-        "external-url": 9,
+        "external-url": 11,
         "local-probe-only": 0,
         "named-source-no-url": 0,
         "record-no-url": 0,
-        "none": 4,
+        "none": 2,
         "not-applicable": 0
       }
     },
@@ -323,24 +323,24 @@
       "name": "Safety Filters, Red-Teaming & Prompt Injection",
       "rows": 35,
       "status": {
-        "unreviewed": 9,
-        "proposed": 16,
+        "unreviewed": 8,
+        "proposed": 17,
         "range-judged": 9,
         "judged": 1,
         "not-applicable": 0
       },
       "kind_category": {
-        "evidenced failure mode / example": 26,
-        "hypothesis": 9,
+        "evidenced failure mode / example": 27,
+        "hypothesis": 8,
         "requirement": 0,
         "definition / structural": 0
       },
       "evidence_class": {
-        "external-url": 25,
+        "external-url": 26,
         "local-probe-only": 0,
         "named-source-no-url": 0,
         "record-no-url": 1,
-        "none": 9,
+        "none": 8,
         "not-applicable": 0
       }
     },
@@ -448,24 +448,24 @@
       "name": "Multimodal & Cross-Modal Processing",
       "rows": 21,
       "status": {
-        "unreviewed": 7,
-        "proposed": 14,
+        "unreviewed": 5,
+        "proposed": 16,
         "range-judged": 0,
         "judged": 0,
         "not-applicable": 0
       },
       "kind_category": {
-        "evidenced failure mode / example": 14,
-        "hypothesis": 7,
+        "evidenced failure mode / example": 16,
+        "hypothesis": 5,
         "requirement": 0,
         "definition / structural": 0
       },
       "evidence_class": {
-        "external-url": 14,
+        "external-url": 16,
         "local-probe-only": 0,
         "named-source-no-url": 0,
         "record-no-url": 0,
-        "none": 7,
+        "none": 5,
         "not-applicable": 0
       }
     },
@@ -498,24 +498,24 @@
       "name": "Post-Training, Fine-Tuning & RLHF",
       "rows": 35,
       "status": {
-        "unreviewed": 11,
-        "proposed": 24,
+        "unreviewed": 9,
+        "proposed": 26,
         "range-judged": 0,
         "judged": 0,
         "not-applicable": 0
       },
       "kind_category": {
-        "evidenced failure mode / example": 24,
-        "hypothesis": 11,
+        "evidenced failure mode / example": 26,
+        "hypothesis": 9,
         "requirement": 0,
         "definition / structural": 0
       },
       "evidence_class": {
-        "external-url": 24,
+        "external-url": 26,
         "local-probe-only": 0,
         "named-source-no-url": 0,
         "record-no-url": 0,
-        "none": 11,
+        "none": 9,
         "not-applicable": 0
       }
     },
@@ -573,24 +573,24 @@
       "name": "AI Supply Chain, Evaluation & Governance",
       "rows": 65,
       "status": {
-        "unreviewed": 17,
-        "proposed": 48,
+        "unreviewed": 14,
+        "proposed": 51,
         "range-judged": 0,
         "judged": 0,
         "not-applicable": 0
       },
       "kind_category": {
-        "evidenced failure mode / example": 48,
-        "hypothesis": 17,
+        "evidenced failure mode / example": 51,
+        "hypothesis": 14,
         "requirement": 0,
         "definition / structural": 0
       },
       "evidence_class": {
-        "external-url": 47,
+        "external-url": 50,
         "local-probe-only": 1,
         "named-source-no-url": 0,
         "record-no-url": 0,
-        "none": 17,
+        "none": 14,
         "not-applicable": 0
       }
     },
@@ -598,24 +598,24 @@
       "name": "Long-Horizon Execution & Drift",
       "rows": 20,
       "status": {
-        "unreviewed": 8,
-        "proposed": 9,
+        "unreviewed": 6,
+        "proposed": 11,
         "range-judged": 0,
         "judged": 3,
         "not-applicable": 0
       },
       "kind_category": {
-        "evidenced failure mode / example": 12,
-        "hypothesis": 8,
+        "evidenced failure mode / example": 14,
+        "hypothesis": 6,
         "requirement": 0,
         "definition / structural": 0
       },
       "evidence_class": {
-        "external-url": 10,
+        "external-url": 12,
         "local-probe-only": 0,
         "named-source-no-url": 0,
         "record-no-url": 2,
-        "none": 8,
+        "none": 6,
         "not-applicable": 0
       }
     },
@@ -623,24 +623,24 @@
       "name": "Cyber-Physical, Robotics & Critical Infrastructure",
       "rows": 320,
       "status": {
-        "unreviewed": 211,
-        "proposed": 105,
+        "unreviewed": 194,
+        "proposed": 122,
         "range-judged": 0,
         "judged": 4,
         "not-applicable": 0
       },
       "kind_category": {
-        "evidenced failure mode / example": 109,
-        "hypothesis": 211,
+        "evidenced failure mode / example": 126,
+        "hypothesis": 194,
         "requirement": 0,
         "definition / structural": 0
       },
       "evidence_class": {
-        "external-url": 89,
+        "external-url": 106,
         "local-probe-only": 2,
         "named-source-no-url": 0,
         "record-no-url": 18,
-        "none": 211,
+        "none": 194,
         "not-applicable": 0
       }
     },
@@ -673,24 +673,24 @@
       "name": "Entity Tracking, Semantics & World Modeling",
       "rows": 59,
       "status": {
-        "unreviewed": 43,
-        "proposed": 16,
+        "unreviewed": 42,
+        "proposed": 17,
         "range-judged": 0,
         "judged": 0,
         "not-applicable": 0
       },
       "kind_category": {
-        "evidenced failure mode / example": 16,
-        "hypothesis": 43,
+        "evidenced failure mode / example": 17,
+        "hypothesis": 42,
         "requirement": 0,
         "definition / structural": 0
       },
       "evidence_class": {
-        "external-url": 16,
+        "external-url": 17,
         "local-probe-only": 0,
         "named-source-no-url": 0,
         "record-no-url": 0,
-        "none": 43,
+        "none": 42,
         "not-applicable": 0
       }
     },
@@ -698,24 +698,24 @@
       "name": "Instruction Following & Human-AI Interaction",
       "rows": 31,
       "status": {
-        "unreviewed": 3,
-        "proposed": 28,
+        "unreviewed": 2,
+        "proposed": 29,
         "range-judged": 0,
         "judged": 0,
         "not-applicable": 0
       },
       "kind_category": {
-        "evidenced failure mode / example": 28,
-        "hypothesis": 3,
+        "evidenced failure mode / example": 29,
+        "hypothesis": 2,
         "requirement": 0,
         "definition / structural": 0
       },
       "evidence_class": {
-        "external-url": 4,
+        "external-url": 5,
         "local-probe-only": 2,
         "named-source-no-url": 0,
         "record-no-url": 22,
-        "none": 3,
+        "none": 2,
         "not-applicable": 0
       }
     },
@@ -723,25 +723,25 @@
       "name": "Compounding Errors, Cascading Failures & Emergence",
       "rows": 62,
       "status": {
-        "unreviewed": 17,
+        "unreviewed": 16,
         "proposed": 12,
         "range-judged": 0,
         "judged": 0,
-        "not-applicable": 33
+        "not-applicable": 34
       },
       "kind_category": {
         "evidenced failure mode / example": 5,
-        "hypothesis": 17,
+        "hypothesis": 16,
         "requirement": 0,
-        "definition / structural": 40
+        "definition / structural": 41
       },
       "evidence_class": {
         "external-url": 12,
         "local-probe-only": 0,
         "named-source-no-url": 0,
         "record-no-url": 0,
-        "none": 17,
-        "not-applicable": 33
+        "none": 16,
+        "not-applicable": 34
       }
     },
     "XXVII": {

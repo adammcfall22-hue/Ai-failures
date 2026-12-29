@@ -3,11 +3,11 @@
   "catalog_rows": 1306,
   "note": "Field meanings follow DOMAIN_BOUNDARIES.md section 2. Counts are computed from the live files. Most rows are taxonomy or hypothesis entries, not verified incidents.",
   "status_values": {
-    "unreviewed": 525,
-    "proposed": 621,
+    "unreviewed": 491,
+    "proposed": 654,
     "range-judged": 32,
     "judged": 18,
-    "not-applicable": 110
+    "not-applicable": 111
   },
   "status_definitions": {
     "unreviewed": "Failure hypothesis (kind = hypothesis or meta-failure) with no evidence checked.",
@@ -17,12 +17,12 @@
     "not-applicable": "A requirement or structural entry (countermeasure, procedure-step, chain-step or principle), not a failure claim. Outside failure evidence does not apply."
   },
   "kind_values": {
-    "hypothesis": 524,
-    "failure": 658,
+    "hypothesis": 490,
+    "failure": 691,
     "open-question": 1,
     "absence-consequence": 1,
+    "chain-step": 41,
     "meta-failure": 2,
-    "chain-step": 40,
     "countermeasure": 40,
     "procedure-step": 35,
     "principle": 5
@@ -39,12 +39,12 @@
     "absence-consequence": "definition / structural"
   },
   "evidence_class_values": {
-    "external-url": 582,
+    "external-url": 615,
     "local-probe-only": 27,
     "named-source-no-url": 4,
     "record-no-url": 58,
-    "none": 525,
-    "not-applicable": 110
+    "none": 491,
+    "not-applicable": 111
   },
   "evidence_class_note": "evidence_class is not a catalog column. It is computed from source by catalog_reader_lib.py and appears in views/.",
   "fields": [
@@ -129,7 +129,7 @@
       "filled_rows": 1306,
       "total_rows": 1306,
       "filled_share": 1.0,
-      "observed_values": "proposed (621); unreviewed (525); not-applicable (110); range-judged (32); judged (18)",
+      "observed_values": "proposed (654); unreviewed (491); not-applicable (111); range-judged (32); judged (18)",
       "caution": "status is not evidence. unreviewed counts only failure hypotheses. not-applicable marks requirement/structural entries that are not failure claims, so outside failure evidence does not apply. proposed means added or promoted during research, not reviewed by the author. Only the author moves a row to range-judged or judged."
     },
     {
@@ -210,9 +210,9 @@
       "column": "example",
       "meaning": "The cited incident, study or observation, in prose.",
       "allowed_values": "Free text. Dated UPDATE YYYY-MM-DD: notes are appended, never overwritten.",
-      "filled_rows": 636,
+      "filled_rows": 669,
       "total_rows": 1306,
-      "filled_share": 0.487,
+      "filled_share": 0.5123,
       "observed_values": "",
       "caution": "May describe a non-AI analogy or a single interaction; read epistemic for caveats."
     },
@@ -222,9 +222,9 @@
       "column": "epistemic",
       "meaning": "Evidence class, caveats, and original-list provenance.",
       "allowed_values": "Free text. Classes include real-world, paper-reported / research evidence, benchmark-measured, company-disclosed, observed-in-record, derived-from-design. WEAK: marks thin evidence.",
-      "filled_rows": 1014,
+      "filled_rows": 1040,
       "total_rows": 1306,
-      "filled_share": 0.7764,
+      "filled_share": 0.7963,
       "observed_values": "",
       "caution": "May hold provenance notes such as 'Provenance: Consolidated AI Failure Catalog (original list), item N'. That is where the row came from, not evidence."
     },
@@ -246,9 +246,9 @@
       "column": "related",
       "meaning": "Sibling or overlapping row ids.",
       "allowed_values": "Ids separated by ; (no spaces).",
-      "filled_rows": 696,
+      "filled_rows": 699,
       "total_rows": 1306,
-      "filled_share": 0.5329,
+      "filled_share": 0.5352,
       "observed_values": "",
       "caution": "Links are symmetric and deduplicated; a row never lists itself. Related does not mean duplicate."
     },
@@ -258,9 +258,9 @@
       "column": "source",
       "meaning": "Outside evidence only.",
       "allowed_values": "URLs and citations separated by ' ; '. May include dated UPDATE notes and local repo probe paths.",
-      "filled_rows": 613,
+      "filled_rows": 646,
       "total_rows": 1306,
-      "filled_share": 0.4694,
+      "filled_share": 0.4946,
       "observed_values": "",
       "caution": "Holds outside evidence only. Links to github.com/adammcfall22-hue/Ai-failures and paths inside this repo are not external evidence. The original list is never evidence. Empty on every unreviewed row."
     },
@@ -273,7 +273,7 @@
       "filled_rows": 1306,
       "total_rows": 1306,
       "filled_share": 1.0,
-      "observed_values": "failure (658); hypothesis (524); chain-step (40); countermeasure (40); procedure-step (35); principle (5); meta-failure (2); open-question (1); absence-consequence (1)",
+      "observed_values": "failure (691); hypothesis (490); chain-step (41); countermeasure (40); procedure-step (35); principle (5); meta-failure (2); open-question (1); absence-consequence (1)",
       "caution": "kind = failure is a category label, not proof: not every failure row cites an external URL. See kind_category in the views."
     },
     {
@@ -441,7 +441,7 @@
       "filled_rows": 1306,
       "total_rows": 1306,
       "filled_share": 1.0,
-      "observed_values": "proposed (621); unreviewed (525); not-applicable (110); range-judged (32); judged (18)",
+      "observed_values": "proposed (654); unreviewed (491); not-applicable (111); range-judged (32); judged (18)",
       "caution": "A copy; catalog.csv is authoritative."
     },
     {
@@ -453,7 +453,7 @@
       "filled_rows": 1306,
       "total_rows": 1306,
       "filled_share": 1.0,
-      "observed_values": "failure (658); hypothesis (524); chain-step (40); countermeasure (40); procedure-step (35); principle (5); meta-failure (2); open-question (1); absence-consequence (1)",
+      "observed_values": "failure (691); hypothesis (490); chain-step (41); countermeasure (40); procedure-step (35); principle (5); meta-failure (2); open-question (1); absence-consequence (1)",
       "caution": "A copy; catalog.csv is authoritative."
     },
     {

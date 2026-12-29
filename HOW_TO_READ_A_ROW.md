@@ -89,7 +89,7 @@ Some rows are `proposed` but cite only test runs stored in this repository, for 
 
 ## Rows where failure evidence does not apply
 
-110 rows have `status = not-applicable` and `evidence_class = not-applicable`: 37 `countermeasure`, 35 `procedure-step`, 33 `chain-step` and 5 `principle`. These describe requirements, steps or principles, not failure claims, so outside failure evidence does not apply to them. Their `source` is empty, and they are not counted as `unreviewed` or as missing-evidence failures. They are listed in [views/not_applicable.csv](views/not_applicable.csv).
+111 rows have `status = not-applicable` and `evidence_class = not-applicable`: 37 `countermeasure`, 35 `procedure-step`, 34 `chain-step` and 5 `principle`. These describe requirements, steps or principles, not failure claims, so outside failure evidence does not apply to them. Their `source` is empty, and they are not counted as `unreviewed` or as missing-evidence failures. They are listed in [views/not_applicable.csv](views/not_applicable.csv).
 
 ## Where to go next
 

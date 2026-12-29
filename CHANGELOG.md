@@ -1260,3 +1260,16 @@ Audit trail: `research/external_db_audit_2026-12-21/` (`audit_report_2026-12-21.
 - Backup: `/workspace/failure-catalog/backups/pre_wikipedia_signs_20261229_20261229_014920/`.
 - Rebuilt `domain_index.csv` (1,306 rows, 0 disagreements), `aliases.csv` (18 new entries), `views/`, `schema.csv`/`schema.json`, `CATALOG_REPORT.md`, `catalog_report.json`, `taxonomy_tree.md`; refreshed live counts in the docs.
 - Live counts: 1,306 rows; 525 `unreviewed`; 621 `proposed`; 32 `range-judged`; 18 `judged`; 110 `not-applicable`; 582 rows cite an external non-repo URL; 27 local-probe-only.
+
+## 2026-12-29 update (Second-pass evidence review of the 525 unreviewed rows: 33 promotions)
+
+- Adam approved all 33 pass-2 promotions, with WEAK caveats on 6, and approved moving `2837` to `chain-step` / `not-applicable`.
+- Promoted 33 `unreviewed` `hypothesis` rows to `proposed` `failure`, filling the empty `source` with the verified external URL(s) from the pass-2 slates, filling the empty `example` with the evidence summary (as in the first pass), and appending a dated `UPDATE 2026-12-29:` note to `epistemic`: `2159`; `0002`, `0006`, `0086`, `0090`, `1078`, `1084`, `1118`, `1187`, `1193`, `2397`, `2420`, `2431`, `2503`, `2786`, `2790`; `1232`, `1245`, `1246`, `1263`, `1266`, `1270`, `1274`, `1276`, `1279`, `1311`, `1313`, `1319`, `1321`, `1334`, `1337`, `1354`, `1494`.
+- WEAK caveats: `1266`, `1274`, `1279`, `1311`, `1319` (classical robotics-mechanics / sensor-physics evidence); `1494` (AI is the attacker, not the failing component). `1232` and `1337` note that their evidence relies partly on secondary news or law-firm sources.
+- `2837` (Small environmental action producing new information) changed from `kind = hypothesis`, `status = unreviewed` to `kind = chain-step`, `status = not-applicable`, with a dated `epistemic` note.
+- Appended dated near-duplicate distinction notes to `2257` and `2623` (near-duplicates of `1634`), `2641` (of `1646`) and `1452` (of `1278`), with symmetric `related` links. All four stay `unreviewed` with an empty `source`.
+- Synced `status` and `kind` for the 34 changed rows in `aliases.csv`. `result` untouched. No self-referential or repo URLs added to `source`.
+- Pass-2 review reports copied to `research/unreviewed_review_2026-12-29/` (`pass2_xxii.md`, `pass2_other.md`, `pass2_xxiii_xxiv_xviii.md`).
+- Backup: `/workspace/failure-catalog/backups/pre_pass2_promotions_20261229_034946/`.
+- Rebuilt `domain_index.csv`, `views/`, `schema.csv`/`schema.json`, `CATALOG_REPORT.md`, `catalog_report.json`, `taxonomy_tree.md`; refreshed live counts in the docs.
+- Live counts: 1,306 rows; 491 `unreviewed`; 654 `proposed`; 32 `range-judged`; 18 `judged`; 111 `not-applicable`; 615 rows cite an external non-repo URL; 27 local-probe-only.
