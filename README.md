@@ -21,6 +21,8 @@ The catalog mixes three kinds of rows. About half are **evidence-backed**: they 
 
 As of this commit there are 1,321 rows. 632 of them (47.8%) cite at least one external (non-repo) source URL (none of them `unreviewed`), and 25 more (1.9%) are backed only by local repo probe runs. 491 (37.2%) are `unreviewed`.
 
+For a descriptive four-question assessment of every non-`not-applicable` row (outcome demonstrated, runtime information available, AI-component attribution, and correction experimentally demonstrated), see [`assessment/FOUR_QUESTIONS.md`](assessment/FOUR_QUESTIONS.md) and [`assessment/four_questions.csv`](assessment/four_questions.csv).
+
 ### `status`
 | Value | Rows | Meaning |
 |---|---|---|

@@ -1,5 +1,8 @@
 # Failure catalog changelog
 
+## 2026-12-29: Four-question per-row assessment
+- Added descriptive per-row assessment of all 1,210 non-`not-applicable` catalog rows across four questions (outcome demonstrated, runtime information available, AI-component attribution, and correction experimentally demonstrated) in `assessment/four_questions.csv` (UTF-8, CRLF) and `assessment/FOUR_QUESTIONS.md`, generated via `build_four_questions.py` (deterministic rules + `gemini-3.1-flash-lite` model-assisted pass; 40-row manual spot-check agreed on 153/160 cells, 95.6%). Linked from `README.md`. `catalog.csv`, `aliases.csv`, and domain files unchanged.
+
 ## 2026-12-29: README framing refresh
 - Replaced the outdated "most rows are taxonomy or hypothesis entries" framing in README, EXECUTIVE_SUMMARY, SCHEMA, HOW_TO_READ_A_ROW, views/README and the generated CATALOG_REPORT (via `build_summary.py`). With 632 of 1,321 rows (47.8%) citing outside evidence and 491 (37.2%) `unreviewed`, hypotheses are no longer the majority; the caveat that no row is a verified incident by itself is kept. `catalog.csv` unchanged.
 
