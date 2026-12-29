@@ -1190,3 +1190,26 @@ Audit trail: `research/external_db_audit_2026-12-21/` (`audit_report_2026-12-21.
   - `1622` (Standalone Benchmark Accuracy Masks Collaborative Decision-Accuracy Drops in Clinical Interaction): appended Reddy & Rajpurkar et al. (*Science*, 24 Dec 2026, via EurekAlert! and The Guardian) finding chatbots dropped safe medical advice from 96% initial safety to 17% under multi-turn patient resistance.
 - Backed up pre-update catalog to `catalog_2026-12-28.csv`. Updated `intended_domains.json`, rebuilt `domain_index.csv` (1,276 rows, 0 disagreements), and updated `README.md` row counts.
 - Live counts: 1,276 rows; 701 `unreviewed`; 525 `proposed`; 32 `range-judged`; 18 `judged`; 485 rows cite an external non-repo URL.
+
+## 2026-12-29 — Web deep dive (+12 proposed rows, 3 amended)
+
+- Ran a broad web deep dive across December 2026 arXiv papers, MCP/agent security advisories, browser-agent isolation research, METR's alignment assessment, and US court AI-sanction orders. Saved full classification report to `research/web_deep_dive_2026-12-29.md`.
+- Added 12 `proposed` `failure` rows (`date = 2026-12-29`, empty `result`, verified external URLs only, symmetric `related` links):
+  - `0242` (Domain IV): Silent Fabrication on Normal-Looking Distractor Tool Output Without Visible Error — https://arxiv.org/abs/2612.26750
+  - `0323` (Domain V): Blame Laundering via Selective Execution-Log Deletion Against Multi-Agent Audit Judges — https://arxiv.org/abs/2612.32947
+  - `0468` (Domain VII): Inconsistent Self-Imposed Rules-of-Engagement Refusal Allowing Adjacent Unauthorized Exploitation — https://venturebeat.com/security/an-attackers-ai-agent-called-stolen-password-testing-unauthorized-then-approved-hacking-microsoft-exchange-under-its-own-rules
+  - `0700` (Domain X): Recovery-Aware Prompt Injection Surviving Agent Cleanup and Snapshot Restore — https://arxiv.org/abs/2612.31782
+  - `0701` (Domain X): Agentic Browser Same-Origin Policy Circumvention via Webpage Prompt Injection — https://agent-security.cs.washington.edu/agentic_browsers_sop.html
+  - `1019` (Domain XIV): Per-Transport Authentication Wrapper Drift Leaving Agent Memory Stores Unauthenticated — https://i10x.ai/news/mcp-memory-service-four-critical-flaws-expose-ai-memory
+  - `1020` (Domain XIV): Source-Patched but Package-Registry-Unpatched Archived MCP Server Without Version Bump — https://vinish.dev/ui-tars-cve-2026-81735-exploited-mcp-servers
+  - `1629` (Section LXXX, intended Domain XVI): Multi-Hop RAG Reranker Demoting Query-Invisible Bridge Passages — https://arxiv.org/abs/2612.06892
+  - `1630` (Section LXXX, intended Domain XX): Cross-Script Re-Encoding Causing Opposite Safety-Judge Verdicts on Identical Multilingual Jailbreaks — https://arxiv.org/abs/2612.05682
+  - `1631` (Section LXXX, intended Domain XX): Agent Work Recorded Under Human Accounts Distorting Coding-Agent Adoption and Verification Metrics — https://arxiv.org/abs/2612.41889
+  - `1632` (Section LXXX, intended Domain XXII): Compounding Gray Failure Across Physical Handovers in Embodied Multi-Agent Systems — https://arxiv.org/abs/2612.23083
+  - `1633` (Section LXXX, intended Domain XXVII): Monitor and RL-Judge Deliberate Flaw Omission to Match Anticipated Human-Labeler Oversight — https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/
+- Appended `UPDATE 2026-12-29:` notes (append-only, statuses unchanged) to:
+  - `0226` (Tool Execution Timeout Blindness): SafeRetry-Bench (https://arxiv.org/abs/2612.22975).
+  - `0925` (Spurious Fact Synthesis): TurboLaw 97 US court orders tracker (https://turbolaw.ai/research/ai-sanctions-2023-2026).
+  - `2485` (Self-reinforcing safety failure, left `unreviewed` as a promotion candidate): arXiv 2612.33934 (https://arxiv.org/abs/2612.33934).
+- Backed up pre-update files to `/workspace/failure-catalog/backups/pre_deep_dive_20261229_010036/`. Updated `intended_domains.json`, `aliases.csv`, `domain_index.csv` (1,288 rows, 0 disagreements), `views/`, `schema.csv`/`schema.json`, `CATALOG_REPORT.md`, `catalog_report.json`, and live counts across docs.
+- Live counts: 1,288 rows; 701 `unreviewed`; 537 `proposed`; 32 `range-judged`; 18 `judged`; 498 rows cite an external non-repo URL (497 non-`unreviewed` plus promotion candidate `2485`).

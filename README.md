@@ -25,7 +25,7 @@ As of this commit there are 1,276 rows. 485 of them cite at least one external (
 | Value | Rows | Meaning |
 |---|---|---|
 | `unreviewed` | 701 | A taxonomy entry with an id, section, title and description only. It was imported from the author's working lists. No evidence has been checked, and the description is a hypothesis about how a system *could* fail, not a claim that it has. |
-| `proposed` | 525 | Added or promoted during research passes—primarily backed by opened external source URLs (461 rows) or local repo probe runs (26 rows), alongside 38 earlier research/example entries without an external URL. Not yet individually reviewed by the author. |
+| `proposed` | 537 | Added or promoted during research passes—primarily backed by opened external source URLs (473 rows) or local repo probe runs (26 rows), alongside 38 earlier research/example entries without an external URL. Not yet individually reviewed by the author. |
 | `range-judged` | 32 | Reviewed by the author as part of a range of related entries. |
 | `judged` | 18 | Individually reviewed by the author. |
 
@@ -64,7 +64,7 @@ Totals: **122 requirements and definitions** (80 requirements + 42 definition/st
 
 ## What this is not
 
-- **Not a quick executive summary of top AI risks.** `catalog.csv` is dense and metadata-heavy by design: 1,276 rows across 23 columns, most of them taxonomy entries rather than documented incidents. For a scannable overview of the top evidence-backed risks, read [EXECUTIVE_SUMMARY.md](EXECUTIVE_SUMMARY.md) instead of the raw catalog.
+- **Not a quick executive summary of top AI risks.** `catalog.csv` is dense and metadata-heavy by design: 1,288 rows across 23 columns, most of them taxonomy entries rather than documented incidents. For a scannable overview of the top evidence-backed risks, read [EXECUTIVE_SUMMARY.md](EXECUTIVE_SUMMARY.md) instead of the raw catalog.
 - **Not standalone compliance or audit evidence.** No entry can be cited as compliance or audit proof on its own. Before relying on a row, follow its cited `source` URLs, check its `status` and the caveats in `epistemic` (including `WEAK:` evidence, non-AI analogies such as automated-driving, robotics or classical software incidents, and lawsuit or complaint allegations that are not findings of fact), and independently verify the underlying records. The audit-verification checklist is in [EXECUTIVE_SUMMARY.md](EXECUTIVE_SUMMARY.md#4-how-to-verify-a-row-for-audit-or-compliance-use).
 
 ## Ids and domains
@@ -248,3 +248,11 @@ Ids follow the Master Domain Index (`master_domain_index.md`). Domain I is 0001�
 - Symmetric `related` links were added between the new rows and their nearest existing rows, and among `3031`/`3043`, `3034`/`3036`, `3034`/`3038`, and `3037`/`3039`. On existing rows, only `related` was appended.
 - Recorded the 14 domains in `intended_domains.json`, rebuilt `domain_index.csv` (1,266 rows, 0 disagreements), added the rows to `aliases.csv`, and regenerated `views/`, `schema.csv`, and `schema.json`.
 - Across **1,266** rows: **701 `unreviewed` (55.4%)**, **515 `proposed` (40.7%)**, **32 `range-judged` (2.5%)**, **18 `judged` (1.4%)**; **475 (37.5%)** cite an external non-repo URL.
+
+## 2026-12-29 update (web deep dive)
+
+- Broad web deep dive across December 2026 arXiv papers, MCP/agent security advisories, browser-agent isolation, METR's alignment assessment, and US court AI-sanction orders; full report in `research/web_deep_dive_2026-12-29.md`.
+- Added 12 `proposed` `failure` rows (`result` empty, verified external URLs only, symmetric `related` links): 7 in-range (`0242` Domain IV, `0323` Domain V, `0468` Domain VII, `0700`–`0701` Domain X, `1019`–`1020` Domain XIV) and 5 overflow rows in new section `LXXX: WEB DEEP-DIVE FAILURES (2026-12-29)` (`1629` Domain XVI, `1630`–`1631` Domain XX, `1632` Domain XXII, `1633` Domain XXVII).
+- Appended `UPDATE 2026-12-29:` evidence notes (append-only, statuses unchanged) to `0226` (SafeRetry-Bench, arXiv 2612.22975), `0925` (TurboLaw 97 US court orders), and `unreviewed` stub `2485` (*Self-reinforcing safety failure*, arXiv 2612.33934; flagged as a promotion candidate for owner review).
+- Updated `intended_domains.json`, `aliases.csv`, `domain_index.csv` (1,288 rows, 0 disagreements), `views/`, `schema.csv`/`schema.json`, `CATALOG_REPORT.md`, and `catalog_report.json`.
+- Across **1,288** rows: **701 `unreviewed` (54.4%)**, **537 `proposed` (41.7%)**, **32 `range-judged` (2.5%)**, **18 `judged` (1.4%)**; **498 (38.7%)** cite an external non-repo URL (497 non-`unreviewed` plus `2485`).

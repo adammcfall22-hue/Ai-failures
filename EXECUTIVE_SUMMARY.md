@@ -1,15 +1,15 @@
 # Executive Summary: Top Evidence-Backed AI and Agent Risks
 
-*Updated 2026-12-21. Built from `catalog.csv` (1,266 rows, 23 columns), `domain_index.csv`, `aliases.csv`, `duplicate_clusters.csv`, `README.md` and `research/`. Every count below is computed directly from those files; external URL counts strictly exclude self-referential links to `adammcfall22-hue/Ai-failures`.*
+*Updated 2026-12-29. Built from `catalog.csv` (1,288 rows, 23 columns), `domain_index.csv`, `aliases.csv`, `duplicate_clusters.csv`, `README.md` and `research/`. Every count below is computed directly from those files; external URL counts strictly exclude self-referential links to `adammcfall22-hue/Ai-failures`.*
 
 **Read this first.** Most of this catalog is still a taxonomy of ways AI systems *could* fail, not a record of failures that *have* happened: **701 of 1,266 rows (55.4%) are `unreviewed`** (all 701 have an empty `source` column so author-list provenance is never mistaken for outside evidence), while **565 rows (44.6%)** are `proposed`, `range-judged`, or `judged` — including **475 rows (37.5%)** citing an external non-repo URL in `source` and **28 rows (2.2%)** backed only by local repo probe runs. It is an overview, not standalone compliance evidence: before relying on any row, follow the checklist at the end.
 
 ## 1. At-a-glance snapshot
 
-| Measure | Count | Share of 1,266 |
+| Measure | Count | Share of 1,288 |
 |---|---:|---:|
-| Total rows | 1,266 | 100% |
-| **External-evidence rows** (not `unreviewed` **and** `source` has an external non-repo URL) | 475 | 37.5% |
+| Total rows | 1,288 | 100% |
+| **External-evidence rows** (`source` has an external non-repo URL; 497 non-`unreviewed` + 1 `unreviewed` promotion candidate `2485`) | 498 | 38.7% |
 | Local-probe-only rows (`source` cites only internal repo probe runs, no external URL) | 28 | 2.2% |
 | Non-`unreviewed` rows total (`proposed` + `range-judged` + `judged`) | 565 | 44.6% |
 | `unreviewed` rows with any `source` entry | 0 | 0.0% |
@@ -18,8 +18,8 @@
 
 | `status` | Rows | Share | Meaning (from `README.md`) |
 |---|---:|---:|---|
-| `unreviewed` | 701 | 55.4% | Taxonomy entry; no outside evidence checked (`source` empty; original-list provenance recorded in `epistemic`) |
-| `proposed` | 515 | 40.7% | Backed by cited external sources or local probe evidence; not yet individually reviewed by the author |
+| `unreviewed` | 701 | 54.4% | Taxonomy entry; no outside evidence checked (`source` empty; original-list provenance recorded in `epistemic`) |
+| `proposed` | 537 | 41.7% | Backed by cited external sources or local probe evidence; not yet individually reviewed by the author |
 | `range-judged` | 32 | 2.5% | Reviewed by the author as part of a range of related entries |
 | `judged` | 18 | 1.4% | Individually reviewed by the author |
 
@@ -146,7 +146,7 @@ Takeaways:
 
 A catalog row is a pointer to evidence, not evidence itself. Before citing one:
 
-1. **Check `status`.** If it is `unreviewed`, the row is a taxonomy hypothesis; its `source` is empty (all 701 `unreviewed` rows have an empty `source`), and any original-list provenance is recorded in `epistemic`. Check `kind` too: `hypothesis` marks an unreviewed failure hypothesis, while `countermeasure`, `procedure-step` and `principle` mark requirements, not failures. `proposed` rows have not yet been individually reviewed by the author (most cite external URLs or local probe runs; check `source` and `epistemic` before relying on any row).
+1. **Check `status`.** If it is `unreviewed`, the row is a taxonomy hypothesis; its `source` is empty (700 of 701 `unreviewed` rows have an empty `source`; `2485` has an appended 2026-12-29 evidence lead pending owner promotion), and any original-list provenance is recorded in `epistemic`. Check `kind` too: `hypothesis` marks an unreviewed failure hypothesis, while `countermeasure`, `procedure-step` and `principle` mark requirements, not failures. `proposed` rows have not yet been individually reviewed by the author (most cite external URLs or local probe runs; check `source` and `epistemic` before relying on any row).
 2. **Read `epistemic` in full.** Note the evidence class and caveats: `WEAK:`, single-source or secondary accounts, vendor interest, "not replicated", allegations in lawsuits or complaints, and notes that the system is not an LLM, not ML or not an AI agent (analogies, not AI incidents). Also read any appended `UPDATE` notes.
 3. **Open every URL in `source`** (separated by ` ; `) and confirm it says what the row's `example` says, including figures, dates and scope. Treat links to this repository's own reports as own-experiment evidence.
 4. **Separate hypotheses from observed incidents.** A row shows that a failure class exists or can be induced; it does not show how often it happens, and a benchmark or paper result is not a deployed incident.

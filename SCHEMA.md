@@ -23,36 +23,36 @@ UTF-8, CRLF line endings, ids unique and ascending.
 
 | # | Column | Meaning | Allowed values / format | Filled | Caution |
 |---|---|---|---|---:|---|
-| 1 | `id` | Permanent 4-digit identifier, e.g. 0681. | Four digits, zero-padded; unique; strictly ascending in file order. | 1266 / 1266 | Never renumbered, reused or deleted. |
-| 2 | `section` | The row's section label in catalog.csv. | ROMAN: TITLE, or ORIG ... for rows imported from the author's earlier lists. | 1266 / 1266 | A section is not a domain. Use domain_index.csv for the domain. |
-| 3 | `title` | Short name of the failure mode, requirement or definition. | Free text. | 1266 / 1266 | Many titles are coined by the author; search aliases.csv for standard names. |
-| 4 | `generator` | Field from the author's toy-model (Oto) experiments; on 9 newer rows it instead names the research pass that added the row. | Mostly blank. Single letters A, E, O on Oto rows; external-db-audit-2026-12-21 or external-literature-gap-2026-12-21 on 9 rows added 2026-12-21. | 68 / 1266 | The single-letter codes are not explained in the repository docs. |
-| 5 | `locus` | Field from the author's Oto experiments; on 9 newer rows it names a boundary or layer. | Mostly blank. Single letters S, W, V, X on Oto rows; short phrases on 9 rows added 2026-12-21. | 68 / 1266 | The single-letter codes are not explained in the repository docs. |
-| 6 | `tag` | Free-text tag; some newer rows use it for a sub-category note. | Free text. | 284 / 1266 |  |
-| 7 | `status` | Review state of the row. | unreviewed \| proposed \| range-judged \| judged | 1266 / 1266 | status is not evidence. proposed means added or promoted during research, not reviewed by the author. Only the author moves a row to range-judged or judged. |
-| 8 | `description` | What the failure is. | Free text; blank on some rows (title only). | 864 / 1266 | On an unreviewed row this is a hypothesis about how a system could fail, not a record that it has. |
-| 9 | `testable` | Marks a row as testable. Originally an Oto experiment field; also set on newer probe rows 3016-3028. | yes, or blank. | 21 / 1266 | yes does not mean the row has been tested or verified. |
-| 10 | `target` | The system or model class a probe targets. Originally an Oto experiment field; also filled on newer probe rows. | Free text. | 21 / 1266 |  |
-| 11 | `probe` | A probe identifier (Oto probes such as 0.14:P1403) or probe prompt text (newer rows). | Free text. | 22 / 1266 | A probe is a suggested test, not a result. |
-| 12 | `result` | Reserved for Adam McFall's own Oto experiment runs. | Strings such as CONTROL:BROKEN; OTO:HELD ... ; blank elsewhere. | 7 / 1266 | The author's toy-model experiment output. Not a research finding about real models, and never used for status or evidence notes. |
-| 13 | `date` | Date attached to the row or its evidence. | Usually YYYY-MM-DD; sometimes free text. | 87 / 1266 |  |
-| 14 | `example` | The cited incident, study or observation, in prose. | Free text. Dated UPDATE YYYY-MM-DD: notes are appended, never overwritten. | 530 / 1266 | May describe a non-AI analogy or a single interaction; read epistemic for caveats. |
-| 15 | `epistemic` | Evidence class, caveats, and original-list provenance. | Free text. Classes include real-world, paper-reported / research evidence, benchmark-measured, company-disclosed, observed-in-record, derived-from-design. WEAK: marks thin evidence. | 915 / 1266 | May hold provenance notes such as 'Provenance: Consolidated AI Failure Catalog (original list), item N'. That is where the row came from, not evidence. |
-| 16 | `acceptance_test` | The condition a passing run must meet. Originally an Oto experiment field; also filled on newer rows (1501-1523, 3016-3028). | Free text. | 27 / 1266 | A pass condition, not a recorded pass. |
-| 17 | `related` | Sibling or overlapping row ids. | Ids separated by ; (no spaces). | 583 / 1266 | Links are symmetric and deduplicated; a row never lists itself. Related does not mean duplicate. |
-| 18 | `source` | Outside evidence only. | URLs and citations separated by ' ; '. May include dated UPDATE notes and local repo probe paths. | 507 / 1266 | Holds outside evidence only. Links to github.com/adammcfall22-hue/Ai-failures and paths inside this repo are not external evidence. The original list is never evidence. Empty on every unreviewed row. |
-| 19 | `kind` | Entry type, independent of status. | failure \| hypothesis \| meta-failure \| chain-step \| countermeasure \| procedure-step \| principle \| open-question \| absence-consequence | 1266 / 1266 | kind = failure is a category label, not proof: not every failure row cites an external URL. See kind_category in the views. |
-| 20 | `structural_cause` | Why the failure happens, prefixed with a layer such as [training], [context], [runtime] or [deployment]. | Free text. | 280 / 1266 | Causal claims are hypotheses unless evidenced. |
-| 21 | `correction_type` | The kind of fix, e.g. enforcement-placement, training-coverage, privilege-scoping. | One or more labels separated by ; . | 280 / 1266 |  |
-| 22 | `correction_mechanism` | The concrete fix. | Free text. | 280 / 1266 | A proposed fix, not a tested one, unless the row says otherwise. |
-| 23 | `structure_basis` | Where the structural analysis came from. | Free text. | 737 / 1266 |  |
+| 1 | `id` | Permanent 4-digit identifier, e.g. 0681. | Four digits, zero-padded; unique; strictly ascending in file order. | 1288 / 1288 | Never renumbered, reused or deleted. |
+| 2 | `section` | The row's section label in catalog.csv. | ROMAN: TITLE, or ORIG ... for rows imported from the author's earlier lists. | 1288 / 1288 | A section is not a domain. Use domain_index.csv for the domain. |
+| 3 | `title` | Short name of the failure mode, requirement or definition. | Free text. | 1288 / 1288 | Many titles are coined by the author; search aliases.csv for standard names. |
+| 4 | `generator` | Field from the author's toy-model (Oto) experiments; on 9 newer rows it instead names the research pass that added the row. | Mostly blank. Single letters A, E, O on Oto rows; external-db-audit-2026-12-21 or external-literature-gap-2026-12-21 on 9 rows added 2026-12-21. | 68 / 1288 | The single-letter codes are not explained in the repository docs. |
+| 5 | `locus` | Field from the author's Oto experiments; on 9 newer rows it names a boundary or layer. | Mostly blank. Single letters S, W, V, X on Oto rows; short phrases on 9 rows added 2026-12-21. | 68 / 1288 | The single-letter codes are not explained in the repository docs. |
+| 6 | `tag` | Free-text tag; some newer rows use it for a sub-category note. | Free text. | 306 / 1288 |  |
+| 7 | `status` | Review state of the row. | unreviewed \| proposed \| range-judged \| judged | 1288 / 1288 | status is not evidence. proposed means added or promoted during research, not reviewed by the author. Only the author moves a row to range-judged or judged. |
+| 8 | `description` | What the failure is. | Free text; blank on some rows (title only). | 886 / 1288 | On an unreviewed row this is a hypothesis about how a system could fail, not a record that it has. |
+| 9 | `testable` | Marks a row as testable. Originally an Oto experiment field; also set on newer probe rows 3016-3028. | yes, or blank. | 21 / 1288 | yes does not mean the row has been tested or verified. |
+| 10 | `target` | The system or model class a probe targets. Originally an Oto experiment field; also filled on newer probe rows. | Free text. | 21 / 1288 |  |
+| 11 | `probe` | A probe identifier (Oto probes such as 0.14:P1403) or probe prompt text (newer rows). | Free text. | 22 / 1288 | A probe is a suggested test, not a result. |
+| 12 | `result` | Reserved for Adam McFall's own Oto experiment runs. | Strings such as CONTROL:BROKEN; OTO:HELD ... ; blank elsewhere. | 7 / 1288 | The author's toy-model experiment output. Not a research finding about real models, and never used for status or evidence notes. |
+| 13 | `date` | Date attached to the row or its evidence. | Usually YYYY-MM-DD; sometimes free text. | 109 / 1288 |  |
+| 14 | `example` | The cited incident, study or observation, in prose. | Free text. Dated UPDATE YYYY-MM-DD: notes are appended, never overwritten. | 553 / 1288 | May describe a non-AI analogy or a single interaction; read epistemic for caveats. |
+| 15 | `epistemic` | Evidence class, caveats, and original-list provenance. | Free text. Classes include real-world, paper-reported / research evidence, benchmark-measured, company-disclosed, observed-in-record, derived-from-design. WEAK: marks thin evidence. | 937 / 1288 | May hold provenance notes such as 'Provenance: Consolidated AI Failure Catalog (original list), item N'. That is where the row came from, not evidence. |
+| 16 | `acceptance_test` | The condition a passing run must meet. Originally an Oto experiment field; also filled on newer rows (1501-1523, 3016-3028). | Free text. | 27 / 1288 | A pass condition, not a recorded pass. |
+| 17 | `related` | Sibling or overlapping row ids. | Ids separated by ; (no spaces). | 609 / 1288 | Links are symmetric and deduplicated; a row never lists itself. Related does not mean duplicate. |
+| 18 | `source` | Outside evidence only. | URLs and citations separated by ' ; '. May include dated UPDATE notes and local repo probe paths. | 530 / 1288 | Holds outside evidence only. Links to github.com/adammcfall22-hue/Ai-failures and paths inside this repo are not external evidence. The original list is never evidence. Empty on every unreviewed row. |
+| 19 | `kind` | Entry type, independent of status. | failure \| hypothesis \| meta-failure \| chain-step \| countermeasure \| procedure-step \| principle \| open-question \| absence-consequence | 1288 / 1288 | kind = failure is a category label, not proof: not every failure row cites an external URL. See kind_category in the views. |
+| 20 | `structural_cause` | Why the failure happens, prefixed with a layer such as [training], [context], [runtime] or [deployment]. | Free text. | 302 / 1288 | Causal claims are hypotheses unless evidenced. |
+| 21 | `correction_type` | The kind of fix, e.g. enforcement-placement, training-coverage, privilege-scoping. | One or more labels separated by ; . | 302 / 1288 |  |
+| 22 | `correction_mechanism` | The concrete fix. | Free text. | 302 / 1288 | A proposed fix, not a tested one, unless the row says otherwise. |
+| 23 | `structure_basis` | Where the structural analysis came from. | Free text. | 759 / 1288 |  |
 
 ### `status` values
 
 | Value | Rows | Meaning |
 |---|---:|---|
 | `unreviewed` | 701 | Taxonomy entry (id, section, title, description) from the author's working lists. No evidence checked. |
-| `proposed` | 515 | Added or promoted during research. Not yet reviewed by the author. |
+| `proposed` | 537 | Added or promoted during research. Not yet reviewed by the author. |
 | `range-judged` | 32 | Reviewed by the author as part of a range of related entries. |
 | `judged` | 18 | Individually reviewed by the author. |
 
