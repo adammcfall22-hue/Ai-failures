@@ -1215,3 +1215,5 @@ Audit trail: `research/external_db_audit_2026-12-21/` (`audit_report_2026-12-21.
 - Live counts: 1,288 rows; 701 `unreviewed`; 537 `proposed`; 32 `range-judged`; 18 `judged`; 498 rows cite an external non-repo URL (497 non-`unreviewed` plus promotion candidate `2485`).
 
 - 2026-12-29: Refreshed live documentation counts to 1,288 catalog rows (701 `unreviewed`, 537 `proposed`, 32 `range-judged`, 18 `judged`; 498 rows with external non-repo URLs) and noted that `source` is empty on 700 of 701 `unreviewed` rows, with `2485` as the single exception; no catalog data or row statuses changed.
+
+- 2026-12-29: Added the 10 missing `aliases.csv` entries for the 2026-12-28 weekly update rows (`1018`, `1625`, `1626`, `1627`, `1628`, `0241`, `0322`, `0467`, `0699`, `0852`), bringing `aliases.csv` to 1,288 rows, 904 with at least one standard alias; rebuilt derived schema and report files and refreshed live alias counts.

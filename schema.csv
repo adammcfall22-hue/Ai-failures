@@ -28,13 +28,13 @@ domain_index.csv,3,domain_name,Domain name from the Master Domain Index or its a
 domain_index.csv,4,csv_section,Copy of the row's section in catalog.csv.,Text.,1288,1288,1.0,,
 domain_index.csv,5,section_matches_index,Whether the CSV section agrees with the index domain.,yes | NO | n/a,1288,1288,1.0,yes (662); n/a (626),n/a means the row is outside the index id ranges and was assigned by content or intent.
 domain_index.csv,6,note,"How the domain was decided, or a wording difference.",Text.,1067,1288,0.8284,,
-aliases.csv,1,id,Catalog id.,Matches catalog.csv id.,1278,1278,1.0,,
-aliases.csv,2,catalog_title,Copy of the catalog title.,Text.,1278,1278,1.0,,
-aliases.csv,3,section,Copy of the catalog section.,Text.,1278,1278,1.0,,
-aliases.csv,4,status,Copy of the catalog status.,As catalog.csv.,1278,1278,1.0,unreviewed (701); proposed (527); range-judged (32); judged (18),A copy; catalog.csv is authoritative.
-aliases.csv,5,kind,Copy of the catalog kind.,As catalog.csv.,1278,1278,1.0,hypothesis (590); failure (564); chain-step (40); countermeasure (40); procedure-step (35); principle (5); meta-failure (2); open-question (1); absence-consequence (1),A copy; catalog.csv is authoritative.
-aliases.csv,6,label_style,How the catalog title relates to common usage.,standard | coined | over-specific | principle,1278,1278,1.0,over-specific (540); coined (409); standard (324); principle (5),
-aliases.csv,7,standard_aliases,"Standard literature, practitioner or framework names for the row.",Names separated by '; '.,894,1278,0.6995,,"Blank means no standard alias was found, not that the row is wrong."
-aliases.csv,8,potential_duplicate_ids,Ids that may duplicate this row.,Ids.,160,1278,0.1252,,"A candidate, not a confirmed duplicate. See duplicate_clusters.csv."
-aliases.csv,9,confidence,Confidence in the alias mapping.,high | medium | low | none,1278,1278,1.0,low (422); medium (361); high (272); none (223),
-aliases.csv,10,notes,Free-text notes on the mapping.,Text.,317,1278,0.248,,
+aliases.csv,1,id,Catalog id.,Matches catalog.csv id.,1288,1288,1.0,,
+aliases.csv,2,catalog_title,Copy of the catalog title.,Text.,1288,1288,1.0,,
+aliases.csv,3,section,Copy of the catalog section.,Text.,1288,1288,1.0,,
+aliases.csv,4,status,Copy of the catalog status.,As catalog.csv.,1288,1288,1.0,unreviewed (701); proposed (537); range-judged (32); judged (18),A copy; catalog.csv is authoritative.
+aliases.csv,5,kind,Copy of the catalog kind.,As catalog.csv.,1288,1288,1.0,hypothesis (590); failure (574); chain-step (40); countermeasure (40); procedure-step (35); principle (5); meta-failure (2); open-question (1); absence-consequence (1),A copy; catalog.csv is authoritative.
+aliases.csv,6,label_style,How the catalog title relates to common usage.,standard | coined | over-specific | principle,1288,1288,1.0,over-specific (547); coined (412); standard (324); principle (5),
+aliases.csv,7,standard_aliases,"Standard literature, practitioner or framework names for the row.",Names separated by '; '.,904,1288,0.7019,,"Blank means no standard alias was found, not that the row is wrong."
+aliases.csv,8,potential_duplicate_ids,Ids that may duplicate this row.,Ids.,170,1288,0.132,,"A candidate, not a confirmed duplicate. See duplicate_clusters.csv."
+aliases.csv,9,confidence,Confidence in the alias mapping.,high | medium | low | none,1288,1288,1.0,low (422); medium (366); high (277); none (223),
+aliases.csv,10,notes,Free-text notes on the mapping.,Text.,327,1288,0.2539,,

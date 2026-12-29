@@ -152,7 +152,7 @@ Domains XXVI and XXVII are separate. "Evidence-backed" counts rows with an exter
 ## 6. Other counts
 
 - External (non-repo) URLs listed in `source` across all rows: 998.
-- `aliases.csv`: 894 of 1288 rows have at least one standard alias.
+- `aliases.csv`: 904 of 1288 rows have at least one standard alias.
 - `duplicate_clusters.csv`: 61 clusters covering 133 distinct rows. Check it before counting rows, so near-duplicates are not counted twice.
 
 ## 7. How the terms are used here

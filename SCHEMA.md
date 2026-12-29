@@ -101,16 +101,16 @@ The views add an `evidence_class` computed from `source`. See [views/README.md](
 
 | # | Column | Meaning | Allowed values / format | Filled | Caution |
 |---|---|---|---|---:|---|
-| 1 | `id` | Catalog id. | Matches catalog.csv id. | 1278 / 1278 | aliases.csv currently covers 1,278 of 1,288 catalog rows; 10 catalog rows have no aliases.csv entry. |
-| 2 | `catalog_title` | Copy of the catalog title. | Text. | 1278 / 1278 |  |
-| 3 | `section` | Copy of the catalog section. | Text. | 1278 / 1278 |  |
-| 4 | `status` | Copy of the catalog status. | As catalog.csv. | 1278 / 1278 | A copy; catalog.csv is authoritative. |
-| 5 | `kind` | Copy of the catalog kind. | As catalog.csv. | 1278 / 1278 | A copy; catalog.csv is authoritative. |
-| 6 | `label_style` | How the catalog title relates to common usage. | standard \| coined \| over-specific \| principle | 1278 / 1278 |  |
-| 7 | `standard_aliases` | Standard literature, practitioner or framework names for the row. | Names separated by '; '. | 894 / 1278 | Blank means no standard alias was found, not that the row is wrong. |
-| 8 | `potential_duplicate_ids` | Ids that may duplicate this row. | Ids separated by ;. | 160 / 1278 | A candidate, not a confirmed duplicate. See duplicate_clusters.csv. |
-| 9 | `confidence` | Confidence in the alias mapping. | high \| medium \| low \| none | 1278 / 1278 |  |
-| 10 | `notes` | Free-text notes on the mapping. | Text. | 317 / 1278 |  |
+| 1 | `id` | Catalog id. | Matches catalog.csv id. | 1288 / 1288 |  |
+| 2 | `catalog_title` | Copy of the catalog title. | Text. | 1288 / 1288 |  |
+| 3 | `section` | Copy of the catalog section. | Text. | 1288 / 1288 |  |
+| 4 | `status` | Copy of the catalog status. | As catalog.csv. | 1288 / 1288 | A copy; catalog.csv is authoritative. |
+| 5 | `kind` | Copy of the catalog kind. | As catalog.csv. | 1288 / 1288 | A copy; catalog.csv is authoritative. |
+| 6 | `label_style` | How the catalog title relates to common usage. | standard \| coined \| over-specific \| principle | 1288 / 1288 |  |
+| 7 | `standard_aliases` | Standard literature, practitioner or framework names for the row. | Names separated by '; '. | 904 / 1288 | Blank means no standard alias was found, not that the row is wrong. |
+| 8 | `potential_duplicate_ids` | Ids that may duplicate this row. | Ids separated by ;. | 170 / 1288 | A candidate, not a confirmed duplicate. See duplicate_clusters.csv. |
+| 9 | `confidence` | Confidence in the alias mapping. | high \| medium \| low \| none | 1288 / 1288 |  |
+| 10 | `notes` | Free-text notes on the mapping. | Text. | 327 / 1288 |  |
 
 ## Other sidecars
 
