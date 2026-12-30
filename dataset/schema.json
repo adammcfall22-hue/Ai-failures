@@ -1,0 +1,176 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AI Failures dataset record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "title",
+    "status",
+    "kind",
+    "is_ai"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[0-9]{4}$"
+    },
+    "title": {
+      "type": "string"
+    },
+    "section": {
+      "type": "string"
+    },
+    "domain_numeral": {
+      "type": "string"
+    },
+    "domain_name": {
+      "type": "string"
+    },
+    "kind": {
+      "enum": [
+        "failure",
+        "hypothesis",
+        "meta-failure",
+        "chain-step",
+        "countermeasure",
+        "procedure-step",
+        "principle",
+        "open-question",
+        "absence-consequence"
+      ]
+    },
+    "status": {
+      "enum": [
+        "unreviewed",
+        "proposed",
+        "range-judged",
+        "judged",
+        "not-applicable"
+      ]
+    },
+    "is_ai": {
+      "enum": [
+        "yes",
+        "no-analogy",
+        "mixed"
+      ]
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "locus": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "generator": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "testable": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "epistemic_class": {
+      "enum": [
+        "real-world",
+        "paper-reported",
+        "benchmark-measured",
+        "company-disclosed",
+        "observed-in-record",
+        "derived-from-design",
+        "research-evidence",
+        "local-probe",
+        "hypothesis",
+        "analogy",
+        "unknown"
+      ]
+    },
+    "weak_flag": {
+      "type": "boolean"
+    },
+    "n_external_urls": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "n_internal_urls": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "source_status": {
+      "enum": [
+        "live",
+        "partial-blocked",
+        "unverified",
+        "partial-dead",
+        "dead",
+        "no_urls",
+        "partial",
+        null
+      ]
+    },
+    "source_checked": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "date": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "date_raw": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "cluster_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "is_cluster_representative": {
+      "type": "boolean"
+    },
+    "exact_duplicate_of": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "in_core_catalog": {
+      "type": "boolean"
+    },
+    "correction_types": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "structural_cause_layers": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "summary": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  }
+}

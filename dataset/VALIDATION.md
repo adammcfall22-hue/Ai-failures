@@ -1,0 +1,56 @@
+# Dataset validation
+
+Checks: 52. Failed: 0.
+
+- PASS: failures.csv row count (1339)
+- PASS: failures ids unique
+- PASS: failures ids match catalog order
+- PASS: failures.jsonl matches csv ids
+- PASS: enum status
+- PASS: enum kind
+- PASS: enum is_ai
+- PASS: enum epistemic_class
+- PASS: enum source_status
+- PASS: status carried unchanged
+- PASS: kind carried unchanged
+- PASS: narratives round-trip every stored cell (mismatches=0; narrative rows=5123)
+- PASS: narratives csv and jsonl agree
+- PASS: narratives FK
+- PASS: sources FK
+- PASS: relations FK
+- PASS: related targets exist
+- PASS: ingest subset of failures
+- PASS: ingest rules
+- PASS: ingest csv/jsonl count (616)
+- PASS: dangling flags consistent (dangling=0)
+- PASS: every source URL is in the link check (missing=0)
+- PASS: internal URLs are not external evidence
+- PASS: csv parse failures.csv (1339)
+- PASS: csv parse narratives.csv (5123)
+- PASS: csv parse sources.csv (1510)
+- PASS: csv parse relations.csv (2142)
+- PASS: csv parse ingest_default.csv (616)
+- PASS: jsonl parse failures.jsonl (1339)
+- PASS: jsonl parse narratives.jsonl (5123)
+- PASS: jsonl parse sources.jsonl (1510)
+- PASS: jsonl parse relations.jsonl (2142)
+- PASS: jsonl parse ingest_default.jsonl (616)
+- PASS: pandas parse failures.csv (1339)
+- PASS: pandas parse narratives.csv (5123)
+- PASS: pandas parse sources.csv (1510)
+- PASS: pandas parse relations.csv (2142)
+- PASS: pandas parse ingest_default.csv (616)
+- PASS: parquet parse failures.parquet (1339)
+- PASS: format schema.json (UTF-8 no BOM, LF)
+- PASS: format narratives.jsonl (UTF-8 no BOM, LF)
+- PASS: format relations.jsonl (UTF-8 no BOM, LF)
+- PASS: format DATACARD.md (UTF-8 no BOM, LF)
+- PASS: format failures.jsonl (UTF-8 no BOM, LF)
+- PASS: format ingest_default.jsonl (UTF-8 no BOM, LF)
+- PASS: format relations.csv (UTF-8 no BOM, LF)
+- PASS: format sources.csv (UTF-8 no BOM, LF)
+- PASS: format narratives.csv (UTF-8 no BOM, LF)
+- PASS: format ingest_default.csv (UTF-8 no BOM, LF)
+- PASS: format sources.jsonl (UTF-8 no BOM, LF)
+- PASS: format failures.csv (UTF-8 no BOM, LF)
+- PASS: format VALIDATION.md (UTF-8 no BOM, LF)

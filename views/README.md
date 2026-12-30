@@ -144,3 +144,7 @@ rows, dom, ali = load()
 backed = [r for r in rows if evidence_class(r) == "external-url"]
 print(len(backed))   # 642
 ```
+
+## Ready-to-ingest dataset
+
+[dataset/DATACARD.md](../dataset/DATACARD.md) describes the derived dataset built by `python3 -B build_dataset.py`. It keeps all 1,339 rows in `dataset/failures.csv`, stores long text verbatim in `dataset/narratives.csv`, and offers `dataset/ingest_default.csv` (616 rows: `is_ai = yes`, `kind = failure`, cluster representatives only). Status is unchanged.

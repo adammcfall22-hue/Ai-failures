@@ -1,5 +1,9 @@
 # Failure catalog changelog
 
+## 2026-12-30: Add ready-to-ingest dataset
+- Added `build_dataset.py` and `dataset/`: compact `failures` records for all 1,339 rows, verbatim `narratives`, `sources`, `relations`, and `ingest_default` (616 rows). Near-duplicates are marked, not merged. `catalog.csv`, domain files, and the four-question assessment are unchanged.
+- Linked the dataset from `README.md` and `views/README.md`.
+
 ## 2026-12-30: Update DOMAIN_BOUNDARIES.md for the 27-column layout
 - Corrected `DOMAIN_BOUNDARIES.md` to describe the 27 catalog columns and to direct future update notes about the example to `provenance_notes`; removed the obsolete mismatch note from `SCHEMA.md`. No domain definitions, boundaries, or assignments changed.
 
