@@ -1,6 +1,6 @@
 # Executive Summary: Top Evidence-Backed AI and Agent Risks
 
-*Updated 2026-12-30. Built from `catalog.csv` (1,339 rows, 25 columns), `domain_index.csv`, `aliases.csv`, `duplicate_clusters.csv`, `README.md` and `research/`. Every count below is computed directly from those files; external URL counts strictly exclude self-referential links to `adammcfall22-hue/Ai-failures`.*
+*Updated 2026-12-30. Built from `catalog.csv` (1,339 rows, 27 columns), `domain_index.csv`, `aliases.csv`, `duplicate_clusters.csv`, `README.md` and `research/`. Every count below is computed directly from those files; external URL counts strictly exclude self-referential links to `adammcfall22-hue/Ai-failures`.*
 
 **Read this first.** This catalog is part taxonomy of ways AI systems *could* fail and part record of failures that *have* been documented: **509 of 1,339 rows (38.0%) are `unreviewed`** (all but 10 of them have an empty `source` column so author-list provenance is never mistaken for outside evidence; the 10 exceptions, `3052`-`3061` added on 2026-12-29, cite papers but still await review), while **719 rows (53.7%)** are `proposed`, `range-judged`, or `judged`, and **111 rows (8.3%)** are `not-applicable` requirements and structural entries. Across the whole catalog, **642 rows (47.9%)** cite an external non-repo URL in `source`, and **25 rows (1.9%)** are backed only by local repo probe runs. It is an overview, not standalone compliance evidence: before relying on any row, follow the checklist at the end.
 

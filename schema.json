@@ -349,6 +349,30 @@
       "caution": "no-analogy marks classical software, avionics, trading, or sensor-physics incidents included as structural analogies; mixed marks rows citing both AI/ML and non-AI analogy evidence."
     },
     {
+      "file": "catalog.csv",
+      "position": 26,
+      "column": "source_checked",
+      "meaning": "Date when external HTTP(S) URLs in source were last checked for reachability.",
+      "allowed_values": "YYYY-MM-DD, or blank if no external URL was checked.",
+      "filled_rows": 653,
+      "total_rows": 1339,
+      "filled_share": 0.4877,
+      "observed_values": "2026-12-30 (653)",
+      "caution": "Checks HTTP reachability (HEAD + streamed GET bot-challenge check); does not prove page content still supports the claim."
+    },
+    {
+      "file": "catalog.csv",
+      "position": 27,
+      "column": "source_status",
+      "meaning": "Row-level reachability summary across external HTTP(S) URLs in source.",
+      "allowed_values": "live | partial-blocked | unverified | partial-dead | dead | no_urls | blank",
+      "filled_rows": 671,
+      "total_rows": 1339,
+      "filled_share": 0.5011,
+      "observed_values": "live (578); partial-blocked (47); no_urls (29); unverified (14); dead (2); partial-dead (1)",
+      "caution": "Computed over external URLs only (internal repo URLs excluded). Blank when source is empty; no_urls when source has text/repo links but no external HTTP(S) URL. blocked URLs (e.g. Cloudflare/Reddit bot challenges) are unverified, not dead."
+    },
+    {
       "file": "domain_index.csv",
       "position": 1,
       "column": "id",

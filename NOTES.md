@@ -1,7 +1,7 @@
 # Conventions for future catalog update runs (derived 2026-12-04)
 
 ## File format
-- CSV, UTF-8 no BOM, CRLF, header `id,section,title,generator,locus,tag,status,description,testable,target,probe,result,date,example,epistemic,acceptance_test,related,source,kind,structural_cause,correction_type,correction_mechanism,structure_basis,provenance_notes,is_ai`; 25 columns every row.
+- CSV, UTF-8 no BOM, CRLF, header `id,section,title,generator,locus,tag,status,description,testable,target,probe,result,date,example,epistemic,acceptance_test,related,source,kind,structural_cause,correction_type,correction_mechanism,structure_basis,provenance_notes,is_ai,source_checked,source_status`; 27 columns every row.
 - Read/write with Python `csv` (DictReader/DictWriter, `lineterminator='\r\n'`). Round-tripping the original is byte-identical; do that check first.
 - `build.py` + `new_rows.py` in this folder show the working pattern: new rows are data, amendments are appended text, validations run before writing.
 

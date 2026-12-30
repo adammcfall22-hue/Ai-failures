@@ -11,7 +11,7 @@ from catalog_reader_lib import (HERE, load, write_csv, evidence_class, external_
 OUT = os.path.join(HERE, 'views')
 
 FIELDS = ['id', 'domain_numeral', 'domain_name', 'title', 'status', 'kind', 'kind_category',
-          'is_ai', 'evidence_class', 'external_url_count', 'epistemic', 'source']
+          'is_ai', 'evidence_class', 'external_url_count', 'source_checked', 'source_status', 'epistemic', 'source']
 
 REQ = {'countermeasure', 'procedure-step', 'principle'}
 DEFN = {'chain-step', 'open-question', 'absence-consequence'}
@@ -57,6 +57,8 @@ def view_row(r, dom):
         'is_ai': r.get('is_ai', 'yes'),
         'evidence_class': evidence_class(r),
         'external_url_count': len(external_urls(r['source'])),
+        'source_checked': r.get('source_checked', ''),
+        'source_status': r.get('source_status', ''),
         'epistemic': r['epistemic'],
         'source': r['source'],
     }

@@ -35,6 +35,8 @@ CATALOG = [
  ('structure_basis', 'Where the structural analysis came from.', 'Free text.', ''),
  ('provenance_notes', 'Dated UPDATE YYYY-MM-DD: narratives split verbatim out of example.', 'Free text; blank if no dated update note was appended to example.', 'Appended update log for provenance. Reconstructs the pre-split example column losslessly with example + space + provenance_notes.'),
  ('is_ai', 'Whether the row describes an AI/ML failure or a non-AI structural analogy.', 'yes | no-analogy | mixed', 'no-analogy marks classical software, avionics, trading, or sensor-physics incidents included as structural analogies; mixed marks rows citing both AI/ML and non-AI analogy evidence.'),
+ ('source_checked', 'Date when external HTTP(S) URLs in source were last checked for reachability.', 'YYYY-MM-DD, or blank if no external URL was checked.', 'Checks HTTP reachability (HEAD + streamed GET bot-challenge check); does not prove page content still supports the claim.'),
+ ('source_status', 'Row-level reachability summary across external HTTP(S) URLs in source.', 'live | partial-blocked | unverified | partial-dead | dead | no_urls | blank', 'Computed over external URLs only (internal repo URLs excluded). Blank when source is empty; no_urls when source has text/repo links but no external HTTP(S) URL. blocked URLs (e.g. Cloudflare/Reddit bot challenges) are unverified, not dead.'),
 ]
 
 DOMAIN_INDEX = [
