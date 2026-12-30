@@ -1,5 +1,9 @@
 # Failure catalog changelog
 
+## 2026-12-30: Add domain information to the core catalog
+- Added `domain`, `domains`, and `cluster_domain_differences` to `views/core_catalog.csv` via `build_views.py`, reading `domain_index.csv` and the coding-agent cross-listing read-only. Existing `domain_numeral` and `domain_name` columns and the id ordering are unchanged. All 212 core rows have a domain.
+- `catalog.csv`, domain index files, and the four-question assessment are unchanged. Updated `views/README.md`.
+
 ## 2026-12-30: Add source_checked and source_status from link check
 - Appended `source_checked` (YYYY-MM-DD) and `source_status` to `catalog.csv` (25 -> 27 columns; UTF-8 without BOM, CRLF; `source`, `status`, and `result` untouched) from the 2026-12-30 HTTP reachability check (888 unique URLs checked via HEAD + streamed GET bot-challenge verification across all 653 rows with HTTP(S) URLs, including all 642 rows with external URLs).
 - Row-level `source_status` breakdown (external URLs only; empty `source` rows left blank):
