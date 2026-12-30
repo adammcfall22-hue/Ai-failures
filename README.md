@@ -6,7 +6,7 @@ A catalog of AI, LLM and agent failure modes, organized by Adam McFall's Master 
 
 **New here? Start with the beginner's guide:** [BEGINNERS_GUIDE.md](BEGINNERS_GUIDE.md) explains in plain English what the catalog is, which file to open first, how to read a row (`status`, `kind`, `epistemic`, `source`, `related`, `result`), and how to filter it in a spreadsheet or with Python.
 
-**Domain definitions and crosswalk:** [DOMAIN_BOUNDARIES.md](DOMAIN_BOUNDARIES.md) gives the definitions of the original 23 `catalog.csv` columns (see [SCHEMA.md](SCHEMA.md) for all 27) and `status` values, the `source`/`epistemic` anti-circularity rule, tie-breaker rules for picking one domain, inclusion and exclusion boundaries for all 28 domains (I-XXVIII, with XXVI and XXVII kept separate), and a crosswalk to OWASP, MITRE ATLAS, NIST AI RMF, AIID and the AI Failure Index.
+**Domain definitions and crosswalk:** [DOMAIN_BOUNDARIES.md](DOMAIN_BOUNDARIES.md) gives the definitions of all 27 `catalog.csv` columns (also in [SCHEMA.md](SCHEMA.md)) and `status` values, the `source`/`epistemic` anti-circularity rule, tie-breaker rules for picking one domain, inclusion and exclusion boundaries for all 28 domains (I-XXVIII, with XXVI and XXVII kept separate), and a crosswalk to OWASP, MITRE ATLAS, NIST AI RMF, AIID and the AI Failure Index.
 
 **Start here:** about half the rows (47.9%) now cite outside evidence and 38.0% are still `unreviewed` hypotheses, but no row is a verified incident by itself. To get oriented quickly:
 - [views/core_catalog.csv](views/core_catalog.csv): a shorter list of **212** distinct AI failure modes with strong evidence, each with its domain. See [how the core catalog is built](views/README.md#core-catalog-core_catalogcsv-212-rows).
