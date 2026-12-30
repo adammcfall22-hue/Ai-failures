@@ -54,6 +54,15 @@ Every row falls into exactly one class, computed from `source` (and, when `sourc
 
 642 + 25 + 4 + 58 + 499 + 111 = 1,339.
 
+
+## Core catalog (`core_catalog.csv`, 212 rows)
+
+A concise subset of distinct, highest-confidence AI failure modes generated reproducibly by `python3 build_views.py`:
+
+1. **Scope:** `kind = failure` and `is_ai = yes`.
+2. **Evidence bar:** `status` is `judged` or `range-judged` (50 rows), **or** `status = proposed` with at least one external (non-repo) URL, not flagged as weak/anecdotal/section-level/analogous-only (`WEAK`, `section-level evidence`, `ANALOGOUS-ONLY`, `anecdotal or single-report`), and either `epistemic` cites `real-world` / `company-disclosed` OR the row cites at least two external URLs with `paper-reported` / `benchmark-measured`.
+3. **Deduplication:** Near-duplicates in `duplicate_clusters.csv` are collapsed to one representative per cluster (ranked by status strength, external URL count, canonical ID, then lowest ID). From 228 qualifying candidates, 16 duplicate clusters are collapsed (16 sibling rows merged) into **212 rows**. Extra columns `cluster_id` and `cluster_members` record the cluster and any collapsed sibling IDs.
+
 ## Columns in each view
 
 `id, domain_numeral, domain_name, title, status, kind, kind_category, is_ai, evidence_class, external_url_count, epistemic, source`

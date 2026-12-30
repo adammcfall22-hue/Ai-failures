@@ -62,6 +62,79 @@ def view_row(r, dom):
     }
 
 
+
+import csv as _csv, re as _re
+
+STRONG_EP_RE = _re.compile(r'\b(real-world|paper-reported|benchmark-measured|company-disclosed)\b', _re.I)
+RW_OR_CD_RE = _re.compile(r'\b(real-world|company-disclosed)\b', _re.I)
+WEAK_EP_RE = _re.compile(r'\bWEAK\b|section-level evidence|ANALOGOUS-ONLY|anecdotal or single-report', _re.I)
+STATUS_RANK = {'judged': 3, 'range-judged': 2, 'proposed': 1, 'unreviewed': 0, 'not-applicable': 0}
+
+CORE_FIELDS = FIELDS + ['cluster_id', 'cluster_members']
+
+
+def build_core_catalog(rows, dom):
+    """Build views/core_catalog.csv: highest-confidence, distinct AI failure modes."""
+    dup_path = os.path.join(HERE, 'duplicate_clusters.csv')
+    cluster_by_id = {}
+    canonical_by_cid = {}
+    with open(dup_path, 'r', encoding='utf-8', newline='') as f:
+        for c in _csv.DictReader(f):
+            cid = c['cluster_id'].strip()
+            members = [m.strip() for m in c['member_ids'].split(';') if m.strip()]
+            canonical_by_cid[cid] = c['canonical_id'].strip()
+            for m in members:
+                cluster_by_id[m] = (cid, members)
+
+    candidates = []
+    for r in rows:
+        if r['kind'] != 'failure' or r.get('is_ai', 'yes') != 'yes':
+            continue
+        st = r['status']
+        ext_n = len(external_urls(r['source']))
+        ep = r['epistemic']
+        if st in ('judged', 'range-judged'):
+            candidates.append(r)
+        elif st == 'proposed' and ext_n >= 1 and not WEAK_EP_RE.search(ep):
+            if RW_OR_CD_RE.search(ep) or (ext_n >= 2 and STRONG_EP_RE.search(ep)):
+                candidates.append(r)
+
+    # Group candidates by cluster_id (or singleton)
+    grouped = {}
+    for r in candidates:
+        info = cluster_by_id.get(r['id'])
+        key = info[0] if info else f'SINGLE_{r["id"]}'
+        grouped.setdefault(key, []).append(r)
+
+    selected = []
+    collapsed_clusters = 0
+    collapsed_rows = 0
+    for key, group in grouped.items():
+        if len(group) > 1:
+            collapsed_clusters += 1
+            collapsed_rows += len(group) - 1
+        cid = '' if key.startswith('SINGLE_') else key
+        canon = canonical_by_cid.get(cid, '')
+        # Rank representative: strongest status, most external URLs, canonical_id tie-break, lowest id
+        group.sort(key=lambda r: (
+            -STATUS_RANK.get(r['status'], 0),
+            -len(external_urls(r['source'])),
+            0 if r['id'] == canon else 1,
+            int(r['id']),
+        ))
+        rep = group[0]
+        others = [r['id'] for r in group[1:]]
+        vr = view_row(rep, dom)
+        vr['cluster_id'] = cid
+        vr['cluster_members'] = ';'.join(others)
+        selected.append(vr)
+
+    selected.sort(key=lambda x: int(x['id']))
+    write_csv(os.path.join(OUT, 'core_catalog.csv'), CORE_FIELDS, selected)
+    print(f'core_catalog.csv: {len(selected)} rows (from {len(candidates)} candidates; {collapsed_clusters} duplicate clusters collapsed, {collapsed_rows} rows merged)')
+    return len(selected)
+
+
 def main():
     rows, dom, ali = load()
     os.makedirs(OUT, exist_ok=True)
@@ -78,6 +151,9 @@ def main():
     index.append({'view': 'all_rows_evidence_class.csv', 'rows': len(allev),
                   'definition': 'All rows, with evidence_class filled in; filter this file on evidence_class, kind or status'})
     print(f'all_rows_evidence_class.csv: {len(allev)} rows')
+    core_n = build_core_catalog(rows, dom)
+    index.append({'view': 'core_catalog.csv', 'rows': core_n,
+                  'definition': 'Core catalog: highest-confidence distinct AI failures (kind=failure, is_ai=yes, judged/range-judged OR proposed with external URL + non-weak real-world/company-disclosed or >=2 external URLs + paper/benchmark; near-duplicates collapsed via duplicate_clusters.csv)'})
     write_csv(os.path.join(OUT, 'views_index.csv'), ['view', 'rows', 'definition'], index)
 
     # Checks: the evidence classes partition the catalog, and no view treats a repo link as external.
