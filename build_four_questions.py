@@ -200,9 +200,19 @@ def clean_basis(text: str, max_len: int = 240) -> str:
     return s
 
 
+def combined_example(r: dict) -> str:
+    """Reconstruct pre-split example text from example + provenance_notes so cache keys stay stable."""
+    ex = r.get('example', '')
+    pn = r.get('provenance_notes', '')
+    if ex and pn:
+        return f'{ex} {pn}'
+    return ex or pn
+
+
 def was_clipped_before(r: dict) -> bool:
     for k, limit in PREV_LIMITS_6440D55:
-        if len(normalize_ws(r.get(k, ''))) > limit:
+        raw_val = combined_example(r) if k == 'example' else r.get(k, '')
+        if len(normalize_ws(raw_val)) > limit:
             return True
     return False
 
@@ -213,7 +223,7 @@ def deterministic_answers(r: dict) -> dict:
     ev = evidence_class(r)
     status = r['status'].strip()
     ep = r['epistemic'].strip()
-    ex = r['example'].strip()
+    ex = combined_example(r).strip()
     desc = r['description'].strip()
     sc = r['structural_cause'].strip()
     probe = r['probe'].strip()
@@ -335,7 +345,8 @@ def full_row_for_llm(r: dict, ask: list[str]) -> dict:
         'evidence_class': evidence_class(r),
     }
     for k in INPUT_FIELDS:
-        val = normalize_ws(r.get(k, ''))
+        raw_val = combined_example(r) if k == 'example' else r.get(k, '')
+        val = normalize_ws(raw_val)
         if val:
             obj[k] = val
     return obj

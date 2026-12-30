@@ -56,7 +56,7 @@ Every row falls into exactly one class, computed from `source` (and, when `sourc
 
 ## Columns in each view
 
-`id, domain_numeral, domain_name, title, status, kind, kind_category, evidence_class, external_url_count, epistemic, source`
+`id, domain_numeral, domain_name, title, status, kind, kind_category, is_ai, evidence_class, external_url_count, epistemic, source`
 
 Domain comes from `domain_index.csv`. `kind_category` groups `kind` as in the README: evidenced failure mode / example, hypothesis, requirement, definition / structural. `external_url_count` counts external URLs only.
 

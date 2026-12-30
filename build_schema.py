@@ -23,7 +23,7 @@ CATALOG = [
  ('probe', 'A probe identifier (Oto probes such as 0.14:P1403) or probe prompt text (newer rows).', 'Free text.', 'A probe is a suggested test, not a result.'),
  ('result', "Reserved for Adam McFall's own Oto experiment runs.", 'Strings such as CONTROL:BROKEN; OTO:HELD ... ; blank elsewhere.', "The author's toy-model experiment output. Not a research finding about real models, and never used for status or evidence notes."),
  ('date', 'Date attached to the row or its evidence.', 'Usually YYYY-MM-DD; sometimes free text.', ''),
- ('example', 'The cited incident, study or observation, in prose.', 'Free text. Dated UPDATE YYYY-MM-DD: notes are appended, never overwritten.', 'May describe a non-AI analogy or a single interaction; read epistemic for caveats.'),
+ ('example', 'The cited incident, study or observation, in prose.', 'Free text. Original example prose; dated UPDATE YYYY-MM-DD: notes moved to provenance_notes.', 'May describe a non-AI analogy or a single interaction; check is_ai and epistemic for caveats.'),
  ('epistemic', 'Evidence class, caveats, and original-list provenance.', 'Free text. Classes include real-world, paper-reported / research evidence, benchmark-measured, company-disclosed, observed-in-record, derived-from-design. WEAK: marks thin evidence.', "May hold provenance notes such as 'Provenance: Consolidated AI Failure Catalog (original list), item N'. That is where the row came from, not evidence."),
  ('acceptance_test', 'The condition a passing run must meet. Originally an Oto experiment field; also filled on newer rows (1501-1523, 3016-3028).', 'Free text.', 'A pass condition, not a recorded pass.'),
  ('related', 'Sibling or overlapping row ids.', 'Ids separated by ; (no spaces).', 'Links are symmetric and deduplicated; a row never lists itself. Related does not mean duplicate.'),
@@ -33,6 +33,8 @@ CATALOG = [
  ('correction_type', 'The kind of fix, e.g. enforcement-placement, training-coverage, privilege-scoping.', 'One or more labels separated by ; .', ''),
  ('correction_mechanism', 'The concrete fix.', 'Free text.', 'A proposed fix, not a tested one, unless the row says otherwise.'),
  ('structure_basis', 'Where the structural analysis came from.', 'Free text.', ''),
+ ('provenance_notes', 'Dated UPDATE YYYY-MM-DD: narratives split verbatim out of example.', 'Free text; blank if no dated update note was appended to example.', 'Appended update log for provenance. Reconstructs the pre-split example column losslessly with example + space + provenance_notes.'),
+ ('is_ai', 'Whether the row describes an AI/ML failure or a non-AI structural analogy.', 'yes | no-analogy | mixed', 'no-analogy marks classical software, avionics, trading, or sensor-physics incidents included as structural analogies; mixed marks rows citing both AI/ML and non-AI analogy evidence.'),
 ]
 
 DOMAIN_INDEX = [

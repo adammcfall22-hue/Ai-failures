@@ -1,3 +1,10 @@
+## 2026-12-30: Split update notes into provenance_notes; add is_ai flag
+- Appended two columns to `catalog.csv` (23 -> 25 columns; UTF-8 without BOM, CRLF; existing column positions 1-23 unchanged; `status`, `source`, and `result` untouched):
+  - `provenance_notes`: moved dated `UPDATE YYYY-MM-DD:` narratives verbatim out of `example` on 355 rows (132 with original example prose retained; 223 where `example` consisted solely of update notes and is now blank). Verified 100% lossless reconstruction (`example` + space + `provenance_notes` equals original `example` on all 355 rows). Update notes in `epistemic` (588 rows), `source` (76 rows), and `description` (2 rows) were left in place.
+  - `is_ai`: hand-checked classification across all 1,339 rows: 1,310 `yes`, 25 `no-analogy` (classical flight/guidance software, classical robotics-mechanics/sensor-physics, algorithmic trading, power-grid state estimation, ground software, warehouse automation), and 4 `mixed` (`0761`, `0789`, `1244`, `1342`).
+- Updated `build_schema.py`, `build_views.py` (added `is_ai` column to views and generated `views/ai_only.csv`, 1,310 rows), and `build_four_questions.py` (reconstructs combined `example` + `provenance_notes` for hashing and deterministic checks; verified zero four-question code changes and zero uncached rows).
+- Rebuilt `schema.json`, `schema.csv`, `views/`, `CATALOG_REPORT.md`, `catalog_report.json`, `domain_index.csv`, `taxonomy_tree.md`, and `assessment/`; updated `SCHEMA.md`, `HOW_TO_READ_A_ROW.md`, `README.md`, `EXECUTIVE_SUMMARY.md`, `CASUAL_REFERENCE_GUIDE.md`, `NOTES.md`, and `views/README.md`.
+
 # Failure catalog changelog
 
 ## 2026-12-29: Update docs and research write-ups for Dec 29 additions

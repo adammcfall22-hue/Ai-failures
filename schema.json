@@ -209,12 +209,12 @@
       "position": 14,
       "column": "example",
       "meaning": "The cited incident, study or observation, in prose.",
-      "allowed_values": "Free text. Dated UPDATE YYYY-MM-DD: notes are appended, never overwritten.",
-      "filled_rows": 714,
+      "allowed_values": "Free text. Original example prose; dated UPDATE YYYY-MM-DD: notes moved to provenance_notes.",
+      "filled_rows": 491,
       "total_rows": 1339,
-      "filled_share": 0.5332,
+      "filled_share": 0.3667,
       "observed_values": "",
-      "caution": "May describe a non-AI analogy or a single interaction; read epistemic for caveats."
+      "caution": "May describe a non-AI analogy or a single interaction; check is_ai and epistemic for caveats."
     },
     {
       "file": "catalog.csv",
@@ -323,6 +323,30 @@
       "filled_share": 0.5915,
       "observed_values": "",
       "caution": ""
+    },
+    {
+      "file": "catalog.csv",
+      "position": 24,
+      "column": "provenance_notes",
+      "meaning": "Dated UPDATE YYYY-MM-DD: narratives split verbatim out of example.",
+      "allowed_values": "Free text; blank if no dated update note was appended to example.",
+      "filled_rows": 355,
+      "total_rows": 1339,
+      "filled_share": 0.2651,
+      "observed_values": "",
+      "caution": "Appended update log for provenance. Reconstructs the pre-split example column losslessly with example + space + provenance_notes."
+    },
+    {
+      "file": "catalog.csv",
+      "position": 25,
+      "column": "is_ai",
+      "meaning": "Whether the row describes an AI/ML failure or a non-AI structural analogy.",
+      "allowed_values": "yes | no-analogy | mixed",
+      "filled_rows": 1339,
+      "total_rows": 1339,
+      "filled_share": 1.0,
+      "observed_values": "yes (1310); no-analogy (25); mixed (4)",
+      "caution": "no-analogy marks classical software, avionics, trading, or sensor-physics incidents included as structural analogies; mixed marks rows citing both AI/ML and non-AI analogy evidence."
     },
     {
       "file": "domain_index.csv",
