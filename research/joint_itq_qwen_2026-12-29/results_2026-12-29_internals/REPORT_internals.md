@@ -1,5 +1,8 @@
 # Joint-ITQ internals on Qwen — 2026-12-29
 
+> **UPDATE 2026-12-29 (publication note):** Statements below that this work was private, or that nothing was committed, pushed or published, were true when written. On 2026-12-29 Adam McFall asked for these scripts and reports to be pushed, and they were published in this public repository in commit 8970278. The original text is left unchanged.
+
+
 Private. Nothing was committed, pushed or published. qwen_distinction.py, kivy_app_fixed.py and exp1_repetition.py were not changed (SHA-256 verified). Earlier results were not overwritten.
 
 ## What was run

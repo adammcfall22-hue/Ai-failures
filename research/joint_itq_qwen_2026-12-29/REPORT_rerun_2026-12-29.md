@@ -1,5 +1,8 @@
 # Joint-ITQ on Qwen: rerun with fixed scripts, teaching-memory probes and statistics
 
+> **UPDATE 2026-12-29 (publication note):** Statements below that this work was private, or that nothing was committed, pushed or published, were true when written. On 2026-12-29 Adam McFall asked for these scripts and reports to be pushed, and they were published in this public repository in commit 8970278. The original text is left unchanged.
+
+
 2026-12-29, written about 12:00 PST. **Private.** This report uses Adam McFall's private code. Do not publish it or `original_kivy_app.py`. Nothing was committed or pushed. The catalog was not touched.
 
 Adam asked at 09:58 PST: "Now, do the probes and measure the stats." The rerun used the debugged scripts (see `CHANGES.md`) and the same models, `qwen2.5:3b` and `qwen2.5:7b`, through local Ollama. The runs started at 10:00 PST. All outputs are in `results_2026-12-29_rerun/`. The teaching-memory probes ran from 11:48 to 11:55 PST.

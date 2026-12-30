@@ -1,5 +1,8 @@
 # Testing Joint-ITQ Distinction Mechanisms on Local Qwen
 
+> **UPDATE 2026-12-29 (publication note):** Statements below that this work was private, or that nothing was committed, pushed or published, were true when written. On 2026-12-29 Adam McFall asked for these scripts and reports to be pushed, and they were published in this public repository in commit 8970278. The original text is left unchanged.
+
+
 2026-12-29. **Private report**: derived in part from Adam McFall's private Kivy app. Do not publish `original_kivy_app.py`. This report analyzes only previously collected data; no new model calls were made. The catalog was read only.
 
 Models: `qwen2.5:3b` and `qwen2.5:7b`, run locally with Ollama on CPU. All p-values below are exact two-sided sign tests or exact McNemar tests.

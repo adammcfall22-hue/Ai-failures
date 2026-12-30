@@ -1,5 +1,8 @@
 # Samsung LittleBit on Qwen2.5 — CPU prototype, 2026-12-29
 
+> **UPDATE 2026-12-29 (publication note):** Statements below that this work was private, or that nothing was committed, pushed or published, were true when written. On 2026-12-29 Adam McFall asked for these scripts and reports to be pushed, and they were published in this public repository in commit 8970278. The original text is left unchanged.
+
+
 ## Summary
 
 Samsung's LittleBit substantially reduces storage, but none of the LittleBit models produced here is usable yet. Every initialization-only configuration failed on Qwen2.5-0.5B-Instruct and Qwen2.5-1.5B-Instruct. A 28-minute CPU distillation run on 0.5B reduced perplexity dramatically, from 859,273 to 486.6, but the original model has perplexity 18.67, and the retrained model's greedy generations are still meaningless numeric strings.

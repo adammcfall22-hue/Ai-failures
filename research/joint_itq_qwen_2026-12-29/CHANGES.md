@@ -1,5 +1,8 @@
 # CHANGES: teaching_memory integration and script debugging (2026-12-29)
 
+> **UPDATE 2026-12-29 (publication note):** Statements below that this work was private, or that nothing was committed, pushed or published, were true when written. On 2026-12-29 Adam McFall asked for these scripts and reports to be pushed, and they were published in this public repository in commit 8970278. The original text is left unchanged.
+
+
 Private working notes. Nothing here was committed or pushed, and `/workspace/gh-push` was not touched.
 Adam's originals are unmodified (md5 checked at the end): `original_kivy_app.py` 11aa278f..., `teaching_memory_original.py` e8d0daf3....
 Copies of the pre-edit experiment scripts and wrapper are in `originals_backup/`.
