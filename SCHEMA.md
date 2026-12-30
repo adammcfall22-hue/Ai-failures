@@ -147,8 +147,6 @@ The views add an `evidence_class` computed from `source` and, when `source` is e
 - `coding_agent_cross_index.csv`: Domain XXVIII cross-listing. Columns: `id, cross_domain, subcategory, membership, current_domain, title`.
 - `views/`: 13 saved views, listed with row counts in [views/views_index.csv](views/views_index.csv). Includes [views/core_catalog.csv](views/core_catalog.csv) (212 rows) and [views/ai_only.csv](views/ai_only.csv) (1,310 rows); the core catalog adds cluster and combined domain columns. See [views/README.md](views/README.md).
 
-UPDATE 2026-12-30: [DOMAIN_BOUNDARIES.md](DOMAIN_BOUNDARIES.md) still describes the original 23 columns and says to append new dated notes to `example` or `epistemic`. The current catalog has 27 columns, listed above. Append new dated notes about the example to `provenance_notes`; `epistemic` can still receive dated notes.
-
 ## Differences from existing docs
 
 The count discrepancies below were originally noted without changing the other documents. UPDATE 2026-12-29: all of them are now resolved; live counts are in [DOMAIN_BOUNDARIES.md](DOMAIN_BOUNDARIES.md) and [BEGINNERS_GUIDE.md](BEGINNERS_GUIDE.md).

@@ -1,5 +1,8 @@
 # Failure catalog changelog
 
+## 2026-12-30: Update DOMAIN_BOUNDARIES.md for the 27-column layout
+- Corrected `DOMAIN_BOUNDARIES.md` to describe the 27 catalog columns and to direct future update notes about the example to `provenance_notes`; removed the obsolete mismatch note from `SCHEMA.md`. No domain definitions, boundaries, or assignments changed.
+
 ## 2026-12-30: Refresh documentation for the new columns and views
 - Updated `README.md`, `EXECUTIVE_SUMMARY.md`, `SCHEMA.md`, `HOW_TO_READ_A_ROW.md`, `BEGINNERS_GUIDE.md`, `CASUAL_REFERENCE_GUIDE.md`, `NOTES.md`, `views/README.md`, and the generated catalog report through `build_summary.py` (also `catalog_report.json`). Clarified the `source_checked` definition in `build_schema.py`.
 - Added README pointers to the core catalog and AI-only views, documented the 888-URL link check and its 3 dead links, and added core catalog counts by domain.

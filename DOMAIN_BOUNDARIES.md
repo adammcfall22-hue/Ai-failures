@@ -1,6 +1,6 @@
 # Domain Boundaries, Field Definitions & External Taxonomy Crosswalk
 
-*Added 2026-12-21, when the catalog had 1,252 rows (the update that added rows `3025`–`3027`). Live counts refreshed 2026-12-29 from `catalog.csv` (1,339 rows, 23 columns), `domain_index.csv` (1,339 rows), `aliases.csv` (1,339 rows) and `duplicate_clusters.csv` (61 clusters). Every example ID below is a real row in `catalog.csv`. If the data changes, recompute the counts before citing them.*
+*Added 2026-12-21, when the catalog had 1,252 rows (the update that added rows `3025`–`3027`). Live counts refreshed 2026-12-29 from `catalog.csv` (1,339 rows, 23 columns), `domain_index.csv` (1,339 rows), `aliases.csv` (1,339 rows) and `duplicate_clusters.csv` (61 clusters). Since 2026-12-30, `catalog.csv` has 27 columns, with `provenance_notes`, `is_ai`, `source_checked`, and `source_status` appended. Every example ID below is a real row in `catalog.csv`. If the data changes, recompute the counts before citing them.*
 
 **Contents**
 1. [Purpose and taxonomy philosophy](#1-purpose-and-taxonomy-philosophy)
@@ -46,7 +46,7 @@ These lists overlap, but none of them covers every mechanism in this catalog.
 
 ## 2. Schema and field definitions
 
-### 2.1 `catalog.csv`: all 23 columns
+### 2.1 `catalog.csv`: all 27 columns
 The file is UTF-8 with CRLF line endings. Columns are listed in file order.
 
 | # | Column | Definition and rules |
@@ -64,7 +64,7 @@ The file is UTF-8 with CRLF line endings. Columns are listed in file order.
 | 11 | `probe` | A probe identifier or probe prompt (Oto probes such as `0.14:P1403`, or the probe text for newer rows). |
 | 12 | `result` | **Reserved strictly for Adam McFall's Oto experiment runs** (for example `CONTROL:BROKEN; OTO:HELD ...`). Filled on 7 rows (`1403`, `1404`, `1406`, `1408`, `1412`, `1415`, `1420`). Never write research findings, source notes or status changes here. |
 | 13 | `date` | Date attached to the row or its evidence. |
-| 14 | `example` | The cited incident, study or observation, in prose. Dated `UPDATE YYYY-MM-DD:` notes are appended, never overwritten. |
+| 14 | `example` | The cited incident, study or observation, in prose. Dated `UPDATE YYYY-MM-DD:` notes are appended to `provenance_notes`, never overwritten. |
 | 15 | `epistemic` | Evidence class, caveats, and original-list provenance. See 2.3. |
 | 16 | `acceptance_test` | Oto experiment field: the condition a passing run must meet. |
 | 17 | `related` | Sibling or overlapping row IDs, separated by `;`. The intended convention is **symmetric** (if A lists B, B lists A) and **deduplicated**, and a row never lists itself. Use `related` to record overlap instead of duplicating a row or moving it to another domain. Symmetric as of the 2026-12-21 hygiene pass (see 2.5). |
@@ -74,6 +74,10 @@ The file is UTF-8 with CRLF line endings. Columns are listed in file order.
 | 21 | `correction_type` | The kind of fix (for example `enforcement-placement`, `training-coverage`, `privilege-scoping`). |
 | 22 | `correction_mechanism` | The concrete fix. |
 | 23 | `structure_basis` | Where the structural analysis came from (for example, imported from the author's original list, or derived by the assistant from the row text on a given date). |
+| 24 | `provenance_notes` | Append amendments about the example here as "UPDATE YYYY-MM-DD: ...", separated from any existing note by a space. Never overwrite existing notes. Dated notes that were already in `epistemic`, `source`, or `description` remain in those columns. |
+| 25 | `is_ai` | `yes`, `no-analogy`, or `mixed`. |
+| 26 | `source_checked` | Date when HTTP(S) URLs in `source` were last checked for reachability. |
+| 27 | `source_status` | Row-level reachability summary across external HTTP(S) URLs in `source`. |
 
 ### 2.2 `status`
 | Value | Rows | Share | Criteria |
@@ -563,7 +567,7 @@ This table maps each external framework to the catalog domains that cover the sa
 ## 6. Procedure for adding a net-new failure mode
 
 1. **Search first.** Search `catalog.csv` (titles and descriptions) and `aliases.csv` (`standard_aliases`) for the mechanism and its common names. Also check `duplicate_clusters.csv`.
-2. **If a row matches, enrich it instead of adding one.** Append the verified external URL to `source` and a dated `UPDATE YYYY-MM-DD:` note to `example` or `epistemic`. Add the external name to `standard_aliases`, and add symmetric `related` links where there is overlap. Leave `status` and `result` unchanged unless the author directs otherwise.
+2. **If a row matches, enrich it instead of adding one.** Append the verified external URL to `source` and a dated `UPDATE YYYY-MM-DD:` note to `provenance_notes` (for amendments about the example) or `epistemic`. Add the external name to `standard_aliases`, and add symmetric `related` links where there is overlap. Leave `status` and `result` unchanged unless the author directs otherwise.
 3. **If it is genuinely new, pick exactly one domain** using the tie-breaker rules in section 3 and the boundaries in section 4.
-4. **Append the row** at the next unused ascending ID, with `status = proposed`, a verified external URL in `source` (never the author's list, never counted from repo links), an evidence class in `epistemic`, and an **empty `result`**. Keep all 23 columns and CRLF line endings.
+4. **Append the row** at the next unused ascending ID, with `status = proposed`, a verified external URL in `source` (never the author's list, never counted from repo links), an evidence class in `epistemic`, and an **empty `result`**. Keep all 27 columns (including `provenance_notes`, `is_ai`, `source_checked`, and `source_status`) and CRLF line endings.
 5. **Update the sidecars.** Record the new ID's domain in `intended_domains.json`, rebuild `domain_index.csv` with `build_domain_index.py` and confirm 0 disagreements, and add the row to `aliases.csv`. Then log the change in `CHANGELOG.md`.
