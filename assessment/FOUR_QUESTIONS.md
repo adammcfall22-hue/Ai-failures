@@ -33,10 +33,10 @@ Q4 also records two structured columns in `four_questions.csv`: `q4_correction` 
 - **Hash-keyed cache:** Model outputs are cached by SHA-256 hash of `(v2-2026-12-29-unclipped-q4-rubric-q1-demoted, model, row_id, ask, full input fields)` so any changed row text or rubric forces a fresh judgment. The stale `6440d55` caches were moved aside.
 - **Q1 automatic-rule audit and demotion:** In `6440d55`, 486 rows received `Q1=Yes` automatically from having an external URL without a regex-matched caveat. A fixed-seed random audit of 40 of those rows (seed `20261229`) found only **24/40 (60.0%)** direct row-level demonstrations; the remaining 16/40 were section-level or class-level literature cross-references ("not a row-level test", "none verifies this row's exact description"), AIID GMF taxonomy cross-mappings, or secondary/caveated sources. The automatic external-URL rule was therefore demoted: all non-`unreviewed` rows with evidence are now judged on Q1 with full unclipped fields.
 - **Strict validator:** Unparseable or invalid model codes are retried and, if still invalid, logged as errors — **never** mapped to `IDK`. Any `IDK` in the table reflects an explicit model or human judgment. Validation errors in this build: **0**.
-- **Method breakdown across 1,228 rows:** 205 deterministic, 658 hybrid, 351 fully model-assisted, and 14 `human-adjudicated` (the 9 rows flagged by the `6440d55` review: `0151`, `0158`, `1519`, `0224`, `0229`, `1391`, `1159`, `0301`, `2241`).
+- **Method breakdown across 1,228 rows:** 205 deterministic, 658 hybrid, 351 fully model-assisted, and 14 `human-adjudicated` (the 9 rows flagged by the `6440d55` review: `0151`, `0158`, `1519`, `0224`, `0229`, `1391`, `1159`, `0301`, `2241`; plus the Q4 codes recorded later on 2026-12-29: `Partial` for `1191`, `3029`, `0921`, `0155` and `Unk` for `3040`).
 - **Row-record-based:** Judgments rest on the fields recorded in `catalog.csv` (plus `omni_protocol/real_model_test_2026-12-11/omni_ctx_real_model_test_2026-12-11.md` for the hand-adjudicated local-experiment rows). They measure what the catalog records, not external ground truth.
 
-## Overall summary (1,210 rows)
+## Overall summary (1,228 rows)
 
 | Question | Yes | Partial | No | TBD | ND | Unk | IDK |
 |---|---:|---:|---:|---:|---:|---:|---:|

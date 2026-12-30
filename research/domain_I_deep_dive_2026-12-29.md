@@ -105,3 +105,22 @@ Notes on individual rows:
 Adam approved moving 0013, 0015, 0020, 0021 and 0022 from Domain I to Domain XVI (Memory, RAG & Knowledge Graph Retrieval). They keep their IDs, sources and links; their section is now `XLVI: MEMORY, RAG & KNOWLEDGE GRAPH RETRIEVAL`, and each has a dated note in `example`. Per `DOMAIN_BOUNDARIES.md`, embedding or retrieval weaknesses in a RAG store belong to XVI.
 
 After this move, Domain I has **25 rows, 17 with external URLs** (8 `unreviewed`), and Domain XVI has **37 rows, 33 with external URLs** (3 `unreviewed`). The earlier report above records the state before the move, when Domain I had 30 rows and 22 with external URLs. Live counts in the reader documentation were refreshed at the same time.
+
+## UPDATE 2026-12-29: later Domain I rows (3051, 3052, 3054, 3055, 3056, 3061)
+
+Later the same day, six more rows were assigned to Domain I by later commits. This section is appended; the analysis above is unchanged and describes the state at the time it was written.
+
+| Row | Title | Status | Source | Research |
+|---|---|---|---|---|
+| `3051` | Sub-1-Bit Weight Factorization Collapse Without Full-Scale QAT | `unreviewed` | empty (own experiment) | [`littlebit_qwen_2026-12-29/REPORT.md`](littlebit_qwen_2026-12-29/REPORT.md) |
+| `3052` | Ultra-Low-Bit Post-Training Quantization Underfitting Collapse | `unreviewed` | arXiv 2402.04291; arXiv 2310.00034 | — |
+| `3054` | Posterior Collapse: Latent-Ignoring Underfit Decoder in Variational Autoencoders | `unreviewed` | arXiv 1511.06349 | — |
+| `3055` | Extreme-Sparsity Pruning Underfitting Collapse | `unreviewed` | arXiv 2306.11695; arXiv 2301.00774 | — |
+| `3056` | Tiny-Model Capacity Underfitting on Factual and Reasoning Prompts | `unreviewed` | arXiv 2305.07759 | — |
+| `3061` | XOR Representational Failure: Linear Model Cannot Represent a Non-Linearly-Separable Function | `unreviewed` | Deep Learning book Sec. 6.1; Rumelhart, Hinton & Williams 1986 | — |
+
+- `3051` came from the Dec 29 LittleBit/Qwen2.5 runs (commit `8216db9`). `3052`, `3054`, `3055` and `3056` are underfitting rows (commit `24f32ee`). `3061` is the XOR row (commit `c550af0`). All six are `unreviewed` `hypothesis` rows; no status was changed.
+- Five of the six (`3052`, `3054`, `3055`, `3056`, `3061`) cite papers in `source`. They are the first `unreviewed` rows with a non-empty `source`, so the verification line above ("Every `unreviewed` row still has an empty `source`") describes only the state at the time of this deep dive. `3051` records an own experiment in the repository; that is not outside evidence, and its `source` is empty.
+- These rows are linked into the underfitting cluster (`1136`, `3049`, `3051`, `0011`, `3052`-`3057`, `3061`). `3054` is also linked to `3060` (GAN mode collapse, Domain XVII). `3051` is linked to `2790` (Testing without repeated trials), which has a dated note on the randomized ITQ initialization seed variance.
+- The other later rows `3044`-`3061` are outside Domain I: XIII `3044`, `3045`; XVI `3046`; XVII `3049`, `3053`, `3057`, `3058`, `3059`, `3060`; XX `3047`, `3048`, `3050`.
+- Domain I now has **31 rows, 22 with external URLs** (14 `unreviewed`).

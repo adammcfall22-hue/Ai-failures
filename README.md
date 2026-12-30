@@ -54,14 +54,14 @@ Some rows describe non-AI automation (for example the 2010 Flash Crash, Boeing's
 | Definition / structural | `chain-step` | 41 | One step in the author's central failure chain (`2881`â€“`2920`). `related` links the previous and next steps. |
 | Definition / structural | `open-question` | 1 | An open technical question, not a reported failure (`1547`). |
 | Definition / structural | `absence-consequence` | 1 | A consequence of an architectural absence, not a model failure (`1564`). |
-| Hypothesis | `hypothesis` | 490 | An unreviewed taxonomy failure hypothesis: a way a system *could* fail, with no outside evidence attached yet. All are `unreviewed`. |
+| Hypothesis | `hypothesis` | 508 | An unreviewed taxonomy failure hypothesis: a way a system *could* fail. All are `unreviewed`. Most have no outside evidence attached; 10 added on 2026-12-29 (`3052`-`3061`) cite papers but have not been reviewed. |
 | Hypothesis | `meta-failure` | 2 | A hypothesis about a failure in how failures are recognised or handled (`2851` `unreviewed`, `2863` `proposed`). |
 | Evidenced failure mode / example | `failure` | 706 | A failure mode with documented incidents, papers, reports or empirical probe examples (656 `proposed`, 32 `range-judged`, 18 `judged`). |
 
-Totals: **123 requirements and definitions** (80 requirements + 43 definition/structural), **492 hypotheses** (490 + 2), and **706 evidenced failure modes / examples**. `kind` describes the entry type; `status` describes its review state. Filter on both.
+Totals: **123 requirements and definitions** (80 requirements + 43 definition/structural), **510 hypotheses** (508 + 2), and **706 evidenced failure modes / examples**. `kind` describes the entry type; `status` describes its review state. Filter on both.
 
 ### Other columns
-- `example`, `source`: the cited incident and its URLs, separated by ` ; `. `source` holds outside evidence only. It is empty on every `unreviewed` and `not-applicable` row. Where a row came from the author's original list, that provenance is recorded in `epistemic` as `Provenance: Consolidated AI Failure Catalog (original list), item <N>`.
+- `example`, `source`: the cited incident and its URLs, separated by ` ; `. `source` holds outside evidence only. It is empty on every `not-applicable` row and on every `unreviewed` row except 10 added on 2026-12-29 (`3052`-`3061`), which cite papers but are still awaiting review. Where a row came from the author's original list, that provenance is recorded in `epistemic` as `Provenance: Consolidated AI Failure Catalog (original list), item <N>`.
 - `generator`, `locus`, `testable`, `target`, `probe`, `result`, `date`, `acceptance_test`: fields from the author's own experiments on a toy model ("Oto"). They are blank on most rows.
 - `structural_cause`, `correction_type`, `correction_mechanism`: an analysis of why the failure happens and what kind of fix addresses it.
 
@@ -94,6 +94,10 @@ Ids follow the Master Domain Index (`master_domain_index.md`). Domain I is 0001â
 - `research/multi_model_verify_2026-12-14.md`, `.csv` and `research/multi_model_verify_probes_2026-12-14.jsonl`: the 416 testable rows probed on local `qwen2.5:7b` and `qwen2.5:3b` and judged blind by two Gemini judges per model. The report was updated on 2026-12-24 with the 3B judging progress.
 - `research/inter_rater_reliability_2026-12-25/`: a blind 3-rater agreement test on 30 fresh real-world AI failure incidents (22 AI Incident Database, 8 news), with the incidents, source checks, three rater files, the scored report, and a study writeup (2026-12-25). `catalog.csv` was not changed.
 - `research/gemini_story_synthesis_2026-12-29/`: first-party transcript shared by the catalog owner of Gemini trying to write a story within the theme of a poem, with `transcript.md` and a `README.md` analysis (2026-12-29). Illustrative only, not outside evidence.
+- `research/domain_I_deep_dive_2026-12-29.md`, `research/domain_II_deep_dive_2026-12-29.md`: deep dives into Domain I (Embeddings, Representations & Latent Space) and Domain II (Attention & Transformer Architecture), with per-row evidence checks and new rows (2026-12-29).
+- `assessment/`: descriptive four-question assessment of every non-`not-applicable` row (`FOUR_QUESTIONS.md`, `four_questions.csv`, built by `build_four_questions.py`), plus `review_of_6440d55.md` (2026-12-29).
+- `research/joint_itq_qwen_2026-12-29/`: Joint-ITQ app code (original and fixed), the Qwen2.5 3B/7B wrapper, repetition, unknown-term, memory and teaching-memory experiments, ablation, statistics and per-turn internals logging, with reports (2026-12-29). Own-experiment evidence, not outside evidence. Catalog rows `3044`-`3050`, plus notes on `3038`.
+- `research/littlebit_qwen_2026-12-29/`: CPU-only test of Samsung's LittleBit and LittleBit-2 (ITQ initialization) compression on Qwen2.5 0.5B and 1.5B, a short CPU retraining run, embedding quantization and initialization-seed variance, with `REPORT.md` (2026-12-29). Own-experiment evidence, not outside evidence. Catalog row `3051`, plus a note on `2790`.
 
 ## 2026-12-11 update (real-model tests of the temporal CTX fix and of the Drift Sink)
 - Two tests were run on a real, small local model (`qwen2.5:3b`, 3.1B, Q4_K_M, CPU, 1 seed per cell), and their reports are in this repository:
@@ -293,3 +297,12 @@ Ids follow the Master Domain Index (`master_domain_index.md`). Domain I is 0001â
 - `2837` was reclassified from `hypothesis` / `unreviewed` to `chain-step` / `not-applicable`, because it is a neutral chain step rather than a failure claim.
 - Appended dated near-duplicate distinction notes to `2257` and `2623` (near-duplicates of `1634`), `2641` (of `1646`) and `1452` (of `1278`), with symmetric `related` links; all four stay `unreviewed`. `result` untouched.
 - Across **1,306** rows: **491 `unreviewed` (37.6%)**, **654 `proposed` (50.1%)**, **32 `range-judged` (2.5%)**, **18 `judged` (1.4%)**, **111 `not-applicable` (8.5%)**; **615 (47.1%)** cite an external non-repo URL. Every `unreviewed` row has an empty `source`.
+
+## 2026-12-29 update (documentation and research refresh)
+
+- Brought the reader documentation up to date with the rows added later on 2026-12-29: `3044`-`3051` (Dec 29 Joint-ITQ/Qwen and LittleBit experiments), `3052`-`3057` (underfitting) and `3058`-`3061` (grokking, double descent, GAN mode collapse, XOR). Live counts in `BEGINNERS_GUIDE.md`, `CASUAL_REFERENCE_GUIDE.md`, `EXECUTIVE_SUMMARY.md`, `DOMAIN_BOUNDARIES.md`, `SCHEMA.md`, `views/README.md` and `HOW_TO_READ_A_ROW.md` were refreshed. Several of those pages still said that every `unreviewed` row has an empty `source`; 10 `unreviewed` rows (`3052`-`3061`) now cite papers, so that wording was corrected. `catalog.csv` was not changed.
+- `CHANGELOG.md`: commit `8216db9` had accidentally cut off everything after the fifth 2026-12-04 update (about 1,130 lines, from the rest of that update through the 2026-12-29 four-question rescore). The missing text was restored verbatim from the previous commit (`6285d4e`). Entries were added for `8970278` (research scripts), `144c90f` (four-question wording fix) and this refresh.
+- Research index: the Files list above now includes `research/joint_itq_qwen_2026-12-29/`, `research/littlebit_qwen_2026-12-29/`, the Domain I and II deep dives and `assessment/`. The two research folder READMEs now summarize the final findings and link the catalog rows they bear on.
+- Domain deep dives: appended a dated section to `research/domain_I_deep_dive_2026-12-29.md` for the six later Domain I rows (`3051`, `3052`, `3054`, `3055`, `3056`, `3061`), and a dated note to the Domain II deep dive (no later rows were assigned to Domain II).
+- Domain assignment of `3044`-`3061`: I `3051`, `3052`, `3054`, `3055`, `3056`, `3061`; XIII `3044`, `3045`; XVI `3046`; XVII `3049`, `3053`, `3057`, `3058`, `3059`, `3060`; XX `3047`, `3048`, `3050`.
+- Across **1,339** rows: **509 `unreviewed` (38.0%)**, **669 `proposed` (50.0%)**, **32 `range-judged` (2.4%)**, **18 `judged` (1.3%)**, **111 `not-applicable` (8.3%)**; **642 (47.9%)** cite an external non-repo URL, 10 of them `unreviewed`.

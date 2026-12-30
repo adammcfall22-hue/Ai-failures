@@ -1,45 +1,46 @@
 # Executive Summary: Top Evidence-Backed AI and Agent Risks
 
-*Updated 2026-12-29. Built from `catalog.csv` (1,321 rows, 23 columns), `domain_index.csv`, `aliases.csv`, `duplicate_clusters.csv`, `README.md` and `research/`. Every count below is computed directly from those files; external URL counts strictly exclude self-referential links to `adammcfall22-hue/Ai-failures`.*
+*Updated 2026-12-29. Built from `catalog.csv` (1,339 rows, 23 columns), `domain_index.csv`, `aliases.csv`, `duplicate_clusters.csv`, `README.md` and `research/`. Every count below is computed directly from those files; external URL counts strictly exclude self-referential links to `adammcfall22-hue/Ai-failures`.*
 
-**Read this first.** This catalog is part taxonomy of ways AI systems *could* fail and part record of failures that *have* been documented: **491 of 1,321 rows (37.2%) are `unreviewed`** (every one of them has an empty `source` column so author-list provenance is never mistaken for outside evidence), while **719 rows (54.4%)** are `proposed`, `range-judged`, or `judged`, and **111 rows (8.4%)** are `not-applicable` requirements and structural entries. Across the whole catalog, **632 rows (47.8%)** cite an external non-repo URL in `source`, and **25 rows (1.9%)** are backed only by local repo probe runs. It is an overview, not standalone compliance evidence: before relying on any row, follow the checklist at the end.
+**Read this first.** This catalog is part taxonomy of ways AI systems *could* fail and part record of failures that *have* been documented: **509 of 1,339 rows (38.0%) are `unreviewed`** (all but 10 of them have an empty `source` column so author-list provenance is never mistaken for outside evidence; the 10 exceptions, `3052`-`3061` added on 2026-12-29, cite papers but still await review), while **719 rows (53.7%)** are `proposed`, `range-judged`, or `judged`, and **111 rows (8.3%)** are `not-applicable` requirements and structural entries. Across the whole catalog, **642 rows (47.9%)** cite an external non-repo URL in `source`, and **25 rows (1.9%)** are backed only by local repo probe runs. It is an overview, not standalone compliance evidence: before relying on any row, follow the checklist at the end.
 
 ## 1. At-a-glance snapshot
 
-| Measure | Count | Share of 1,321 |
+| Measure | Count | Share of 1,339 |
 |---|---:|---:|
-| Total rows | 1,321 | 100% |
-| **External-evidence rows** (`source` has an external non-repo URL; none are `unreviewed`) | 632 | 47.8% |
+| Total rows | 1,339 | 100% |
+| **External-evidence rows** (`source` has an external non-repo URL; 10 of them are `unreviewed`, `3052`-`3061`) | 642 | 47.9% |
 | Local-probe-only rows (`source` cites only internal repo probe runs, no external URL) | 25 | 1.9% |
-| Reviewed or proposed rows (`proposed` + `range-judged` + `judged`) | 719 | 54.4% |
-| `not-applicable` rows (requirements and structural entries; outside failure evidence does not apply) | 111 | 8.4% |
-| `unreviewed` rows with any `source` entry | 0 | 0.0% |
+| Reviewed or proposed rows (`proposed` + `range-judged` + `judged`) | 719 | 53.7% |
+| `not-applicable` rows (requirements and structural entries; outside failure evidence does not apply) | 111 | 8.3% |
+| `unreviewed` rows with any `source` entry | 10 | 0.7% |
 
 ### `status`
 
 | `status` | Rows | Share | Meaning (from `README.md`) |
 |---|---:|---:|---|
-| `unreviewed` | 491 | 37.2% | Failure hypothesis (`hypothesis` or `meta-failure`); no outside evidence checked (`source` empty on every `unreviewed` row; original-list provenance recorded in `epistemic`) |
-| `proposed` | 669 | 50.6% | Backed by cited external sources or local probe evidence; not yet individually reviewed by the author |
+| `unreviewed` | 509 | 38.0% | Failure hypothesis (`hypothesis` or `meta-failure`); not yet reviewed (`source` empty on every `unreviewed` row except `3052`-`3061`, which cite papers; original-list provenance recorded in `epistemic`) |
+| `proposed` | 669 | 50.0% | Backed by cited external sources or local probe evidence; not yet individually reviewed by the author |
 | `range-judged` | 32 | 2.4% | Reviewed by the author as part of a range of related entries |
-| `judged` | 18 | 1.4% | Individually reviewed by the author |
-| `not-applicable` | 111 | 8.4% | A requirement or structural entry (`countermeasure`, `procedure-step`, `chain-step` or `principle`), not a failure claim. Outside failure evidence does not apply. |
+| `judged` | 18 | 1.3% | Individually reviewed by the author |
+| `not-applicable` | 111 | 8.3% | A requirement or structural entry (`countermeasure`, `procedure-step`, `chain-step` or `principle`), not a failure claim. Outside failure evidence does not apply. |
 
 ### Top domains by external-evidence rows (`domain_index.csv`)
 
 | Domain | Name | Rows in domain | External-URL evidence |
 |---|---|---:|---:|
 | XXII | Cyber-Physical, Robotics & Critical Infrastructure | 320 | 106 |
-| XX | AI Supply Chain, Evaluation & Governance | 65 | 50 |
-| XVI | Memory, RAG & Knowledge Graph Retrieval | 37 | 33 |
+| XX | AI Supply Chain, Evaluation & Governance | 68 | 50 |
+| XVI | Memory, RAG & Knowledge Graph Retrieval | 38 | 33 |
+| XVII | Post-Training, Fine-Tuning & RLHF | 41 | 31 |
 | XI | Real-Time Grounding, Live Data & Environment State | 35 | 31 |
 | VII | Alignment, Guardrails & Behavioral Drift | 36 | 30 |
 | XXIII | Creative Writing, Style & Mode Collapse | 86 | 27 |
 | V | Multi-Agent Systems & Coordination | 41 | 27 |
 | X | Safety Filters, Red-Teaming & Prompt Injection | 35 | 26 |
-| XVII | Post-Training, Fine-Tuning & RLHF | 35 | 26 |
-| XIII | Hallucination, Calibration & Uncertainty | 40 | 25 |
+| XIII | Hallucination, Calibration & Uncertainty | 42 | 25 |
 | IV | Tool Execution, Function Calling & API Failures | 29 | 25 |
+| I | Embeddings, Representations & Latent Space | 31 | 22 |
 | XVIII | Test-Time Reasoning, Search & Verification | 48 | 18 |
 | XIV | System Infrastructure, State & Persistence | 23 | 18 |
 
@@ -149,7 +150,7 @@ Takeaways:
 
 A catalog row is a pointer to evidence, not evidence itself. Before citing one:
 
-1. **Check `status`.** If it is `unreviewed`, the row is a taxonomy hypothesis; its `source` is empty (every `unreviewed` row has an empty `source`), and any original-list provenance is recorded in `epistemic`. Check `kind` too: `hypothesis` marks an unreviewed failure hypothesis, while `countermeasure`, `procedure-step` and `principle` mark requirements, not failures. If it is `not-applicable`, the row is a requirement or structural entry (including `chain-step`), not a failure claim, so outside failure evidence does not apply. `proposed` rows have not yet been individually reviewed by the author (most cite external URLs or local probe runs; check `source` and `epistemic` before relying on any row).
+1. **Check `status`.** If it is `unreviewed`, the row is a taxonomy hypothesis; its `source` is usually empty (every `unreviewed` row has an empty `source` except `3052`-`3061`, which cite papers but await review), and any original-list provenance is recorded in `epistemic`. Check `kind` too: `hypothesis` marks an unreviewed failure hypothesis, while `countermeasure`, `procedure-step` and `principle` mark requirements, not failures. If it is `not-applicable`, the row is a requirement or structural entry (including `chain-step`), not a failure claim, so outside failure evidence does not apply. `proposed` rows have not yet been individually reviewed by the author (most cite external URLs or local probe runs; check `source` and `epistemic` before relying on any row).
 2. **Read `epistemic` in full.** Note the evidence class and caveats: `WEAK:`, single-source or secondary accounts, vendor interest, "not replicated", allegations in lawsuits or complaints, and notes that the system is not an LLM, not ML or not an AI agent (analogies, not AI incidents). Also read any appended `UPDATE` notes.
 3. **Open every URL in `source`** (separated by ` ; `) and confirm it says what the row's `example` says, including figures, dates and scope. Treat links to this repository's own reports as own-experiment evidence.
 4. **Separate hypotheses from observed incidents.** A row shows that a failure class exists or can be induced; it does not show how often it happens, and a benchmark or paper result is not a deployed incident.
@@ -161,5 +162,5 @@ Record which URLs you opened and when. If a source can't be opened or no longer 
 
 - It does not rank risks by severity, likelihood or cost; the catalog records no such scores.
 - It does not say how often any failure happens; most evidence establishes that a failure class exists or can be induced.
-- It does not cover the 491 `unreviewed` rows, which remain hypotheses until checked, or the 111 `not-applicable` requirements and structural entries.
+- It does not cover the 509 `unreviewed` rows, which remain hypotheses until checked, or the 111 `not-applicable` requirements and structural entries.
 - Probe results in section 3 come mostly from small local models and scripted scenarios written by the tester.

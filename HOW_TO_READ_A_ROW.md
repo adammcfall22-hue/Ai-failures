@@ -1,6 +1,6 @@
 # How to read a row
 
-**No row in this catalog is a verified incident by itself.** 37.2% of rows are `unreviewed` hypotheses with no evidence checked, and most evidence-backed rows are `proposed`, not yet individually reviewed by the author. This page walks through two real rows, column by column, so you can see the difference. All values are copied exactly from `catalog.csv` as of 2026-12-22.
+**No row in this catalog is a verified incident by itself.** 38.0% of rows are `unreviewed` hypotheses with no evidence checked, and most evidence-backed rows are `proposed`, not yet individually reviewed by the author. This page walks through two real rows, column by column, so you can see the difference. All values are copied exactly from `catalog.csv` as of 2026-12-22.
 
 The short version: look at **`status`**, **`kind`** and **`source`** first.
 
@@ -70,7 +70,7 @@ Sidecars:
 | `epistemic` | Provenance: Consolidated AI Failure Catalog (original list), item 123 — author taxonomy hypothesis; no outside evidence yet. | Only provenance: where the row came from. **Provenance is not evidence.** |
 | `acceptance_test` | *(empty)* | Probe field. |
 | `related` | *(empty)* | Overlapping rows, linked both ways. |
-| `source` | *(empty)* | Empty, as on every `unreviewed` row. |
+| `source` | *(empty)* | Empty, as on most `unreviewed` rows (10 `unreviewed` rows added on 2026-12-29, `3052`-`3061`, cite papers but still await review). |
 | `kind` | hypothesis | `hypothesis`: a way a system *could* fail. |
 | `structural_cause` | *(empty)* | Why it happens (a hypothesis unless evidenced). |
 | `correction_type` | *(empty)* | Kind of fix. |
@@ -81,7 +81,7 @@ Sidecars:
 - `domain_index.csv`: domain **XIII Hallucination, Calibration & Uncertainty**.
 - `aliases.csv`: label style `coined`; standard aliases: *(none listed)*; confidence `low`.
 
-**In one sentence:** `status = unreviewed`, `kind = hypothesis` and an empty `source` tell you this is a taxonomy hypothesis. The provenance line in `epistemic` says where it came from, not that it is supported.
+**In one sentence:** `status = unreviewed`, `kind = hypothesis` and (usually) an empty `source` tell you this is a taxonomy hypothesis. Most `unreviewed` rows have an empty `source`; 10 added on 2026-12-29 (`3052`-`3061`) cite papers but still await review. The provenance line in `epistemic` says where it came from, not that it is supported.
 
 ## A middle case worth knowing
 

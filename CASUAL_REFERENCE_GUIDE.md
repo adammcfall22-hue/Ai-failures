@@ -8,11 +8,11 @@
 
 ## 1. What is this thing?
 
-It's a big list of ways AI systems can go wrong. There are **1,321 entries**, each one a named failure mode (or, for some rows, an idea, a safeguard or a step in a chain).
+It's a big list of ways AI systems can go wrong. There are **1,339 entries**, each one a named failure mode (or, for some rows, an idea, a safeguard or a step in a chain).
 
 The main file is `catalog.csv`. Each row has a permanent 4-digit ID like `0681`, a title, and 23 columns of detail.
 
-One thing to know up front: **not every row is a documented incident.** Just under half of the rows (632, or 47.8%) cite an outside source. Many of the rest are ideas about how a system *could* fail, still waiting to be checked. The `status` and `kind` columns tell you which is which (sections 3 and 5).
+One thing to know up front: **not every row is a documented incident.** Just under half of the rows (642, or 47.9%) cite an outside source. Many of the rest are ideas about how a system *could* fail, still waiting to be checked. The `status` and `kind` columns tell you which is which (sections 3 and 5).
 
 The repo is public domain (CC0), so anyone can use it.
 
@@ -40,7 +40,7 @@ Heads-up: the `section` column in `catalog.csv` is **not** the same as a domain.
 
 | Status | Rows | In plain words |
 |---|---:|---|
-| `unreviewed` | 491 | "Nobody has checked this against outside evidence yet." It's a failure hypothesis from the author's working lists. Treat it as an idea, not a fact. |
+| `unreviewed` | 509 | "Nobody has checked this against outside evidence yet." It's a failure hypothesis from the author's working lists. Treat it as an idea, not a fact. |
 | `proposed` | 669 | "Evidence has been attached (usually outside sources, sometimes local test runs), but the author hasn't signed off on it." |
 | `range-judged` | 32 | "The author reviewed this as part of a group of related entries." |
 | `judged` | 18 | "The author reviewed this one individually." |
@@ -55,7 +55,7 @@ Only the author moves a row to `range-judged` or `judged`.
 | Kind | Rows | In plain words |
 |---|---:|---|
 | `failure` | 706 | A failure mode with documented incidents, papers, reports or test examples behind it. |
-| `hypothesis` | 490 | A way a system *could* fail. No outside evidence attached yet. |
+| `hypothesis` | 508 | A way a system *could* fail. Usually no outside evidence attached yet; 10 added on 2026-12-29 (`3052`-`3061`) cite papers but await review. |
 | `meta-failure` | 2 | A hypothesis about failing to recognise or handle failures properly. |
 | `chain-step` | 41 | One step in the author's "central failure chain" (`2881`–`2920`). It describes a stage, not an incident. |
 | `countermeasure` | 40 | A safeguard the author says should be in place, e.g. `2927` *Preserve unresolved contradictions*. |
@@ -64,7 +64,7 @@ Only the author moves a row to `range-judged` or `judged`.
 | `open-question` | 1 | An open technical question (`1547`). |
 | `absence-consequence` | 1 | Something that follows from a missing piece of design (`1564`). |
 
-Quick grouping: **706** evidenced failures, **492** hypotheses (490 + 2), **80** safeguards and rules (40 + 35 + 5), and **43** structural or definitional entries (41 + 1 + 1).
+Quick grouping: **706** evidenced failures, **510** hypotheses (508 + 2), **80** safeguards and rules (40 + 35 + 5), and **43** structural or definitional entries (41 + 1 + 1).
 
 A tip: filter on both. A `proposed` row isn't always a failure. 13 `proposed` rows are chain steps, safeguards or other non-failure kinds.
 
@@ -118,7 +118,7 @@ The short version: **only outside sources count as outside evidence.**
 - **Links back to this repo don't count either.** A link to `github.com/adammcfall22-hue/Ai-failures` just points at the catalog's own notes or test runs. Local test-run records can support a row, but they aren't counted as external URLs.
 - `epistemic` holds the caveats: whether it's a real-world incident or a lab study, whether there's only one source, whether it's a non-AI analogy, or whether it's a lawsuit allegation rather than a finding. `WEAK:` means thin evidence.
 
-Right now **632 of 1,321 rows (47.8%)** have at least one outside link. Another **29** rows have something in `source` but no outside link (local test records, repo-only links, or citations without a URL). Every `unreviewed` row has an empty `source`.
+Right now **642 of 1,339 rows (47.9%)** have at least one outside link. Another **29** rows have something in `source` but no outside link (local test records, repo-only links, or citations without a URL). Most `unreviewed` rows have an empty `source`; the exception is 10 `unreviewed` rows added on 2026-12-29 (`3052`-`3061`), which cite papers but still await review.
 
 One more trap: the `result` column is reserved for the author's own toy-model ("Oto") test runs. It's filled on only 7 rows. Don't read it as a research finding.
 
@@ -128,11 +128,11 @@ One more trap: the `result` column is reserved for the author's own toy-model ("
 
 As of 2026-12-29:
 
-- **1,321 rows** in total.
-- By status: **491** `unreviewed` (37.2%), **669** `proposed` (50.6%), **32** `range-judged` (2.4%), **18** `judged` (1.4%), **111** `not-applicable` (8.4%).
-- By kind: **706** `failure`, **490** `hypothesis`, **41** `chain-step`, **40** `countermeasure`, **35** `procedure-step`, **5** `principle`, **2** `meta-failure`, **1** `open-question`, **1** `absence-consequence`.
-- **632** rows (47.8%) cite at least one outside link.
-- The biggest piles of unchecked rows are in **XXII** (194 `unreviewed`), **XXIII** (59), **XXIV** (42), **XVIII** (30) and **XXVII** (20).
+- **1,339 rows** in total.
+- By status: **509** `unreviewed` (38.0%), **669** `proposed` (50.0%), **32** `range-judged` (2.4%), **18** `judged` (1.3%), **111** `not-applicable` (8.3%).
+- By kind: **706** `failure`, **508** `hypothesis`, **41** `chain-step`, **40** `countermeasure`, **35** `procedure-step`, **5** `principle`, **2** `meta-failure`, **1** `open-question`, **1** `absence-consequence`.
+- **642** rows (47.9%) cite at least one outside link.
+- The biggest piles of unchecked rows are in **XXII** (194 `unreviewed`), **XXIII** (59), **XXIV** (42), **XVIII** (30) and **XXVII** (20). Next are **XX** (17), **XXVI** (16), **XVII** (15) and **I** (14).
 
 So roughly 54% of rows are `proposed`, `range-judged` or `judged`, and another 8.4% are requirements and structural entries marked `not-applicable`. Review of the remaining failure hypotheses is ongoing, domain by domain.
 

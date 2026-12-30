@@ -684,7 +684,7 @@ def write_summary_md(
         f'- **Hash-keyed cache:** Model outputs are cached by SHA-256 hash of {bt}({PROMPT_VERSION}, model, row_id, ask, full input fields){bt} so any changed row text or rubric forces a fresh judgment. The stale {bt}6440d55{bt} caches were moved aside.',
         f'- **Q1 automatic-rule audit and demotion:** In {bt}6440d55{bt}, 486 rows received {bt}Q1=Yes{bt} automatically from having an external URL without a regex-matched caveat. A fixed-seed random audit of 40 of those rows (seed {bt}20261229{bt}) found only **24/40 (60.0%)** direct row-level demonstrations; the remaining 16/40 were section-level or class-level literature cross-references ("not a row-level test", "none verifies this row\'s exact description"), AIID GMF taxonomy cross-mappings, or secondary/caveated sources. The automatic external-URL rule was therefore demoted: all non-{bt}unreviewed{bt} rows with evidence are now judged on Q1 with full unclipped fields.',
         f'- **Strict validator:** Unparseable or invalid model codes are retried and, if still invalid, logged as errors — **never** mapped to {bt}IDK{bt}. Any {bt}IDK{bt} in the table reflects an explicit model or human judgment. Validation errors in this build: **{error_count}**.',
-        f'- **Method breakdown across {total:,} rows:** {fully_det:,} deterministic, {hybrid:,} hybrid, {fully_llm:,} fully model-assisted, and {human_adj:,} {bt}human-adjudicated{bt} (the 9 rows flagged by the {bt}6440d55{bt} review: {bt}0151{bt}, {bt}0158{bt}, {bt}1519{bt}, {bt}0224{bt}, {bt}0229{bt}, {bt}1391{bt}, {bt}1159{bt}, {bt}0301{bt}, {bt}2241{bt}).',
+        f'- **Method breakdown across {total:,} rows:** {fully_det:,} deterministic, {hybrid:,} hybrid, {fully_llm:,} fully model-assisted, and {human_adj:,} {bt}human-adjudicated{bt} (the 9 rows flagged by the {bt}6440d55{bt} review: {bt}0151{bt}, {bt}0158{bt}, {bt}1519{bt}, {bt}0224{bt}, {bt}0229{bt}, {bt}1391{bt}, {bt}1159{bt}, {bt}0301{bt}, {bt}2241{bt}; plus the Q4 codes recorded later on 2026-12-29: {bt}Partial{bt} for {bt}1191{bt}, {bt}3029{bt}, {bt}0921{bt}, {bt}0155{bt} and {bt}Unk{bt} for {bt}3040{bt}).',
         f'- **Row-record-based:** Judgments rest on the fields recorded in {bt}catalog.csv{bt} (plus {bt}omni_protocol/real_model_test_2026-12-11/omni_ctx_real_model_test_2026-12-11.md{bt} for the hand-adjudicated local-experiment rows). They measure what the catalog records, not external ground truth.',
     ]
     if spot_check_note:
@@ -692,7 +692,7 @@ def write_summary_md(
 
     lines += [
         '',
-        '## Overall summary (1,210 rows)',
+        f'## Overall summary ({total:,} rows)',
         '',
         '| Question | Yes | Partial | No | TBD | ND | Unk | IDK |',
         '|---|---:|---:|---:|---:|---:|---:|---:|',

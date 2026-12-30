@@ -70,3 +70,7 @@ Starting point: `/workspace/gh-push` at `aa8f224` (= origin/main). Backup: `/wor
 - Related links symmetric.
 - Every `unreviewed` row still has an empty `source`.
 - No self-referential source added.
+
+## UPDATE 2026-12-29: later additions checked
+
+The rows added later on 2026-12-29 (`3044`-`3061`) were checked against `domain_index.csv`. None is assigned to Domain II, so this deep dive needs no new rows. Domain II still has **17 rows, 15 with external URLs** (2 `unreviewed`). The verification line above ("Every `unreviewed` row still has an empty `source`") describes the state at the time of this deep dive; later that day, 10 `unreviewed` rows in other domains (`3052`-`3061`) were added with paper sources.
