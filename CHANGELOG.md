@@ -1,11 +1,28 @@
+# Failure catalog changelog
+
+## 2026-12-30: Add source_checked and source_status from link check
+- Appended `source_checked` (YYYY-MM-DD) and `source_status` to `catalog.csv` (25 -> 27 columns; UTF-8 without BOM, CRLF; `source`, `status`, and `result` untouched) from the 2026-12-30 HTTP reachability check (888 unique URLs checked via HEAD + streamed GET bot-challenge verification across all 653 rows with HTTP(S) URLs, including all 642 rows with external URLs).
+- Row-level `source_status` breakdown (external URLs only; empty `source` rows left blank):
+  - `live`: 578
+  - `partial-blocked`: 47 (≥1 external URL live/redirected, remaining blocked by bot challenges/403/429)
+  - `unverified`: 14 (no external URL live/redirected, not all dead — blocked by bot challenges)
+  - `partial-dead`: 1 (`1418`: 1 of 2 external URLs returned HTTP 404)
+  - `dead`: 2 (`0768`, `1552`: sole external URL returned HTTP 404)
+  - `no_urls`: 29 (non-empty `source` with no external HTTP(S) URL: 11 internal-repo-URL-only rows with `source_checked = 2026-12-30`, 18 text/path-only rows with blank `source_checked`)
+  - blank: 668 (empty `source`)
+- Updated `build_schema.py`, `build_views.py` (added `source_checked` and `source_status` to all views), `SCHEMA.md`, `README.md`, `EXECUTIVE_SUMMARY.md`, `CASUAL_REFERENCE_GUIDE.md`, `NOTES.md`, and `views/README.md`; rebuilt all derived files and verified zero four-question code changes.
+
+## 2026-12-30: Add core catalog view
+- Added reproducible `views/core_catalog.csv` generation to `build_views.py`: **212 rows** of highest-confidence, distinct AI failure modes (`kind = failure`, `is_ai = yes`; `judged` / `range-judged` OR `proposed` with external non-repo URL, no weak/anecdotal/section-level/analogous-only flag, and either `real-world` / `company-disclosed` or ≥2 external URLs with `paper-reported` / `benchmark-measured`).
+- Collapsed 16 duplicate clusters (16 sibling rows merged from 228 qualifying candidates) using `duplicate_clusters.csv`, keeping the strongest representative per cluster and recording `cluster_id` and `cluster_members`.
+- Updated `views/views_index.csv`, `views/README.md`, and `README.md`.
+
 ## 2026-12-30: Split update notes into provenance_notes; add is_ai flag
 - Appended two columns to `catalog.csv` (23 -> 25 columns; UTF-8 without BOM, CRLF; existing column positions 1-23 unchanged; `status`, `source`, and `result` untouched):
   - `provenance_notes`: moved dated `UPDATE YYYY-MM-DD:` narratives verbatim out of `example` on 355 rows (132 with original example prose retained; 223 where `example` consisted solely of update notes and is now blank). Verified 100% lossless reconstruction (`example` + space + `provenance_notes` equals original `example` on all 355 rows). Update notes in `epistemic` (588 rows), `source` (76 rows), and `description` (2 rows) were left in place.
   - `is_ai`: hand-checked classification across all 1,339 rows: 1,310 `yes`, 25 `no-analogy` (classical flight/guidance software, classical robotics-mechanics/sensor-physics, algorithmic trading, power-grid state estimation, ground software, warehouse automation), and 4 `mixed` (`0761`, `0789`, `1244`, `1342`).
 - Updated `build_schema.py`, `build_views.py` (added `is_ai` column to views and generated `views/ai_only.csv`, 1,310 rows), and `build_four_questions.py` (reconstructs combined `example` + `provenance_notes` for hashing and deterministic checks; verified zero four-question code changes and zero uncached rows).
 - Rebuilt `schema.json`, `schema.csv`, `views/`, `CATALOG_REPORT.md`, `catalog_report.json`, `domain_index.csv`, `taxonomy_tree.md`, and `assessment/`; updated `SCHEMA.md`, `HOW_TO_READ_A_ROW.md`, `README.md`, `EXECUTIVE_SUMMARY.md`, `CASUAL_REFERENCE_GUIDE.md`, `NOTES.md`, and `views/README.md`.
-
-# Failure catalog changelog
 
 ## 2026-12-29: Update docs and research write-ups for Dec 29 additions
 - Restored the `CHANGELOG.md` text that commit `8216db9` accidentally truncated: everything after the fifth 2026-12-04 update, about 1,130 lines through the 2026-12-29 four-question rescore entry, copied back verbatim from `6285d4e`.
