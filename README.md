@@ -6,9 +6,11 @@ A catalog of AI, LLM and agent failure modes, organized by Adam McFall's Master 
 
 **New here? Start with the beginner's guide:** [BEGINNERS_GUIDE.md](BEGINNERS_GUIDE.md) explains in plain English what the catalog is, which file to open first, how to read a row (`status`, `kind`, `epistemic`, `source`, `related`, `result`), and how to filter it in a spreadsheet or with Python.
 
-**Domain definitions and crosswalk:** [DOMAIN_BOUNDARIES.md](DOMAIN_BOUNDARIES.md) gives the definitions of all 23 `catalog.csv` columns and `status` values, the `source`/`epistemic` anti-circularity rule, tie-breaker rules for picking one domain, inclusion and exclusion boundaries for all 28 domains (I-XXVIII, with XXVI and XXVII kept separate), and a crosswalk to OWASP, MITRE ATLAS, NIST AI RMF, AIID and the AI Failure Index.
+**Domain definitions and crosswalk:** [DOMAIN_BOUNDARIES.md](DOMAIN_BOUNDARIES.md) gives the definitions of the original 23 `catalog.csv` columns (see [SCHEMA.md](SCHEMA.md) for all 27) and `status` values, the `source`/`epistemic` anti-circularity rule, tie-breaker rules for picking one domain, inclusion and exclusion boundaries for all 28 domains (I-XXVIII, with XXVI and XXVII kept separate), and a crosswalk to OWASP, MITRE ATLAS, NIST AI RMF, AIID and the AI Failure Index.
 
-**Start here (added 2026-12-22):** about half the rows (47.9%) now cite outside evidence and 38.0% are still `unreviewed` hypotheses, but no row is a verified incident by itself. To get oriented quickly:
+**Start here:** about half the rows (47.9%) now cite outside evidence and 38.0% are still `unreviewed` hypotheses, but no row is a verified incident by itself. To get oriented quickly:
+- [views/core_catalog.csv](views/core_catalog.csv): a shorter list of **212** distinct AI failure modes with strong evidence, each with its domain. See [how the core catalog is built](views/README.md#core-catalog-core_catalogcsv-212-rows).
+- [views/ai_only.csv](views/ai_only.csv): **1,310** rows marked `is_ai = yes`, excluding non-AI analogies and mixed rows.
 - [HOW_TO_READ_A_ROW.md](HOW_TO_READ_A_ROW.md): one evidence-backed row and one unreviewed hypothesis, walked through column by column.
 - [SCHEMA.md](SCHEMA.md): every column of `catalog.csv`, `domain_index.csv` and `aliases.csv`, with how often it is filled and cautions ([schema.json](schema.json), [schema.csv](schema.csv)).
 - [views/README.md](views/README.md): saved filters, including **evidence-backed only** ([views/evidence_backed.csv](views/evidence_backed.csv)).
@@ -64,6 +66,30 @@ Totals: **123 requirements and definitions** (80 requirements + 43 definition/st
 - `example`, `source`: the cited incident and its URLs, separated by ` ; `. `source` holds outside evidence only. It is empty on every `not-applicable` row and on every `unreviewed` row except 10 added on 2026-12-29 (`3052`-`3061`), which cite papers but are still awaiting review. Where a row came from the author's original list, that provenance is recorded in `epistemic` as `Provenance: Consolidated AI Failure Catalog (original list), item <N>`.
 - `generator`, `locus`, `testable`, `target`, `probe`, `result`, `date`, `acceptance_test`: fields from the author's own experiments on a toy model ("Oto"). They are blank on most rows.
 - `structural_cause`, `correction_type`, `correction_mechanism`: an analysis of why the failure happens and what kind of fix addresses it.
+- `provenance_notes`: dated `UPDATE YYYY-MM-DD:` notes that were in `example` until 2026-12-30. They were moved on 355 rows; 223 of those rows contained only update notes, so their `example` is now empty. Read both columns for the full record. Notes already stored in `epistemic` (588 rows), `source` (76 rows), and `description` (2 rows) remain there.
+- `is_ai`: `yes` (1,310 rows), `no-analogy` (25 non-AI structural analogies, such as the 2010 Flash Crash and Boeing 737 MAX MCAS), or `mixed` (4 rows citing both: `0761`, `0789`, `1244`, `1342`). Filter on `is_ai = yes` to hide analogies.
+
+## Source link checks and the core catalog
+
+The 2026-12-30 link check covered **888 unique URLs** (884 external and 4 internal): **793 live**, **17 redirected**, **75 blocked**, and **3 dead**. `source_checked` records the check date and `source_status` summarizes each row's external links. A blocked link (for example, behind a bot challenge) is unverified, not dead. Links back to this repository do not count as external evidence. The check measures reachability only.
+
+| `source_status` | Rows | Meaning |
+|---|---:|---|
+| `live` | 578 | Every external URL is live or redirects to a working page. |
+| `partial-blocked` | 47 | At least one external URL works; the remaining external URLs are blocked. |
+| `unverified` | 14 | No external URL was confirmed reachable, and not every external URL is dead. In this check, these URLs were blocked. |
+| `partial-dead` | 1 | At least one external URL is dead and at least one still works. |
+| `dead` | 2 | Every external URL is dead. |
+| `no_urls` | 29 | `source` is not empty but contains no external HTTP(S) URL (local paths, named citations, or links only to this repository). |
+| (blank) | 668 | Empty `source`. |
+
+The 3 dead links are still listed unchanged in `source`:
+
+- Row `0768` (Physical State Hallucination, `source_status = dead`): <https://global.jaxa.jp/projects/sat/astro_h/files/topics_20160608.pdf> (HTTP 404).
+- Row `1418` (Prompt Drift in Long-Horizon Execution, `source_status = partial-dead`): <https://savvymonk.beehiiv.com/p/an-ai-coding-agent-deleted-a-company-s-entire-database-in-9-seconds> (HTTP 404).
+- Row `1552` (Token-ID-Keyed Memory Tokenizer Coupling, `source_status = dead`): <https://enter.converge.ai/page/en-US/news/deepseek-v4-engram> (HTTP 404).
+
+The core catalog, [views/core_catalog.csv](views/core_catalog.csv), selects rows with `kind = failure` and `is_ai = yes`; either `status` is `judged` or `range-judged`, or `status = proposed` with an external (non-repo) URL and no weak, anecdotal, section-level, or analogous-only flag, plus `real-world` / `company-disclosed` evidence or at least two external URLs with `paper-reported` / `benchmark-measured` evidence. Of 228 qualifying rows, 16 duplicate clusters were collapsed, leaving **212 rows**. It includes `domain`, `domains`, and `cluster_domain_differences`; see [views/README.md](views/README.md) for the full rules and counts by domain.
 
 ## What this is not
 
@@ -89,6 +115,7 @@ Ids follow the Master Domain Index (`master_domain_index.md`). Domain I is 0001â
 - `taxonomy_tree.md`: the domains and the catalog sections that feed them, generated by `build_taxonomy_tree.py` from `domain_index.csv`, `master_domain_index.md` and `added_domains.json` (2026-12-14).
 - `BEGINNERS_GUIDE.md`, `EXECUTIVE_SUMMARY.md`, `DOMAIN_BOUNDARIES.md`: the beginner's guide, the scannable overview of the top evidence-backed risks, and the domain definitions and crosswalk, all linked near the top of this file (2026-12-21).
 - `SCHEMA.md`, `schema.json`, `schema.csv`, `views/`, `HOW_TO_READ_A_ROW.md`, `CATALOG_REPORT.md`, `catalog_report.json`: reader layers added 2026-12-22 (field dictionary, saved filters, a worked example row, and generated summary counts), linked in "Start here" above. Built by `build_schema.py`, `build_views.py` and `build_summary.py`, which share `catalog_reader_lib.py`.
+- `views/core_catalog.csv`, `views/ai_only.csv`, `views/views_index.csv`: the core catalog, the AI-only rows, and the index of all 13 saved views with their row counts.
 - `CASUAL_REFERENCE_GUIDE.md`: a short, plain-language cheat sheet for the catalog (added 2026-12-23), linked in "Start here" above.
 - `research/clarification_mapping_probes_2026-12-23/`: 19 probes testing whether a model asks for clarification before answering when the request's mapping is ambiguous, with scoring rules, raw replies, hand scores and `report.md` (2026-12-23).
 - `research/multi_model_verify_2026-12-14.md`, `.csv` and `research/multi_model_verify_probes_2026-12-14.jsonl`: the 416 testable rows probed on local `qwen2.5:7b` and `qwen2.5:3b` and judged blind by two Gemini judges per model. The report was updated on 2026-12-24 with the 3B judging progress.
@@ -98,6 +125,8 @@ Ids follow the Master Domain Index (`master_domain_index.md`). Domain I is 0001â
 - `assessment/`: descriptive four-question assessment of every non-`not-applicable` row (`FOUR_QUESTIONS.md`, `four_questions.csv`, built by `build_four_questions.py`), plus `review_of_6440d55.md` (2026-12-29).
 - `research/joint_itq_qwen_2026-12-29/`: Joint-ITQ app code (original and fixed), the Qwen2.5 3B/7B wrapper, repetition, unknown-term, memory and teaching-memory experiments, ablation, statistics and per-turn internals logging, with reports (2026-12-29). Own-experiment evidence, not outside evidence. Catalog rows `3044`-`3050`, plus notes on `3038`.
 - `research/littlebit_qwen_2026-12-29/`: CPU-only test of Samsung's LittleBit and LittleBit-2 (ITQ initialization) compression on Qwen2.5 0.5B and 1.5B, a short CPU retraining run, embedding quantization and initialization-seed variance, with `REPORT.md` (2026-12-29). Own-experiment evidence, not outside evidence. Catalog row `3051`, plus a note on `2790`.
+
+The dated update entries below record the catalog as it was on each date. The entries that say `UPDATE` notes were appended to `example` describe the earlier layout: those notes have been in `provenance_notes` since 2026-12-30.
 
 ## 2026-12-11 update (real-model tests of the temporal CTX fix and of the Drift Sink)
 - Two tests were run on a real, small local model (`qwen2.5:3b`, 3.1B, Q4_K_M, CPU, 1 seed per cell), and their reports are in this repository:

@@ -1,5 +1,11 @@
 # Failure catalog changelog
 
+## 2026-12-30: Refresh documentation for the new columns and views
+- Updated `README.md`, `EXECUTIVE_SUMMARY.md`, `SCHEMA.md`, `HOW_TO_READ_A_ROW.md`, `BEGINNERS_GUIDE.md`, `CASUAL_REFERENCE_GUIDE.md`, `NOTES.md`, `views/README.md`, and the generated catalog report through `build_summary.py` (also `catalog_report.json`). Clarified the `source_checked` definition in `build_schema.py`.
+- Added README pointers to the core catalog and AI-only views, documented the 888-URL link check and its 3 dead links, and added core catalog counts by domain.
+- Added the four new columns to the `SCHEMA.md` table and the worked rows in `HOW_TO_READ_A_ROW.md`, and added `ai_only.csv` and `core_catalog.csv` to the view list in `views/README.md`; earlier 2026-12-30 commits had not added these details there. Corrected the count in `views/README.md` of evidence-backed rows that also link to this repository from 211 to 171.
+- `catalog.csv`, domain files, and the four-question assessment are unchanged.
+
 ## 2026-12-30: Add domain information to the core catalog
 - Added `domain`, `domains`, and `cluster_domain_differences` to `views/core_catalog.csv` via `build_views.py`, reading `domain_index.csv` and the coding-agent cross-listing read-only. Existing `domain_numeral` and `domain_name` columns and the id ordering are unchanged. All 212 core rows have a domain.
 - `catalog.csv`, domain index files, and the four-question assessment are unchanged. Updated `views/README.md`.

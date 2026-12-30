@@ -83,6 +83,25 @@ def main():
                         'kind_category': {c: per[d]['kind_category'][c] for c in CAT_ORDER},
                         'evidence_class': {e: per[d]['evidence'][e] for e in EVIDENCE_ORDER}} for d in ROMAN},
     }
+    core = read_csv(os.path.join('views', 'core_catalog.csv'))
+    ai_rows = read_csv(os.path.join('views', 'ai_only.csv'))
+    core_domains = C.Counter(r['domain_numeral'] or 'unassigned' for r in core)
+    data['catalog_columns'] = len(rows[0])
+    data['provenance_notes'] = {
+        'rows_with_notes': sum(1 for r in rows if r.get('provenance_notes')),
+        'rows_with_notes_and_empty_example': sum(1 for r in rows if r.get('provenance_notes') and not r['example']),
+    }
+    data['is_ai'] = dict(C.Counter(r.get('is_ai', '') for r in rows))
+    data['source_checked'] = dict(C.Counter(r.get('source_checked', '') for r in rows))
+    data['source_status'] = dict(C.Counter(r.get('source_status', '') for r in rows))
+    data['ai_only_rows'] = len(ai_rows)
+    data['core_catalog'] = {
+        'rows': len(core),
+        'collapsed_clusters': sum(1 for r in core if r['cluster_members']),
+        'cluster_domain_differences': sum(1 for r in core if r.get('cluster_domain_differences')),
+        'by_domain': {d: core_domains.get(d, 0) for d in ROMAN},
+        'unassigned': sum(c for d, c in core_domains.items() if d not in ROMAN),
+    }
     with open(os.path.join(HERE, 'catalog_report.json'), 'w', encoding='utf-8') as f:
         json.dump(data, f, indent=2, ensure_ascii=False)
         f.write('\n')
@@ -167,13 +186,42 @@ def main():
     A(table(['Domain', 'Rows'] + [f'`{s}`' for s in STATUS_ORDER] + ['Failure kind', 'Hypothesis', 'Requirement', 'Definition'],
             [[d, per[d]['rows']] + [per[d]['status'][s] for s in STATUS_ORDER] + [per[d]['kind_category'][c] for c in CAT_ORDER] for d in ROMAN]))
     A('')
-    A('## 6. Other counts')
+    A('## 6. Notes, AI classification, source link checks and curated views')
+    A('')
+    pn = data['provenance_notes']
+    A(f"- `catalog.csv` has {data['catalog_columns']} columns. `provenance_notes` holds dated update notes on {pn['rows_with_notes']:,} rows; {pn['rows_with_notes_and_empty_example']:,} of those rows have an empty `example` because it contained only update notes.")
+    A('')
+    aic = data['is_ai']
+    A(table(['`is_ai`', 'Rows', 'Meaning'], [
+        ['`yes`', f"{aic.get('yes', 0):,}", 'AI or machine-learning entry'],
+        ['`no-analogy`', f"{aic.get('no-analogy', 0):,}", 'Non-AI structural analogy'],
+        ['`mixed`', f"{aic.get('mixed', 0):,}", 'Both AI and non-AI analogy evidence'],
+    ]))
+    A('')
+    dates = ', '.join(f'{d} ({c:,} rows)' for d, c in sorted(data['source_checked'].items()) if d)
+    A(f'Source link check dates in `source_checked`: {dates or "none"}. `source_status` covers external URLs only.')
+    A('')
+    order = ['live', 'partial', 'partial-blocked', 'unverified', 'partial-dead', 'dead', 'no_urls', '']
+    A(table(['`source_status`', 'Rows'], [[f'`{k}`' if k else '(blank: empty `source`)', f'{c:,}'] for k, c in sorted(data['source_status'].items(), key=lambda x: (order.index(x[0]) if x[0] in order else len(order), x[0]))]))
+    A('')
+    A('The 2026-12-30 check covered 888 unique URLs: 793 live, 17 redirected, 75 blocked, and 3 dead. See [SCHEMA.md](SCHEMA.md#source-link-check-2026-12-30) for the dead links.')
+    A('')
+    A(f"- [views/ai_only.csv](views/ai_only.csv): {data['ai_only_rows']:,} rows with `is_ai = yes`.")
+    cc = data['core_catalog']
+    A(f"- [views/core_catalog.csv](views/core_catalog.csv): {cc['rows']:,} rows, with {cc['collapsed_clusters']} duplicate clusters collapsed; {cc['cluster_domain_differences']} of those clusters have a collapsed member in a different domain. Domain columns in this view are `domain`, `domains`, and `cluster_domain_differences`.")
+    A('')
+    core_table = [[d, names[d], cc['by_domain'][d]] for d in ROMAN]
+    core_table.append(['unassigned', '', cc['unassigned']])
+    core_table.append(['**Total**', '', cc['rows']])
+    A(table(['Domain', 'Name', 'Core catalog rows (primary domain)'], core_table))
+    A('')
+    A('## 7. Other counts')
     A('')
     A(f'- External (non-repo) URLs listed in `source` across all rows: {data["external_urls_total_in_source"]}.')
     A(f'- `aliases.csv`: {sum(1 for a in ali.values() if a["standard_aliases"].strip())} of {n} rows have at least one standard alias.')
     A(f'- `duplicate_clusters.csv`: {len(dc)} clusters covering {len(dup_members)} distinct rows. Check it before counting rows, so near-duplicates are not counted twice.')
     A('')
-    A('## 7. How the terms are used here')
+    A('## 8. How the terms are used here')
     A('')
     A('- **Evidence-backed**: `source` cites at least one URL that is not a link to this repository. See [views/README.md](views/README.md).')
     A('- **Local-probe-backed**: `source` points only to test runs stored in this repository. Kept separate and not counted as external evidence.')

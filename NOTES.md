@@ -16,7 +16,10 @@
 ## Populated row fields (what each looks like)
 - tag: short lowercase phrase of the mechanism ("explicit stop/freeze instruction overridden by destructive action").
 - description: 1-3 sentences, neutral, states the mechanism and often how it differs from a related id ("Distinct from 0526 because ...").
-- example: dated, named, quantified evidence (incident, who, date, numbers) with hedges ("reportedly", "Reported:"); amendments append " UPDATE YYYY-MM-DD: ...".
+- example: dated, named, quantified evidence (incident, who, date, numbers) with hedges ("reportedly", "Reported:"); amendments now go in `provenance_notes` (since 2026-12-30).
+- provenance_notes: append amendments about the example here as "UPDATE YYYY-MM-DD: ...", separated from any existing note by a space. Never overwrite existing notes. The 355 rows moved on 2026-12-30 include 223 rows whose `example` is now empty. Dated notes that were already in `epistemic`, `source`, or `description` remain in those columns.
+- is_ai: set every new row to `yes`, `no-analogy`, or `mixed`; do not leave it blank.
+- source_checked, source_status: date and result of the source link check. Leave both blank for a new row with no `source`. If a row's external source links change, clear these fields until the links are checked again, so an old result is not mistaken for a check of the new links.
 - epistemic: starts with an evidence class (`real-world`, `paper-reported`, `benchmark-measured`, `derived-from-design`, `company-disclosed`), then caveats: primary vs secondary read, single-source, vendor interest, not replicated, internal inconsistencies. Mark weak rows "WEAK:".
 - related: semicolon-separated 4-digit ids, no spaces, no self-refs, must exist (1-3 ids typical).
 - source: URLs separated by " ; " (space-semicolon-space); only URLs actually opened.
@@ -28,7 +31,7 @@
 - generator/locus/testable/target/probe/result/date/acceptance_test stay blank for agent-added rows; they belong to Adam's Oto toy experiments (7 rows with result strings `CONTROL:BROKEN; OTO:HELD ...`, date 2026-10-01).
 
 ## Evidence rules
-Only add rows with a source URL actually opened in that run; cite the primary where possible and say when only a secondary was read. Do not invent numbers or quotes. Prefer amending an existing row (append UPDATE text) when new evidence is the same failure; add a row when the mechanism differs. Quality over count (10-25 per run).
+Only add rows with a source URL actually opened in that run; cite the primary where possible and say when only a secondary was read. Do not invent numbers or quotes. Prefer amending an existing row (append UPDATE text, using `provenance_notes` for notes about the example) when new evidence is the same failure; add a row when the mechanism differs. Quality over count (10-25 per run).
 
 ## Coverage so far (to avoid duplicates)
 Replit/PocketOS/DataTalks database deletions (0526, 1527-1529), OpenAI-Hugging Face containment incident and METR review (1534-1540), OpenAI misalignment reports (1531-1533), AIID 1152/1424, MemSyco-Bench (1560-1565), MLA/Engram/optical compression (1544-1558), instruction fidelity from Adam's own transcripts (1501-1526). New 2026-12-04: AISI July 2026 evaluation incident, Anthropic 9 Oct report, Transluce, GPT-5.6 deletions, Copilot CCI, AGENTS.md, MCPHallu, AuthGateBench, TraceTrial, AM-Bench, multi-agent communication failures. Latest dated evidence in the catalog is now early Dec 2026 (AIID incident 1808, 29 Oct 2026; arXiv 2611.x). New 2026-12-07: Trajectory Labs/Epoch AI (AIID 1828), WorkOS/ARTEX (1810), Together AI (1852), Claude Code settings.local.json secrets (1846), Meta Muse (1850), Starship Tallinn (1831), AIID 1802; arXiv Who&When Pro, MemForm, MIMPA, Memory Provenance Laundering, Coding or Cheating, 2611.33605, 2611.40089, 2612.01145, 2612.06798, 2612.06816, 2612.06991, 2612.07265. AIID scanned through 1880 (latest page).
@@ -115,3 +118,7 @@ Replit/PocketOS/DataTalks database deletions (0526, 1527-1529), OpenAI-Hugging F
 
 - Domain II deep dive added proposed failure rows 0092-0095 inside the Domain II id range 0081-0150. Next free id in that range: 0096.
 - Living reader docs were refreshed to live counts (1,321 rows). Earlier dated notes above are left as history.
+
+## Catalog columns and saved views (2026-12-30)
+
+`catalog.csv` now has 27 columns. Keep the original 23 in their positions and fill the four columns added at the end according to the conventions above. Earlier dated notes in this file that describe appending text to `example` record the procedure at that time; since 2026-12-30 those notes go in `provenance_notes`. Before rebuilding, check that every row has all 27 columns. Rebuild the saved views with `python3 -B build_views.py`, which also regenerates `views/ai_only.csv` and `views/core_catalog.csv`; then run `python3 -B build_schema.py` and `python3 -B build_summary.py`.

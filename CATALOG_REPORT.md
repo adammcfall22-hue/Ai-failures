@@ -154,13 +154,73 @@ Domains XXVI and XXVII are separate. "Evidence-backed" counts rows with an exter
 | XXVII | 111 | 20 | 14 | 0 | 0 | 77 | 10 | 21 | 80 | 0 |
 | XXVIII | 10 | 0 | 10 | 0 | 0 | 0 | 10 | 0 | 0 | 0 |
 
-## 6. Other counts
+## 6. Notes, AI classification, source link checks and curated views
+
+- `catalog.csv` has 27 columns. `provenance_notes` holds dated update notes on 355 rows; 223 of those rows have an empty `example` because it contained only update notes.
+
+| `is_ai` | Rows | Meaning |
+|---|---|---|
+| `yes` | 1,310 | AI or machine-learning entry |
+| `no-analogy` | 25 | Non-AI structural analogy |
+| `mixed` | 4 | Both AI and non-AI analogy evidence |
+
+Source link check dates in `source_checked`: 2026-12-30 (653 rows). `source_status` covers external URLs only.
+
+| `source_status` | Rows |
+|---|---|
+| `live` | 578 |
+| `partial-blocked` | 47 |
+| `unverified` | 14 |
+| `partial-dead` | 1 |
+| `dead` | 2 |
+| `no_urls` | 29 |
+| (blank: empty `source`) | 668 |
+
+The 2026-12-30 check covered 888 unique URLs: 793 live, 17 redirected, 75 blocked, and 3 dead. See [SCHEMA.md](SCHEMA.md#source-link-check-2026-12-30) for the dead links.
+
+- [views/ai_only.csv](views/ai_only.csv): 1,310 rows with `is_ai = yes`.
+- [views/core_catalog.csv](views/core_catalog.csv): 212 rows, with 16 duplicate clusters collapsed; 14 of those clusters have a collapsed member in a different domain. Domain columns in this view are `domain`, `domains`, and `cluster_domain_differences`.
+
+| Domain | Name | Core catalog rows (primary domain) |
+|---|---|---|
+| I | Embeddings, Representations & Latent Space | 7 |
+| II | Attention & Transformer Architecture | 6 |
+| III | Long-Context Degradation & Context Management | 2 |
+| IV | Tool Execution, Function Calling & API Failures | 13 |
+| V | Multi-Agent Systems & Coordination | 9 |
+| VI | Logic, Mathematics & Symbolic Reasoning | 0 |
+| VII | Alignment, Guardrails & Behavioral Drift | 13 |
+| VIII | Autonomous Planning & Sequential Decision-Making | 4 |
+| IX | Code Generation, Execution & Runtime Safety | 8 |
+| X | Safety Filters, Red-Teaming & Prompt Injection | 19 |
+| XI | Real-Time Grounding, Live Data & Environment State | 21 |
+| XII | Ethics, Value Alignment & Accountability | 5 |
+| XIII | Hallucination, Calibration & Uncertainty | 5 |
+| XIV | System Infrastructure, State & Persistence | 13 |
+| XV | Multimodal & Cross-Modal Processing | 2 |
+| XVI | Memory, RAG & Knowledge Graph Retrieval | 5 |
+| XVII | Post-Training, Fine-Tuning & RLHF | 2 |
+| XVIII | Test-Time Reasoning, Search & Verification | 4 |
+| XIX | Adversarial Attacks, Jailbreaks & Security | 13 |
+| XX | AI Supply Chain, Evaluation & Governance | 18 |
+| XXI | Long-Horizon Execution & Drift | 4 |
+| XXII | Cyber-Physical, Robotics & Critical Infrastructure | 19 |
+| XXIII | Creative Writing, Style & Mode Collapse | 18 |
+| XXIV | Entity Tracking, Semantics & World Modeling | 0 |
+| XXV | Instruction Following & Human-AI Interaction | 0 |
+| XXVI | Compounding Errors, Cascading Failures & Emergence | 0 |
+| XXVII | Safety Guardrails, Monitoring & Recovery | 2 |
+| XXVIII | Coding-Agent & Software-Engineering Workflow Failures | 0 |
+| unassigned |  | 0 |
+| **Total** |  | 212 |
+
+## 7. Other counts
 
 - External (non-repo) URLs listed in `source` across all rows: 1211.
 - `aliases.csv`: 955 of 1339 rows have at least one standard alias.
 - `duplicate_clusters.csv`: 61 clusters covering 133 distinct rows. Check it before counting rows, so near-duplicates are not counted twice.
 
-## 7. How the terms are used here
+## 8. How the terms are used here
 
 - **Evidence-backed**: `source` cites at least one URL that is not a link to this repository. See [views/README.md](views/README.md).
 - **Local-probe-backed**: `source` points only to test runs stored in this repository. Kept separate and not counted as external evidence.

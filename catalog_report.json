@@ -795,5 +795,65 @@
         "not-applicable": 0
       }
     }
+  },
+  "catalog_columns": 27,
+  "provenance_notes": {
+    "rows_with_notes": 355,
+    "rows_with_notes_and_empty_example": 223
+  },
+  "is_ai": {
+    "yes": 1310,
+    "mixed": 4,
+    "no-analogy": 25
+  },
+  "source_checked": {
+    "": 686,
+    "2026-12-30": 653
+  },
+  "source_status": {
+    "": 668,
+    "live": 578,
+    "partial-blocked": 47,
+    "no_urls": 29,
+    "dead": 2,
+    "unverified": 14,
+    "partial-dead": 1
+  },
+  "ai_only_rows": 1310,
+  "core_catalog": {
+    "rows": 212,
+    "collapsed_clusters": 16,
+    "cluster_domain_differences": 14,
+    "by_domain": {
+      "I": 7,
+      "II": 6,
+      "III": 2,
+      "IV": 13,
+      "V": 9,
+      "VI": 0,
+      "VII": 13,
+      "VIII": 4,
+      "IX": 8,
+      "X": 19,
+      "XI": 21,
+      "XII": 5,
+      "XIII": 5,
+      "XIV": 13,
+      "XV": 2,
+      "XVI": 5,
+      "XVII": 2,
+      "XVIII": 4,
+      "XIX": 13,
+      "XX": 18,
+      "XXI": 4,
+      "XXII": 19,
+      "XXIII": 18,
+      "XXIV": 0,
+      "XXV": 0,
+      "XXVI": 0,
+      "XXVII": 2,
+      "XXVIII": 0
+    },
+    "unassigned": 0
   }
 }

@@ -26,6 +26,10 @@ The repo is public domain (CC0), so anyone can use it.
 | Browse by topic | Open `domain_index.csv`. It maps every ID to one of the 28 domains (I to XXVIII). `catalog.csv` itself has **no** domain column. |
 | See what's well checked vs. unchecked | Filter `catalog.csv` on `status`. |
 | Separate real failures from ideas and safeguards | Filter `catalog.csv` on `kind`. |
+| Read a shorter curated list | Open `views/core_catalog.csv` (212 rows). It includes each row's domain in `domain`. |
+| Hide non-AI analogies | Filter `catalog.csv` on `is_ai` = `yes`, or open `views/ai_only.csv` (1,310 rows). |
+| See later changes to a row | Read `provenance_notes` along with `example`. Dated update notes from `example` moved there on 2026-12-30 (355 rows). |
+| Check whether source links work | Look at `source_checked` and `source_status`. |
 | Search by a common name, like "sycophancy" | Search `aliases.csv`, which lists the standard names people use elsewhere. On the current files, "sycophancy" matches 7 rows, "prompt injection" 19 and "hallucination" 26. |
 | Find neighbouring or overlapping entries | Look at the `related` column. Links go both ways, so you can follow them in either direction. |
 | Check if two rows are basically the same thing | Check `duplicate_clusters.csv` (61 clusters covering 133 rows). For example, `0690` and `1152` are both *Context Window Flooding*. |
@@ -117,6 +121,8 @@ The short version: **only outside sources count as outside evidence.**
 - **The author's original list doesn't count.** If a row came from it, that's recorded in `epistemic` as "Provenance: Consolidated AI Failure Catalog (original list), item N". That tells you where the row came from. It isn't proof of anything.
 - **Links back to this repo don't count either.** A link to `github.com/adammcfall22-hue/Ai-failures` just points at the catalog's own notes or test runs. Local test-run records can support a row, but they aren't counted as external URLs.
 - `epistemic` holds the caveats: whether it's a real-world incident or a lab study, whether there's only one source, whether it's a non-AI analogy, or whether it's a lawsuit allegation rather than a finding. `WEAK:` means thin evidence.
+- `is_ai` makes non-AI analogies easier to filter: 1,310 rows are `yes`, 25 are `no-analogy`, and 4 are `mixed`.
+- On 2026-12-30, the source links were checked: of 888 unique URLs, 793 were live, 17 redirected, 75 were blocked, and 3 were dead (rows `0768`, `1418`, and `1552`). Blocked links couldn't be verified; they aren't necessarily dead.
 
 Right now **642 of 1,339 rows (47.9%)** have at least one outside link. Another **29** rows have something in `source` but no outside link (local test records, repo-only links, or citations without a URL). Most `unreviewed` rows have an empty `source`; the exception is 10 `unreviewed` rows added on 2026-12-29 (`3052`-`3061`), which cite papers but still await review.
 
@@ -126,12 +132,13 @@ One more trap: the `result` column is reserved for the author's own toy-model ("
 
 ## 6. Where things stand
 
-As of 2026-12-29:
+As of 2026-12-30:
 
 - **1,339 rows** in total.
 - By status: **509** `unreviewed` (38.0%), **669** `proposed` (50.0%), **32** `range-judged` (2.4%), **18** `judged` (1.3%), **111** `not-applicable` (8.3%).
 - By kind: **706** `failure`, **508** `hypothesis`, **41** `chain-step`, **40** `countermeasure`, **35** `procedure-step`, **5** `principle`, **2** `meta-failure`, **1** `open-question`, **1** `absence-consequence`.
 - **642** rows (47.9%) cite at least one outside link.
+- **212** rows are in the curated `views/core_catalog.csv`.
 - The biggest piles of unchecked rows are in **XXII** (194 `unreviewed`), **XXIII** (59), **XXIV** (42), **XVIII** (30) and **XXVII** (20). Next are **XX** (17), **XXVI** (16), **XVII** (15) and **I** (14).
 
 So roughly 54% of rows are `proposed`, `range-judged` or `judged`, and another 8.4% are requirements and structural entries marked `not-applicable`. Review of the remaining failure hypotheses is ongoing, domain by domain.

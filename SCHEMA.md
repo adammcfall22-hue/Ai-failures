@@ -46,7 +46,34 @@ UTF-8, CRLF line endings, ids unique and ascending.
 | 21 | `correction_type` | The kind of fix, e.g. enforcement-placement, training-coverage, privilege-scoping. | One or more labels separated by ; . | 353 / 1,339 |  |
 | 22 | `correction_mechanism` | The concrete fix. | Free text. | 353 / 1,339 | A proposed fix, not a tested one, unless the row says otherwise. |
 | 23 | `structure_basis` | Where the structural analysis came from. | Free text. | 792 / 1,339 |  |
+| 24 | `provenance_notes` | Dated UPDATE YYYY-MM-DD: narratives split verbatim out of example. | Free text; blank if no dated update note was appended to example. | 355 / 1,339 | Appended update log for provenance. Reconstructs the pre-split example column losslessly with example + space + provenance_notes. |
+| 25 | `is_ai` | Whether the row describes an AI/ML failure or a non-AI structural analogy. | yes \| no-analogy \| mixed | 1,339 / 1,339 | no-analogy marks classical software, avionics, trading, or sensor-physics incidents included as structural analogies; mixed marks rows citing both AI/ML and non-AI analogy evidence. Current counts: yes 1,310, no-analogy 25, mixed 4. |
+| 26 | `source_checked` | Date when HTTP(S) URLs in source were last checked for reachability. | YYYY-MM-DD, or blank if no HTTP(S) URL was checked. | 653 / 1,339 | Checks HTTP reachability (HEAD + streamed GET bot-challenge check); does not prove page content still supports the claim. |
+| 27 | `source_status` | Row-level reachability summary across external HTTP(S) URLs in source. | live \| partial-blocked \| unverified \| partial-dead \| dead \| no_urls \| blank | 671 / 1,339 | Computed over external URLs only (internal repo URLs excluded). Blank when source is empty; no_urls when source has text/repo links but no external HTTP(S) URL. blocked URLs (e.g. Cloudflare/Reddit bot challenges) are unverified, not dead. |
 
+Columns 1–23 keep their original positions; columns 24–27 were added at the end on 2026-12-30. The pre-split `example` of any of the 355 moved rows can be reconstructed as `example`, a single space, and `provenance_notes` (132 rows), or as `provenance_notes` alone for the 223 rows whose `example` contained only update notes. 4 rows (`0382`, `0460`, `0849`, `0926`) retain a trailing `|` at the end of `example`, which was the original separator before the note. `build_four_questions.py` uses this reconstruction, so the split did not change the four-question assessment.
+
+### Source link check (2026-12-30)
+
+The 2026-12-30 link check covered **888 unique URLs** (884 external and 4 internal): **793 live**, **17 redirected**, **75 blocked**, and **3 dead**. Row statuses use external URLs only.
+
+| `source_status` | Rows | Meaning |
+|---|---:|---|
+| `live` | 578 | Every external URL is live or redirects to a working page. |
+| `partial-blocked` | 47 | At least one external URL works; the remaining external URLs are blocked. |
+| `unverified` | 14 | No external URL was confirmed reachable, and not every external URL is dead. In this check, these URLs were blocked. |
+| `partial-dead` | 1 | At least one external URL is dead and at least one still works. |
+| `dead` | 2 | Every external URL is dead. |
+| `no_urls` | 29 | `source` is not empty but contains no external HTTP(S) URL (local paths, named citations, or links only to this repository). |
+| (blank) | 668 | Empty `source`. |
+
+`source_checked` is `2026-12-30` on 653 rows and blank on 686 rows: the 668 rows with an empty `source` and 18 rows whose `source` has no HTTP(S) URL. The other 11 `no_urls` rows have only internal repository URLs, which were checked, so they have a check date. Blocked URLs returned access restrictions or bot challenges; they are not recorded as dead.
+
+Dead links (unchanged in `source`):
+
+- Row `0768` (Physical State Hallucination, `source_status = dead`): <https://global.jaxa.jp/projects/sat/astro_h/files/topics_20160608.pdf> (HTTP 404).
+- Row `1418` (Prompt Drift in Long-Horizon Execution, `source_status = partial-dead`): <https://savvymonk.beehiiv.com/p/an-ai-coding-agent-deleted-a-company-s-entire-database-in-9-seconds> (HTTP 404).
+- Row `1552` (Token-ID-Keyed Memory Tokenizer Coupling, `source_status = dead`): <https://enter.converge.ai/page/en-US/news/deepseek-v4-engram> (HTTP 404).
 ### `status` values
 
 | Value | Rows | Meaning |
@@ -118,6 +145,9 @@ The views add an `evidence_class` computed from `source` and, when `source` is e
 
 - `duplicate_clusters.csv`: groups of rows that are exact duplicates, near-duplicates or related sub-cases (61 clusters, 133 distinct rows). Columns: `cluster_id, canonical_concept, canonical_id, member_ids, member_statuses, relationship, missing_bidirectional_links_count, notes`.
 - `coding_agent_cross_index.csv`: Domain XXVIII cross-listing. Columns: `id, cross_domain, subcategory, membership, current_domain, title`.
+- `views/`: 13 saved views, listed with row counts in [views/views_index.csv](views/views_index.csv). Includes [views/core_catalog.csv](views/core_catalog.csv) (212 rows) and [views/ai_only.csv](views/ai_only.csv) (1,310 rows); the core catalog adds cluster and combined domain columns. See [views/README.md](views/README.md).
+
+UPDATE 2026-12-30: [DOMAIN_BOUNDARIES.md](DOMAIN_BOUNDARIES.md) still describes the original 23 columns and says to append new dated notes to `example` or `epistemic`. The current catalog has 27 columns, listed above. Append new dated notes about the example to `provenance_notes`; `epistemic` can still receive dated notes.
 
 ## Differences from existing docs
 

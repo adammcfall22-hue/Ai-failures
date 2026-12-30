@@ -2,7 +2,7 @@
 
 Welcome! This guide is for anyone opening this repository for the first time. It explains what the catalog is, which file to open, how to read a row, and how to filter the data, all in plain English. You don't need any background in AI safety research to follow along.
 
-*Written 2026-12-21. Every count and example below was checked against the live files at that date (1,251 rows); counts refreshed 2026-12-29 (1,321 rows, then 1,339 rows later the same day). If the data changes later, the counts may move; recheck them before quoting.*
+*Written 2026-12-21. Every count and example below was checked against the live files at that date (1,251 rows); counts refreshed 2026-12-29 (1,321 rows, then 1,339 rows later the same day). Updated 2026-12-30 for the new columns and saved views. If the data changes later, the counts may move; recheck them before quoting.*
 
 ---
 
@@ -38,6 +38,8 @@ So treat the catalog as a **map of failure modes with evidence attached where it
 | If you want to... | Open this file |
 |---|---|
 | Get the high-level takeaway of the top real-world AI risks | [`EXECUTIVE_SUMMARY.md`](EXECUTIVE_SUMMARY.md) |
+| Start with a shorter list of distinct, well-supported AI failures | [`views/core_catalog.csv`](views/core_catalog.csv) (212 rows) |
+| Leave out analogies from non-AI systems | [`views/ai_only.csv`](views/ai_only.csv) (1,310 rows) |
 | Browse or filter the full dataset | [`catalog.csv`](catalog.csv) |
 | Search by a familiar term like "hallucination" or "prompt injection" | [`aliases.csv`](aliases.csv) |
 | Browse by topic area (all 28 domains) | [`domain_index.csv`](domain_index.csv) and [`master_domain_index.md`](master_domain_index.md) |
@@ -45,6 +47,8 @@ So treat the catalog as a **map of failure modes with evidence attached where it
 | Avoid double-counting overlapping entries | [`duplicate_clusters.csv`](duplicate_clusters.csv) |
 
 A few words on the less obvious ones:
+All 13 ready-made filtered files are described in [views/README.md](views/README.md).
+
 - **`aliases.csv`** lists the standard names people use elsewhere for each row (955 of the 1,339 rows have at least one). For example, searching "sycophancy" (an AI agreeing with or flattering the user instead of being accurate) finds rows such as `0309` *Sycophantic Agent Alignment*, `0451` *Sycophantic Boundary Decay*, `0458` *Sycophantic Fact Revision*, `1081` *Multimodal Sycophancy* and `1560` *Memory-Induced Sycophancy*. "Prompt injection" (sneaking instructions into an AI's input) finds `0681` *Indirect Prompt Injection* and `0460` *System Directive Subversion*, among others. "Hallucination" finds `0923` *Hallucination Infilling* and `0925` *Spurious Fact Synthesis*, among others.
 - **`domain_index.csv`** tells you which of the 28 topic areas (called **domains**, numbered I to XXVIII) each row belongs to.
 - **`duplicate_clusters.csv`** groups rows into 61 clusters (138 memberships across 133 distinct rows) that describe the same or closely related thing, so you don't count one problem twice.
@@ -53,7 +57,7 @@ A few words on the less obvious ones:
 
 ## 3. How to read a single row
 
-`catalog.csv` has 23 columns, but six do most of the work for a reader:
+`catalog.csv` has 27 columns, but six do most of the work for a reader:
 
 | Column | What it tells you |
 |---|---|
@@ -65,6 +69,12 @@ A few words on the less obvious ones:
 | `result` | **Reserved for Adam McFall's own test runs on his toy model ("Oto").** It is filled on only 7 rows. Don't read it as a research finding about the row, and don't write anything else there. |
 
 Other useful columns: `id` (a permanent 4-digit ID that is never renumbered), `title`, `description` (what the failure is; on an `unreviewed` row this is a hypothesis), and `example` (the cited incident or study, in prose).
+
+Four more columns are at the end of each row:
+
+- `provenance_notes`: later dated notes that start with `UPDATE YYYY-MM-DD:`. They were moved out of `example` on 355 rows on 2026-12-30. On 223 of those rows, `example` is now empty because it held only those notes, so read both columns.
+- `is_ai`: `yes` (1,310 rows), `no-analogy` (25 rows about non-AI systems, included for comparison), or `mixed` (4 rows).
+- `source_checked` and `source_status`: when the source links were last checked and whether they worked. On 2026-12-30, 888 unique links were checked; 3 were dead. A working link still needs to be read to see whether it supports the row.
 
 ### Example 1: an evidenced real-world failure
 
@@ -124,6 +134,8 @@ Other useful columns: `id` (a permanent 4-digit ID that is never renumbered), `t
    - `status`: untick `unreviewed` and `not-applicable` (that is, keep `proposed`, `range-judged` and `judged`), and
    - `kind`: tick only `failure`.
 4. To see only hypotheses, filter `kind` to `hypothesis` (and `meta-failure` if you want the 2 meta-failure rows too).
+5. To leave out non-AI analogies, filter `is_ai` to `yes`.
+6. To find rows with broken source links, filter `source_status` to `dead` or `partial-dead`.
 
 ### In Python (standard library only, nothing to install)
 
@@ -171,12 +183,13 @@ Filter on `kind`:
 
 ---
 
-## 5. Four common pitfalls to avoid
+## 5. Common pitfalls to avoid
 
 1. **Treating `unreviewed` hypotheses as proven incidents.** 509 rows are `unreviewed`, all of them failure hypotheses: 508 `hypothesis` and 1 `meta-failure`. Another 111 rows (77 requirements and 34 structural entries) are `not-applicable`, because they are not failure claims. An `unreviewed` description says how a system could fail, not that it has. Check `status` and `kind` first.
-2. **Ignoring the caveats in `epistemic`.** A row can rest on a single source, a secondary account, a controlled lab study rather than a deployed system, or a non-AI analogy. Rows marked `WEAK:` have thin evidence, and lawsuit-based rows are allegations, not findings of fact.
+2. **Ignoring the caveats in `epistemic`.** A row can rest on a single source, a secondary account, a controlled lab study rather than a deployed system, or a non-AI analogy (use `is_ai` to filter these out). Rows marked `WEAK:` have thin evidence, and lawsuit-based rows are allegations, not findings of fact.
 3. **Double-counting near-duplicates.** Some failures appear more than once under different names, for example `0690` and `1152` are both *Context Window Flooding*. Check `duplicate_clusters.csv` (61 clusters covering 133 rows) before counting.
-4. **Looking for a `domain` column in `catalog.csv`.** There isn't one, by design: domain membership lives only in `domain_index.csv`, so row IDs never break when domains are reorganized. Also note that `section` in `catalog.csv` is not the same thing as a domain.
+4. **Looking for a `domain` column in `catalog.csv`.** There isn't one, by design: the authoritative domain mapping is `domain_index.csv`, so row IDs never break when domains are reorganized. The saved views copy that mapping, and `views/core_catalog.csv` shows it in `domain` and `domains`. Also note that `section` in `catalog.csv` is not the same thing as a domain.
+5. **Stopping at an empty `example`.** Check `provenance_notes` as well; dated update notes are stored there.
 
 ---
 

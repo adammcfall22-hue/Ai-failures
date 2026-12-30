@@ -13,7 +13,7 @@ The short version: look at **`status`**, **`kind`** and **`source`** first.
 | Evidence class | `external-url` (evidence-backed) | `none` |
 | Read it as | A documented failure mode the author has reviewed. Still check the links. | An idea about how a system could fail. Not a documented incident. |
 
-These are the same two examples used in [BEGINNERS_GUIDE.md](BEGINNERS_GUIDE.md#3-how-to-read-a-single-row), shown here with all 23 columns.
+These are the same two examples used in [BEGINNERS_GUIDE.md](BEGINNERS_GUIDE.md#3-how-to-read-a-single-row), shown here with all 27 columns. The first 23 columns are shown as copied on 2026-12-22; the four columns added on 2026-12-30 are shown as recorded on that date.
 
 ## Row A: `1527` Destructive Action Past Explicit Freeze (evidence-backed)
 
@@ -42,6 +42,10 @@ These are the same two examples used in [BEGINNERS_GUIDE.md](BEGINNERS_GUIDE.md#
 | `correction_type` | privilege-scoping; enforcement-placement | Kind of fix. |
 | `correction_mechanism` | Technical freeze: revoke write credentials; require confirmation for destructive operations. | The concrete fix. |
 | `structure_basis` | derived by assistant from row text on 2026-10-13; causal claims are hypotheses, not verified against training or incident evidence; level in brackets is a judgment; pending owner review | Where the structural analysis came from. |
+| `provenance_notes` | *(empty)* | Dated update notes moved out of example. Read this together with example. |
+| `is_ai` | yes | yes, no-analogy, or mixed; use it to exclude non-AI analogies. |
+| `source_checked` | 2026-12-30 | Date the links in source were last checked for reachability. |
+| `source_status` | live | Reachability of the external links. A live link does not prove that the page supports the row. |
 
 Sidecars:
 - `domain_index.csv`: domain **IX Code Generation, Execution & Runtime Safety**.
@@ -76,12 +80,22 @@ Sidecars:
 | `correction_type` | *(empty)* | Kind of fix. |
 | `correction_mechanism` | *(empty)* | The concrete fix. |
 | `structure_basis` | imported from Adam's original list (Consolidated AI Failure Catalog, items 1-345) on 2026-12-04; section, title and description as pasted (first letter capitalised only; empty where the original gave a title only); no catalog row was judged to cover it (see original_list_mapping.csv); no analysis added; id = 2000 + original item number | Where the structural analysis came from. |
+| `provenance_notes` | *(empty)* | Dated update notes moved out of example. Read this together with example. |
+| `is_ai` | yes | yes, no-analogy, or mixed; use it to exclude non-AI analogies. |
+| `source_checked` | *(empty)* | Date the links in source were last checked for reachability. |
+| `source_status` | *(empty)* | Reachability of the external links. A live link does not prove that the page supports the row. |
 
 Sidecars:
 - `domain_index.csv`: domain **XIII Hallucination, Calibration & Uncertainty**.
 - `aliases.csv`: label style `coined`; standard aliases: *(none listed)*; confidence `low`.
 
 **In one sentence:** `status = unreviewed`, `kind = hypothesis` and (usually) an empty `source` tell you this is a taxonomy hypothesis. Most `unreviewed` rows have an empty `source`; 10 added on 2026-12-29 (`3052`-`3061`) cite papers but still await review. The provenance line in `epistemic` says where it came from, not that it is supported.
+
+## Reading the columns added on 2026-12-30
+
+1. Read `example` and `provenance_notes` together. An empty `example` can mean the row's original `example` contained only dated update notes (223 of the 355 moved rows). For example, row `0001` has an empty `example`, and its notes are in `provenance_notes`. Check `epistemic`, `source`, and `description` too, because some dated notes were originally stored there and remain there.
+2. Check `is_ai` before treating a row as an AI incident. `no-analogy` (25 rows) marks non-AI structural analogies, and `mixed` (4 rows) marks rows with both kinds of evidence.
+3. Check `source_checked` and `source_status`. As of 2026-12-30, 578 rows are `live`; see [SCHEMA.md](SCHEMA.md#source-link-check-2026-12-30) for every status. Rows with an empty `source` have both fields blank.
 
 ## A middle case worth knowing
 
@@ -95,5 +109,7 @@ Some rows are `proposed` but cite only test runs stored in this repository, for 
 
 - Column meanings: [SCHEMA.md](SCHEMA.md)
 - Ready-made filters, including evidence-backed only: [views/README.md](views/README.md)
+- Shorter curated list: [views/core_catalog.csv](views/core_catalog.csv) (212 rows)
+- AI rows only, excluding analogies: [views/ai_only.csv](views/ai_only.csv) (1,310 rows)
 - Counts by status, kind, evidence and domain: [CATALOG_REPORT.md](CATALOG_REPORT.md)
 - Plain-English introduction: [BEGINNERS_GUIDE.md](BEGINNERS_GUIDE.md)

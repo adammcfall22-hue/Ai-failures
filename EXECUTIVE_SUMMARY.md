@@ -15,6 +15,12 @@
 | `not-applicable` rows (requirements and structural entries; outside failure evidence does not apply) | 111 | 8.3% |
 | `unreviewed` rows with any `source` entry | 10 | 0.7% |
 
+### Curated views and source link checks (2026-12-30)
+
+[views/core_catalog.csv](views/core_catalog.csv) contains **212** distinct AI failure modes: `kind = failure` and `is_ai = yes`; either `status` is `judged` or `range-judged`, or `status = proposed` with an external (non-repo) URL and no weak, anecdotal, section-level, or analogous-only flag, plus `real-world` / `company-disclosed` evidence or at least two external URLs with `paper-reported` / `benchmark-measured` evidence. It collapses 16 near-duplicate clusters and includes each row's domain; [views/README.md](views/README.md) gives the selection rules and counts by domain. [views/ai_only.csv](views/ai_only.csv) contains the 1,310 rows with `is_ai = yes`, excluding 25 non-AI analogies and 4 mixed rows.
+
+The 2026-12-30 link check covered **888 unique URLs** (884 external and 4 internal): **793 live**, **17 redirected**, **75 blocked**, and **3 dead**. By row, `source_status` is `live` for 578, `partial-blocked` for 47, `unverified` for 14, `partial-dead` for 1, `dead` for 2, and `no_urls` for 29; it is blank for the 668 rows with an empty `source`. The dead links are on rows `0768`, `1418`, and `1552`. See [SCHEMA.md](SCHEMA.md#source-link-check-2026-12-30).
+
 ### `status`
 
 | `status` | Rows | Share | Meaning (from `README.md`) |
@@ -151,10 +157,10 @@ Takeaways:
 A catalog row is a pointer to evidence, not evidence itself. Before citing one:
 
 1. **Check `status`.** If it is `unreviewed`, the row is a taxonomy hypothesis; its `source` is usually empty (every `unreviewed` row has an empty `source` except `3052`-`3061`, which cite papers but await review), and any original-list provenance is recorded in `epistemic`. Check `kind` too: `hypothesis` marks an unreviewed failure hypothesis, while `countermeasure`, `procedure-step` and `principle` mark requirements, not failures. If it is `not-applicable`, the row is a requirement or structural entry (including `chain-step`), not a failure claim, so outside failure evidence does not apply. `proposed` rows have not yet been individually reviewed by the author (most cite external URLs or local probe runs; check `source` and `epistemic` before relying on any row).
-2. **Read `epistemic` in full.** Note the evidence class and caveats: `WEAK:`, single-source or secondary accounts, vendor interest, "not replicated", allegations in lawsuits or complaints, and notes that the system is not an LLM, not ML or not an AI agent (analogies, not AI incidents). Also read any appended `UPDATE` notes.
-3. **Open every URL in `source`** (separated by ` ; `) and confirm it says what the row's `example` says, including figures, dates and scope. Treat links to this repository's own reports as own-experiment evidence.
+2. **Read `epistemic` in full.** Note the evidence class and caveats: `WEAK:`, single-source or secondary accounts, vendor interest, "not replicated", allegations in lawsuits or complaints, and notes that the system is not an LLM, not ML or not an AI agent (analogies, not AI incidents). Also check `is_ai`, and read `provenance_notes` together with `example` for dated `UPDATE` notes.
+3. **Open every URL in `source`** (separated by ` ; `) and confirm it says what the row's `example` and `provenance_notes` say, including figures, dates and scope. Use `source_checked` and `source_status` to see the latest link-check result. Treat links to this repository's own reports as own-experiment evidence.
 4. **Separate hypotheses from observed incidents.** A row shows that a failure class exists or can be induced; it does not show how often it happens, and a benchmark or paper result is not a deployed incident.
-5. **Check currency.** Look at `date`, appended `UPDATE` notes and `CHANGELOG.md` for later amendments, corrections or disputes (for example rows 1532 and 1614 were amended on 2026-12-21).
+5. **Check currency.** Look at `date`, appended `UPDATE` notes (in `provenance_notes`, and some in `epistemic`, `source`, or `description`), `source_checked` and `CHANGELOG.md` for later amendments, corrections or disputes (for example rows 1532 and 1614 were amended on 2026-12-21).
 
 Record which URLs you opened and when. If a source can't be opened or no longer supports the row, don't cite the row.
 
