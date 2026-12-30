@@ -224,14 +224,28 @@ def deterministic_answers(r: dict) -> dict:
     src = r['source'].strip()
 
     if status == 'unreviewed':
+        source_note = ''
+        if src:
+            if ev == 'external-url':
+                source_note = 'with external source'
+            elif ev == 'local-probe-only':
+                source_note = 'with internal source only'
+            else:
+                source_note = 'with named source and no external URL'
         if re.search(r'local probe run', ep, re.I) and re.search(r'reproduced', ep, re.I) and not re.search(r'not reproduced|failed to reproduce', ep, re.I):
-            ans['q1'] = ('Partial', 'status=unreviewed (no external source); epistemic notes local probe reproduction')
+            note = source_note.removeprefix('with ') or 'no external source'
+            ans['q1'] = ('Partial', f'status=unreviewed ({note}); epistemic notes local probe reproduction')
         elif re.search(r'partial fit|partial lead', f'{ex} {ep}', re.I):
-            ans['q1'] = ('Partial', 'status=unreviewed (empty source); example/epistemic notes partial-fit research lead only')
+            note = source_note.removeprefix('with ') or 'empty source'
+            ans['q1'] = ('Partial', f'status=unreviewed ({note}); example/epistemic notes partial-fit research lead only')
         elif not desc and not ex and not sc:
-            ans['q1'] = ('ND', 'status=unreviewed; source, description, and example are empty')
+            if src:
+                ans['q1'] = ('ND', f'status=unreviewed {source_note}; description and example are empty')
+            else:
+                ans['q1'] = ('ND', 'status=unreviewed; source, description, and example are empty')
         else:
-            ans['q1'] = ('TBD', 'status=unreviewed with empty source; hypothesis not yet demonstrated')
+            note = source_note or 'with empty source'
+            ans['q1'] = ('TBD', f'status=unreviewed {note}; hypothesis not yet demonstrated')
     elif ev == 'record-no-url' and not ep and not ex and not probe and not res:
         ans['q1'] = ('ND', 'source, epistemic, example, probe, and result are all empty')
 
