@@ -1,5 +1,10 @@
 # Failure catalog changelog
 
+## 2026-12-29: Add grokking, double descent, GAN mode collapse, and XOR failure rows
+- Added 4 new `unreviewed` hypothesis rows with verified external sources: `3058` Grokking: Delayed Generalization After a Long Memorization Phase (Power et al., Nanda et al.), `3059` Deep Double Descent: Test-Error Peak at the Interpolation Threshold (Nakkiran et al., Belkin et al.), `3060` GAN Mode Collapse: Generator Covers Only a Subset of Data Modes (Goodfellow NIPS 2016 tutorial, Metz et al., Arjovsky et al.), and `3061` XOR Representational Failure: Linear Model Cannot Represent a Non-Linearly-Separable Function (Goodfellow, Bengio & Courville, Deep Learning Sec. 6.1; Rumelhart, Hinton & Williams 1986).
+- Added symmetric `related` links `3058`<->`0004`, `3058`<->`3059`, `3060`<->`3054`, and `3061`<-> the underfitting cluster (`1136`, `3049`, `3051`, `0011`, `3052`-`3057`); appended short `UPDATE 2026-12-29:` pointers to `0004` and `3054`.
+- Rebuilt domain index, views, schema, summary report, taxonomy tree, and four-question assessment (1,339 total rows: 509 `unreviewed`, 669 `proposed`, 32 `range-judged`, 18 `judged`, 111 `not-applicable`; 642 external-URL rows). Re-scoring changed `3054` Q4 from `TBD` to `Yes`; `0004` codes unchanged.
+
 ## 2026-12-29: Log extreme underfitting examples
 - Added 6 new `unreviewed` hypothesis rows (`3052`-`3057`) with verified external sources: ultra-low-bit post-training quantization underfitting collapse (BiLLM, PB-LLM), compute-suboptimal undertraining of LLMs (Chinchilla), posterior collapse in sentence VAEs (Bowman et al.), extreme-sparsity pruning underfitting collapse (Wanda, SparseGPT), tiny-model capacity underfitting (TinyStories), and teacher-student capacity-gap distillation underfitting (Mirzadeh et al.).
 - Appended `UPDATE 2026-12-29: Underfitting classification:` notes to `1136`, `3049`, `3051` and `0011`, and added symmetric `related` links among the underfitting cluster (`1136`, `3049`, `3051`, `0011`, `3052`-`3057`), plus `3052`<->`0010` and `3057`<->`1184`.
