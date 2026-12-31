@@ -42,6 +42,10 @@ check('failures.csv row count', len(failures) == len(catalog) == 1339, str(len(f
 check('failures ids unique', len({r['id'] for r in failures}) == len(failures))
 check('failures ids match catalog order', [r['id'] for r in failures] == ids)
 check('failures.jsonl matches csv ids', [r['id'] for r in failures_j] == ids)
+_bool_cols = ['testable', 'weak_flag', 'is_cluster_representative', 'in_core_catalog']
+_bad_null = [f"{c}:{a['id']}" for a, b in zip(failures, failures_j) for c in _bool_cols
+             if (a[c] == '') != (b[c] is None)]
+check('boolean blanks in csv are null in jsonl (unknown is not false)', not _bad_null, ', '.join(_bad_null[:10]))
 
 enums = {
     'status': {'unreviewed', 'proposed', 'range-judged', 'judged', 'not-applicable'},

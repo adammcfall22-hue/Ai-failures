@@ -175,7 +175,7 @@ def json_ready(row, list_fields, bool_fields, int_fields):
         if k in list_fields:
             out[k] = list(v)
         elif k in bool_fields:
-            out[k] = bool(v)
+            out[k] = None if v is None else bool(v)
         elif k in int_fields:
             out[k] = int(v)
         elif v == '' or v is None:

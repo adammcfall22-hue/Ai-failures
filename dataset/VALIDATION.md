@@ -1,11 +1,12 @@
 # Dataset validation
 
-Checks: 52. Failed: 0.
+Checks: 53. Failed: 0.
 
 - PASS: failures.csv row count (1339)
 - PASS: failures ids unique
 - PASS: failures ids match catalog order
 - PASS: failures.jsonl matches csv ids
+- PASS: boolean blanks in csv are null in jsonl (unknown is not false)
 - PASS: enum status
 - PASS: enum kind
 - PASS: enum is_ai

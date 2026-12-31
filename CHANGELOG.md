@@ -1,5 +1,8 @@
 # Failure catalog changelog
 
+## 2026-12-30: Fix unknown booleans exported as false
+- `build_dataset.py` `json_ready()` now keeps a missing boolean as `null` instead of `false` (`bool(None)` was turning unknown into false). Affected `testable` on 1,300 rows in `failures.jsonl`, `failures.parquet` and `ingest_default.jsonl` (e.g. row 0005); CSV exports were already blank. Added a validation check that CSV blanks match JSONL nulls. `catalog.csv` is unchanged.
+
 ## 2026-12-30: Add ready-to-ingest dataset
 - Added `build_dataset.py` and `dataset/`: compact `failures` records for all 1,339 rows, verbatim `narratives`, `sources`, `relations`, and `ingest_default` (616 rows). Near-duplicates are marked, not merged. `catalog.csv`, domain files, and the four-question assessment are unchanged.
 - Linked the dataset from `README.md` and `views/README.md`.
