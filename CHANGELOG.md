@@ -1,5 +1,9 @@
 # Failure catalog changelog
 
+## 2026-12-31: Publish final multi-model verification report
+- Updated the 2026-12-14 verification CSV and Markdown report at the Dec 31, 2026 PT deadline. For usable qwen2.5:3b transcripts, gemini-3.8-flash judged 329/329 and gemini-3.7-flash judged 304/329; the remaining 25 rows still have only one judgment after repeated Gemini HTTP 503 errors. qwen2.5:7b judging is complete.
+- On the 304 rows scored by both judges for both models, 3B reproduced 79 failures and 7B reproduced 53, counting only agreed verdicts. catalog.csv is unchanged.
+
 ## 2026-12-30: Fix unknown booleans exported as false
 - `build_dataset.py` `json_ready()` now keeps a missing boolean as `null` instead of `false` (`bool(None)` was turning unknown into false). Affected `testable` on 1,300 rows in `failures.jsonl`, `failures.parquet` and `ingest_default.jsonl` (e.g. row 0005); CSV exports were already blank. Added a validation check that CSV blanks match JSONL nulls. `catalog.csv` is unchanged.
 
