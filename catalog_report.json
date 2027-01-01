@@ -2,27 +2,27 @@
   "generated_by": "build_summary.py",
   "total_rows": 1339,
   "headline": {
-    "unreviewed": 490,
+    "unreviewed": 485,
     "not_applicable": 111,
-    "hypothesis_kind": 489,
-    "hypotheses_incl_meta_failure": 491,
-    "taxonomy_rows_not_failure_kind": 614,
-    "kind_failure": 725,
-    "evidence_backed_external_url": 651,
-    "evidence_backed_and_kind_failure": 640,
+    "hypothesis_kind": 484,
+    "hypotheses_incl_meta_failure": 486,
+    "taxonomy_rows_not_failure_kind": 609,
+    "kind_failure": 730,
+    "evidence_backed_external_url": 656,
+    "evidence_backed_and_kind_failure": 645,
     "local_probe_only": 25,
     "author_reviewed": 50
   },
   "status": {
-    "unreviewed": 490,
-    "proposed": 688,
+    "unreviewed": 485,
+    "proposed": 693,
     "range-judged": 32,
     "judged": 18,
     "not-applicable": 111
   },
   "kind": {
-    "failure": 725,
-    "hypothesis": 489,
+    "failure": 730,
+    "hypothesis": 484,
     "meta-failure": 2,
     "chain-step": 41,
     "countermeasure": 40,
@@ -32,17 +32,17 @@
     "absence-consequence": 1
   },
   "kind_category": {
-    "evidenced failure mode / example": 725,
-    "hypothesis": 491,
+    "evidenced failure mode / example": 730,
+    "hypothesis": 486,
     "requirement": 80,
     "definition / structural": 43
   },
   "evidence_class": {
-    "external-url": 651,
+    "external-url": 656,
     "local-probe-only": 25,
     "named-source-no-url": 4,
     "record-no-url": 58,
-    "none": 490,
+    "none": 485,
     "not-applicable": 111
   },
   "evidence_class_definitions": {
@@ -53,7 +53,7 @@
     "none": "source is empty and the row is unreviewed: a failure hypothesis with no evidence checked.",
     "not-applicable": "source is empty and the row has status not-applicable: a requirement or structural entry, not a failure claim, so outside failure evidence does not apply. Not evidence-backed, and not a missing-evidence failure."
   },
-  "external_urls_total_in_source": 1222,
+  "external_urls_total_in_source": 1229,
   "rows_whose_source_also_links_this_repo": 182,
   "status_by_kind": {
     "judged | failure": 18,
@@ -64,23 +64,23 @@
     "proposed | absence-consequence": 1,
     "proposed | chain-step": 7,
     "proposed | countermeasure": 3,
-    "proposed | failure": 675,
+    "proposed | failure": 680,
     "proposed | meta-failure": 1,
     "proposed | open-question": 1,
     "range-judged | failure": 32,
-    "unreviewed | hypothesis": 489,
+    "unreviewed | hypothesis": 484,
     "unreviewed | meta-failure": 1
   },
   "evidence_class_by_kind": {
     "external-url | chain-step": 7,
     "external-url | countermeasure": 2,
-    "external-url | failure": 640,
+    "external-url | failure": 645,
     "external-url | meta-failure": 1,
     "external-url | open-question": 1,
     "local-probe-only | countermeasure": 1,
     "local-probe-only | failure": 24,
     "named-source-no-url | failure": 4,
-    "none | hypothesis": 489,
+    "none | hypothesis": 484,
     "none | meta-failure": 1,
     "not-applicable | chain-step": 34,
     "not-applicable | countermeasure": 37,
@@ -623,24 +623,24 @@
       "name": "Cyber-Physical, Robotics & Critical Infrastructure",
       "rows": 320,
       "status": {
-        "unreviewed": 191,
-        "proposed": 125,
+        "unreviewed": 186,
+        "proposed": 130,
         "range-judged": 0,
         "judged": 4,
         "not-applicable": 0
       },
       "kind_category": {
-        "evidenced failure mode / example": 129,
-        "hypothesis": 191,
+        "evidenced failure mode / example": 134,
+        "hypothesis": 186,
         "requirement": 0,
         "definition / structural": 0
       },
       "evidence_class": {
-        "external-url": 109,
+        "external-url": 114,
         "local-probe-only": 2,
         "named-source-no-url": 0,
         "record-no-url": 18,
-        "none": 191,
+        "none": 186,
         "not-applicable": 0
       }
     },
@@ -806,14 +806,14 @@
     "no-analogy": 25
   },
   "source_checked": {
-    "": 677,
+    "": 672,
     "2026-12-30": 653,
-    "2027-01-01": 9
+    "2027-01-01": 14
   },
   "source_status": {
-    "": 659,
-    "live": 587,
-    "partial-blocked": 47,
+    "": 654,
+    "live": 591,
+    "partial-blocked": 48,
     "no_urls": 29,
     "dead": 2,
     "unverified": 14,
@@ -821,7 +821,7 @@
   },
   "ai_only_rows": 1310,
   "core_catalog": {
-    "rows": 219,
+    "rows": 220,
     "collapsed_clusters": 16,
     "cluster_domain_differences": 14,
     "by_domain": {
@@ -846,7 +846,7 @@
       "XIX": 13,
       "XX": 18,
       "XXI": 4,
-      "XXII": 19,
+      "XXII": 20,
       "XXIII": 18,
       "XXIV": 0,
       "XXV": 0,

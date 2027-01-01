@@ -59,13 +59,13 @@ The 2026-12-30 link check covered **888 unique URLs** (884 external and 4 intern
 
 | `source_status` | Rows | Meaning |
 |---|---:|---|
-| `live` | 578 | Every external URL is live or redirects to a working page. |
-| `partial-blocked` | 47 | At least one external URL works; the remaining external URLs are blocked. |
+| `live` | 591 | Every external URL is live or redirects to a working page. |
+| `partial-blocked` | 48 | At least one external URL works; the remaining external URLs are blocked. |
 | `unverified` | 14 | No external URL was confirmed reachable, and not every external URL is dead. In this check, these URLs were blocked. |
 | `partial-dead` | 1 | At least one external URL is dead and at least one still works. |
 | `dead` | 2 | Every external URL is dead. |
 | `no_urls` | 29 | `source` is not empty but contains no external HTTP(S) URL (local paths, named citations, or links only to this repository). |
-| (blank) | 668 | Empty `source`. |
+| (blank) | 654 | Empty `source`. |
 
 `source_checked` is `2026-12-30` on 653 rows and blank on 686 rows: the 668 rows with an empty `source` and 18 rows whose `source` has no HTTP(S) URL. The other 11 `no_urls` rows have only internal repository URLs, which were checked, so they have a check date. Blocked URLs returned access restrictions or bot challenges; they are not recorded as dead.
 
@@ -153,7 +153,7 @@ The count discrepancies below were originally noted without changing the other d
 
 - DOMAIN_BOUNDARIES.md 2.1 previously said `testable` is `yes` on 16 rows. The live file has `yes` on 21 rows: the 7 Oto rows plus 14 newer rows `3016`-`3029`. An earlier version of the catalog (1,247 rows, commit `1457eb5` on 2026-12-21) did have 16.
 - DOMAIN_BOUNDARIES.md 2.2 previously said of `unreviewed` rows: "All 699 currently have an empty `source`". The `unreviewed` count in the same table was 690. The live catalog has 491 `unreviewed` rows, all of which have an empty `source`. 699 looks like a leftover from an earlier count.
-- DOMAIN_BOUNDARIES.md 2.4 previously listed `duplicate_clusters.csv` as 15 `exact_duplicate`, 23 `near_duplicate`, 23 `related_subcase`. The live file has 14, 23 and 24, because cluster C08 (`1005`, `1396`) was reclassified from `exact_duplicate` to `related_subcase` on 2026-12-21.
+- DOMAIN_BOUNDARIES.md 2.4 previously listed `duplicate_clusters.csv` as 15 `exact_duplicate`, 23 `near_duplicate`, 23 `related_subcase`. The live file has 11, 26 and 24: cluster C08 (`1005`, `1396`) was reclassified from `exact_duplicate` to `related_subcase` on 2026-12-21, and clusters C05, C06 and C07 were reclassified from `exact_duplicate` to `near_duplicate` on 2027-01-01.
 - BEGINNERS_GUIDE.md section 1 quoted "the 462 include 451 of these `failure` rows plus 11 rows of other kinds", where "the 462" was a leftover from an earlier count. The 2026-12-23 Domain XXIII promotion refresh corrected that sentence to the split at that time: 461 `failure` rows plus 11 of other kinds (472 evidence-backed rows). As of 2026-12-29 it is 621 `failure` rows plus 11 of other kinds (632 evidence-backed rows).
 - README.md and DOMAIN_BOUNDARIES.md describe `generator`, `locus`, `testable`, `target`, `probe`, `date` and `acceptance_test` as Oto experiment fields. That is true for most filled cells, but newer rows also use them: 9 rows added 2026-12-21 put a research-pass name in `generator` and a boundary in `locus`, and rows `3016`-`3028` fill `testable`, `target` and `probe`.
 - The single-letter codes in `generator` (A, E, O) and `locus` (S, W, V, X) are not explained anywhere in the repository docs.

@@ -14,7 +14,7 @@ Checks: 54. Failed: 0.
 - PASS: enum source_status
 - PASS: status carried unchanged
 - PASS: kind carried unchanged
-- PASS: narratives round-trip every stored cell (mismatches=0; narrative rows=5187)
+- PASS: narratives round-trip every stored cell (mismatches=0; narrative rows=5238)
 - PASS: narratives csv and jsonl agree
 - PASS: narratives FK
 - PASS: sources FK
@@ -22,25 +22,25 @@ Checks: 54. Failed: 0.
 - PASS: related targets exist
 - PASS: ingest subset of failures
 - PASS: ingest rules
-- PASS: ingest csv/jsonl count (635)
+- PASS: ingest csv/jsonl count (639)
 - PASS: dangling flags consistent (dangling=0)
 - PASS: every source URL is in the link check (missing=0)
 - PASS: internal URLs are not external evidence
 - PASS: csv parse failures.csv (1339)
-- PASS: csv parse narratives.csv (5187)
-- PASS: csv parse sources.csv (1521)
-- PASS: csv parse relations.csv (2144)
-- PASS: csv parse ingest_default.csv (635)
+- PASS: csv parse narratives.csv (5238)
+- PASS: csv parse sources.csv (1528)
+- PASS: csv parse relations.csv (2146)
+- PASS: csv parse ingest_default.csv (639)
 - PASS: jsonl parse failures.jsonl (1339)
-- PASS: jsonl parse narratives.jsonl (5187)
-- PASS: jsonl parse sources.jsonl (1521)
-- PASS: jsonl parse relations.jsonl (2144)
-- PASS: jsonl parse ingest_default.jsonl (635)
+- PASS: jsonl parse narratives.jsonl (5238)
+- PASS: jsonl parse sources.jsonl (1528)
+- PASS: jsonl parse relations.jsonl (2146)
+- PASS: jsonl parse ingest_default.jsonl (639)
 - PASS: pandas parse failures.csv (1339)
-- PASS: pandas parse narratives.csv (5187)
-- PASS: pandas parse sources.csv (1521)
-- PASS: pandas parse relations.csv (2144)
-- PASS: pandas parse ingest_default.csv (635)
+- PASS: pandas parse narratives.csv (5238)
+- PASS: pandas parse sources.csv (1528)
+- PASS: pandas parse relations.csv (2146)
+- PASS: pandas parse ingest_default.csv (639)
 - PASS: parquet parse failures.parquet (1339)
 - PASS: format schema.json (UTF-8 no BOM, LF)
 - PASS: format narratives.jsonl (UTF-8 no BOM, LF)

@@ -15,10 +15,10 @@ Dataset text files are UTF-8 without BOM and use **LF** line endings. `catalog.c
 | File | Rows | Contents |
 |---|---:|---|
 | `failures.csv` / `failures.jsonl` / `failures.parquet` | 1,339 | One compact record per catalog id. |
-| `narratives.csv` / `narratives.jsonl` | 5,123 | Verbatim long text, one row per non-empty (id, field). |
-| `sources.csv` / `sources.jsonl` | 1,510 | 1,413 URL records and 97 `source_text` records. |
-| `relations.csv` / `relations.jsonl` | 2,142 | 2,004 `related` edges and 138 cluster-membership edges. |
-| `ingest_default.csv` / `ingest_default.jsonl` | 635 | Recommended slice: `is_ai = yes`, `kind = failure`, cluster representatives only. All statuses are kept. |
+| `narratives.csv` / `narratives.jsonl` | 5,238 | Verbatim long text, one row per non-empty (id, field). |
+| `sources.csv` / `sources.jsonl` | 1,528 | 1,431 URL records and 97 `source_text` records. |
+| `relations.csv` / `relations.jsonl` | 2,146 | 2,008 `related` edges and 138 cluster-membership edges. |
+| `ingest_default.csv` / `ingest_default.jsonl` | 639 | Recommended slice: `is_ai = yes`, `kind = failure`, cluster representatives only. All statuses are kept. |
 | `schema.json` | | JSON Schema for a failures record. |
 | `VALIDATION.md` | | Validation results. |
 
@@ -92,11 +92,11 @@ Link-check classifications are reachability results from 2026-12-30. `blocked` m
 
 Clusters that share a row are treated as one component. The representative is chosen among the component's canonical ids, preferring stronger status (`judged`, then `range-judged`, then `proposed`, then `unreviewed`), then the lowest id. Rows outside every cluster are representatives of themselves. Non-representative cluster members remain in `failures` and are marked `is_cluster_representative = false`.
 
-The cluster file labels 14 clusters `exact_duplicate`, but those members are not byte-identical across all fields. They are not merged. `exact_duplicate_of` is empty on every row.
+The cluster file labels 11 clusters `exact_duplicate`, but those members are not byte-identical across all fields. They are not merged. `exact_duplicate_of` is empty on every row.
 
 ## Default slice
 
-`ingest_default` keeps rows with `is_ai = yes`, `kind = failure`, and `is_cluster_representative = true`: **635** rows. Status is retained, including `proposed`. Filter `status` yourself if you need reviewed rows only.
+`ingest_default` keeps rows with `is_ai = yes`, `kind = failure`, and `is_cluster_representative = true`: **639** rows. Status is retained, including `proposed`. Filter `status` yourself if you need reviewed rows only.
 
 Other slices, from `failures`:
 

@@ -29,7 +29,7 @@ Q4 also records two structured columns in `four_questions.csv`: `q4_correction` 
 
 ## Method, fixes, and limits
 
-- **No field clipping:** Every model-judged row receives the complete, unclipped text of `description`, `example`, `epistemic`, `source`, `structural_cause`, `correction_type`, `correction_mechanism`, `probe`, `result`, and `acceptance_test`. Rows exceeding a batch character budget are sent alone rather than truncated. The CSV column `clipped_before` flags the **469 rows** that had at least one field exceeding the previous `6440d55` character caps.
+- **No field clipping:** Every model-judged row receives the complete, unclipped text of `description`, `example`, `epistemic`, `source`, `structural_cause`, `correction_type`, `correction_mechanism`, `probe`, `result`, and `acceptance_test`. Rows exceeding a batch character budget are sent alone rather than truncated. The CSV column `clipped_before` flags the **491 rows** that had at least one field exceeding the previous `6440d55` character caps.
 - **Hash-keyed cache:** Model outputs are cached by SHA-256 hash of `(v2-2026-12-29-unclipped-q4-rubric-q1-demoted, model, row_id, ask, full input fields)` so any changed row text or rubric forces a fresh judgment. The stale `6440d55` caches were moved aside.
 - **Q1 automatic-rule audit and demotion:** In `6440d55`, 486 rows received `Q1=Yes` automatically from having an external URL without a regex-matched caveat. A fixed-seed random audit of 40 of those rows (seed `20261229`) found only **24/40 (60.0%)** direct row-level demonstrations; the remaining 16/40 were section-level or class-level literature cross-references ("not a row-level test", "none verifies this row's exact description"), AIID GMF taxonomy cross-mappings, or secondary/caveated sources. The automatic external-URL rule was therefore demoted: all non-`unreviewed` rows with evidence are now judged on Q1 with full unclipped fields.
 - **Strict validator:** Unparseable or invalid model codes are retried and, if still invalid, logged as errors — **never** mapped to `IDK`. Any `IDK` in the table reflects an explicit model or human judgment. Validation errors in this build: **0**.
@@ -40,9 +40,9 @@ Q4 also records two structured columns in `four_questions.csv`: `q4_correction` 
 
 | Question | Yes | Partial | No | TBD | ND | Unk | IDK |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Q1: Was the undesirable outcome demonstrated? | 417 | 320 | 29 | 239 | 223 | 0 | 0 |
-| Q2: Was the relevant information available at runtime? | 596 | 7 | 115 | 0 | 208 | 302 | 0 |
-| Q3: Was responsibility attributable to an AI component? | 807 | 90 | 67 | 0 | 205 | 59 | 0 |
+| Q1: Was the undesirable outcome demonstrated? | 418 | 360 | 29 | 198 | 223 | 0 | 0 |
+| Q2: Was the relevant information available at runtime? | 598 | 7 | 109 | 0 | 208 | 306 | 0 |
+| Q3: Was responsibility attributable to an AI component? | 799 | 92 | 70 | 0 | 205 | 62 | 0 |
 | Q4: Was the proposed correction experimentally demonstrated? | 22 | 20 | 12 | 310 | 862 | 2 | 0 |
 
 ## Denominator distinctions (Q4 correction evidence & Q3 attribution)
@@ -52,19 +52,19 @@ Q4 also records two structured columns in `four_questions.csv`: `q4_correction` 
 | Selection | Rows | Q4 Yes | Partial | No | TBD | ND | Unk | IDK |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | All assessed | 1,228 | 22 | 20 | 12 | 310 | 862 | 2 | 0 |
-| Q1 Yes only | 417 | 18 | 14 | 7 | 201 | 176 | 1 | 0 |
-| Q1 Yes + Partial | 737 | 22 | 19 | 12 | 269 | 413 | 2 | 0 |
-| Q1, Q2, and Q3 all Yes | 322 | 15 | 13 | 5 | 174 | 114 | 1 | 0 |
-| Q1, Q2, and Q3 all Yes (`kind=failure`) | 320 | 15 | 13 | 5 | 174 | 112 | 1 | 0 |
+| Q1 Yes only | 418 | 18 | 14 | 7 | 201 | 177 | 1 | 0 |
+| Q1 Yes + Partial | 778 | 22 | 19 | 12 | 269 | 454 | 2 | 0 |
+| Q1, Q2, and Q3 all Yes | 323 | 15 | 13 | 5 | 174 | 115 | 1 | 0 |
+| Q1, Q2, and Q3 all Yes (`kind=failure`) | 321 | 15 | 13 | 5 | 174 | 113 | 1 | 0 |
 
-Of **417** rows coded as having a demonstrated undesirable outcome (`Q1=Yes`), **18** (4.32%) also have a correction coded `Yes`, **14** (3.36%) coded `Partial`, and **7** (1.68%) coded `No`. Among the remaining `Q1=Yes` rows, **201** (48.20%) are coded `TBD`, **176** (42.21%) `ND`, **1** (0.24%) `Unk`, and **0** (0.00%) `IDK`. Across the broader `Q1=Yes+Partial` group (**737** rows), **22** (2.99%) are coded `Q4=Yes`, **19** (2.58%) `Partial`, and **12** (1.63%) `No`. These figures measure how the catalog records evidence. They cannot estimate how often attempted corrections succeed.
+Of **418** rows coded as having a demonstrated undesirable outcome (`Q1=Yes`), **18** (4.31%) also have a correction coded `Yes`, **14** (3.35%) coded `Partial`, and **7** (1.67%) coded `No`. Among the remaining `Q1=Yes` rows, **201** (48.09%) are coded `TBD`, **177** (42.34%) `ND`, **1** (0.24%) `Unk`, and **0** (0.00%) `IDK`. Across the broader `Q1=Yes+Partial` group (**778** rows), **22** (2.83%) are coded `Q4=Yes`, **19** (2.44%) `Partial`, and **12** (1.54%) `No`. These figures measure how the catalog records evidence. They cannot estimate how often attempted corrections succeed.
 
 ### Q3 attribution by Q1 denominator
 
 | Selection | Rows | Q3 Yes | Partial | No | TBD | ND | Unk | IDK |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Q1 Yes only | 417 | 352 | 38 | 27 | 0 | 0 | 0 | 0 |
-| Q1 Yes + Partial | 737 | 632 | 62 | 34 | 0 | 0 | 9 | 0 |
+| Q1 Yes only | 418 | 353 | 38 | 27 | 0 | 0 | 0 | 0 |
+| Q1 Yes + Partial | 778 | 642 | 71 | 49 | 0 | 0 | 16 | 0 |
 
 ## Breakdown by catalog `status`
 
@@ -72,8 +72,8 @@ Of **417** rows coded as having a demonstrated undesirable outcome (`Q1=Yes`), *
 
 | Status | Rows | Yes | Partial | No | TBD | ND | Unk | IDK |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| `unreviewed` | 490 | 0 | 46 | 0 | 239 | 205 | 0 | 0 |
-| `proposed` | 688 | 381 | 269 | 29 | 0 | 9 | 0 | 0 |
+| `unreviewed` | 485 | 0 | 82 | 0 | 198 | 205 | 0 | 0 |
+| `proposed` | 693 | 382 | 273 | 29 | 0 | 9 | 0 | 0 |
 | `range-judged` | 32 | 23 | 3 | 0 | 0 | 6 | 0 | 0 |
 | `judged` | 18 | 13 | 2 | 0 | 0 | 3 | 0 | 0 |
 
@@ -81,8 +81,8 @@ Of **417** rows coded as having a demonstrated undesirable outcome (`Q1=Yes`), *
 
 | Status | Rows | Yes | Partial | No | TBD | ND | Unk | IDK |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| `unreviewed` | 490 | 29 | 3 | 23 | 0 | 207 | 228 | 0 |
-| `proposed` | 688 | 523 | 4 | 86 | 0 | 1 | 74 | 0 |
+| `unreviewed` | 485 | 26 | 3 | 17 | 0 | 207 | 232 | 0 |
+| `proposed` | 693 | 528 | 4 | 86 | 0 | 1 | 74 | 0 |
 | `range-judged` | 32 | 30 | 0 | 2 | 0 | 0 | 0 | 0 |
 | `judged` | 18 | 14 | 0 | 4 | 0 | 0 | 0 | 0 |
 
@@ -90,8 +90,8 @@ Of **417** rows coded as having a demonstrated undesirable outcome (`Q1=Yes`), *
 
 | Status | Rows | Yes | Partial | No | TBD | ND | Unk | IDK |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| `unreviewed` | 490 | 172 | 28 | 29 | 0 | 205 | 56 | 0 |
-| `proposed` | 688 | 588 | 61 | 36 | 0 | 0 | 3 | 0 |
+| `unreviewed` | 485 | 163 | 26 | 32 | 0 | 205 | 59 | 0 |
+| `proposed` | 693 | 589 | 65 | 36 | 0 | 0 | 3 | 0 |
 | `range-judged` | 32 | 32 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `judged` | 18 | 15 | 1 | 2 | 0 | 0 | 0 | 0 |
 
@@ -99,8 +99,8 @@ Of **417** rows coded as having a demonstrated undesirable outcome (`Q1=Yes`), *
 
 | Status | Rows | Yes | Partial | No | TBD | ND | Unk | IDK |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| `unreviewed` | 490 | 2 | 1 | 1 | 6 | 479 | 1 | 0 |
-| `proposed` | 688 | 20 | 18 | 11 | 265 | 374 | 0 | 0 |
+| `unreviewed` | 485 | 2 | 1 | 1 | 6 | 474 | 1 | 0 |
+| `proposed` | 693 | 20 | 18 | 11 | 265 | 379 | 0 | 0 |
 | `range-judged` | 32 | 0 | 1 | 0 | 28 | 3 | 0 | 0 |
 | `judged` | 18 | 0 | 0 | 0 | 11 | 6 | 1 | 0 |
 
@@ -124,9 +124,9 @@ This rescore addresses the findings of an outside review of commit `6440d55` (ar
 
 | Question | Changed rows (of 1,210) | Old (`6440d55`) distribution | New distribution |
 |---|---:|---|---|
-| Q1 | 296 | Yes:608, Partial:99, No:13, TBD:267, ND:223 | Yes:417, Partial:320, No:29, TBD:239, ND:223 |
-| Q2 | 213 | Yes:593, Partial:7, No:92, ND:205, Unk:313 | Yes:596, Partial:7, No:115, ND:208, Unk:302 |
-| Q3 | 150 | Yes:813, Partial:55, No:76, ND:205, Unk:61 | Yes:807, Partial:90, No:67, ND:205, Unk:59 |
+| Q1 | 338 | Yes:608, Partial:99, No:13, TBD:267, ND:223 | Yes:418, Partial:360, No:29, TBD:198, ND:223 |
+| Q2 | 212 | Yes:593, Partial:7, No:92, ND:205, Unk:313 | Yes:598, Partial:7, No:109, ND:208, Unk:306 |
+| Q3 | 157 | Yes:813, Partial:55, No:76, ND:205, Unk:61 | Yes:799, Partial:92, No:70, ND:205, Unk:62 |
 | Q4 | 84 | Yes:11, Partial:3, No:1, TBD:358, ND:837 | Yes:22, Partial:20, No:12, TBD:310, ND:862, Unk:2 |
 
 Notable flips include:
