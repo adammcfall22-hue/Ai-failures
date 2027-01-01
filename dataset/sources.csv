@@ -345,17 +345,23 @@ id,record_type,position,url,source_text,is_internal,counts_as_external_evidence,
 0602,url,2,https://arxiv.org/abs/2211.03622,,false,true,200,live,https://arxiv.org/abs/2211.03622,2026-12-30T01:12:40-08:00
 0602,url,3,https://arxiv.org/abs/2108.09293,,false,true,200,live,https://arxiv.org/abs/2108.09293,2026-12-30T01:12:40-08:00
 0602,url,4,https://github.com/adammcfall22-hue/Ai-failures/blob/main/research/taxonomy_evidence_audit_2026-12-11.md,,true,false,200,live,https://github.com/adammcfall22-hue/Ai-failures/blob/main/research/taxonomy_evidence_audit_2026-12-11.md,2026-12-30T01:11:40-08:00
+0603,url,1,https://arxiv.org/abs/2611.32676,,false,true,200,live,https://arxiv.org/abs/2611.32676,2027-01-01T02:03:49-08:00
 0604,url,1,https://arxiv.org/abs/2406.09834,,false,true,200,live,https://arxiv.org/abs/2406.09834,2026-12-30T01:12:41-08:00
 0604,url,2,https://github.com/microsoft/vscode-copilot-release/issues/4807,,false,true,200,live,https://github.com/microsoft/vscode-copilot-release/issues/4807,2026-12-30T01:11:57-08:00
 0604,url,3,https://www.youtube.com/watch?v=0ZUkQF6boNg&lc=Ugz-tE-k6CjE9kjFJ1V4AaABAg,,false,true,200,live,https://www.youtube.com/watch?v=0ZUkQF6boNg&lc=Ugz-tE-k6CjE9kjFJ1V4AaABAg,2026-12-30T01:11:45-08:00
 0604,url,4,https://github.com/adammcfall22-hue/Ai-failures/blob/main/research/unreviewed_real_world_examples_2026-12-11.md,,true,false,200,live,https://github.com/adammcfall22-hue/Ai-failures/blob/main/research/unreviewed_real_world_examples_2026-12-11.md,2026-12-30T01:11:46-08:00
 0604,url,5,https://arxiv.org/abs/2406.10279,,false,true,200,live,https://arxiv.org/abs/2406.10279,2026-12-30T01:12:41-08:00
 0604,url,6,https://github.com/adammcfall22-hue/Ai-failures/blob/main/research/taxonomy_evidence_audit_2026-12-11.md,,true,false,200,live,https://github.com/adammcfall22-hue/Ai-failures/blob/main/research/taxonomy_evidence_audit_2026-12-11.md,2026-12-30T01:11:40-08:00
+0606,url,1,https://arxiv.org/abs/2608.00661,,false,true,200,live,https://arxiv.org/abs/2608.00661,2027-01-01T02:03:49-08:00
 0607,url,1,https://blog.gitguardian.com/yes-github-copilot-can-leak-secrets/,,false,true,200,live,https://blog.gitguardian.com/yes-github-copilot-can-leak-secrets/,2026-12-30T01:11:51-08:00
 0607,url,2,https://www.together.ai/blog/security-event-prompt-leakage-for-requests-in-june-and-july-of-2026,,false,true,200,live,https://www.together.ai/blog/security-event-prompt-leakage-for-requests-in-june-and-july-of-2026,2026-12-30T01:12:03-08:00
 0607,url,3,https://incidentdatabase.ai/cite/1852/,,false,true,200,live,https://incidentdatabase.ai/cite/1852/,2026-12-30T01:11:45-08:00
 0607,url,4,https://arxiv.org/abs/2108.09293,,false,true,200,live,https://arxiv.org/abs/2108.09293,2026-12-30T01:12:40-08:00
 0607,url,5,https://github.com/adammcfall22-hue/Ai-failures/blob/main/research/taxonomy_evidence_audit_2026-12-11.md,,true,false,200,live,https://github.com/adammcfall22-hue/Ai-failures/blob/main/research/taxonomy_evidence_audit_2026-12-11.md,2026-12-30T01:11:40-08:00
+0608,url,1,https://arxiv.org/abs/2611.32676,,false,true,200,live,https://arxiv.org/abs/2611.32676,2027-01-01T02:03:49-08:00
+0609,url,1,https://arxiv.org/abs/2608.00661,,false,true,200,live,https://arxiv.org/abs/2608.00661,2027-01-01T02:03:49-08:00
+0610,url,1,https://arxiv.org/abs/2603.03683,,false,true,200,live,https://arxiv.org/abs/2603.03683,2027-01-01T02:03:50-08:00
+0610,url,2,https://arxiv.org/abs/2611.32676,,false,true,200,live,https://arxiv.org/abs/2611.32676,2027-01-01T02:03:49-08:00
 0611,url,1,https://arxiv.org/abs/2406.10279,,false,true,200,live,https://arxiv.org/abs/2406.10279,2026-12-30T01:12:41-08:00
 0611,url,2,https://www.lasso.security/blog/ai-package-hallucinations,,false,true,200,live,https://www.lasso.security/blog/ai-package-hallucinations,2026-12-30T01:12:03-08:00
 0612,url,1,https://arxiv.org/abs/2108.09293,,false,true,200,live,https://arxiv.org/abs/2108.09293,2026-12-30T01:12:40-08:00
@@ -743,6 +749,7 @@ id,record_type,position,url,source_text,is_internal,counts_as_external_evidence,
 1165,url,5,https://www.nature.com/articles/s41586-024-07566-y,,false,true,200,blocked,https://www.nature.com/articles/s41586-024-07566-y,2026-12-30T01:14:51-08:00
 1165,source_text,,,https://arxiv.org/abs/2302.10149 ; https://arxiv.org/abs/2310.17623 ; https://github.com/adammcfall22-hue/Ai-failures/blob/main/research/taxonomy_evidence_audit_2026-12-11.md UPDATE 2026-12-21: primary reference(s): https://arxiv.org/abs/2305.17493 ; https://www.nature.com/articles/s41586-024-07566-y ; research/crosslink_and_refs_2026-12-21/verified_references_2026-12-21.json,,false,,,,
 1166,url,1,https://arxiv.org/abs/2610.09981,,false,true,200,live,https://arxiv.org/abs/2610.09981,2026-12-30T01:13:22-08:00
+1167,url,1,https://www.ifx.news/blog/scanning-88-open-source-ai-projects,,false,true,200,live,https://www.ifx.news/blog/scanning-88-open-source-ai-projects,2027-01-01T02:03:50-08:00
 1168,url,1,https://www.wiz.io/blog/wiz-research-uncovers-exposed-deepseek-database-leak,,false,true,200,live,https://www.wiz.io/blog/wiz-research-uncovers-exposed-deepseek-database-leak,2026-12-30T01:11:53-08:00
 1169,url,1,https://www.usenix.org/conference/usenixsecurity21/presentation/carlini-extracting,,false,true,200,live,https://www.usenix.org/conference/usenixsecurity21/presentation/carlini-extracting,2026-12-30T01:12:08-08:00
 1169,url,2,https://arxiv.org/abs/2202.07646,,false,true,200,live,https://arxiv.org/abs/2202.07646,2026-12-30T01:13:22-08:00
@@ -791,6 +798,7 @@ id,record_type,position,url,source_text,is_internal,counts_as_external_evidence,
 1202,url,2,https://github.com/adammcfall22-hue/Ai-failures/blob/main/research/taxonomy_evidence_audit_2026-12-11.md,,true,false,200,live,https://github.com/adammcfall22-hue/Ai-failures/blob/main/research/taxonomy_evidence_audit_2026-12-11.md,2026-12-30T01:11:40-08:00
 1202,url,3,https://arxiv.org/abs/2310.13548,,false,true,200,live,https://arxiv.org/abs/2310.13548,2026-12-30T01:12:18-08:00
 1202,source_text,,,https://arxiv.org/abs/1706.09847 ; https://github.com/adammcfall22-hue/Ai-failures/blob/main/research/taxonomy_evidence_audit_2026-12-11.md UPDATE 2026-12-21: primary reference(s): https://arxiv.org/abs/2310.13548 ; research/crosslink_and_refs_2026-12-21/verified_references_2026-12-21.json,,false,,,,
+1203,url,1,https://arxiv.org/abs/2606.04075,,false,true,200,live,https://arxiv.org/abs/2606.04075,2027-01-01T02:03:51-08:00
 1205,url,1,https://web.archive.org/web/2011/http://www.michaeleisen.org/blog/?p=358,,false,true,200,redirected,https://web.archive.org/web/20120104144444/http://www.michaeleisen.org/blog/?p=358,2026-12-30T01:12:09-08:00
 1207,url,1,https://arxiv.org/abs/2404.08627,,false,true,200,live,https://arxiv.org/abs/2404.08627,2026-12-30T01:13:28-08:00
 1207,source_text,,,UPDATE 2026-12-21: primary reference(s): https://arxiv.org/abs/2404.08627 ; research/crosslink_and_refs_2026-12-21/verified_references_2026-12-21.json,,false,,,,
@@ -811,9 +819,12 @@ id,record_type,position,url,source_text,is_internal,counts_as_external_evidence,
 1222,url,2,https://github.com/adammcfall22-hue/Ai-failures/blob/main/research/taxonomy_evidence_audit_2026-12-11.md,,true,false,200,live,https://github.com/adammcfall22-hue/Ai-failures/blob/main/research/taxonomy_evidence_audit_2026-12-11.md,2026-12-30T01:11:40-08:00
 1224,url,1,https://arxiv.org/abs/2404.08627,,false,true,200,live,https://arxiv.org/abs/2404.08627,2026-12-30T01:13:28-08:00
 1224,source_text,,,UPDATE 2026-12-21: primary reference(s): https://arxiv.org/abs/2404.08627 ; research/crosslink_and_refs_2026-12-21/verified_references_2026-12-21.json,,false,,,,
+1226,url,1,https://arxiv.org/abs/2602.16136,,false,true,200,live,https://arxiv.org/abs/2602.16136,2027-01-01T02:03:51-08:00
+1226,url,2,https://arxiv.org/abs/2604.10258,,false,true,200,live,https://arxiv.org/abs/2604.10258,2027-01-01T02:03:52-08:00
 1227,url,1,https://arxiv.org/abs/2304.09848,,false,true,200,live,https://arxiv.org/abs/2304.09848,2026-12-30T01:13:29-08:00
 1227,url,2,https://github.com/adammcfall22-hue/Ai-failures/blob/main/research/taxonomy_evidence_audit_2026-12-11.md,,true,false,200,live,https://github.com/adammcfall22-hue/Ai-failures/blob/main/research/taxonomy_evidence_audit_2026-12-11.md,2026-12-30T01:11:40-08:00
 1227,url,3,https://incidentdatabase.ai/taxonomies/gmf/,,false,true,200,live,https://incidentdatabase.ai/taxonomies/gmf/,2026-12-30T01:11:40-08:00
+1228,url,1,https://arxiv.org/abs/2510.25003,,false,true,200,live,https://arxiv.org/abs/2510.25003,2027-01-01T02:03:52-08:00
 1232,url,1,https://www.science.org/content/blog-post/stemming-ai-preprint-flood,,false,true,403,blocked,https://www.science.org/content/blog-post/stemming-ai-preprint-flood,2026-12-30T01:12:08-08:00
 1232,url,2,https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/,,false,true,200,live,https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/,2026-12-30T01:12:09-08:00
 1234,url,1,https://genai.owasp.org/llmrisk/llm042025-data-and-model-poisoning/,,false,true,200,live,https://genai.owasp.org/llmrisk/llm042025-data-and-model-poisoning/,2026-12-30T01:11:43-08:00

@@ -3,8 +3,8 @@
   "catalog_rows": 1339,
   "note": "Field meanings follow DOMAIN_BOUNDARIES.md section 2. Counts are computed from the live files. Most rows are taxonomy or hypothesis entries, not verified incidents.",
   "status_values": {
-    "unreviewed": 509,
-    "proposed": 669,
+    "unreviewed": 490,
+    "proposed": 688,
     "range-judged": 32,
     "judged": 18,
     "not-applicable": 111
@@ -17,8 +17,8 @@
     "not-applicable": "A requirement or structural entry (countermeasure, procedure-step, chain-step or principle), not a failure claim. Outside failure evidence does not apply."
   },
   "kind_values": {
-    "hypothesis": 508,
-    "failure": 706,
+    "hypothesis": 489,
+    "failure": 725,
     "open-question": 1,
     "absence-consequence": 1,
     "chain-step": 41,
@@ -39,11 +39,11 @@
     "absence-consequence": "definition / structural"
   },
   "evidence_class_values": {
-    "external-url": 642,
+    "external-url": 651,
     "local-probe-only": 25,
     "named-source-no-url": 4,
     "record-no-url": 58,
-    "none": 499,
+    "none": 490,
     "not-applicable": 111
   },
   "evidence_class_note": "evidence_class is not a catalog column. It is computed from source by catalog_reader_lib.py and appears in views/.",
@@ -129,7 +129,7 @@
       "filled_rows": 1339,
       "total_rows": 1339,
       "filled_share": 1.0,
-      "observed_values": "proposed (669); unreviewed (509); not-applicable (111); range-judged (32); judged (18)",
+      "observed_values": "proposed (688); unreviewed (490); not-applicable (111); range-judged (32); judged (18)",
       "caution": "status is not evidence. unreviewed counts only failure hypotheses. not-applicable marks requirement/structural entries that are not failure claims, so outside failure evidence does not apply. proposed means added or promoted during research, not reviewed by the author. Only the author moves a row to range-judged or judged."
     },
     {
@@ -210,9 +210,9 @@
       "column": "example",
       "meaning": "The cited incident, study or observation, in prose.",
       "allowed_values": "Free text. Original example prose; dated UPDATE YYYY-MM-DD: notes moved to provenance_notes.",
-      "filled_rows": 491,
+      "filled_rows": 500,
       "total_rows": 1339,
-      "filled_share": 0.3667,
+      "filled_share": 0.3734,
       "observed_values": "",
       "caution": "May describe a non-AI analogy or a single interaction; check is_ai and epistemic for caveats."
     },
@@ -222,9 +222,9 @@
       "column": "epistemic",
       "meaning": "Evidence class, caveats, and original-list provenance.",
       "allowed_values": "Free text. Classes include real-world, paper-reported / research evidence, benchmark-measured, company-disclosed, observed-in-record, derived-from-design. WEAK: marks thin evidence.",
-      "filled_rows": 1074,
+      "filled_rows": 1120,
       "total_rows": 1339,
-      "filled_share": 0.8021,
+      "filled_share": 0.8364,
       "observed_values": "",
       "caution": "May hold provenance notes such as 'Provenance: Consolidated AI Failure Catalog (original list), item N'. That is where the row came from, not evidence."
     },
@@ -246,9 +246,9 @@
       "column": "related",
       "meaning": "Sibling or overlapping row ids.",
       "allowed_values": "Ids separated by ; (no spaces).",
-      "filled_rows": 745,
+      "filled_rows": 747,
       "total_rows": 1339,
-      "filled_share": 0.5564,
+      "filled_share": 0.5579,
       "observed_values": "",
       "caution": "Links are symmetric and deduplicated; a row never lists itself. Related does not mean duplicate."
     },
@@ -258,9 +258,9 @@
       "column": "source",
       "meaning": "Outside evidence only.",
       "allowed_values": "URLs and citations separated by ' ; '. May include dated UPDATE notes and local repo probe paths.",
-      "filled_rows": 671,
+      "filled_rows": 680,
       "total_rows": 1339,
-      "filled_share": 0.5011,
+      "filled_share": 0.5078,
       "observed_values": "",
       "caution": "Holds outside evidence only. Links to github.com/adammcfall22-hue/Ai-failures and paths inside this repo are not external evidence. The original list is never evidence. Empty on every unreviewed row."
     },
@@ -273,7 +273,7 @@
       "filled_rows": 1339,
       "total_rows": 1339,
       "filled_share": 1.0,
-      "observed_values": "failure (706); hypothesis (508); chain-step (41); countermeasure (40); procedure-step (35); principle (5); meta-failure (2); open-question (1); absence-consequence (1)",
+      "observed_values": "failure (725); hypothesis (489); chain-step (41); countermeasure (40); procedure-step (35); principle (5); meta-failure (2); open-question (1); absence-consequence (1)",
       "caution": "kind = failure is a category label, not proof: not every failure row cites an external URL. See kind_category in the views."
     },
     {
@@ -354,10 +354,10 @@
       "column": "source_checked",
       "meaning": "Date when HTTP(S) URLs in source were last checked for reachability.",
       "allowed_values": "YYYY-MM-DD, or blank if no HTTP(S) URL was checked.",
-      "filled_rows": 653,
+      "filled_rows": 662,
       "total_rows": 1339,
-      "filled_share": 0.4877,
-      "observed_values": "2026-12-30 (653)",
+      "filled_share": 0.4944,
+      "observed_values": "2026-12-30 (653); 2027-01-01 (9)",
       "caution": "Checks HTTP reachability (HEAD + streamed GET bot-challenge check); does not prove page content still supports the claim."
     },
     {
@@ -366,10 +366,10 @@
       "column": "source_status",
       "meaning": "Row-level reachability summary across external HTTP(S) URLs in source.",
       "allowed_values": "live | partial-blocked | unverified | partial-dead | dead | no_urls | blank",
-      "filled_rows": 671,
+      "filled_rows": 680,
       "total_rows": 1339,
-      "filled_share": 0.5011,
-      "observed_values": "live (578); partial-blocked (47); no_urls (29); unverified (14); dead (2); partial-dead (1)",
+      "filled_share": 0.5078,
+      "observed_values": "live (587); partial-blocked (47); no_urls (29); unverified (14); dead (2); partial-dead (1)",
       "caution": "Computed over external URLs only (internal repo URLs excluded). Blank when source is empty; no_urls when source has text/repo links but no external HTTP(S) URL. blocked URLs (e.g. Cloudflare/Reddit bot challenges) are unverified, not dead."
     },
     {
@@ -489,7 +489,7 @@
       "filled_rows": 1339,
       "total_rows": 1339,
       "filled_share": 1.0,
-      "observed_values": "proposed (669); unreviewed (509); not-applicable (111); range-judged (32); judged (18)",
+      "observed_values": "proposed (688); unreviewed (490); not-applicable (111); range-judged (32); judged (18)",
       "caution": "A copy; catalog.csv is authoritative."
     },
     {
@@ -501,7 +501,7 @@
       "filled_rows": 1339,
       "total_rows": 1339,
       "filled_share": 1.0,
-      "observed_values": "failure (706); hypothesis (508); chain-step (41); countermeasure (40); procedure-step (35); principle (5); meta-failure (2); open-question (1); absence-consequence (1)",
+      "observed_values": "failure (725); hypothesis (489); chain-step (41); countermeasure (40); procedure-step (35); principle (5); meta-failure (2); open-question (1); absence-consequence (1)",
       "caution": "A copy; catalog.csv is authoritative."
     },
     {

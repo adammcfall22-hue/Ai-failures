@@ -2,14 +2,14 @@
 
 *Updated 2026-12-30. Built from `catalog.csv` (1,339 rows, 27 columns), `domain_index.csv`, `aliases.csv`, `duplicate_clusters.csv`, `README.md` and `research/`. Every count below is computed directly from those files; external URL counts strictly exclude self-referential links to `adammcfall22-hue/Ai-failures`.*
 
-**Read this first.** This catalog is part taxonomy of ways AI systems *could* fail and part record of failures that *have* been documented: **509 of 1,339 rows (38.0%) are `unreviewed`** (all but 10 of them have an empty `source` column so author-list provenance is never mistaken for outside evidence; the 10 exceptions, `3052`-`3061` added on 2026-12-29, cite papers but still await review), while **719 rows (53.7%)** are `proposed`, `range-judged`, or `judged`, and **111 rows (8.3%)** are `not-applicable` requirements and structural entries. Across the whole catalog, **642 rows (47.9%)** cite an external non-repo URL in `source`, and **25 rows (1.9%)** are backed only by local repo probe runs. It is an overview, not standalone compliance evidence: before relying on any row, follow the checklist at the end.
+**Read this first.** This catalog is part taxonomy of ways AI systems *could* fail and part record of failures that *have* been documented: **490 of 1,339 rows (36.6%) are `unreviewed`** (all of them have an empty `source` column so author-list provenance is never mistaken for outside evidence), while **738 rows (55.1%)** are `proposed`, `range-judged`, or `judged`, and **111 rows (8.3%)** are `not-applicable` requirements and structural entries. Across the whole catalog, **651 rows (48.6%)** cite an external non-repo URL in `source`, and **25 rows (1.9%)** are backed only by local repo probe runs. It is an overview, not standalone compliance evidence: before relying on any row, follow the checklist at the end.
 
 ## 1. At-a-glance snapshot
 
 | Measure | Count | Share of 1,339 |
 |---|---:|---:|
 | Total rows | 1,339 | 100% |
-| **External-evidence rows** (`source` has an external non-repo URL; 10 of them are `unreviewed`, `3052`-`3061`) | 642 | 47.9% |
+| **External-evidence rows** (`source` has an external non-repo URL; none of them are `unreviewed`) | 651 | 48.6% |
 | Local-probe-only rows (`source` cites only internal repo probe runs, no external URL) | 25 | 1.9% |
 | Reviewed or proposed rows (`proposed` + `range-judged` + `judged`) | 719 | 53.7% |
 | `not-applicable` rows (requirements and structural entries; outside failure evidence does not apply) | 111 | 8.3% |
@@ -17,7 +17,7 @@
 
 ### Curated views and source link checks (2026-12-30)
 
-[views/core_catalog.csv](views/core_catalog.csv) contains **212** distinct AI failure modes: `kind = failure` and `is_ai = yes`; either `status` is `judged` or `range-judged`, or `status = proposed` with an external (non-repo) URL and no weak, anecdotal, section-level, or analogous-only flag, plus `real-world` / `company-disclosed` evidence or at least two external URLs with `paper-reported` / `benchmark-measured` evidence. It collapses 16 near-duplicate clusters and includes each row's domain; [views/README.md](views/README.md) gives the selection rules and counts by domain. [views/ai_only.csv](views/ai_only.csv) contains the 1,310 rows with `is_ai = yes`, excluding 25 non-AI analogies and 4 mixed rows.
+[views/core_catalog.csv](views/core_catalog.csv) contains **219** distinct AI failure modes: `kind = failure` and `is_ai = yes`; either `status` is `judged` or `range-judged`, or `status = proposed` with an external (non-repo) URL and no weak, anecdotal, section-level, or analogous-only flag, plus `real-world` / `company-disclosed` evidence or at least two external URLs with `paper-reported` / `benchmark-measured` evidence. It collapses 16 near-duplicate clusters and includes each row's domain; [views/README.md](views/README.md) gives the selection rules and counts by domain. [views/ai_only.csv](views/ai_only.csv) contains the 1,310 rows with `is_ai = yes`, excluding 25 non-AI analogies and 4 mixed rows.
 
 The 2026-12-30 link check covered **888 unique URLs** (884 external and 4 internal): **793 live**, **17 redirected**, **75 blocked**, and **3 dead**. By row, `source_status` is `live` for 578, `partial-blocked` for 47, `unverified` for 14, `partial-dead` for 1, `dead` for 2, and `no_urls` for 29; it is blank for the 668 rows with an empty `source`. The dead links are on rows `0768`, `1418`, and `1552`. See [SCHEMA.md](SCHEMA.md#source-link-check-2026-12-30).
 
@@ -25,8 +25,8 @@ The 2026-12-30 link check covered **888 unique URLs** (884 external and 4 intern
 
 | `status` | Rows | Share | Meaning (from `README.md`) |
 |---|---:|---:|---|
-| `unreviewed` | 509 | 38.0% | Failure hypothesis (`hypothesis` or `meta-failure`); not yet reviewed (`source` empty on every `unreviewed` row except `3052`-`3061`, which cite papers; original-list provenance recorded in `epistemic`) |
-| `proposed` | 669 | 50.0% | Backed by cited external sources or local probe evidence; not yet individually reviewed by the author |
+| `unreviewed` | 490 | 36.6% | Failure hypothesis (`hypothesis` or `meta-failure`); not yet reviewed (`source` empty on every `unreviewed` row; original-list provenance recorded in `epistemic`) |
+| `proposed` | 688 | 51.4% | Backed by cited external sources or local probe evidence; not yet individually reviewed by the author |
 | `range-judged` | 32 | 2.4% | Reviewed by the author as part of a range of related entries |
 | `judged` | 18 | 1.3% | Individually reviewed by the author |
 | `not-applicable` | 111 | 8.3% | A requirement or structural entry (`countermeasure`, `procedure-step`, `chain-step` or `principle`), not a failure claim. Outside failure evidence does not apply. |
@@ -168,5 +168,5 @@ Record which URLs you opened and when. If a source can't be opened or no longer 
 
 - It does not rank risks by severity, likelihood or cost; the catalog records no such scores.
 - It does not say how often any failure happens; most evidence establishes that a failure class exists or can be induced.
-- It does not cover the 509 `unreviewed` rows, which remain hypotheses until checked, or the 111 `not-applicable` requirements and structural entries.
+- It does not cover the 490 `unreviewed` rows, which remain hypotheses until checked, or the 111 `not-applicable` requirements and structural entries.
 - Probe results in section 3 come mostly from small local models and scripted scenarios written by the tester.
