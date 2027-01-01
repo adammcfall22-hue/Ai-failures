@@ -1,6 +1,6 @@
 # How to read a row
 
-**No row in this catalog is a verified incident by itself.** 38.0% of rows are `unreviewed` hypotheses with no evidence checked, and most evidence-backed rows are `proposed`, not yet individually reviewed by the author. This page walks through two real rows, column by column, so you can see the difference. All values are copied exactly from `catalog.csv` as of 2026-12-22.
+**No row in this catalog is a verified incident by itself.** 36.2% of rows are `unreviewed` hypotheses with no evidence checked, and most evidence-backed rows are `proposed`, not yet individually reviewed by the author. This page walks through two real rows, column by column, so you can see the difference. All values are copied exactly from `catalog.csv` as of 2026-12-22.
 
 The short version: look at **`status`**, **`kind`** and **`source`** first.
 
@@ -74,7 +74,7 @@ Sidecars:
 | `epistemic` | Provenance: Consolidated AI Failure Catalog (original list), item 123 — author taxonomy hypothesis; no outside evidence yet. | Only provenance: where the row came from. **Provenance is not evidence.** |
 | `acceptance_test` | *(empty)* | Probe field. |
 | `related` | *(empty)* | Overlapping rows, linked both ways. |
-| `source` | *(empty)* | Empty, as on most `unreviewed` rows (10 `unreviewed` rows added on 2026-12-29, `3052`-`3061`, cite papers but still await review). |
+| `source` | *(empty)* | Empty, as on every `unreviewed` row. |
 | `kind` | hypothesis | `hypothesis`: a way a system *could* fail. |
 | `structural_cause` | *(empty)* | Why it happens (a hypothesis unless evidenced). |
 | `correction_type` | *(empty)* | Kind of fix. |
@@ -89,13 +89,17 @@ Sidecars:
 - `domain_index.csv`: domain **XIII Hallucination, Calibration & Uncertainty**.
 - `aliases.csv`: label style `coined`; standard aliases: *(none listed)*; confidence `low`.
 
-**In one sentence:** `status = unreviewed`, `kind = hypothesis` and (usually) an empty `source` tell you this is a taxonomy hypothesis. Most `unreviewed` rows have an empty `source`; 10 added on 2026-12-29 (`3052`-`3061`) cite papers but still await review. The provenance line in `epistemic` says where it came from, not that it is supported.
+**In one sentence:** `status = unreviewed`, `kind = hypothesis` and an empty `source` tell you this is a taxonomy hypothesis. Every `unreviewed` row has an empty `source`. The provenance line in `epistemic` says where it came from, not that it is supported.
 
 ## Reading the columns added on 2026-12-30
 
 1. Read `example` and `provenance_notes` together. An empty `example` can mean the row's original `example` contained only dated update notes (223 of the 355 moved rows). For example, row `0001` has an empty `example`, and its notes are in `provenance_notes`. Check `epistemic`, `source`, and `description` too, because some dated notes were originally stored there and remain there.
 2. Check `is_ai` before treating a row as an AI incident. `no-analogy` (25 rows) marks non-AI structural analogies, and `mixed` (4 rows) marks rows with both kinds of evidence.
-3. Check `source_checked` and `source_status`. As of 2026-12-30, 578 rows are `live`; see [SCHEMA.md](SCHEMA.md#source-link-check-2026-12-30) for every status. Rows with an empty `source` have both fields blank.
+3. Check `source_checked` and `source_status`. As of 2027-01-01, 591 rows are `live`; see [SCHEMA.md](SCHEMA.md#source-link-check-2026-12-30) for every status. Rows with an empty `source` have both fields blank.
+
+## Reading review notes from 2027-01-01
+
+Rows reviewed on 2026-12-31 and 2027-01-01 may have a dated `UPDATE 2027-01-01:` note in `epistemic`. `UPDATE 2027-01-01: WEAK: ...` means the row was promoted to `proposed` but rests on thin evidence. Other notes record partial or contrary evidence, or explain how the row differs from a near-duplicate. A row can have such a note and still be `unreviewed`. Rows supported only by local probes, such as `3044`-`3051`, also remain `unreviewed`. See the [review log](research/review_passes_2026-12-31_2027-01-01.md).
 
 ## A middle case worth knowing
 
@@ -109,7 +113,7 @@ Some rows are `proposed` but cite only test runs stored in this repository, for 
 
 - Column meanings: [SCHEMA.md](SCHEMA.md)
 - Ready-made filters, including evidence-backed only: [views/README.md](views/README.md)
-- Shorter curated list: [views/core_catalog.csv](views/core_catalog.csv) (212 rows)
+- Shorter curated list: [views/core_catalog.csv](views/core_catalog.csv) (220 rows)
 - AI rows only, excluding analogies: [views/ai_only.csv](views/ai_only.csv) (1,310 rows)
 - Counts by status, kind, evidence and domain: [CATALOG_REPORT.md](CATALOG_REPORT.md)
 - Plain-English introduction: [BEGINNERS_GUIDE.md](BEGINNERS_GUIDE.md)

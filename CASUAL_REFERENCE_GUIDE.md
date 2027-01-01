@@ -2,7 +2,7 @@
 
 *A quick, skimmable cheat sheet for the catalog. If you want a proper walkthrough (how to read a row column by column, spreadsheet and Python filters), see `BEGINNERS_GUIDE.md`. If you want the precise definitions and where each domain starts and stops, see `DOMAIN_BOUNDARIES.md`.*
 
-*Original snapshot taken 2026-12-22 from the repo at commit `766d7b1`; counts refreshed 2026-12-29. Every number, ID and title below was read straight from the files. Counts will drift as the catalog changes, so recheck before quoting.*
+*Original snapshot taken 2026-12-22 from the repo at commit `766d7b1`; counts refreshed 2026-12-29 and 2027-01-01. Every number, ID and title below was read straight from the files. Counts will drift as the catalog changes, so recheck before quoting.*
 
 ---
 
@@ -12,7 +12,7 @@ It's a big list of ways AI systems can go wrong. There are **1,339 entries**, ea
 
 The main file is `catalog.csv`. Each row has a permanent 4-digit ID like `0681`, a title, and 27 columns of detail.
 
-One thing to know up front: **not every row is a documented incident.** Just under half of the rows (642, or 47.9%) cite an outside source. Many of the rest are ideas about how a system *could* fail, still waiting to be checked. The `status` and `kind` columns tell you which is which (sections 3 and 5).
+One thing to know up front: **not every row is a documented incident.** Just under half of the rows (656, or 49.0%) cite an outside source. Many of the rest are ideas about how a system *could* fail, still waiting to be checked. The `status` and `kind` columns tell you which is which (sections 3 and 5).
 
 The repo is public domain (CC0), so anyone can use it.
 
@@ -26,7 +26,7 @@ The repo is public domain (CC0), so anyone can use it.
 | Browse by topic | Open `domain_index.csv`. It maps every ID to one of the 28 domains (I to XXVIII). `catalog.csv` itself has **no** domain column. |
 | See what's well checked vs. unchecked | Filter `catalog.csv` on `status`. |
 | Separate real failures from ideas and safeguards | Filter `catalog.csv` on `kind`. |
-| Read a shorter curated list | Open `views/core_catalog.csv` (212 rows). It includes each row's domain in `domain`. |
+| Read a shorter curated list | Open `views/core_catalog.csv` (220 rows). It includes each row's domain in `domain`. |
 | Hide non-AI analogies | Filter `catalog.csv` on `is_ai` = `yes`, or open `views/ai_only.csv` (1,310 rows). |
 | See later changes to a row | Read `provenance_notes` along with `example`. Dated update notes from `example` moved there on 2026-12-30 (355 rows). |
 | Check whether source links work | Look at `source_checked` and `source_status`. |
@@ -44,8 +44,8 @@ Heads-up: the `section` column in `catalog.csv` is **not** the same as a domain.
 
 | Status | Rows | In plain words |
 |---|---:|---|
-| `unreviewed` | 509 | "Nobody has checked this against outside evidence yet." It's a failure hypothesis from the author's working lists. Treat it as an idea, not a fact. |
-| `proposed` | 669 | "Evidence has been attached (usually outside sources, sometimes local test runs), but the author hasn't signed off on it." |
+| `unreviewed` | 485 | "Nobody has checked this against outside evidence yet." It's a failure hypothesis from the author's working lists. Treat it as an idea, not a fact. |
+| `proposed` | 693 | "Evidence has been attached (usually outside sources, sometimes local test runs), but the author hasn't signed off on it." |
 | `range-judged` | 32 | "The author reviewed this as part of a group of related entries." |
 | `judged` | 18 | "The author reviewed this one individually." |
 | `not-applicable` | 111 | "This isn't a failure claim." It's a requirement or structural entry (`countermeasure`, `procedure-step`, `chain-step` or `principle`), so outside failure evidence doesn't apply. |
@@ -58,8 +58,8 @@ Only the author moves a row to `range-judged` or `judged`.
 
 | Kind | Rows | In plain words |
 |---|---:|---|
-| `failure` | 706 | A failure mode with documented incidents, papers, reports or test examples behind it. |
-| `hypothesis` | 508 | A way a system *could* fail. Usually no outside evidence attached yet; 10 added on 2026-12-29 (`3052`-`3061`) cite papers but await review. |
+| `failure` | 730 | A failure mode with documented incidents, papers, reports or test examples behind it. |
+| `hypothesis` | 484 | A way a system *could* fail. Currently none of these rows has an outside source in `source`. |
 | `meta-failure` | 2 | A hypothesis about failing to recognise or handle failures properly. |
 | `chain-step` | 41 | One step in the author's "central failure chain" (`2881`–`2920`). It describes a stage, not an incident. |
 | `countermeasure` | 40 | A safeguard the author says should be in place, e.g. `2927` *Preserve unresolved contradictions*. |
@@ -68,7 +68,7 @@ Only the author moves a row to `range-judged` or `judged`.
 | `open-question` | 1 | An open technical question (`1547`). |
 | `absence-consequence` | 1 | Something that follows from a missing piece of design (`1564`). |
 
-Quick grouping: **706** evidenced failures, **510** hypotheses (508 + 2), **80** safeguards and rules (40 + 35 + 5), and **43** structural or definitional entries (41 + 1 + 1).
+Quick grouping: **730** evidenced failures, **486** hypotheses (484 + 2), **80** safeguards and rules (40 + 35 + 5), and **43** structural or definitional entries (41 + 1 + 1).
 
 A tip: filter on both. A `proposed` row isn't always a failure. 13 `proposed` rows are chain steps, safeguards or other non-failure kinds.
 
@@ -122,9 +122,9 @@ The short version: **only outside sources count as outside evidence.**
 - **Links back to this repo don't count either.** A link to `github.com/adammcfall22-hue/Ai-failures` just points at the catalog's own notes or test runs. Local test-run records can support a row, but they aren't counted as external URLs.
 - `epistemic` holds the caveats: whether it's a real-world incident or a lab study, whether there's only one source, whether it's a non-AI analogy, or whether it's a lawsuit allegation rather than a finding. `WEAK:` means thin evidence.
 - `is_ai` makes non-AI analogies easier to filter: 1,310 rows are `yes`, 25 are `no-analogy`, and 4 are `mixed`.
-- On 2026-12-30, the source links were checked: of 888 unique URLs, 793 were live, 17 redirected, 75 were blocked, and 3 were dead (rows `0768`, `1418`, and `1552`). Blocked links couldn't be verified; they aren't necessarily dead.
+- On 2026-12-30, the source links were checked: of 888 unique URLs, 793 were live, 17 redirected, 75 were blocked, and 3 were dead (rows `0768`, `1418`, and `1552`). Blocked links couldn't be verified; they aren't necessarily dead. On 2027-01-01, 15 newly cited links were checked as well; 14 worked and one was blocked.
 
-Right now **642 of 1,339 rows (47.9%)** have at least one outside link. Another **29** rows have something in `source` but no outside link (local test records, repo-only links, or citations without a URL). Most `unreviewed` rows have an empty `source`; the exception is 10 `unreviewed` rows added on 2026-12-29 (`3052`-`3061`), which cite papers but still await review.
+Right now **656 of 1,339 rows (49.0%)** have at least one outside link. Another **29** rows have something in `source` but no outside link (local test records, repo-only links, or citations without a URL). Every `unreviewed` row has an empty `source`. As of 2027-01-01, an `unreviewed` row with only local test results stays `unreviewed`.
 
 One more trap: the `result` column is reserved for the author's own toy-model ("Oto") test runs. It's filled on only 7 rows. Don't read it as a research finding.
 
@@ -132,16 +132,16 @@ One more trap: the `result` column is reserved for the author's own toy-model ("
 
 ## 6. Where things stand
 
-As of 2026-12-30:
+As of 2027-01-01:
 
 - **1,339 rows** in total.
-- By status: **509** `unreviewed` (38.0%), **669** `proposed` (50.0%), **32** `range-judged` (2.4%), **18** `judged` (1.3%), **111** `not-applicable` (8.3%).
-- By kind: **706** `failure`, **508** `hypothesis`, **41** `chain-step`, **40** `countermeasure`, **35** `procedure-step`, **5** `principle`, **2** `meta-failure`, **1** `open-question`, **1** `absence-consequence`.
-- **642** rows (47.9%) cite at least one outside link.
-- **212** rows are in the curated `views/core_catalog.csv`.
-- The biggest piles of unchecked rows are in **XXII** (194 `unreviewed`), **XXIII** (59), **XXIV** (42), **XVIII** (30) and **XXVII** (20). Next are **XX** (17), **XXVI** (16), **XVII** (15) and **I** (14).
+- By status: **485** `unreviewed` (36.2%), **693** `proposed` (51.8%), **32** `range-judged` (2.4%), **18** `judged` (1.3%), **111** `not-applicable` (8.3%).
+- By kind: **730** `failure`, **484** `hypothesis`, **41** `chain-step`, **40** `countermeasure`, **35** `procedure-step`, **5** `principle`, **2** `meta-failure`, **1** `open-question`, **1** `absence-consequence`.
+- **656** rows (49.0%) cite at least one outside link.
+- **220** rows are in the curated `views/core_catalog.csv`, and **639** are in the default slice of the [ready-to-ingest dataset](dataset/DATACARD.md).
+- The biggest piles of unchecked rows are in **XXII** (186 `unreviewed`), **XXIII** (59), **XXIV** (42), **XVIII** (30) and **XXVII** (20). Next are **XX** (16), **XXVI** (16), **V** (13) and **XIII** (13).
 
-So roughly 54% of rows are `proposed`, `range-judged` or `judged`, and another 8.4% are requirements and structural entries marked `not-applicable`. Review of the remaining failure hypotheses is ongoing, domain by domain.
+So 55.5% of rows are `proposed`, `range-judged` or `judged`, and another 8.3% are requirements and structural entries marked `not-applicable`. Review of the remaining failure hypotheses is ongoing; the [latest review passes](research/review_passes_2026-12-31_2027-01-01.md) ended at row `1430`, and the next starts at `1431`.
 
 ---
 

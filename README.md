@@ -17,26 +17,27 @@ A catalog of AI, LLM and agent failure modes, organized by Adam McFall's Master 
 - [views/README.md](views/README.md): saved filters, including **evidence-backed only** ([views/evidence_backed.csv](views/evidence_backed.csv)).
 - [CATALOG_REPORT.md](CATALOG_REPORT.md): generated summary counts by status, kind, evidence class and domain ([catalog_report.json](catalog_report.json)).
 - [CASUAL_REFERENCE_GUIDE.md](CASUAL_REFERENCE_GUIDE.md): a short, plain-language cheat sheet for the catalog (added 2026-12-23).
+- [research/review_passes_2026-12-31_2027-01-01.md](research/review_passes_2026-12-31_2027-01-01.md): the review passes of 2026-12-31 and 2027-01-01, with promoted rows, sources, and skipped items. The next review starts at `1431`.
 
 ## How much to trust a row
 
 The catalog mixes three kinds of rows. About half are **evidence-backed**: they cite real incidents, papers or benchmarks with source links. Just over a third are **unreviewed hypotheses**: named failure modes that have not yet been checked against evidence. The rest are requirements and structural entries marked `not-applicable`. Even evidence-backed rows are mostly `proposed`, meaning not yet individually reviewed by the author. Use the `status`, `epistemic` and `source` columns to tell them apart, and don't treat an unreviewed row as a documented fact.
 
-As of this commit there are 1,339 rows. 656 of them (49.0%) cite at least one external (non-repo) source URL, and 25 more (1.9%) are backed only by local repo probe runs. 485 (36.2%) are `unreviewed`, none of which cite an external source URL.
+As of this commit there are 1,339 rows. 656 of them (49.0%) cite at least one external (non-repo) source URL, and 25 more (1.9%) are backed only by local repo probe runs. 485 (36.2%) are `unreviewed`, none of which cite an external source URL. A row can remain `unreviewed` after a review if the available evidence was partial, contrary, or only from local probes; on 2027-01-01 Adam decided that `unreviewed` rows backed only by local probes stay `unreviewed`.
 
-For a descriptive four-question assessment of every non-`not-applicable` row (outcome demonstrated, runtime information available, AI-component attribution, and correction experimentally demonstrated), see [`assessment/FOUR_QUESTIONS.md`](assessment/FOUR_QUESTIONS.md) and [`assessment/four_questions.csv`](assessment/four_questions.csv).
+For a descriptive four-question assessment of every non-`not-applicable` row (outcome demonstrated, runtime information available, AI-component attribution, and correction experimentally demonstrated), see [`assessment/FOUR_QUESTIONS.md`](assessment/FOUR_QUESTIONS.md) and [`assessment/four_questions.csv`](assessment/four_questions.csv). Model-assisted answers are recomputed when a row's input changes and can drift between judgments.
 
 ### `status`
 | Value | Rows | Meaning |
 |---|---|---|
-| `unreviewed` | 485 | A failure hypothesis (`kind = hypothesis` or `meta-failure`) with an id, section, title and description only. It was imported from the author's working lists. No evidence has been checked, and the description is a hypothesis about how a system *could* fail, not a claim that it has. |
+| `unreviewed` | 485 | A failure hypothesis (`kind = hypothesis` or `meta-failure`). It may also carry dated notes about partial or contrary evidence found during a review. It was imported from the author's working lists. No evidence has been checked, and the description is a hypothesis about how a system *could* fail, not a claim that it has. |
 | `proposed` | 693 | Added or promoted during research passes—primarily backed by opened external source URLs (632 rows) or local repo probe runs (23 rows), alongside 38 earlier research/example entries without an external URL. Not yet individually reviewed by the author. |
 | `range-judged` | 32 | Reviewed by the author as part of a range of related entries. |
 | `judged` | 18 | Individually reviewed by the author. |
 | `not-applicable` | 111 | A requirement or structural entry (`countermeasure`, `procedure-step`, `chain-step` or `principle`), not a failure claim. Outside failure evidence does not apply. 37 countermeasures, 35 procedure steps, 34 chain steps and 5 principles. |
 
 ### `epistemic`
-It names the evidence class first, followed by caveats such as a single source, a secondary account, vendor interest or no replication. Rows marked `WEAK:` have thin evidence.
+It names the evidence class first, followed by caveats such as a single source, a secondary account, vendor interest or no replication. Rows marked `WEAK:` have thin evidence. Later caveats are appended as dated `UPDATE YYYY-MM-DD: WEAK: ...` notes; WEAK rows are excluded from the core catalog.
 - `real-world`: a documented incident in a deployed system (news reports, official investigations, recalls, vendor postmortems, court records).
 - `paper-reported` / `research evidence`: a behaviour observed in a published study or paper, sometimes in a controlled or simulated setting rather than a real deployment.
 - `benchmark-measured`: measured on a published benchmark.
@@ -57,32 +58,32 @@ Some rows describe non-AI automation (for example the 2010 Flash Crash, Boeing's
 | Definition / structural | `chain-step` | 41 | One step in the author's central failure chain (`2881`–`2920`). `related` links the previous and next steps. |
 | Definition / structural | `open-question` | 1 | An open technical question, not a reported failure (`1547`). |
 | Definition / structural | `absence-consequence` | 1 | A consequence of an architectural absence, not a model failure (`1564`). |
-| Hypothesis | `hypothesis` | 508 | An unreviewed taxonomy failure hypothesis: a way a system *could* fail. All are `unreviewed`. Most have no outside evidence attached; 10 added on 2026-12-29 (`3052`-`3061`) cite papers but have not been reviewed. |
+| Hypothesis | `hypothesis` | 484 | An unreviewed taxonomy failure hypothesis: a way a system *could* fail. All are `unreviewed`, and none currently has a `source` entry. |
 | Hypothesis | `meta-failure` | 2 | A hypothesis about a failure in how failures are recognised or handled (`2851` `unreviewed`, `2863` `proposed`). |
-| Evidenced failure mode / example | `failure` | 706 | A failure mode with documented incidents, papers, reports or empirical probe examples (656 `proposed`, 32 `range-judged`, 18 `judged`). |
+| Evidenced failure mode / example | `failure` | 730 | A failure mode with documented incidents, papers, reports or empirical probe examples (680 `proposed`, 32 `range-judged`, 18 `judged`). |
 
-Totals: **123 requirements and definitions** (80 requirements + 43 definition/structural), **510 hypotheses** (508 + 2), and **706 evidenced failure modes / examples**. `kind` describes the entry type; `status` describes its review state. Filter on both.
+Totals: **123 requirements and definitions** (80 requirements + 43 definition/structural), **486 hypotheses** (484 + 2), and **730 evidenced failure modes / examples**. `kind` describes the entry type; `status` describes its review state. Filter on both.
 
 ### Other columns
-- `example`, `source`: the cited incident and its URLs, separated by ` ; `. `source` holds outside evidence only. It is empty on every `not-applicable` row and on every `unreviewed` row except 10 added on 2026-12-29 (`3052`-`3061`), which cite papers but are still awaiting review. Where a row came from the author's original list, that provenance is recorded in `epistemic` as `Provenance: Consolidated AI Failure Catalog (original list), item <N>`.
+- `example`, `source`: the cited incident and its URLs, separated by ` ; `. `source` holds outside evidence only. It is empty on every `not-applicable` row and on every `unreviewed` row. The 10 paper-cited rows `3052`-`3061`, added on 2026-12-29, were promoted to `proposed` on 2027-01-01. Where a row came from the author's original list, that provenance is recorded in `epistemic` as `Provenance: Consolidated AI Failure Catalog (original list), item <N>`.
 - `generator`, `locus`, `testable`, `target`, `probe`, `result`, `date`, `acceptance_test`: fields from the author's own experiments on a toy model ("Oto"). They are blank on most rows.
 - `structural_cause`, `correction_type`, `correction_mechanism`: an analysis of why the failure happens and what kind of fix addresses it.
-- `provenance_notes`: dated `UPDATE YYYY-MM-DD:` notes that were in `example` until 2026-12-30. They were moved on 355 rows; 223 of those rows contained only update notes, so their `example` is now empty. Read both columns for the full record. Notes already stored in `epistemic` (588 rows), `source` (76 rows), and `description` (2 rows) remain there.
+- `provenance_notes`: dated `UPDATE YYYY-MM-DD:` notes that were in `example` until 2026-12-30. They were moved on 355 rows; 223 of those rows contained only update notes, so their `example` is now empty. Read both columns for the full record. Notes already stored in `epistemic` (588 rows at the time of the split), `source` (76 rows), and `description` (2 rows) remain there. The January 2027 review notes were appended to `epistemic`.
 - `is_ai`: `yes` (1,310 rows), `no-analogy` (25 non-AI structural analogies, such as the 2010 Flash Crash and Boeing 737 MAX MCAS), or `mixed` (4 rows citing both: `0761`, `0789`, `1244`, `1342`). Filter on `is_ai = yes` to hide analogies.
 
 ## Source link checks and the core catalog
 
-The 2026-12-30 link check covered **888 unique URLs** (884 external and 4 internal): **793 live**, **17 redirected**, **75 blocked**, and **3 dead**. `source_checked` records the check date and `source_status` summarizes each row's external links. A blocked link (for example, behind a bot challenge) is unverified, not dead. Links back to this repository do not count as external evidence. The check measures reachability only.
+The initial 2026-12-30 link check covered **888 unique URLs** (884 external and 4 internal): **793 live**, **17 redirected**, **75 blocked**, and **3 dead**. `source_checked` records the check date and `source_status` summarizes each row's external links. A blocked link (for example, behind a bot challenge) is unverified, not dead. Links back to this repository do not count as external evidence. The check measures reachability only. On 2027-01-01, 15 newly cited URLs were also checked for 14 promoted rows: 14 were live and one (the ScienceDirect link on `1283`) was blocked. The table shows current row values.
 
 | `source_status` | Rows | Meaning |
 |---|---:|---|
-| `live` | 578 | Every external URL is live or redirects to a working page. |
-| `partial-blocked` | 47 | At least one external URL works; the remaining external URLs are blocked. |
+| `live` | 591 | Every external URL is live or redirects to a working page. |
+| `partial-blocked` | 48 | At least one external URL works; the remaining external URLs are blocked. |
 | `unverified` | 14 | No external URL was confirmed reachable, and not every external URL is dead. In this check, these URLs were blocked. |
 | `partial-dead` | 1 | At least one external URL is dead and at least one still works. |
 | `dead` | 2 | Every external URL is dead. |
 | `no_urls` | 29 | `source` is not empty but contains no external HTTP(S) URL (local paths, named citations, or links only to this repository). |
-| (blank) | 668 | Empty `source`. |
+| (blank) | 654 | Empty `source`. |
 
 The 3 dead links are still listed unchanged in `source`:
 
@@ -112,14 +113,16 @@ Ids follow the Master Domain Index (`master_domain_index.md`). Domain I is 0001�
 - `omni_protocol/`: Adam McFall's Omni-Protocol v2.5 (`omni_protocol_v2.5.md`, unchanged), a test of every catalog row against it (`omni_failure_tests.csv`, rules in `omni_test.py`, hand spot-check in `omni_spotcheck.csv`), and the derived procedures for each protocol section (`omni_protocol_how.md`). Added 2026-12-10.
 - `omni_protocol/omni_failure_found_and_fix_why.csv`, `omni_ctx_temporal_fix_2026-12-10.md`: added 2026-12-10 (second update). For each catalog id, how the failure was found and why its fix is needed (from the row's own fields, "not recorded" otherwise), and the temporal CTX fix (datetime stamps plus turn and tick data) with the list of rows it reaches. Built by `omni_found_why.py` and `omni_ctx_doc.py`.
 - `aliases.csv`: coined or over-specific catalog titles mapped to standard literature and practitioner names, with `kind` and `status` synced from `catalog.csv` (2026-12-21). Added with `research/alias_audit_2026-12-21/`.
-- `duplicate_clusters.csv`: audited near-duplicate clusters and how their members relate (2026-12-21). Added with `research/crosslink_and_refs_2026-12-21/`.
+- `duplicate_clusters.csv`: audited near-duplicate clusters and how their members relate (2026-12-21). Currently 61 clusters: 11 `exact_duplicate`, 26 `near_duplicate`, and 24 `related_subcase` (C05, C06 and C07 were relabeled `near_duplicate` on 2027-01-01). Added with `research/crosslink_and_refs_2026-12-21/`.
 - `taxonomy_tree.md`: the domains and the catalog sections that feed them, generated by `build_taxonomy_tree.py` from `domain_index.csv`, `master_domain_index.md` and `added_domains.json` (2026-12-14).
 - `BEGINNERS_GUIDE.md`, `EXECUTIVE_SUMMARY.md`, `DOMAIN_BOUNDARIES.md`: the beginner's guide, the scannable overview of the top evidence-backed risks, and the domain definitions and crosswalk, all linked near the top of this file (2026-12-21).
 - `SCHEMA.md`, `schema.json`, `schema.csv`, `views/`, `HOW_TO_READ_A_ROW.md`, `CATALOG_REPORT.md`, `catalog_report.json`: reader layers added 2026-12-22 (field dictionary, saved filters, a worked example row, and generated summary counts), linked in "Start here" above. Built by `build_schema.py`, `build_views.py` and `build_summary.py`, which share `catalog_reader_lib.py`.
 - `views/core_catalog.csv`, `views/ai_only.csv`, `views/views_index.csv`: the core catalog, the AI-only rows, and the index of all 13 saved views with their row counts.
 - `CASUAL_REFERENCE_GUIDE.md`: a short, plain-language cheat sheet for the catalog (added 2026-12-23), linked in "Start here" above.
+- `dataset/`: derived dataset for programmatic use, generated by `build_dataset.py` after the other builds; see [dataset/DATACARD.md](dataset/DATACARD.md). `dataset/ingest_default.csv` has 639 rows.
+- `research/review_passes_2026-12-31_2027-01-01.md`, `research/review_pass3/`, `research/review_pass4/`: review log and recommendations for review passes 3 and 4.
 - `research/clarification_mapping_probes_2026-12-23/`: 19 probes testing whether a model asks for clarification before answering when the request's mapping is ambiguous, with scoring rules, raw replies, hand scores and `report.md` (2026-12-23).
-- `research/multi_model_verify_2026-12-14.md`, `.csv` and `research/multi_model_verify_probes_2026-12-14.jsonl`: the 416 testable rows probed on local `qwen2.5:7b` and `qwen2.5:3b` and judged blind by two Gemini judges per model. The report was updated on 2026-12-24 with the 3B judging progress.
+- `research/multi_model_verify_2026-12-14.md`, `.csv` and `research/multi_model_verify_probes_2026-12-14.jsonl`: the 416 testable rows probed on local `qwen2.5:7b` and `qwen2.5:3b` and judged blind by two Gemini judges per model. Finalized on 2026-12-31 when the judging routine ended: `gemini-3.8-flash` judged 329/329 usable 3B transcripts and `gemini-3.7-flash` judged 304/329, leaving 25 with one judge.
 - `research/inter_rater_reliability_2026-12-25/`: a blind 3-rater agreement test on 30 fresh real-world AI failure incidents (22 AI Incident Database, 8 news), with the incidents, source checks, three rater files, the scored report, and a study writeup (2026-12-25). `catalog.csv` was not changed.
 - `research/gemini_story_synthesis_2026-12-29/`: first-party transcript shared by the catalog owner of Gemini trying to write a story within the theme of a poem, with `transcript.md` and a `README.md` analysis (2026-12-29). Illustrative only, not outside evidence.
 - `research/domain_I_deep_dive_2026-12-29.md`, `research/domain_II_deep_dive_2026-12-29.md`: deep dives into Domain I (Embeddings, Representations & Latent Space) and Domain II (Attention & Transformer Architecture), with per-row evidence checks and new rows (2026-12-29).
@@ -336,3 +339,8 @@ The dated update entries below record the catalog as it was on each date. The en
 - Domain deep dives: appended a dated section to `research/domain_I_deep_dive_2026-12-29.md` for the six later Domain I rows (`3051`, `3052`, `3054`, `3055`, `3056`, `3061`), and a dated note to the Domain II deep dive (no later rows were assigned to Domain II).
 - Domain assignment of `3044`-`3061`: I `3051`, `3052`, `3054`, `3055`, `3056`, `3061`; XIII `3044`, `3045`; XVI `3046`; XVII `3049`, `3053`, `3057`, `3058`, `3059`, `3060`; XX `3047`, `3048`, `3050`.
 - Across **1,339** rows: **509 `unreviewed` (38.0%)**, **669 `proposed` (50.0%)**, **32 `range-judged` (2.4%)**, **18 `judged` (1.3%)**, **111 `not-applicable` (8.3%)**; **642 (47.9%)** cite an external non-repo URL, 10 of them `unreviewed`.
+
+## 2027-01-01 update (documentation refresh after review passes 3 and 4)
+
+- Refreshed the reader documentation and generated catalog report after the dataset was added, the final 3B verification report was published, and review passes 3 and 4 were applied. See [research/review_passes_2026-12-31_2027-01-01.md](research/review_passes_2026-12-31_2027-01-01.md). The next review starts at `1431`. `catalog.csv` was not changed.
+- Across **1,339** rows: **485 `unreviewed` (36.2%)**, **693 `proposed` (51.8%)**, **32 `range-judged` (2.4%)**, **18 `judged` (1.3%)**, **111 `not-applicable` (8.3%)**; **656 (49.0%)** cite an external non-repo URL.

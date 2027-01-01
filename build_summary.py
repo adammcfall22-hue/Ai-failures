@@ -204,7 +204,7 @@ def main():
     order = ['live', 'partial', 'partial-blocked', 'unverified', 'partial-dead', 'dead', 'no_urls', '']
     A(table(['`source_status`', 'Rows'], [[f'`{k}`' if k else '(blank: empty `source`)', f'{c:,}'] for k, c in sorted(data['source_status'].items(), key=lambda x: (order.index(x[0]) if x[0] in order else len(order), x[0]))]))
     A('')
-    A('The 2026-12-30 check covered 888 unique URLs: 793 live, 17 redirected, 75 blocked, and 3 dead. See [SCHEMA.md](SCHEMA.md#source-link-check-2026-12-30) for the dead links.')
+    A('The 2026-12-30 check covered 888 unique URLs: 793 live, 17 redirected, 75 blocked, and 3 dead. The 2027-01-01 check of 15 newly cited URLs found 14 live and 1 blocked. See [SCHEMA.md](SCHEMA.md#source-link-check-2026-12-30) for the dead links.')
     A('')
     A(f"- [views/ai_only.csv](views/ai_only.csv): {data['ai_only_rows']:,} rows with `is_ai = yes`.")
     cc = data['core_catalog']
@@ -220,6 +220,21 @@ def main():
     A(f'- External (non-repo) URLs listed in `source` across all rows: {data["external_urls_total_in_source"]}.')
     A(f'- `aliases.csv`: {sum(1 for a in ali.values() if a["standard_aliases"].strip())} of {n} rows have at least one standard alias.')
     A(f'- `duplicate_clusters.csv`: {len(dc)} clusters covering {len(dup_members)} distinct rows. Check it before counting rows, so near-duplicates are not counted twice.')
+    labels = {}
+    for c in dc:
+        labels[c['relationship']] = labels.get(c['relationship'], 0) + 1
+    A('- Cluster relationship labels: ' + ', '.join(f'`{k}` {labels[k]}' for k in sorted(labels)) + '.')
+    A('- `unreviewed` rows supported only by local probes stay `unreviewed` (decision of 2027-01-01). See [research/review_passes_2026-12-31_2027-01-01.md](research/review_passes_2026-12-31_2027-01-01.md).')
+    dataset_files = [name for name in ('failures', 'narratives', 'sources', 'relations', 'ingest_default') if os.path.exists(os.path.join(HERE, 'dataset', name + '.csv'))]
+    if dataset_files:
+        counts = ', '.join(f'[{name}](dataset/{name}.csv) {len(read_csv(os.path.join("dataset", name + ".csv"))):,}' for name in dataset_files)
+        A(f'- Derived dataset ([dataset/DATACARD.md](dataset/DATACARD.md)), as present when this report was generated: {counts}.')
+        failures = read_csv(os.path.join('dataset', 'failures.csv')) if 'failures' in dataset_files else []
+        ep = {}
+        for r in failures:
+            ep[r['epistemic_class']] = ep.get(r['epistemic_class'], 0) + 1
+        if ep:
+            A('- Dataset `epistemic_class`: ' + ', '.join(f'`{k}` {v:,}' for k, v in sorted(ep.items(), key=lambda x: (-x[1], x[0]))) + '.')
     A('')
     A('## 8. How the terms are used here')
     A('')

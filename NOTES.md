@@ -122,3 +122,15 @@ Replit/PocketOS/DataTalks database deletions (0526, 1527-1529), OpenAI-Hugging F
 ## Catalog columns and saved views (2026-12-30)
 
 `catalog.csv` now has 27 columns. Keep the original 23 in their positions and fill the four columns added at the end according to the conventions above. Earlier dated notes in this file that describe appending text to `example` record the procedure at that time; since 2026-12-30 those notes go in `provenance_notes`. Before rebuilding, check that every row has all 27 columns. Rebuild the saved views with `python3 -B build_views.py`, which also regenerates `views/ai_only.csv` and `views/core_catalog.csv`; then run `python3 -B build_schema.py` and `python3 -B build_summary.py`.
+
+## Reviewing unreviewed rows (2027-01-01)
+
+These conventions record review passes 3 and 4; see [research/review_passes_2026-12-31_2027-01-01.md](research/review_passes_2026-12-31_2027-01-01.md).
+
+- Review `unreviewed` rows in ascending id order and write recommendations without changing `catalog.csv`. Apply promotions only after Adam approves. The next pass starts at `1431`.
+- **Evidence bar:** promote `unreviewed` to `proposed`, and change `kind` from `hypothesis` to `failure`, only when an opened outside source supports the row's failure. Links to this repository and the author's original list do not count as outside evidence. `proposed` still means not reviewed by the author.
+- **Partial, contrary, or weak leads:** leave the row `unreviewed` and append a dated note to `epistemic` when an opened source supports only part of the row or contradicts it. A single blog post is not enough to promote a row (`1388`). Skip a note if no source was opened.
+- **WEAK caveats:** if Adam approves a promotion on thin outside evidence, append `UPDATE YYYY-MM-DD: WEAK: <reason>. Promoted from unreviewed to proposed (kind hypothesis -> failure) ...` to `epistemic`, preserving existing text. Example: `UPDATE 2027-01-01: WEAK: thin evidence; ...` on `0603`. WEAK rows are excluded from `views/core_catalog.csv`.
+- **Local probes:** Adam decided on 2027-01-01 that rows backed only by his local probes stay `unreviewed`. This applies to `3044`-`3051`. Local probe notes do not count toward the evidence bar, even when the same row also has outside sources. Earlier rows that were already `proposed` or `range-judged` on local-probe evidence were not changed.
+- **Duplicates and fields:** never merge near-duplicates. Add distinction notes and symmetric `related` links. Fill `source` and `example` only where empty, record the link-check date and status, sync `aliases.csv`, and never change `result`.
+- Changing a row's input text makes `build_four_questions.py` re-judge that row. Model-assisted answers can drift; report any such changes.

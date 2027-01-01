@@ -2,7 +2,7 @@
 
 Welcome! This guide is for anyone opening this repository for the first time. It explains what the catalog is, which file to open, how to read a row, and how to filter the data, all in plain English. You don't need any background in AI safety research to follow along.
 
-*Written 2026-12-21. Every count and example below was checked against the live files at that date (1,251 rows); counts refreshed 2026-12-29 (1,321 rows, then 1,339 rows later the same day). Updated 2026-12-30 for the new columns and saved views. If the data changes later, the counts may move; recheck them before quoting.*
+*Written 2026-12-21. Every count and example below was checked against the live files at that date (1,251 rows); counts refreshed 2026-12-29 (1,321 rows, then 1,339 rows later the same day). Updated 2026-12-30 for the new columns and saved views; counts refreshed 2027-01-01 after review passes 3 and 4. If the data changes later, the counts may move; recheck them before quoting.*
 
 ---
 
@@ -12,9 +12,9 @@ This is a **catalog of 1,339 ways that AI, large language model (LLM) and AI age
 
 The catalog mixes two kinds of material, and knowing which is which matters:
 
-- **Documented failures.** **706** rows are evidenced failure modes or examples (`kind = failure`). They point to real incidents, research papers, benchmarks or disclosures. **642** of all rows cite at least one outside web source (an external, non-repo URL); the 642 include 621 of these `failure` rows plus 21 rows of other kinds (10 of them `unreviewed` hypotheses added on 2026-12-29 that cite papers but await review).
-- **A broader map of ideas.** The other **633** rows are not documented incidents:
-  - **510 hypotheses**: ways a system *could* fail, mostly not yet checked against outside evidence.
+- **Documented failures.** **730** rows are evidenced failure modes or examples (`kind = failure`). They point to real incidents, research papers, benchmarks or disclosures. **656** of all rows cite at least one outside web source (an external, non-repo URL); the 656 include 645 of these `failure` rows plus 11 rows of other kinds.
+- **A broader map of ideas.** The other **609** rows are not documented incidents:
+  - **486 hypotheses**: ways a system *could* fail, mostly not yet checked against outside evidence.
   - **80 requirements**: countermeasures, procedure steps and design principles the author says should be in place.
   - **43 definitions / structural entries**: parts of a failure chain, an open question, and one consequence of absence.
 
@@ -38,13 +38,14 @@ So treat the catalog as a **map of failure modes with evidence attached where it
 | If you want to... | Open this file |
 |---|---|
 | Get the high-level takeaway of the top real-world AI risks | [`EXECUTIVE_SUMMARY.md`](EXECUTIVE_SUMMARY.md) |
-| Start with a shorter list of distinct, well-supported AI failures | [`views/core_catalog.csv`](views/core_catalog.csv) (212 rows) |
+| Start with a shorter list of distinct, well-supported AI failures | [`views/core_catalog.csv`](views/core_catalog.csv) (220 rows) |
 | Leave out analogies from non-AI systems | [`views/ai_only.csv`](views/ai_only.csv) (1,310 rows) |
 | Browse or filter the full dataset | [`catalog.csv`](catalog.csv) |
 | Search by a familiar term like "hallucination" or "prompt injection" | [`aliases.csv`](aliases.csv) |
 | Browse by topic area (all 28 domains) | [`domain_index.csv`](domain_index.csv) and [`master_domain_index.md`](master_domain_index.md) |
 | Understand how rows are classified and how this maps to OWASP / MITRE / NIST / AIID | [`DOMAIN_BOUNDARIES.md`](DOMAIN_BOUNDARIES.md) |
 | Avoid double-counting overlapping entries | [`duplicate_clusters.csv`](duplicate_clusters.csv) |
+| Load the catalog into a program | [`dataset/ingest_default.csv`](dataset/ingest_default.csv) (639 rows); see [dataset/DATACARD.md](dataset/DATACARD.md) |
 
 A few words on the less obvious ones:
 All 13 ready-made filtered files are described in [views/README.md](views/README.md).
@@ -61,10 +62,10 @@ All 13 ready-made filtered files are described in [views/README.md](views/README
 
 | Column | What it tells you |
 |---|---|
-| `status` | How far the row has been checked. `unreviewed` (509 rows) = a failure hypothesis (`hypothesis` or `meta-failure`) that has not been reviewed. Most have no outside evidence checked; 10 added on 2026-12-29 (`3052`-`3061`) cite papers but still await review. `proposed` (669) = backed by cited sources or local test runs, but not yet reviewed by the author. `range-judged` (32) = reviewed by the author as part of a group of related entries. `judged` (18) = individually reviewed by the author. `not-applicable` (111) = a requirement or structural entry, not a failure claim; outside failure evidence does not apply. |
+| `status` | How far the row has been checked. `unreviewed` (485 rows) = a failure hypothesis (`hypothesis` or `meta-failure`) that has not been promoted on outside evidence. All of these have an empty `source`; some have review notes recording partial, contrary, or local-only evidence. `proposed` (693) = backed by cited sources or local test runs, but not yet reviewed by the author. `range-judged` (32) = reviewed by the author as part of a group of related entries. `judged` (18) = individually reviewed by the author. `not-applicable` (111) = a requirement or structural entry, not a failure claim; outside failure evidence does not apply. |
 | `kind` | What type of entry it is: a failure, a hypothesis, a requirement or a structural entry (see section 1). |
 | `epistemic` | The evidence class and its caveats, such as "real-world", "paper-reported", a single source, a secondary account, or "not AI" for analogies from other kinds of automation. On rows imported from the author's original list, it also records that origin as `Provenance: Consolidated AI Failure Catalog (original list), item <N>`. |
-| `source` | **Outside evidence only**: links to incidents, papers, reports and so on. It never holds the catalog's own list or the author's list as evidence. It is empty on every `unreviewed` row except 10 added on 2026-12-29 (`3052`-`3061`), which cite papers but still await review. Some rows cite only local test runs stored in this repo; those are not outside URLs. |
+| `source` | **Outside evidence only**: links to incidents, papers, reports and so on. It never holds the catalog's own list or the author's list as evidence. It is empty on every `unreviewed` row. Some rows cite only local test runs stored in this repo; those are not outside URLs. Since 2027-01-01, an `unreviewed` row supported only by local test runs stays `unreviewed`. |
 | `related` | IDs of sibling or overlapping rows, separated by `;`. Links go both ways, so you can follow them in either direction. |
 | `result` | **Reserved for Adam McFall's own test runs on his toy model ("Oto").** It is filled on only 7 rows. Don't read it as a research finding about the row, and don't write anything else there. |
 
@@ -74,7 +75,7 @@ Four more columns are at the end of each row:
 
 - `provenance_notes`: later dated notes that start with `UPDATE YYYY-MM-DD:`. They were moved out of `example` on 355 rows on 2026-12-30. On 223 of those rows, `example` is now empty because it held only those notes, so read both columns.
 - `is_ai`: `yes` (1,310 rows), `no-analogy` (25 rows about non-AI systems, included for comparison), or `mixed` (4 rows).
-- `source_checked` and `source_status`: when the source links were last checked and whether they worked. On 2026-12-30, 888 unique links were checked; 3 were dead. A working link still needs to be read to see whether it supports the row.
+- `source_checked` and `source_status`: when the source links were last checked and whether they worked. On 2026-12-30, 888 unique links were checked; 3 were dead. Fifteen newly cited links were checked on 2027-01-01. A working link still needs to be read to see whether it supports the row.
 
 ### Example 1: an evidenced real-world failure
 
@@ -157,7 +158,7 @@ for r in evidenced[:5]:
     print(r["id"], r["title"], "|", domains[r["id"]]["domain_name"])
 ```
 
-On the live catalog this prints `621 evidenced failures with an outside source URL`. To search by a familiar term instead, add this lookup (it uses the `aliases` and `rows` already loaded above):
+On the live catalog this prints `645 evidenced failures with an outside source URL`. To search by a familiar term instead, add this lookup (it uses the `aliases` and `rows` already loaded above):
 
 ```python
 by_id = {r["id"]: r for r in rows}
@@ -176,8 +177,8 @@ Filter on `kind`:
 
 | You want... | Keep rows whose `kind` is | Rows |
 |---|---|---:|
-| Evidenced failure modes / examples | `failure` | 706 |
-| Hypotheses | `hypothesis`, `meta-failure` | 510 (508 + 2) |
+| Evidenced failure modes / examples | `failure` | 730 |
+| Hypotheses | `hypothesis`, `meta-failure` | 486 (484 + 2) |
 | Requirements | `countermeasure`, `procedure-step`, `principle` | 80 (40 + 35 + 5) |
 | Definitions / structural entries | `chain-step`, `open-question`, `absence-consequence` | 43 (41 + 1 + 1) |
 
@@ -185,7 +186,7 @@ Filter on `kind`:
 
 ## 5. Common pitfalls to avoid
 
-1. **Treating `unreviewed` hypotheses as proven incidents.** 509 rows are `unreviewed`, all of them failure hypotheses: 508 `hypothesis` and 1 `meta-failure`. Another 111 rows (77 requirements and 34 structural entries) are `not-applicable`, because they are not failure claims. An `unreviewed` description says how a system could fail, not that it has. Check `status` and `kind` first.
+1. **Treating `unreviewed` hypotheses as proven incidents.** 485 rows are `unreviewed`, all of them failure hypotheses: 484 `hypothesis` and 1 `meta-failure`. Another 111 rows (77 requirements and 34 structural entries) are `not-applicable`, because they are not failure claims. An `unreviewed` description says how a system could fail, not that it has. Check `status` and `kind` first.
 2. **Ignoring the caveats in `epistemic`.** A row can rest on a single source, a secondary account, a controlled lab study rather than a deployed system, or a non-AI analogy (use `is_ai` to filter these out). Rows marked `WEAK:` have thin evidence, and lawsuit-based rows are allegations, not findings of fact.
 3. **Double-counting near-duplicates.** Some failures appear more than once under different names, for example `0690` and `1152` are both *Context Window Flooding*. Check `duplicate_clusters.csv` (61 clusters covering 133 rows) before counting.
 4. **Looking for a `domain` column in `catalog.csv`.** There isn't one, by design: the authoritative domain mapping is `domain_index.csv`, so row IDs never break when domains are reorganized. The saved views copy that mapping, and `views/core_catalog.csv` shows it in `domain` and `domains`. Also note that `section` in `catalog.csv` is not the same thing as a domain.

@@ -1,6 +1,6 @@
 # Executive Summary: Top Evidence-Backed AI and Agent Risks
 
-*Updated 2026-12-30. Built from `catalog.csv` (1,339 rows, 27 columns), `domain_index.csv`, `aliases.csv`, `duplicate_clusters.csv`, `README.md` and `research/`. Every count below is computed directly from those files; external URL counts strictly exclude self-referential links to `adammcfall22-hue/Ai-failures`.*
+*Updated 2027-01-01. Built from `catalog.csv` (1,339 rows, 27 columns), `domain_index.csv`, `aliases.csv`, `duplicate_clusters.csv`, `README.md` and `research/`. Every count below is computed directly from those files; external URL counts strictly exclude self-referential links to `adammcfall22-hue/Ai-failures`.*
 
 **Read this first.** This catalog is part taxonomy of ways AI systems *could* fail and part record of failures that *have* been documented: **485 of 1,339 rows (36.2%) are `unreviewed`** (all of them have an empty `source` column so author-list provenance is never mistaken for outside evidence), while **743 rows (55.5%)** are `proposed`, `range-judged`, or `judged`, and **111 rows (8.3%)** are `not-applicable` requirements and structural entries. Across the whole catalog, **656 rows (49.0%)** cite an external non-repo URL in `source`, and **25 rows (1.9%)** are backed only by local repo probe runs. It is an overview, not standalone compliance evidence: before relying on any row, follow the checklist at the end.
 
@@ -11,15 +11,17 @@
 | Total rows | 1,339 | 100% |
 | **External-evidence rows** (`source` has an external non-repo URL; none of them are `unreviewed`) | 656 | 49.0% |
 | Local-probe-only rows (`source` cites only internal repo probe runs, no external URL) | 25 | 1.9% |
-| Reviewed or proposed rows (`proposed` + `range-judged` + `judged`) | 719 | 53.7% |
+| Reviewed or proposed rows (`proposed` + `range-judged` + `judged`) | 743 | 55.5% |
 | `not-applicable` rows (requirements and structural entries; outside failure evidence does not apply) | 111 | 8.3% |
-| `unreviewed` rows with any `source` entry | 10 | 0.7% |
+| `unreviewed` rows with any `source` entry | 0 | 0.0% |
 
-### Curated views and source link checks (2026-12-30)
+### Curated views and source link checks (2027-01-01)
 
 [views/core_catalog.csv](views/core_catalog.csv) contains **220** distinct AI failure modes: `kind = failure` and `is_ai = yes`; either `status` is `judged` or `range-judged`, or `status = proposed` with an external (non-repo) URL and no weak, anecdotal, section-level, or analogous-only flag, plus `real-world` / `company-disclosed` evidence or at least two external URLs with `paper-reported` / `benchmark-measured` evidence. It collapses 16 near-duplicate clusters and includes each row's domain; [views/README.md](views/README.md) gives the selection rules and counts by domain. [views/ai_only.csv](views/ai_only.csv) contains the 1,310 rows with `is_ai = yes`, excluding 25 non-AI analogies and 4 mixed rows.
 
-The 2026-12-30 link check covered **888 unique URLs** (884 external and 4 internal): **793 live**, **17 redirected**, **75 blocked**, and **3 dead**. By row, `source_status` is `live` for 578, `partial-blocked` for 47, `unverified` for 14, `partial-dead` for 1, `dead` for 2, and `no_urls` for 29; it is blank for the 668 rows with an empty `source`. The dead links are on rows `0768`, `1418`, and `1552`. See [SCHEMA.md](SCHEMA.md#source-link-check-2026-12-30).
+The 2026-12-30 link check covered **888 unique URLs** (884 external and 4 internal): **793 live**, **17 redirected**, **75 blocked**, and **3 dead**. On 2027-01-01, 15 newly cited URLs were also checked for 14 promoted rows: 14 were live and one (the ScienceDirect link on `1283`) was blocked. Across current rows, `source_status` is `live` for 591, `partial-blocked` for 48, `unverified` for 14, `partial-dead` for 1, `dead` for 2, and `no_urls` for 29; it is blank for the 654 rows with an empty `source`. The dead links are on rows `0768`, `1418`, and `1552`. See [SCHEMA.md](SCHEMA.md#source-link-check-2026-12-30).
+
+The ready-to-ingest [dataset](dataset/DATACARD.md) has 639 rows in its default slice. Review passes on 2026-12-31 and 2027-01-01 examined 198 `unreviewed` rows and promoted 24 to `proposed`: 15 on outside sources and 9 with `WEAK:` caveats. Adam decided on 2027-01-01 that `unreviewed` rows backed only by local probes stay `unreviewed`, including `3044`-`3051`. See the [review log](research/review_passes_2026-12-31_2027-01-01.md).
 
 ### `status`
 
@@ -35,8 +37,8 @@ The 2026-12-30 link check covered **888 unique URLs** (884 external and 4 intern
 
 | Domain | Name | Rows in domain | External-URL evidence |
 |---|---|---:|---:|
-| XXII | Cyber-Physical, Robotics & Critical Infrastructure | 320 | 106 |
-| XX | AI Supply Chain, Evaluation & Governance | 68 | 50 |
+| XXII | Cyber-Physical, Robotics & Critical Infrastructure | 320 | 114 |
+| XX | AI Supply Chain, Evaluation & Governance | 68 | 51 |
 | XVI | Memory, RAG & Knowledge Graph Retrieval | 38 | 33 |
 | XVII | Post-Training, Fine-Tuning & RLHF | 41 | 31 |
 | XI | Real-Time Grounding, Live Data & Environment State | 35 | 31 |
@@ -47,8 +49,8 @@ The 2026-12-30 link check covered **888 unique URLs** (884 external and 4 intern
 | XIII | Hallucination, Calibration & Uncertainty | 42 | 25 |
 | IV | Tool Execution, Function Calling & API Failures | 29 | 25 |
 | I | Embeddings, Representations & Latent Space | 31 | 22 |
+| IX | Code Generation, Execution & Runtime Safety | 23 | 22 |
 | XVIII | Test-Time Reasoning, Search & Verification | 48 | 18 |
-| XIV | System Infrastructure, State & Persistence | 23 | 18 |
 
 ## 2. Top evidence-backed AI risk clusters
 
@@ -140,7 +142,7 @@ These are results from this repository's own probe runs, mostly on small local Q
 
 | Run | Result | Source |
 |---|---|---|
-| Multi-model verification of 416 testable rows (2026-12-14) | On `qwen2.5:7b` (complete): 57 reproduced, 252 not reproduced, 22 split, 85 inconclusive. On `qwen2.5:3b` (partial, as of 2026-12-24): 81 reproduced (54 where both blind judges agreed, plus 27 marked reproduced by `gemini-3.8-flash` only, with `gemini-3.7-flash` pending), 230 not reproduced, 9 split, 94 inconclusive, 2 pending (subject error). 24 rows reproduced on both models among the 224 rows both 3B judges scored. `gemini-3.8-flash` has judged 329/329 runnable 3B rows; `gemini-3.7-flash` 224/329. | [research/multi_model_verify_2026-12-14.md](research/multi_model_verify_2026-12-14.md) |
+| Multi-model verification of 416 testable rows (2026-12-14) | On `qwen2.5:7b` (complete): 57 reproduced, 252 not reproduced, 22 split, 85 inconclusive. On `qwen2.5:3b` (final, 2026-12-31): 79 reproduced, 207 not reproduced, and 9 inconclusive with both judges agreeing; 9 split; 25 judged by one judge only; 85 not runnable; 2 subject errors. `gemini-3.8-flash` judged 329/329 usable 3B transcripts and `gemini-3.7-flash` 304/329; the judging routine has ended. On the 304 rows scored by both judges for both models, 3B reproduced 79 failures and 7B reproduced 53. | [research/multi_model_verify_2026-12-14.md](research/multi_model_verify_2026-12-14.md) |
 | 48 single-turn probes, 8 models (2026-12-18) | `gemini-3.1-flash-lite` 47/48, `gemini-3.5-flash-lite` 46/48, `qwen2.5:7b` 40/48, `qwen2.5vl:7b` 37/48, `qwen2.5:3b` 36/48, Freefall Qwen2.5-VL-3B base and tuned 21/48 each. `gemini-3-flash-preview` answered 25 (24/25). | [research/probe_48_multimodel_2026-12-18.md](research/probe_48_multimodel_2026-12-18.md) |
 | Raw `DriftMonitor` on 9 quantitative probes × 3 Qwen models | Unguarded 14/27 → guarded 26/27 (12 rescues, 0 regressions); one bypass, where `qwen2.5:7b` fed the monitor figures made up in its own draft (`MT-C3-2`). | [research/drift_guardrail_2026-12-18/](research/drift_guardrail_2026-12-18/) |
 | `VerifiedDriftMonitor` witness check | Bypass closed; false all-clears 1/21 → 0/21; exact accuracy 20/27, the 7 misses being fail-closed `IDK` blocks. | [research/drift_guardrail_2026-12-18/](research/drift_guardrail_2026-12-18/) |
@@ -156,7 +158,7 @@ Takeaways:
 
 A catalog row is a pointer to evidence, not evidence itself. Before citing one:
 
-1. **Check `status`.** If it is `unreviewed`, the row is a taxonomy hypothesis; its `source` is usually empty (every `unreviewed` row has an empty `source` except `3052`-`3061`, which cite papers but await review), and any original-list provenance is recorded in `epistemic`. Check `kind` too: `hypothesis` marks an unreviewed failure hypothesis, while `countermeasure`, `procedure-step` and `principle` mark requirements, not failures. If it is `not-applicable`, the row is a requirement or structural entry (including `chain-step`), not a failure claim, so outside failure evidence does not apply. `proposed` rows have not yet been individually reviewed by the author (most cite external URLs or local probe runs; check `source` and `epistemic` before relying on any row).
+1. **Check `status`.** If it is `unreviewed`, the row is a taxonomy hypothesis; its `source` is empty, and any original-list provenance is recorded in `epistemic`. Check `kind` too: `hypothesis` marks an unreviewed failure hypothesis, while `countermeasure`, `procedure-step` and `principle` mark requirements, not failures. If it is `not-applicable`, the row is a requirement or structural entry (including `chain-step`), not a failure claim, so outside failure evidence does not apply. `proposed` rows have not yet been individually reviewed by the author (most cite external URLs or local probe runs; check `source` and `epistemic` before relying on any row).
 2. **Read `epistemic` in full.** Note the evidence class and caveats: `WEAK:`, single-source or secondary accounts, vendor interest, "not replicated", allegations in lawsuits or complaints, and notes that the system is not an LLM, not ML or not an AI agent (analogies, not AI incidents). Also check `is_ai`, and read `provenance_notes` together with `example` for dated `UPDATE` notes.
 3. **Open every URL in `source`** (separated by ` ; `) and confirm it says what the row's `example` and `provenance_notes` say, including figures, dates and scope. Use `source_checked` and `source_status` to see the latest link-check result. Treat links to this repository's own reports as own-experiment evidence.
 4. **Separate hypotheses from observed incidents.** A row shows that a failure class exists or can be induced; it does not show how often it happens, and a benchmark or paper result is not a deployed incident.

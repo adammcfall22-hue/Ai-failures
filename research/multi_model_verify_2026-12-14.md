@@ -1,6 +1,6 @@
 # Multi-model verification of the 416 testable rows (run of 2026-12-14; 3B judging resumed 2026-12-16, 2026-12-17, 2026-12-18, 2026-12-24, 2026-12-29, 2026-12-30 and 2026-12-31)
 
-Status as of Dec 31, 2026, about 7:47 AM PT. gemini-3.8-flash was already complete and was not rerun. gemini-3.7-flash resumed at 7:42 AM PT and added 5 judgments. **gemini-3.8-flash: 329 / 329. gemini-3.7-flash: 304 / 329.** **3B judging is still partial** until gemini-3.7-flash finishes.
+Status as of Dec 31, 2026, about 7:47 AM PT. gemini-3.8-flash was already complete and was not rerun. gemini-3.7-flash resumed at 7:42 AM PT and added 5 judgments. **gemini-3.8-flash: 329 / 329. gemini-3.7-flash: 304 / 329.** **3B judging ended on 2026-12-31 with 25 of 329 usable transcripts judged by only one judge**; the routine has ended.
 
 - No keys appear in the judgments, today's judging log, or the verification CSV.
 - `catalog.csv` was only read by the judging and analysis scripts (current md5 `1e9ccf146362c482d1a1cb4b1c6fd51a`).
@@ -48,7 +48,7 @@ Files:
 
 7B judge agreement: 309/331 = 93.4%, κ = 0.797.
 
-## Verdicts: qwen2.5:3b (partial, 416 rows)
+## Verdicts: qwen2.5:3b (final; 25 rows with one judge, 416 rows)
 | Verdict | Rows |
 |---|---|
 | reproduced (both judges agree) | 79 |

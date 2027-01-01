@@ -4,6 +4,8 @@ A descriptive, per-row assessment of every failure entry in `catalog.csv` whose 
 
 Full per-row table: [`assessment/four_questions.csv`](four_questions.csv)
 
+**Caveat (2027-01-01):** Model-assisted codes can drift. When the review passes applied on 2027-01-01 changed row text, the affected rows were re-judged. Besides changes in Q1, some rows that only received a note also changed on Q2 or Q3: 15 rows not promoted in review pass 3 and 18 in review pass 4. A change in a model-assisted code does not necessarily mean the underlying evidence changed.
+
 ## The four questions
 
 1. **Was the undesirable outcome demonstrated?** (`q1_demonstrated`)

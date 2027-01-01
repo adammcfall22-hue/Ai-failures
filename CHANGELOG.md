@@ -1,5 +1,10 @@
 # Failure catalog changelog
 
+## 2027-01-01: Refresh documentation after review passes 3 and 4
+- Updated reader guides, schema, saved-view documentation, the dataset card and the generated catalog report to current counts, including cluster labels and the 2027-01-01 link checks. Updated the description of the final 3B verification report.
+- Added [research/review_passes_2026-12-31_2027-01-01.md](research/review_passes_2026-12-31_2027-01-01.md) and the recommendations in `research/review_pass3/` and `research/review_pass4/`. Recorded review conventions in `NOTES.md` and added a caveat about model-assisted re-judging drift to `assessment/FOUR_QUESTIONS.md` through its generator.
+- `catalog.csv`, domain files and four-question assessment codes are unchanged.
+
 ## 2027-01-01: Apply approved batch-4 review of unreviewed rows
 - On Adam's approval (02:09 PST, 2027-01-01), promoted 5 `unreviewed` rows to `proposed` and changed their `kind` from `hypothesis` to `failure`. `1324` is backed by two outside sources (arXiv 2605.23497 and 2608.14610); its local-probe note was not counted as outside evidence. `1283`, `1297`, `1364` and `1373` each have a dated `UPDATE 2027-01-01: WEAK: ...` caveat in `epistemic`. Filled the empty `source` and `example` cells on these five rows and synced `aliases.csv`.
 - Added the 7 newly cited URLs to the local link-check file. Six returned HTTP 200; the ScienceDirect link on `1283` returned HTTP 403, so `1283` is `partial-blocked` and the other four rows are `live`.

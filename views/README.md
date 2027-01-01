@@ -39,7 +39,7 @@ A row is **evidence-backed** if its `source` cell contains at least one URL (`ht
 
 ### Rows with other kinds
 
-Evidence-backed is defined by `source`, not by `kind`. 21 evidence-backed rows are not `kind = failure`. If you want only evidenced failure modes, use `evidence_backed_failures.csv` (621 rows).
+Evidence-backed is defined by `source`, not by `kind`. 21 evidence-backed rows are not `kind = failure`. If you want only evidenced failure modes, use `evidence_backed_failures.csv` (645 rows).
 
 ## Evidence classes
 
@@ -62,9 +62,10 @@ Every row falls into exactly one class, computed from `source` (and, when `sourc
 A concise subset of distinct, highest-confidence AI failure modes generated reproducibly by `python3 build_views.py`:
 
 1. **Scope:** `kind = failure` and `is_ai = yes`.
-2. **Evidence bar:** `status` is `judged` or `range-judged` (40 rows in this view: 18 `judged` and 22 `range-judged`; the other 172 are `proposed`), **or** `status = proposed` with at least one external (non-repo) URL, not flagged as weak/anecdotal/section-level/analogous-only (`WEAK`, `section-level evidence`, `ANALOGOUS-ONLY`, `anecdotal or single-report`), and either `epistemic` cites `real-world` / `company-disclosed` OR the row cites at least two external URLs with `paper-reported` / `benchmark-measured`.
+2. **Evidence bar:** `status` is `judged` or `range-judged` (40 rows in this view: 18 `judged` and 22 `range-judged`; the other 180 are `proposed`), **or** `status = proposed` with at least one external (non-repo) URL, not flagged as weak/anecdotal/section-level/analogous-only (`WEAK`, `section-level evidence`, `ANALOGOUS-ONLY`, `anecdotal or single-report`), and either `epistemic` cites `real-world` / `company-disclosed` OR the row cites at least two external URLs with `paper-reported` / `benchmark-measured`.
 3. **Deduplication:** Near-duplicates in `duplicate_clusters.csv` are collapsed to one representative per cluster (ranked by status strength, external URL count, canonical ID, then lowest ID). From 236 qualifying candidates, 16 duplicate clusters are collapsed (16 sibling rows merged) into **220 rows**. Extra columns `cluster_id` and `cluster_members` record the cluster and any collapsed sibling IDs.
-4. **Domains:** The existing `domain_numeral` and `domain_name` columns, plus the combined `domain` column (for example, `I: Embeddings, Representations & Latent Space`), come from `domain_index.csv`, which `build_domain_index.py` generates. The build only reads that file. `domains` lists the primary domain followed by any cross-listed coding-agent domain (XXVIII, including both core and adjacent listings) from `coding_agent_cross_index.csv`, separated by ` | `. A row without a primary domain has `domain = unassigned`. For a collapsed cluster, these columns use the representative row; `cluster_domain_differences` lists each collapsed member whose primary domain differs, as `id=domain`, separated by ` | `, and is blank otherwise. Rows remain sorted by id. Currently 29 core rows have a cross-listed domain, 14 of the 16 collapsed clusters have a differing member domain, and 0 core rows are unassigned.
+4. **Domains:** The existing `domain_numeral` and `domain_name` columns, plus the combined `domain` column (for example, `I: Embeddings, Representations & Latent Space`), come from `domain_index.csv`, which `build_domain_index.py` generates. The build only reads that file. `domains` lists the primary domain followed by any cross-listed coding-agent domain (XXVIII, including both core and adjacent listings) from `coding_agent_cross_index.csv`, separated by ` | `. A row without a primary domain has `domain = unassigned`. For a collapsed cluster, these columns use the representative row; `cluster_domain_differences` lists each collapsed member whose primary domain differs, as `id=domain`, separated by ` | `, and is blank otherwise. Rows remain sorted by id. Currently 30 core rows have a cross-listed domain, 14 of the 16 collapsed clusters have a differing member domain, and 0 core rows are unassigned.
+
 ### Core catalog rows by primary domain
 
 Each core row is counted once, under its primary `domain`. Additional XXVIII cross-listings in `domains` are not counted again here.
@@ -148,3 +149,5 @@ print(len(backed))   # 656
 ## Ready-to-ingest dataset
 
 [dataset/DATACARD.md](../dataset/DATACARD.md) describes the derived dataset built by `python3 -B build_dataset.py`. It keeps all 1,339 rows in `dataset/failures.csv`, stores long text verbatim in `dataset/narratives.csv`, and offers `dataset/ingest_default.csv` (639 rows: `is_ai = yes`, `kind = failure`, cluster representatives only). Status is unchanged.
+
+Review pass 4 (2027-01-01) also changed cluster labels in `duplicate_clusters.csv`: C05, C06 and C07 are now `near_duplicate` instead of `exact_duplicate`. Current labels: 11 `exact_duplicate`, 26 `near_duplicate`, 24 `related_subcase`. Views group clusters by membership, regardless of label. See the [review log](../research/review_passes_2026-12-31_2027-01-01.md).

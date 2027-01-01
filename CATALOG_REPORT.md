@@ -176,7 +176,7 @@ Source link check dates in `source_checked`: 2026-12-30 (653 rows), 2027-01-01 (
 | `no_urls` | 29 |
 | (blank: empty `source`) | 654 |
 
-The 2026-12-30 check covered 888 unique URLs: 793 live, 17 redirected, 75 blocked, and 3 dead. See [SCHEMA.md](SCHEMA.md#source-link-check-2026-12-30) for the dead links.
+The 2026-12-30 check covered 888 unique URLs: 793 live, 17 redirected, 75 blocked, and 3 dead. The 2027-01-01 check of 15 newly cited URLs found 14 live and 1 blocked. See [SCHEMA.md](SCHEMA.md#source-link-check-2026-12-30) for the dead links.
 
 - [views/ai_only.csv](views/ai_only.csv): 1,310 rows with `is_ai = yes`.
 - [views/core_catalog.csv](views/core_catalog.csv): 220 rows, with 16 duplicate clusters collapsed; 14 of those clusters have a collapsed member in a different domain. Domain columns in this view are `domain`, `domains`, and `cluster_domain_differences`.
@@ -219,6 +219,10 @@ The 2026-12-30 check covered 888 unique URLs: 793 live, 17 redirected, 75 blocke
 - External (non-repo) URLs listed in `source` across all rows: 1229.
 - `aliases.csv`: 955 of 1339 rows have at least one standard alias.
 - `duplicate_clusters.csv`: 61 clusters covering 133 distinct rows. Check it before counting rows, so near-duplicates are not counted twice.
+- Cluster relationship labels: `exact_duplicate` 11, `near_duplicate` 26, `related_subcase` 24.
+- `unreviewed` rows supported only by local probes stay `unreviewed` (decision of 2027-01-01). See [research/review_passes_2026-12-31_2027-01-01.md](research/review_passes_2026-12-31_2027-01-01.md).
+- Derived dataset ([dataset/DATACARD.md](dataset/DATACARD.md)), as present when this report was generated: [failures](dataset/failures.csv) 1,339, [narratives](dataset/narratives.csv) 5,238, [sources](dataset/sources.csv) 1,528, [relations](dataset/relations.csv) 2,146, [ingest_default](dataset/ingest_default.csv) 639.
+- Dataset `epistemic_class`: `hypothesis` 466, `unknown` 300, `real-world` 206, `paper-reported` 125, `benchmark-measured` 76, `research-evidence` 69, `local-probe` 56, `observed-in-record` 24, `company-disclosed` 7, `analogy` 5, `derived-from-design` 5.
 
 ## 8. How the terms are used here
 
