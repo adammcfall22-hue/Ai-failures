@@ -51,6 +51,10 @@ Join key across files: `id`.
 | `correction_types` | list | `correction_type` split on `;`. |
 | `structural_cause_layers` | list | Bracketed layer labels from `structural_cause`, split on `/`. |
 | `summary` | string | Extractive: leading sentence or sentences of `description`, at most 300 characters. If the first sentence is longer, it is cut on a word boundary and ends with `…`. Empty when `description` is empty. |
+| `evidence_level` | enum | Copied from `catalog.csv`: `judged`, `external`, `replicated`, `witnessed` or `none`. |
+| `local_trials` | int or null | Copied from `catalog.csv`. Known on 376 rows; blank or unknown values are null. |
+| `local_failures` | int or null | Copied from `catalog.csv`; never greater than `local_trials`. Blank or unknown values are null. |
+| `local_evidence_ref` | string or null | Repository-relative path or paths to the local evidence, copied from `catalog.csv`. Filled on 378 rows. |
 
 CSV lists are joined with `|`. JSONL lists are arrays. CSV nulls are empty strings. JSONL nulls are `null`.
 

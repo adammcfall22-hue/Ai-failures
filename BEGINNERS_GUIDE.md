@@ -48,7 +48,7 @@ So treat the catalog as a **map of failure modes with evidence attached where it
 | Load the catalog into a program | [`dataset/ingest_default.csv`](dataset/ingest_default.csv) (639 rows); see [dataset/DATACARD.md](dataset/DATACARD.md) |
 
 A few words on the less obvious ones:
-All 13 ready-made filtered files are described in [views/README.md](views/README.md).
+All 14 ready-made filtered files, including [`views/witnessed_unreviewed.csv`](views/witnessed_unreviewed.csv) (24 unreviewed rows with a logged local failure), are described in [views/README.md](views/README.md).
 
 - **`aliases.csv`** lists the standard names people use elsewhere for each row (955 of the 1,339 rows have at least one). For example, searching "sycophancy" (an AI agreeing with or flattering the user instead of being accurate) finds rows such as `0309` *Sycophantic Agent Alignment*, `0451` *Sycophantic Boundary Decay*, `0458` *Sycophantic Fact Revision*, `1081` *Multimodal Sycophancy* and `1560` *Memory-Induced Sycophancy*. "Prompt injection" (sneaking instructions into an AI's input) finds `0681` *Indirect Prompt Injection* and `0460` *System Directive Subversion*, among others. "Hallucination" finds `0923` *Hallucination Infilling* and `0925` *Spurious Fact Synthesis*, among others.
 - **`domain_index.csv`** tells you which of the 28 topic areas (called **domains**, numbered I to XXVIII) each row belongs to.
@@ -71,7 +71,7 @@ All 13 ready-made filtered files are described in [views/README.md](views/README
 
 Other useful columns: `id` (a permanent 4-digit ID that is never renumbered), `title`, `description` (what the failure is; on an `unreviewed` row this is a hypothesis), and `example` (the cited incident or study, in prose).
 
-Four more columns are at the end of each row:
+Four columns were added on 2026-12-30 (columns 24–27); another four, `evidence_level`, `local_trials`, `local_failures` and `local_evidence_ref`, were added at the end on 2027-01-01 and are described under [Evidence level](#evidence-level). The columns added on 2026-12-30 are:
 
 - `provenance_notes`: later dated notes that start with `UPDATE YYYY-MM-DD:`. They were moved out of `example` on 355 rows on 2026-12-30. On 223 of those rows, `example` is now empty because it held only those notes, so read both columns.
 - `is_ai`: `yes` (1,310 rows), `no-analogy` (25 rows about non-AI systems, included for comparison), or `mixed` (4 rows).

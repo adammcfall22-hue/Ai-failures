@@ -1,5 +1,11 @@
 # Failure catalog changelog
 
+## 2027-01-01: Sync documentation to evidence-level columns and live counts
+
+- Refreshed `DOMAIN_BOUNDARIES.md` to the 31-column layout and recomputed its live counts from `catalog.csv`. Domain definitions, boundaries, tie-breakers, crosswalk and assignments were not changed.
+- Updated README, SCHEMA, NOTES, BEGINNERS_GUIDE, HOW_TO_READ_A_ROW, views/README and dataset/DATACARD.md to describe the evidence-level columns and all 14 saved views, including `views/witnessed_unreviewed.csv` (24 rows).
+- Current counts: 485 `unreviewed`, 693 `proposed`, 656 rows with an external non-repo URL, 220 core-catalog rows and 639 rows in the default ingest slice. `catalog.csv` was not changed.
+
 ## 2027-01-01: Add evidence_level and local probe counts
 
 - Appended `evidence_level`, `local_trials`, `local_failures` and `local_evidence_ref` to `catalog.csv`. The file now has 31 columns. Existing cells, including `status`, `kind` and `result`, were not changed.

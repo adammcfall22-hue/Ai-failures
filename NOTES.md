@@ -20,6 +20,7 @@
 - provenance_notes: append amendments about the example here as "UPDATE YYYY-MM-DD: ...", separated from any existing note by a space. Never overwrite existing notes. The 355 rows moved on 2026-12-30 include 223 rows whose `example` is now empty. Dated notes that were already in `epistemic`, `source`, or `description` remain in those columns.
 - is_ai: set every new row to `yes`, `no-analogy`, or `mixed`; do not leave it blank.
 - source_checked, source_status: date and result of the source link check. Leave both blank for a new row with no `source`. If a row's external source links change, clear these fields until the links are checked again, so an old result is not mistaken for a check of the new links.
+- evidence_level, local_trials, local_failures, local_evidence_ref: derived columns. Run `python3 -B build_evidence_level.py` after changing the catalog and before the other builds; see [Evidence level](#evidence-level-existence-witnessed-versus-mode-verified).
 - epistemic: starts with an evidence class (`real-world`, `paper-reported`, `benchmark-measured`, `derived-from-design`, `company-disclosed`), then caveats: primary vs secondary read, single-source, vendor interest, not replicated, internal inconsistencies. Mark weak rows "WEAK:".
 - related: semicolon-separated 4-digit ids, no spaces, no self-refs, must exist (1-3 ids typical).
 - source: URLs separated by " ; " (space-semicolon-space); only URLs actually opened.
@@ -121,7 +122,7 @@ Replit/PocketOS/DataTalks database deletions (0526, 1527-1529), OpenAI-Hugging F
 
 ## Catalog columns and saved views (2026-12-30)
 
-`catalog.csv` now has 31 columns. Keep the original 23 in their positions. The four columns added on 2026-12-30 are `provenance_notes`, `is_ai`, `source_checked` and `source_status`. The four columns added on 2027-01-01 are `evidence_level`, `local_trials`, `local_failures` and `local_evidence_ref`, written by `python3 -B build_evidence_level.py` before the other builds. Earlier dated notes in this file that describe appending text to `example` record the procedure at that time; since 2026-12-30 those notes go in `provenance_notes`. Before rebuilding, check that every row has all 31 columns. Rebuild the saved views with `python3 -B build_views.py`, which also regenerates `views/ai_only.csv` and `views/core_catalog.csv`; then run `python3 -B build_schema.py` and `python3 -B build_summary.py`.
+`catalog.csv` now has 31 columns. Keep the original 23 in their positions. The four columns added on 2026-12-30 are `provenance_notes`, `is_ai`, `source_checked` and `source_status`. The four columns added on 2027-01-01 are `evidence_level`, `local_trials`, `local_failures` and `local_evidence_ref`, written by `python3 -B build_evidence_level.py` before the other builds. Earlier dated notes in this file that describe appending text to `example` record the procedure at that time; since 2026-12-30 those notes go in `provenance_notes`. Before rebuilding, check that every row has all 31 columns. Rebuild the saved views with `python3 -B build_views.py`, which also regenerates `views/ai_only.csv`, `views/core_catalog.csv` and `views/witnessed_unreviewed.csv`; then run `python3 -B build_schema.py` and `python3 -B build_summary.py`.
 
 ## Reviewing unreviewed rows (2027-01-01)
 

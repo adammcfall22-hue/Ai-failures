@@ -115,6 +115,7 @@ Some rows are `proposed` but cite only test runs stored in this repository, for 
 - Ready-made filters, including evidence-backed only: [views/README.md](views/README.md)
 - Shorter curated list: [views/core_catalog.csv](views/core_catalog.csv) (220 rows)
 - AI rows only, excluding analogies: [views/ai_only.csv](views/ai_only.csv) (1,310 rows)
+- Unreviewed rows with a logged local failure: [views/witnessed_unreviewed.csv](views/witnessed_unreviewed.csv) (24 rows)
 - Counts by status, kind, evidence and domain: [CATALOG_REPORT.md](CATALOG_REPORT.md)
 - Plain-English introduction: [BEGINNERS_GUIDE.md](BEGINNERS_GUIDE.md)
 

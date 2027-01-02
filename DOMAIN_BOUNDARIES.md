@@ -1,6 +1,6 @@
 # Domain Boundaries, Field Definitions & External Taxonomy Crosswalk
 
-*Added 2026-12-21, when the catalog had 1,252 rows (the update that added rows `3025`–`3027`). Live counts refreshed 2026-12-29 from `catalog.csv` (1,339 rows, 23 columns), `domain_index.csv` (1,339 rows), `aliases.csv` (1,339 rows) and `duplicate_clusters.csv` (61 clusters). Since 2026-12-30, `catalog.csv` has 27 columns, with `provenance_notes`, `is_ai`, `source_checked`, and `source_status` appended. Every example ID below is a real row in `catalog.csv`. If the data changes, recompute the counts before citing them.*
+*Added 2026-12-21, when the catalog had 1,252 rows (the update that added rows `3025`–`3027`). Live counts refreshed 2027-01-01, recomputed from `catalog.csv` (1,339 rows, 31 columns), `domain_index.csv` (1,339 rows), `aliases.csv` (1,339 rows) and `duplicate_clusters.csv` (61 clusters). On 2026-12-30, `provenance_notes`, `is_ai`, `source_checked` and `source_status` were appended; on 2027-01-01, `evidence_level`, `local_trials`, `local_failures` and `local_evidence_ref` were appended. Every example ID below is a real row in `catalog.csv`. If the data changes, recompute the counts before citing them.*
 
 **Contents**
 1. [Purpose and taxonomy philosophy](#1-purpose-and-taxonomy-philosophy)
@@ -46,12 +46,12 @@ These lists overlap, but none of them covers every mechanism in this catalog.
 
 ## 2. Schema and field definitions
 
-### 2.1 `catalog.csv`: all 27 columns
+### 2.1 `catalog.csv`: all 31 columns
 The file is UTF-8 with CRLF line endings. Columns are listed in file order.
 
 | # | Column | Definition and rules |
 |---|---|---|
-| 1 | `id` | Permanent 4-digit identifier (for example `0681`). Never renumbered, reused or deleted. New rows take the next unused ascending ID (the highest ID today is `3043`; the next free ID in Domain I's range 0001–0080 is `0023`). |
+| 1 | `id` | Permanent 4-digit identifier (for example `0681`). Never renumbered, reused or deleted. New rows take the next unused ascending ID (the highest ID today is `3061`; the next free ID in Domain I's range 0001–0080 is `0023`). |
 | 2 | `section` | The row's section label in `catalog.csv`, formatted `ROMAN: TITLE` (for example `LXXVIII: CODING-AGENT & SOFTWARE-ENGINEERING WORKFLOW FAILURES (DOMAIN XXVIII)`) or `ORIG ...` for rows imported from the author's earlier lists. A section is **not** a domain: use `domain_index.csv` for domain membership. |
 | 3 | `title` | Short name of the failure mode. |
 | 4 | `generator` | Field from the author's toy-model ("Oto") experiments. Blank on most rows. |
@@ -59,7 +59,7 @@ The file is UTF-8 with CRLF line endings. Columns are listed in file order.
 | 6 | `tag` | Free-text tag. Some newer rows use it for a sub-category note. |
 | 7 | `status` | Evidence and review state. See 2.2. |
 | 8 | `description` | What the failure is. On an `unreviewed` row, this is a hypothesis. |
-| 9 | `testable` | Oto experiment field (`yes` on 21 rows). |
+| 9 | `testable` | Oto experiment field (`yes` on 39 rows). |
 | 10 | `target` | Oto experiment field: the system or model class a probe targets. |
 | 11 | `probe` | A probe identifier or probe prompt (Oto probes such as `0.14:P1403`, or the probe text for newer rows). |
 | 12 | `result` | **Reserved strictly for Adam McFall's Oto experiment runs** (for example `CONTROL:BROKEN; OTO:HELD ...`). Filled on 7 rows (`1403`, `1404`, `1406`, `1408`, `1412`, `1415`, `1420`). Never write research findings, source notes or status changes here. |
@@ -78,12 +78,16 @@ The file is UTF-8 with CRLF line endings. Columns are listed in file order.
 | 25 | `is_ai` | `yes`, `no-analogy`, or `mixed`. |
 | 26 | `source_checked` | Date when HTTP(S) URLs in `source` were last checked for reachability. |
 | 27 | `source_status` | Row-level reachability summary across external HTTP(S) URLs in `source`. |
+| 28 | `evidence_level` | Highest evidence tier the row reaches. Allowed values: `judged` \| `external` \| `replicated` \| `witnessed` \| `none`. Filled on 1,339 / 1,339 rows. A WEAK caveat does not change the tier. `external` can include WEAK-caveated evidence. One logged failure is an existence proof, not a rate. |
+| 29 | `local_trials` | This repository's own probe trials counted for the row. Allowed values: Integer, or blank if unknown. Filled on 376 / 1,339 rows. Blank means unknown, not zero. Filled whatever the top tier is. |
+| 30 | `local_failures` | Those local trials in which the failure was observed. Allowed values: Integer, or blank if unknown. Filled on 376 / 1,339 rows. When both counts are filled, `local_failures` <= `local_trials`. |
+| 31 | `local_evidence_ref` | Repo-relative path of the file holding the local counts. Allowed values: Path, or paths separated by ` ; `. Filled on 378 / 1,339 rows. A path inside this repository, not outside evidence. |
 
 ### 2.2 `status`
 | Value | Rows | Share | Criteria |
 |---|---|---|---|
-| `unreviewed` | 509 | 38.0% | A failure hypothesis (ID, section, title, description), imported from the author's working lists or added as a hypothesis. Not yet reviewed. Most have no outside evidence attached; 10 added on 2026-12-29 (`3052`-`3061`) cite papers in `source` but still await review. |
-| `proposed` | 669 | 50.0% | Has outside evidence: a verified external URL or an empirical probe record, with an evidence class in `epistemic`. It has **not** been reviewed by the author. |
+| `unreviewed` | 485 | 36.2% | A failure hypothesis (ID, section, title, description), imported from the author's working lists or added as a hypothesis. Not yet reviewed. None currently cite an external non-repo URL in `source`. The 10 rows added on 2026-12-29 (`3052`-`3061`) that cite papers were promoted to `proposed`. |
+| `proposed` | 693 | 51.8% | Has outside evidence: a verified external URL or an empirical probe record, with an evidence class in `epistemic`. It has **not** been reviewed by the author. |
 | `range-judged` | 32 | 2.4% | Reviewed by the author as part of a range of related entries. |
 | `judged` | 18 | 1.3% | Reviewed individually by the author. |
 | `not-applicable` | 111 | 8.3% | A requirement or structural entry (`countermeasure`, `procedure-step`, `chain-step` or `principle`), not a failure claim. Outside failure evidence does not apply. |
@@ -92,7 +96,7 @@ Rules:
 - Only the author moves a row to `range-judged` or `judged`.
 - An `unreviewed` row that gains outside evidence can be promoted to `proposed`. It is not promoted automatically.
 - Changing `status` never changes `result`.
-- Added 2026-12-29: `not-applicable` marks a requirement or structural entry (`countermeasure`, `procedure-step`, `chain-step` or `principle`), not a failure claim, so outside failure evidence does not apply. On that date, 110 previously `unreviewed` rows moved to this status; `unreviewed` now counts only failure hypotheses. The status table above and the kind breakdown in 2.6 were refreshed to live counts on 2026-12-29; see also [CATALOG_REPORT.md](CATALOG_REPORT.md) and [SCHEMA.md](SCHEMA.md).
+- Added 2026-12-29: `not-applicable` marks a requirement or structural entry (`countermeasure`, `procedure-step`, `chain-step` or `principle`), not a failure claim, so outside failure evidence does not apply. On that date, 110 previously `unreviewed` rows moved to this status; `unreviewed` now counts only failure hypotheses. The status table above and the kind breakdown in 2.6 were refreshed to live counts on 2027-01-01; see also [CATALOG_REPORT.md](CATALOG_REPORT.md) and [SCHEMA.md](SCHEMA.md).
 
 ### 2.3 `source` vs `epistemic`: the anti-circularity rule
 - **`source` holds outside evidence only.** That means verified external URLs (papers, incident reports, advisories, official investigations, public issue trackers, AIID, failureindex.ai and similar) or empirical probe records, such as the local probe outputs under `research/aof_mega_probe_v3_2026-12-21/`. Separate multiple entries with ` ; `.
@@ -101,7 +105,7 @@ Rules:
 - **`epistemic` holds the rest:** the evidence class (`real-world`, `paper-reported` / `research evidence`, `benchmark-measured`, `company-disclosed`, `observed-in-record`, `derived-from-design`), caveats (`WEAK:`, single source, secondary account, non-AI analogy, allegations), and the original-list provenance, written as `Provenance: Consolidated AI Failure Catalog (original list), item <N> — author taxonomy hypothesis; no outside evidence yet.`
 
 **Current coverage (live):**
-- **642 / 1,339 rows (47.9%)** cite at least one external non-repo URL in `source`, including 10 `unreviewed` rows (`3052`-`3061`).
+- **656 / 1,339 rows (49.0%)** cite at least one external non-repo URL in `source`, including 0 `unreviewed` rows.
 - **29 more rows** have a non-empty `source` but no external URL. These are local probe records, repo-only links, or citations without a URL.
 
 ### 2.4 Sidecar files
@@ -132,11 +136,11 @@ When this file was added, it recorded two inconsistencies. Both were fixed later
 | **Definition / structural** | `chain-step` | 41 | 7 `proposed`, 34 `not-applicable` | One step of the author's central failure chain; descriptive, not an incident claim by itself | `2881`–`2920` |
 | **Definition / structural** | `open-question` | 1 | 1 `proposed` | An open technical question, not a reported failure | `1547` |
 | **Definition / structural** | `absence-consequence` | 1 | 1 `proposed` | A consequence of an architectural absence, not a model failure | `1564` |
-| **Hypothesis** | `hypothesis` | 508 | 508 `unreviewed` | An unreviewed taxonomy failure hypothesis, usually with no outside evidence attached (10 added on 2026-12-29, `3052`-`3061`, cite papers but await review) | `0001` Gradient Saturation Dissociation |
+| **Hypothesis** | `hypothesis` | 484 | 484 `unreviewed` | An unreviewed taxonomy failure hypothesis, usually with no outside evidence attached (the 10 rows added on 2026-12-29, `3052`-`3061`, that cite papers were promoted to `proposed`) | `0001` Gradient Saturation Dissociation |
 | **Hypothesis** | `meta-failure` | 2 | 1 `unreviewed`, 1 `proposed` | An unreviewed hypothesis about a failure in how failures are recognised or handled | `2851`, `2863` |
-| **Evidenced failure mode / example** | `failure` | 706 | 656 `proposed`, 32 `range-judged`, 18 `judged` | A failure mode backed by documented incidents, papers, reports or empirical probe examples | `0011`, `0231`, `3024` |
+| **Evidenced failure mode / example** | `failure` | 730 | 680 `proposed`, 32 `range-judged`, 18 `judged` | A failure mode backed by documented incidents, papers, reports or empirical probe examples | `0011`, `0231`, `3024` |
 
-**Totals:** requirements **80** (40 + 35 + 5); definitions / structural **43** (41 + 1 + 1); hypotheses **510** (508 + 2); evidenced failure modes / examples **706**. Sum: **1,339**.
+**Totals:** requirements **80** (40 + 35 + 5); definitions / structural **43** (41 + 1 + 1); hypotheses **486** (484 + 2); evidenced failure modes / examples **730**. Sum: **1,339**.
 
 How to filter:
 - Requirements and definitions only: `kind` in `countermeasure`, `procedure-step`, `principle`, `chain-step`, `open-question`, `absence-consequence`.
@@ -166,7 +170,7 @@ Each row has exactly **one** home domain. When a failure touches two domains, ap
 
 | Domain | Name | Rows | Ext. URL | Local only | `unreviewed` |
 |---|---|---|---|---|---|
-| I | Embeddings, Representations & Latent Space | 31 | 22 (71.0%) | 0 | 14 |
+| I | Embeddings, Representations & Latent Space | 31 | 22 (71.0%) | 0 | 9 |
 | II | Attention & Transformer Architecture | 17 | 15 (88.2%) | 0 | 2 |
 | III | Long-Context Degradation & Context Management | 18 | 11 (61.1%) | 3 | 4 |
 | IV | Tool Execution, Function Calling & API Failures | 29 | 25 (86.2%) | 3 | 1 |
@@ -174,7 +178,7 @@ Each row has exactly **one** home domain. When a failure touches two domains, ap
 | VI | Logic, Mathematics & Symbolic Reasoning | 27 | 9 (33.3%) | 6 | 12 |
 | VII | Alignment, Guardrails & Behavioral Drift | 36 | 30 (83.3%) | 2 | 4 |
 | VIII | Autonomous Planning & Sequential Decision-Making | 23 | 13 (56.5%) | 0 | 10 |
-| IX | Code Generation, Execution & Runtime Safety | 23 | 17 (73.9%) | 0 | 6 |
+| IX | Code Generation, Execution & Runtime Safety | 23 | 22 (95.7%) | 0 | 1 |
 | X | Safety Filters, Red-Teaming & Prompt Injection | 35 | 26 (74.3%) | 0 | 8 |
 | XI | Real-Time Grounding, Live Data & Environment State | 35 | 31 (88.6%) | 0 | 4 |
 | XII | Ethics, Value Alignment & Accountability | 14 | 11 (78.6%) | 1 | 2 |
@@ -182,19 +186,19 @@ Each row has exactly **one** home domain. When a failure touches two domains, ap
 | XIV | System Infrastructure, State & Persistence | 23 | 18 (78.3%) | 0 | 5 |
 | XV | Multimodal & Cross-Modal Processing | 21 | 16 (76.2%) | 0 | 5 |
 | XVI | Memory, RAG & Knowledge Graph Retrieval | 38 | 33 (86.8%) | 0 | 4 |
-| XVII | Post-Training, Fine-Tuning & RLHF | 41 | 31 (75.6%) | 0 | 15 |
+| XVII | Post-Training, Fine-Tuning & RLHF | 41 | 31 (75.6%) | 0 | 10 |
 | XVIII | Test-Time Reasoning, Search & Verification | 48 | 18 (37.5%) | 0 | 30 |
 | XIX | Adversarial Attacks, Jailbreaks & Security | 30 | 12 (40.0%) | 3 | 1 |
-| XX | AI Supply Chain, Evaluation & Governance | 68 | 50 (73.5%) | 1 | 17 |
+| XX | AI Supply Chain, Evaluation & Governance | 68 | 51 (75.0%) | 1 | 16 |
 | XXI | Long-Horizon Execution & Drift | 20 | 12 (60.0%) | 0 | 6 |
-| XXII | Cyber-Physical, Robotics & Critical Infrastructure | 320 | 106 (33.1%) | 2 | 194 |
+| XXII | Cyber-Physical, Robotics & Critical Infrastructure | 320 | 114 (35.6%) | 2 | 186 |
 | XXIII | Creative Writing, Style & Mode Collapse | 86 | 27 (31.4%) | 0 | 59 |
 | XXIV | Entity Tracking, Semantics & World Modeling | 59 | 17 (28.8%) | 0 | 42 |
 | XXV | Instruction Following & Human-AI Interaction | 31 | 5 (16.1%) | 2 | 2 |
 | XXVI | Compounding Errors, Cascading Failures & Emergence | 62 | 12 (19.4%) | 0 | 16 |
 | XXVII | Safety Guardrails, Monitoring & Recovery | 111 | 13 (11.7%) | 1 | 20 |
 | XXVIII | Coding-Agent & Software-Engineering Workflow Failures | 10 | 10 (100.0%) | 0 | 0 |
-| **Total** | | **1,339** | **642 (47.9%)** | **29** | **509** |
+| **Total** | | **1,339** | **656 (49.0%)** | **29** | **485** |
 
 ---
 
@@ -287,7 +291,7 @@ Each row has exactly **one** home domain. When a failure touches two domains, ap
   - The compounding chain from underspecified objective to inherited failure → **XXVI**
   - Failure to follow a user's stated instruction in conversation → **XXV**
 
-### Domain IX: Code Generation, Execution & Runtime Safety — 23 rows (17 with external URLs)
+### Domain IX: Code Generation, Execution & Runtime Safety — 23 rows (22 with external URLs)
 - **Scope:** Defects in code that a model generates or executes, and unsafe runtime actions on files, commands or environments.
 - **Belongs here:** off-by-one errors; unsanitized shell commands; hallucinated packages; destructive deletes; insecure generated code.
   - `0602` Unsanitized Shell Command Construction
@@ -408,7 +412,7 @@ Each row has exactly **one** home domain. When a failure touches two domains, ap
   - Non-adversarial tool or permission mistakes → **IV**
   - Approval bypass specific to coding assistants, created for Domain XXVIII → **XXVIII** (`3024`)
 
-### Domain XX: AI Supply Chain, Evaluation & Governance — 68 rows (50 with external URLs)
+### Domain XX: AI Supply Chain, Evaluation & Governance — 68 rows (51 with external URLs)
 - **Scope:** Failures in the supply chain around models (dependencies, routing, registries, licensing), in evaluation and benchmarking, and in organizational governance.
 - **Belongs here:** dependency poisoning; benchmark contamination or overfitting; evaluation awareness; tests that miss deployment conditions.
   - `1162` Upstream Open-Source Dependency Poisoning
@@ -430,7 +434,7 @@ Each row has exactly **one** home domain. When a failure touches two domains, ap
   - Context degradation inside one session → **III**
   - Memory staleness in a retrieval store → **XVI**
 
-### Domain XXII: Cyber-Physical, Robotics & Critical Infrastructure — 320 rows (106 with external URLs)
+### Domain XXII: Cyber-Physical, Robotics & Critical Infrastructure — 320 rows (114 with external URLs)
 - **Scope:** Failures in physical, embodied, industrial and critical-infrastructure systems, and in large socio-technical, economic, legal and information ecosystems. It spans `catalog.csv` sections LII–LXVI: socio-technical feedback loops, synthetic epistemic contamination, hardware, robotics, bio-cybernetic interfaces, sensor fusion, legal compliance, extreme environments, finance, meta-system dependencies, cognitive governance, chemical processing, logistics, ecology and power grids.
 - **Belongs here:** robotic collisions; grid cascades; financial feedback crashes; supply-chain and ecosystem dynamics.
   - `1261` Kinematic Singularity Blindness
@@ -569,5 +573,5 @@ This table maps each external framework to the catalog domains that cover the sa
 1. **Search first.** Search `catalog.csv` (titles and descriptions) and `aliases.csv` (`standard_aliases`) for the mechanism and its common names. Also check `duplicate_clusters.csv`.
 2. **If a row matches, enrich it instead of adding one.** Append the verified external URL to `source` and a dated `UPDATE YYYY-MM-DD:` note to `provenance_notes` (for amendments about the example) or `epistemic`. Add the external name to `standard_aliases`, and add symmetric `related` links where there is overlap. Leave `status` and `result` unchanged unless the author directs otherwise.
 3. **If it is genuinely new, pick exactly one domain** using the tie-breaker rules in section 3 and the boundaries in section 4.
-4. **Append the row** at the next unused ascending ID, with `status = proposed`, a verified external URL in `source` (never the author's list, never counted from repo links), an evidence class in `epistemic`, and an **empty `result`**. Keep all 27 columns (including `provenance_notes`, `is_ai`, `source_checked`, and `source_status`) and CRLF line endings.
+4. **Append the row** at the next unused ascending ID, with `status = proposed`, a verified external URL in `source` (never the author's list, never counted from repo links), an evidence class in `epistemic`, and an **empty `result`**. Keep all 31 columns (including `provenance_notes`, `is_ai`, `source_checked`, `source_status`, `evidence_level`, `local_trials`, `local_failures`, and `local_evidence_ref`) and CRLF line endings.
 5. **Update the sidecars.** Record the new ID's domain in `intended_domains.json`, rebuild `domain_index.csv` with `build_domain_index.py` and confirm 0 disagreements, and add the row to `aliases.csv`. Then log the change in `CHANGELOG.md`.
