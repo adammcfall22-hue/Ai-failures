@@ -11,7 +11,7 @@ from catalog_reader_lib import (HERE, load, write_csv, evidence_class, external_
 OUT = os.path.join(HERE, 'views')
 
 FIELDS = ['id', 'domain_numeral', 'domain_name', 'title', 'status', 'kind', 'kind_category',
-          'is_ai', 'evidence_class', 'external_url_count', 'source_checked', 'source_status', 'epistemic', 'source']
+          'is_ai', 'evidence_class', 'external_url_count', 'source_checked', 'source_status', 'evidence_level', 'local_trials', 'local_failures', 'local_evidence_ref', 'epistemic', 'source']
 
 REQ = {'countermeasure', 'procedure-step', 'principle'}
 DEFN = {'chain-step', 'open-question', 'absence-consequence'}
@@ -59,6 +59,10 @@ def view_row(r, dom):
         'external_url_count': len(external_urls(r['source'])),
         'source_checked': r.get('source_checked', ''),
         'source_status': r.get('source_status', ''),
+        'evidence_level': r.get('evidence_level', ''),
+        'local_trials': r.get('local_trials', ''),
+        'local_failures': r.get('local_failures', ''),
+        'local_evidence_ref': r.get('local_evidence_ref', ''),
         'epistemic': r['epistemic'],
         'source': r['source'],
     }
@@ -200,6 +204,12 @@ def main():
     core_n = build_core_catalog(rows, dom)
     index.append({'view': 'core_catalog.csv', 'rows': core_n,
                   'definition': 'Core catalog: highest-confidence distinct AI failures (kind=failure, is_ai=yes, judged/range-judged OR proposed with external URL + non-weak real-world/company-disclosed or >=2 external URLs + paper/benchmark; near-duplicates collapsed via duplicate_clusters.csv)'})
+    witnessed = [view_row(r, dom) for r in rows if r['status'] == 'unreviewed' and r.get('evidence_level') in ('witnessed', 'replicated')]
+    write_csv(os.path.join(OUT, 'witnessed_unreviewed.csv'), FIELDS, witnessed)
+    index.append({'view': 'witnessed_unreviewed.csv', 'rows': len(witnessed),
+                  'definition': 'Unreviewed rows whose evidence_level is witnessed or replicated: a local occurrence was logged, but the row is still unreviewed'})
+    print(f'witnessed_unreviewed.csv: {len(witnessed)} rows')
+
     write_csv(os.path.join(OUT, 'views_index.csv'), ['view', 'rows', 'definition'], index)
 
     # Checks: the evidence classes partition the catalog, and no view treats a repo link as external.

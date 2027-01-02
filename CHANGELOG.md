@@ -1,5 +1,12 @@
 # Failure catalog changelog
 
+## 2027-01-01: Add evidence_level and local probe counts
+
+- Appended `evidence_level`, `local_trials`, `local_failures` and `local_evidence_ref` to `catalog.csv`. The file now has 31 columns. Existing cells, including `status`, `kind` and `result`, were not changed.
+- `evidence_level`: judged 50, external 632, replicated 26, witnessed 24, none 607. 376 rows have local counts. 24 unreviewed rows are witnessed or replicated.
+- Added `build_evidence_level.py`, carried the fields through schema, views, the summary report and the dataset, and added `views/witnessed_unreviewed.csv`.
+- `DOMAIN_BOUNDARIES.md` was not edited, so its 27-column description is stale.
+
 ## 2027-01-01: Refresh documentation after review passes 3 and 4
 - Updated reader guides, schema, saved-view documentation, the dataset card and the generated catalog report to current counts, including cluster labels and the 2027-01-01 link checks. Updated the description of the final 3B verification report.
 - Added [research/review_passes_2026-12-31_2027-01-01.md](research/review_passes_2026-12-31_2027-01-01.md) and the recommendations in `research/review_pass3/` and `research/review_pass4/`. Recorded review conventions in `NOTES.md` and added a caveat about model-assisted re-judging drift to `assessment/FOUR_QUESTIONS.md` through its generator.

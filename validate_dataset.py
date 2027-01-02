@@ -58,6 +58,31 @@ for col, allowed in enums.items():
     bad = sorted({r[col] for r in failures} - allowed)
     check(f'enum {col}', not bad, ', '.join(bad))
 
+
+levels = {'judged', 'external', 'replicated', 'witnessed', 'none'}
+bad = sorted({r.get('evidence_level', '') for r in failures} - levels)
+check('enum evidence_level', not bad, ', '.join(bad))
+bad_int = []
+bad_order = []
+for r in failures:
+    for k in ('local_trials', 'local_failures'):
+        v = r.get(k, '')
+        if v != '' and not str(v).isdigit():
+            bad_int.append(r['id'] + ':' + k)
+    t, f_ = r.get('local_trials', ''), r.get('local_failures', '')
+    if t != '' and f_ != '' and str(t).isdigit() and str(f_).isdigit() and int(f_) > int(t):
+        bad_order.append(r['id'])
+    if (t == '') != (f_ == ''):
+        bad_order.append(r['id'] + ':one-blank')
+check('local_trials and local_failures are integers or blank', not bad_int, ', '.join(bad_int[:10]))
+check('local_failures <= local_trials', not bad_order, ', '.join(bad_order[:10]))
+bad_j = []
+for a, b in zip(failures, failures_j):
+    for k in ('local_trials', 'local_failures'):
+        if (a.get(k, '') == '') != (b.get(k) is None):
+            bad_j.append(a['id'] + ':' + k)
+check('blank local counts are null in jsonl', not bad_j, ', '.join(bad_j[:10]))
+
 check('status carried unchanged', all(r['status'] == by_id[r['id']]['status'] for r in failures))
 check('kind carried unchanged', all(r['kind'] == by_id[r['id']]['kind'] for r in failures))
 

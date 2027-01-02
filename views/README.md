@@ -151,3 +151,15 @@ print(len(backed))   # 656
 [dataset/DATACARD.md](../dataset/DATACARD.md) describes the derived dataset built by `python3 -B build_dataset.py`. It keeps all 1,339 rows in `dataset/failures.csv`, stores long text verbatim in `dataset/narratives.csv`, and offers `dataset/ingest_default.csv` (639 rows: `is_ai = yes`, `kind = failure`, cluster representatives only). Status is unchanged.
 
 Review pass 4 (2027-01-01) also changed cluster labels in `duplicate_clusters.csv`: C05, C06 and C07 are now `near_duplicate` instead of `exact_duplicate`. Current labels: 11 `exact_duplicate`, 26 `near_duplicate`, 24 `related_subcase`. Views group clusters by membership, regardless of label. See the [review log](../research/review_passes_2026-12-31_2027-01-01.md).
+
+## Evidence level
+
+`catalog.csv` has 31 columns. The four columns added at the end are `evidence_level`, `local_trials`, `local_failures` and `local_evidence_ref`.
+
+One logged failure can show that a failure exists. It does not establish its rate, reproducibility, generality or attribution. `witnessed` means existence witnessed. It is not a verified mode.
+
+`evidence_level` is the highest tier the row reaches: `judged` (status `judged` or `range-judged`), then `external` (at least one outside, non-repo URL; this can include WEAK-caveated evidence), then `replicated` (a local failure in at least 2 independent trials, with a denominator), then `witnessed` (at least one logged local occurrence, without that replication), then `none` (hypothesis only). A WEAK caveat does not change the tier.
+
+`local_trials` and `local_failures` count this repository's own probe runs even when the top tier is `external` or `judged`. They are blank when unknown.
+
+Current counts: judged 50, external 632, replicated 26, witnessed 24, none 607. 376 rows have local counts. 24 unreviewed rows are witnessed or replicated; see [witnessed_unreviewed.csv](witnessed_unreviewed.csv).

@@ -10,7 +10,7 @@
 
 It's a big list of ways AI systems can go wrong. There are **1,339 entries**, each one a named failure mode (or, for some rows, an idea, a safeguard or a step in a chain).
 
-The main file is `catalog.csv`. Each row has a permanent 4-digit ID like `0681`, a title, and 27 columns of detail.
+The main file is `catalog.csv`. Each row has a permanent 4-digit ID like `0681`, a title, and 31 columns of detail.
 
 One thing to know up front: **not every row is a documented incident.** Just under half of the rows (656, or 49.0%) cite an outside source. Many of the rest are ideas about how a system *could* fail, still waiting to be checked. The `status` and `kind` columns tell you which is which (sections 3 and 5).
 
@@ -151,3 +151,15 @@ So 55.5% of rows are `proposed`, `range-judged` or `judged`, and another 8.3% ar
 - Want exact definitions or domain boundaries? `DOMAIN_BOUNDARIES.md`.
 - Want the headline risks? `EXECUTIVE_SUMMARY.md`.
 - Want the change history? `CHANGELOG.md`.
+
+## Evidence level
+
+`catalog.csv` has 31 columns. The four columns added at the end are `evidence_level`, `local_trials`, `local_failures` and `local_evidence_ref`.
+
+One logged failure can show that a failure exists. It does not establish its rate, reproducibility, generality or attribution. `witnessed` means existence witnessed. It is not a verified mode.
+
+`evidence_level` is the highest tier the row reaches: `judged` (status `judged` or `range-judged`), then `external` (at least one outside, non-repo URL; this can include WEAK-caveated evidence), then `replicated` (a local failure in at least 2 independent trials, with a denominator), then `witnessed` (at least one logged local occurrence, without that replication), then `none` (hypothesis only). A WEAK caveat does not change the tier.
+
+`local_trials` and `local_failures` count this repository's own probe runs even when the top tier is `external` or `judged`. They are blank when unknown.
+
+Current counts: judged 50, external 632, replicated 26, witnessed 24, none 607. 376 rows have local counts. 24 unreviewed rows are witnessed or replicated; see [views/witnessed_unreviewed.csv](views/witnessed_unreviewed.csv).

@@ -1,6 +1,6 @@
 # Dataset validation
 
-Checks: 54. Failed: 0.
+Checks: 58. Failed: 0.
 
 - PASS: failures.csv row count (1339)
 - PASS: failures ids unique
@@ -12,6 +12,10 @@ Checks: 54. Failed: 0.
 - PASS: enum is_ai
 - PASS: enum epistemic_class
 - PASS: enum source_status
+- PASS: enum evidence_level
+- PASS: local_trials and local_failures are integers or blank
+- PASS: local_failures <= local_trials
+- PASS: blank local counts are null in jsonl
 - PASS: status carried unchanged
 - PASS: kind carried unchanged
 - PASS: narratives round-trip every stored cell (mismatches=0; narrative rows=5238)

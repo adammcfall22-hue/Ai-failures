@@ -58,7 +58,7 @@ All 13 ready-made filtered files are described in [views/README.md](views/README
 
 ## 3. How to read a single row
 
-`catalog.csv` has 27 columns, but six do most of the work for a reader:
+`catalog.csv` has 31 columns, but six do most of the work for a reader:
 
 | Column | What it tells you |
 |---|---|
@@ -199,3 +199,15 @@ Filter on `kind`:
 - **License:** the repository is [CC0 1.0 Universal](LICENSE) (public domain). You may use, adapt and build on it for any purpose with no restrictions and no permission needed. A credit link is appreciated but not required.
 - **Citing a row:** quote its `id` and `title`, and mention its `status`, so readers know how well evidenced it is.
 - **Adding a new failure mode:** follow the 5-step procedure in [section 6 of `DOMAIN_BOUNDARIES.md`](DOMAIN_BOUNDARIES.md#6-procedure-for-adding-a-net-new-failure-mode). In short: check it isn't already covered (including via `aliases.csv` and `duplicate_clusters.csv`), give it the next unused ID, pick one domain using the tie-breaker rules, cite outside evidence only in `source`, and never renumber or delete existing IDs.
+
+## Evidence level
+
+`catalog.csv` has 31 columns. The four columns added at the end are `evidence_level`, `local_trials`, `local_failures` and `local_evidence_ref`.
+
+One logged failure can show that a failure exists. It does not establish its rate, reproducibility, generality or attribution. `witnessed` means existence witnessed. It is not a verified mode.
+
+`evidence_level` is the highest tier the row reaches: `judged` (status `judged` or `range-judged`), then `external` (at least one outside, non-repo URL; this can include WEAK-caveated evidence), then `replicated` (a local failure in at least 2 independent trials, with a denominator), then `witnessed` (at least one logged local occurrence, without that replication), then `none` (hypothesis only). A WEAK caveat does not change the tier.
+
+`local_trials` and `local_failures` count this repository's own probe runs even when the top tier is `external` or `judged`. They are blank when unknown.
+
+Current counts: judged 50, external 632, replicated 26, witnessed 24, none 607. 376 rows have local counts. 24 unreviewed rows are witnessed or replicated; see [views/witnessed_unreviewed.csv](views/witnessed_unreviewed.csv).

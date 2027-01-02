@@ -13,7 +13,7 @@ The short version: look at **`status`**, **`kind`** and **`source`** first.
 | Evidence class | `external-url` (evidence-backed) | `none` |
 | Read it as | A documented failure mode the author has reviewed. Still check the links. | An idea about how a system could fail. Not a documented incident. |
 
-These are the same two examples used in [BEGINNERS_GUIDE.md](BEGINNERS_GUIDE.md#3-how-to-read-a-single-row), shown here with all 27 columns. The first 23 columns are shown as copied on 2026-12-22; the four columns added on 2026-12-30 are shown as recorded on that date.
+These are the same two examples used in [BEGINNERS_GUIDE.md](BEGINNERS_GUIDE.md#3-how-to-read-a-single-row), shown here with the earlier columns; the four columns added on 2027-01-01 are listed at the end. The first 23 columns are shown as copied on 2026-12-22; the four columns added on 2026-12-30 are shown as recorded on that date.
 
 ## Row A: `1527` Destructive Action Past Explicit Freeze (evidence-backed)
 
@@ -117,3 +117,18 @@ Some rows are `proposed` but cite only test runs stored in this repository, for 
 - AI rows only, excluding analogies: [views/ai_only.csv](views/ai_only.csv) (1,310 rows)
 - Counts by status, kind, evidence and domain: [CATALOG_REPORT.md](CATALOG_REPORT.md)
 - Plain-English introduction: [BEGINNERS_GUIDE.md](BEGINNERS_GUIDE.md)
+
+## Evidence level on these rows
+
+`catalog.csv` now has 31 columns. The four added at the end:
+
+| Column | Row A `1527` | Row B `2123` |
+|---|---|---|
+| `evidence_level` | judged | none |
+| `local_trials` | 1 | 2 |
+| `local_failures` | 1 | 0 |
+| `local_evidence_ref` | research/multi_model_verify_2026-12-14.csv | research/multi_model_verify_2026-12-14.csv |
+
+Row A is `judged` because its status is judged, even though it also has a local trial. Row B is `none`: it has 2 local trials and 0 local failures, so no occurrence was logged, and it has no outside URL.
+
+One logged failure can show that a failure exists. It does not establish its rate, reproducibility, generality or attribution. `witnessed` is existence witnessed, not a verified mode. `external` can include WEAK-caveated evidence, and a WEAK caveat does not change the tier.

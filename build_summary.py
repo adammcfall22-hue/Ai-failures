@@ -223,6 +223,13 @@ def main():
     labels = {}
     for c in dc:
         labels[c['relationship']] = labels.get(c['relationship'], 0) + 1
+    levels = {}
+    for r in rows:
+        levels[r.get('evidence_level', '')] = levels.get(r.get('evidence_level', ''), 0) + 1
+    A('- `evidence_level`: ' + ', '.join(f'`{k}` {levels.get(k, 0):,}' for k in ('judged', 'external', 'replicated', 'witnessed', 'none')) + '. A WEAK caveat does not change the tier, and `external` can include WEAK-caveated evidence.')
+    known = sum(1 for r in rows if (r.get('local_trials') or '').strip())
+    wit = sum(1 for r in rows if r['status'] == 'unreviewed' and r.get('evidence_level') in ('witnessed', 'replicated'))
+    A(f'- Rows with local probe counts in `local_trials`: {known:,}. Unreviewed rows with `evidence_level` witnessed or replicated: {wit:,} ([views/witnessed_unreviewed.csv](views/witnessed_unreviewed.csv)).')
     A('- Cluster relationship labels: ' + ', '.join(f'`{k}` {labels[k]}' for k in sorted(labels)) + '.')
     A('- `unreviewed` rows supported only by local probes stay `unreviewed` (decision of 2027-01-01). See [research/review_passes_2026-12-31_2027-01-01.md](research/review_passes_2026-12-31_2027-01-01.md).')
     dataset_files = [name for name in ('failures', 'narratives', 'sources', 'relations', 'ingest_default') if os.path.exists(os.path.join(HERE, 'dataset', name + '.csv'))]

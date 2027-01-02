@@ -156,7 +156,7 @@ Domains XXVI and XXVII are separate. "Evidence-backed" counts rows with an exter
 
 ## 6. Notes, AI classification, source link checks and curated views
 
-- `catalog.csv` has 27 columns. `provenance_notes` holds dated update notes on 355 rows; 223 of those rows have an empty `example` because it contained only update notes.
+- `catalog.csv` has 31 columns. `provenance_notes` holds dated update notes on 355 rows; 223 of those rows have an empty `example` because it contained only update notes.
 
 | `is_ai` | Rows | Meaning |
 |---|---|---|
@@ -219,6 +219,8 @@ The 2026-12-30 check covered 888 unique URLs: 793 live, 17 redirected, 75 blocke
 - External (non-repo) URLs listed in `source` across all rows: 1229.
 - `aliases.csv`: 955 of 1339 rows have at least one standard alias.
 - `duplicate_clusters.csv`: 61 clusters covering 133 distinct rows. Check it before counting rows, so near-duplicates are not counted twice.
+- `evidence_level`: `judged` 50, `external` 632, `replicated` 26, `witnessed` 24, `none` 607. A WEAK caveat does not change the tier, and `external` can include WEAK-caveated evidence.
+- Rows with local probe counts in `local_trials`: 376. Unreviewed rows with `evidence_level` witnessed or replicated: 24 ([views/witnessed_unreviewed.csv](views/witnessed_unreviewed.csv)).
 - Cluster relationship labels: `exact_duplicate` 11, `near_duplicate` 26, `related_subcase` 24.
 - `unreviewed` rows supported only by local probes stay `unreviewed` (decision of 2027-01-01). See [research/review_passes_2026-12-31_2027-01-01.md](research/review_passes_2026-12-31_2027-01-01.md).
 - Derived dataset ([dataset/DATACARD.md](dataset/DATACARD.md)), as present when this report was generated: [failures](dataset/failures.csv) 1,339, [narratives](dataset/narratives.csv) 5,238, [sources](dataset/sources.csv) 1,528, [relations](dataset/relations.csv) 2,146, [ingest_default](dataset/ingest_default.csv) 639.

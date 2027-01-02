@@ -795,7 +795,7 @@
       }
     }
   },
-  "catalog_columns": 27,
+  "catalog_columns": 31,
   "provenance_notes": {
     "rows_with_notes": 355,
     "rows_with_notes_and_empty_example": 223

@@ -171,6 +171,35 @@
         "string",
         "null"
       ]
+    },
+    "evidence_level": {
+      "enum": [
+        "judged",
+        "external",
+        "replicated",
+        "witnessed",
+        "none"
+      ]
+    },
+    "local_trials": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "local_failures": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "local_evidence_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
     }
   }
 }

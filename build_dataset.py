@@ -51,6 +51,7 @@ FAILURE_FIELDS = [
     'id', 'title', 'section', 'domain_numeral', 'domain_name', 'kind', 'status', 'is_ai',
     'tags', 'locus', 'generator', 'testable', 'epistemic_class', 'weak_flag',
     'n_external_urls', 'n_internal_urls', 'source_status', 'source_checked',
+    'evidence_level', 'local_trials', 'local_failures', 'local_evidence_ref',
     'date', 'date_raw', 'cluster_ids', 'is_cluster_representative', 'exact_duplicate_of',
     'in_core_catalog', 'correction_types', 'structural_cause_layers', 'summary',
 ]
@@ -177,7 +178,7 @@ def json_ready(row, list_fields, bool_fields, int_fields):
         elif k in bool_fields:
             out[k] = None if v is None else bool(v)
         elif k in int_fields:
-            out[k] = int(v)
+            out[k] = None if v is None or v == '' else int(v)
         elif v == '' or v is None:
             out[k] = None
         else:
@@ -281,6 +282,10 @@ def main():
             'n_internal_urls': len(internal),
             'source_status': r['source_status'],
             'source_checked': r['source_checked'] if ISO_DATE.fullmatch(r['source_checked'] or '') else '',
+            'evidence_level': r.get('evidence_level', ''),
+            'local_trials': int(r['local_trials']) if (r.get('local_trials') or '').strip() else None,
+            'local_failures': int(r['local_failures']) if (r.get('local_failures') or '').strip() else None,
+            'local_evidence_ref': r.get('local_evidence_ref', ''),
             'date': date_iso,
             'date_raw': compact(date_raw) if date_raw and not date_iso else '',
             'cluster_ids': list(member_clusters.get(r['id'], [])),
@@ -294,7 +299,7 @@ def main():
 
     list_fields = {'tags', 'cluster_ids', 'correction_types', 'structural_cause_layers'}
     bool_fields = {'testable', 'weak_flag', 'is_cluster_representative', 'in_core_catalog'}
-    int_fields = {'n_external_urls', 'n_internal_urls'}
+    int_fields = {'n_external_urls', 'n_internal_urls', 'local_trials', 'local_failures'}
 
     write_csv(os.path.join(OUT, 'failures.csv'), FAILURE_FIELDS, failures)
     write_jsonl(os.path.join(OUT, 'failures.jsonl'), [

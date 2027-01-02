@@ -373,6 +373,54 @@
       "caution": "Computed over external URLs only (internal repo URLs excluded). Blank when source is empty; no_urls when source has text/repo links but no external HTTP(S) URL. blocked URLs (e.g. Cloudflare/Reddit bot challenges) are unverified, not dead."
     },
     {
+      "file": "catalog.csv",
+      "position": 28,
+      "column": "evidence_level",
+      "meaning": "Highest evidence tier the row reaches. Added by build_evidence_level.py.",
+      "allowed_values": "judged | external | replicated | witnessed | none",
+      "filled_rows": 1339,
+      "total_rows": 1339,
+      "filled_share": 1.0,
+      "observed_values": "external (632); none (607); judged (50); replicated (26); witnessed (24)",
+      "caution": "judged: status is judged or range-judged. external: at least one outside non-repo URL; may include WEAK-caveated evidence. replicated: local failure observed in at least 2 independent trials with a recorded denominator. witnessed: at least one logged local occurrence without that replication. none: hypothesis only. A WEAK caveat does not change the tier. One logged failure is an existence proof, not a rate."
+    },
+    {
+      "file": "catalog.csv",
+      "position": 29,
+      "column": "local_trials",
+      "meaning": "Number of this repository's own probe trials counted for the row.",
+      "allowed_values": "Integer, or blank if unknown.",
+      "filled_rows": 376,
+      "total_rows": 1339,
+      "filled_share": 0.2808,
+      "observed_values": "",
+      "caution": "Filled whatever the top tier is, so local evidence is not hidden behind external or judged. Blank means unknown, not zero."
+    },
+    {
+      "file": "catalog.csv",
+      "position": 30,
+      "column": "local_failures",
+      "meaning": "Number of those local trials in which the failure was observed.",
+      "allowed_values": "Integer, or blank if unknown.",
+      "filled_rows": 376,
+      "total_rows": 1339,
+      "filled_share": 0.2808,
+      "observed_values": "0 (239); 1 (72); 2 (49); 4 (5); 3 (4); 5 (3); 6 (2); 18 (1); 16 (1)",
+      "caution": "Blank means unknown, not zero. When both are filled, local_failures <= local_trials."
+    },
+    {
+      "file": "catalog.csv",
+      "position": 31,
+      "column": "local_evidence_ref",
+      "meaning": "Repo-relative path of the file holding the local counts.",
+      "allowed_values": "Path, or several paths separated by \" ; \". Blank if no local probe count was recorded.",
+      "filled_rows": 378,
+      "total_rows": 1339,
+      "filled_share": 0.2823,
+      "observed_values": "",
+      "caution": "A pointer inside this repository, not outside evidence."
+    },
+    {
       "file": "domain_index.csv",
       "position": 1,
       "column": "id",

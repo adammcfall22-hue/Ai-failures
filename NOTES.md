@@ -1,7 +1,7 @@
 # Conventions for future catalog update runs (derived 2026-12-04)
 
 ## File format
-- CSV, UTF-8 no BOM, CRLF, header `id,section,title,generator,locus,tag,status,description,testable,target,probe,result,date,example,epistemic,acceptance_test,related,source,kind,structural_cause,correction_type,correction_mechanism,structure_basis,provenance_notes,is_ai,source_checked,source_status`; 27 columns every row.
+- CSV, UTF-8 no BOM, CRLF, header `id,section,title,generator,locus,tag,status,description,testable,target,probe,result,date,example,epistemic,acceptance_test,related,source,kind,structural_cause,correction_type,correction_mechanism,structure_basis,provenance_notes,is_ai,source_checked,source_status,evidence_level,local_trials,local_failures,local_evidence_ref`; 31 columns every row.
 - Read/write with Python `csv` (DictReader/DictWriter, `lineterminator='\r\n'`). Round-tripping the original is byte-identical; do that check first.
 - `build.py` + `new_rows.py` in this folder show the working pattern: new rows are data, amendments are appended text, validations run before writing.
 
@@ -121,7 +121,7 @@ Replit/PocketOS/DataTalks database deletions (0526, 1527-1529), OpenAI-Hugging F
 
 ## Catalog columns and saved views (2026-12-30)
 
-`catalog.csv` now has 27 columns. Keep the original 23 in their positions and fill the four columns added at the end according to the conventions above. Earlier dated notes in this file that describe appending text to `example` record the procedure at that time; since 2026-12-30 those notes go in `provenance_notes`. Before rebuilding, check that every row has all 27 columns. Rebuild the saved views with `python3 -B build_views.py`, which also regenerates `views/ai_only.csv` and `views/core_catalog.csv`; then run `python3 -B build_schema.py` and `python3 -B build_summary.py`.
+`catalog.csv` now has 31 columns. Keep the original 23 in their positions. The four columns added on 2026-12-30 are `provenance_notes`, `is_ai`, `source_checked` and `source_status`. The four columns added on 2027-01-01 are `evidence_level`, `local_trials`, `local_failures` and `local_evidence_ref`, written by `python3 -B build_evidence_level.py` before the other builds. Earlier dated notes in this file that describe appending text to `example` record the procedure at that time; since 2026-12-30 those notes go in `provenance_notes`. Before rebuilding, check that every row has all 31 columns. Rebuild the saved views with `python3 -B build_views.py`, which also regenerates `views/ai_only.csv` and `views/core_catalog.csv`; then run `python3 -B build_schema.py` and `python3 -B build_summary.py`.
 
 ## Reviewing unreviewed rows (2027-01-01)
 
@@ -134,3 +134,38 @@ These conventions record review passes 3 and 4; see [research/review_passes_2026
 - **Local probes:** Adam decided on 2027-01-01 that rows backed only by his local probes stay `unreviewed`. This applies to `3044`-`3051`. Local probe notes do not count toward the evidence bar, even when the same row also has outside sources. Earlier rows that were already `proposed` or `range-judged` on local-probe evidence were not changed.
 - **Duplicates and fields:** never merge near-duplicates. Add distinction notes and symmetric `related` links. Fill `source` and `example` only where empty, record the link-check date and status, sync `aliases.csv`, and never change `result`.
 - Changing a row's input text makes `build_four_questions.py` re-judge that row. Model-assisted answers can drift; report any such changes.
+
+## Evidence level: existence witnessed versus mode verified
+
+One logged failure can show that a failure exists. It does not establish its rate, reproducibility, generality or attribution. A single logged occurrence is an existence proof, not a rate, and it is not a verified mode.
+
+`evidence_level` is the highest tier a row reaches, in this order:
+
+- `judged`: `status` is `judged` or `range-judged`.
+- `external`: `source` cites at least one outside, non-repo URL. Links to this repository and the author's original list are not outside evidence. `external` can include evidence marked `WEAK:`.
+- `replicated`: a local failure was observed in at least 2 independent trials, with a recorded denominator, so a rate exists.
+- `witnessed`: at least one logged local occurrence, without that replication.
+- `none`: hypothesis only.
+
+A WEAK caveat stays as it is. The tier does not override a WEAK flag.
+
+`local_trials` and `local_failures` count this repository's own probe runs, whatever the top tier is, so local evidence is not hidden behind `external` or `judged`. They are blank when unknown. Blank is not zero. `local_evidence_ref` is the repo-relative path of the file that holds those counts.
+
+Counting rules, applied by `build_evidence_level.py`:
+
+- Multi-model verification and the Nuance run: each model is one trial. A trial enters the denominator only when both judges agreed on `reproduced` or `not_reproduced`. A failure is counted only when both agreed `reproduced`. Split verdicts, agreed `inconclusive`, single-judge rows, subject errors and probes marked not runnable are neither trials nor failures.
+- Omni real-model test: only the baseline condition of a failure scenario is a trial. `baseline_fail` is a failure, `baseline_pass` is a trial without a failure, and `baseline_invalid` is excluded. The harness condition is not a separate trial.
+- AOF Mega Probe v3: counted only for rows whose own note records the phase result and the match is covered, or the row was added from that phase: `0385`, `2705`, `3016`, `3017`, `3018`. Each of the 6 runs is a trial. Only score 0, a major fail, counts as a failure. Score 1, a minor fail, is not counted as a failure. Partial matches are not counted.
+- Probe 48: each model that returned `pass` or `fail` is a trial. `no_response` is not a trial. `fail` is a failure.
+- Row `3044`: the wrapped rare-real-term arm, the failure condition, 12/24 on 3B plus 6/24 on 7B, so 18 failures in 48 trials.
+- Row `3046`: the disputed teaching condition before the key fix, 1 failure on each of 2 models, 12 items each, so 2 failures in 24 trials. The row text says 58/60; the hand-score note and the saved probes show 59/60, one failure per model.
+- Row `3045`: one logged yurt fabrication, 1/1, witnessed.
+- Rows `3047`, `3048` and `3050`: one logged occurrence each, 1/1, witnessed. Their reported counts are not failure denominators.
+- Row `3051`: 8 initialization-only configurations on each of 2 models, all collapsed, 16/16.
+- Row `1601`: 4 fail-open validator calls out of 84.
+- Row `1600`: labels lost in synth_03 and synth_04, of 4 synthesis_drift tasks, 2/4.
+- Rows `3038` and `3049`: logged, so `witnessed`, but counts are left blank. The detector turns are not independent trials, and the internals report has no per-conversation failure count.
+- Toy-model `result` strings that say `CONTROL:BROKEN` and `measured-in-toy`: one logged run, 1/1.
+- Independent sources are summed. Repeated runs of the same items are not added again.
+
+Ambiguous rows, not given AOF counts because the match is partial or the denominator is unclear: `0454`, `0848`, `0924`, `2086`, `2087`, `2109`, `2112`, `2927`, `3019`. Row `3046` is ambiguous only in its stated 58/60.

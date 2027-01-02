@@ -12,3 +12,4 @@ author_reviewed.csv,50,Reviewed by the author: status = range-judged or judged
 ai_only.csv,1310,AI/ML entries only: is_ai = yes (excludes non-AI structural analogies and mixed rows)
 all_rows_evidence_class.csv,1339,"All rows, with evidence_class filled in; filter this file on evidence_class, kind or status"
 core_catalog.csv,220,"Core catalog: highest-confidence distinct AI failures (kind=failure, is_ai=yes, judged/range-judged OR proposed with external URL + non-weak real-world/company-disclosed or >=2 external URLs + paper/benchmark; near-duplicates collapsed via duplicate_clusters.csv)"
+witnessed_unreviewed.csv,24,"Unreviewed rows whose evidence_level is witnessed or replicated: a local occurrence was logged, but the row is still unreviewed"

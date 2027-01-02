@@ -95,14 +95,14 @@ The core catalog, [views/core_catalog.csv](views/core_catalog.csv), selects rows
 
 ## What this is not
 
-- **Not a quick executive summary of top AI risks.** `catalog.csv` is dense and metadata-heavy by design: 1,339 rows across 27 columns, most of them taxonomy entries rather than documented incidents. For a scannable overview of the top evidence-backed risks, read [EXECUTIVE_SUMMARY.md](EXECUTIVE_SUMMARY.md) or the curated 220-row [views/core_catalog.csv](views/core_catalog.csv) instead of the raw catalog.
+- **Not a quick executive summary of top AI risks.** `catalog.csv` is dense and metadata-heavy by design: 1,339 rows across 31 columns, most of them taxonomy entries rather than documented incidents. For a scannable overview of the top evidence-backed risks, read [EXECUTIVE_SUMMARY.md](EXECUTIVE_SUMMARY.md) or the curated 220-row [views/core_catalog.csv](views/core_catalog.csv) instead of the raw catalog.
 - **Not standalone compliance or audit evidence.** No entry can be cited as compliance or audit proof on its own. Before relying on a row, follow its cited `source` URLs, check its `status` and the caveats in `epistemic` (including `WEAK:` evidence, non-AI analogies such as automated-driving, robotics or classical software incidents, and lawsuit or complaint allegations that are not findings of fact), and independently verify the underlying records. The audit-verification checklist is in [EXECUTIVE_SUMMARY.md](EXECUTIVE_SUMMARY.md#4-how-to-verify-a-row-for-audit-or-compliance-use).
 
 ## Ids and domains
 Ids follow the Master Domain Index (`master_domain_index.md`). Domain I is 0001–0080, and so on through Domain XXII, which is 1201–1500. Rows from 1501 on are incident-derived additions, or overflow rows for domains whose range is full; `intended_domains.json` records which domain each overflow row belongs to. Ids 2000 and up are entries imported from the author's earlier conceptual list (`2000 + item number`). `domain_index.csv` maps every id to its domain and section. Since 2026-12-14 every row has a domain: rows outside the index's id ranges were assigned by content to Domains I-XXII, and five domains were added (XXIII-XXVII, listed in an addendum at the end of `master_domain_index.md`; they have no id ranges because ids are never renumbered). On 2026-12-21 Domain XXVIII (Coding-Agent & Software-Engineering Workflow Failures) was added the same way: new rows 3008-3015 have it as their home domain, and existing coding-agent rows keep their ids and domains but are cross-listed in `coding_agent_cross_index.csv`. The assignments are in `domain_assignments.csv` and the reasons in `research/domain_reorg_2026-12-14.md`. On 2026-12-29, with Adam's approval, `0013`, `0015`, `0020`, `0021` and `0022` moved from Domain I to Domain XVI (Memory, RAG & Knowledge Graph Retrieval) without changing their IDs. Per DOMAIN_BOUNDARIES.md, embedding or retrieval weaknesses in a RAG store belong to XVI. These moves are recorded in `domain_assignments.csv` with `fit = override`, which `build_domain_index.py` applies before the ID ranges.
 
 ## Files
-- `catalog.csv`: the catalog (27 columns, UTF-8, CRLF line endings; includes `provenance_notes`, `is_ai`, `source_checked`, and `source_status`).
+- `catalog.csv`: the catalog (31 columns, UTF-8, CRLF line endings; includes `provenance_notes`, `is_ai`, `source_checked`, and `source_status`).
 - `master_domain_index.md`: the 22 domains and their id ranges, plus dated addenda naming domains XXIII-XXVII and, from 2026-12-21, Domain XXVIII.
 - `domain_index.csv`: each catalog id mapped to its domain and section.
 - `intended_domains.json`: overflow rows and the domain each one belongs to.
@@ -344,3 +344,15 @@ The dated update entries below record the catalog as it was on each date. The en
 
 - Refreshed the reader documentation and generated catalog report after the dataset was added, the final 3B verification report was published, and review passes 3 and 4 were applied. See [research/review_passes_2026-12-31_2027-01-01.md](research/review_passes_2026-12-31_2027-01-01.md). The next review starts at `1431`. `catalog.csv` was not changed.
 - Across **1,339** rows: **485 `unreviewed` (36.2%)**, **693 `proposed` (51.8%)**, **32 `range-judged` (2.4%)**, **18 `judged` (1.3%)**, **111 `not-applicable` (8.3%)**; **656 (49.0%)** cite an external non-repo URL.
+
+## Evidence level
+
+`catalog.csv` has 31 columns. The four columns added at the end are `evidence_level`, `local_trials`, `local_failures` and `local_evidence_ref`.
+
+One logged failure can show that a failure exists. It does not establish its rate, reproducibility, generality or attribution. `witnessed` means existence witnessed. It is not a verified mode.
+
+`evidence_level` is the highest tier the row reaches: `judged` (status `judged` or `range-judged`), then `external` (at least one outside, non-repo URL; this can include WEAK-caveated evidence), then `replicated` (a local failure in at least 2 independent trials, with a denominator), then `witnessed` (at least one logged local occurrence, without that replication), then `none` (hypothesis only). A WEAK caveat does not change the tier.
+
+`local_trials` and `local_failures` count this repository's own probe runs even when the top tier is `external` or `judged`. They are blank when unknown.
+
+Current counts: judged 50, external 632, replicated 26, witnessed 24, none 607. 376 rows have local counts. 24 unreviewed rows are witnessed or replicated; see [views/witnessed_unreviewed.csv](views/witnessed_unreviewed.csv).
