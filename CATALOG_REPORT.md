@@ -223,7 +223,7 @@ The 2026-12-30 check covered 888 unique URLs: 793 live, 17 redirected, 75 blocke
 - Rows with local probe counts in `local_trials`: 376. Unreviewed rows with `evidence_level` witnessed or replicated: 24 ([views/witnessed_unreviewed.csv](views/witnessed_unreviewed.csv)).
 - Cluster relationship labels: `exact_duplicate` 11, `near_duplicate` 26, `related_subcase` 24.
 - `unreviewed` rows supported only by local probes stay `unreviewed` (decision of 2027-01-01). See [research/review_passes_2026-12-31_2027-01-01.md](research/review_passes_2026-12-31_2027-01-01.md).
-- Derived dataset ([dataset/DATACARD.md](dataset/DATACARD.md)), as present when this report was generated: [failures](dataset/failures.csv) 1,339, [narratives](dataset/narratives.csv) 5,238, [sources](dataset/sources.csv) 1,528, [relations](dataset/relations.csv) 2,146, [ingest_default](dataset/ingest_default.csv) 639.
+- Derived dataset ([dataset/DATACARD.md](dataset/DATACARD.md)), as present when this report was generated: [failures](dataset/failures.csv) 1,339, [narratives](dataset/narratives.csv) 5,240, [sources](dataset/sources.csv) 1,528, [relations](dataset/relations.csv) 2,146, [ingest_default](dataset/ingest_default.csv) 639.
 - Dataset `epistemic_class`: `hypothesis` 466, `unknown` 300, `real-world` 206, `paper-reported` 125, `benchmark-measured` 76, `research-evidence` 69, `local-probe` 56, `observed-in-record` 24, `company-disclosed` 7, `analogy` 5, `derived-from-design` 5.
 
 ## 8. How the terms are used here

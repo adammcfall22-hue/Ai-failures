@@ -18,7 +18,7 @@ Checks: 58. Failed: 0.
 - PASS: blank local counts are null in jsonl
 - PASS: status carried unchanged
 - PASS: kind carried unchanged
-- PASS: narratives round-trip every stored cell (mismatches=0; narrative rows=5238)
+- PASS: narratives round-trip every stored cell (mismatches=0; narrative rows=5240)
 - PASS: narratives csv and jsonl agree
 - PASS: narratives FK
 - PASS: sources FK
@@ -31,17 +31,17 @@ Checks: 58. Failed: 0.
 - PASS: every source URL is in the link check (missing=0)
 - PASS: internal URLs are not external evidence
 - PASS: csv parse failures.csv (1339)
-- PASS: csv parse narratives.csv (5238)
+- PASS: csv parse narratives.csv (5240)
 - PASS: csv parse sources.csv (1528)
 - PASS: csv parse relations.csv (2146)
 - PASS: csv parse ingest_default.csv (639)
 - PASS: jsonl parse failures.jsonl (1339)
-- PASS: jsonl parse narratives.jsonl (5238)
+- PASS: jsonl parse narratives.jsonl (5240)
 - PASS: jsonl parse sources.jsonl (1528)
 - PASS: jsonl parse relations.jsonl (2146)
 - PASS: jsonl parse ingest_default.jsonl (639)
 - PASS: pandas parse failures.csv (1339)
-- PASS: pandas parse narratives.csv (5238)
+- PASS: pandas parse narratives.csv (5240)
 - PASS: pandas parse sources.csv (1528)
 - PASS: pandas parse relations.csv (2146)
 - PASS: pandas parse ingest_default.csv (639)

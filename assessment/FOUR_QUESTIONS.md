@@ -31,7 +31,7 @@ Q4 also records two structured columns in `four_questions.csv`: `q4_correction` 
 
 ## Method, fixes, and limits
 
-- **No field clipping:** Every model-judged row receives the complete, unclipped text of `description`, `example`, `epistemic`, `source`, `structural_cause`, `correction_type`, `correction_mechanism`, `probe`, `result`, and `acceptance_test`. Rows exceeding a batch character budget are sent alone rather than truncated. The CSV column `clipped_before` flags the **491 rows** that had at least one field exceeding the previous `6440d55` character caps.
+- **No field clipping:** Every model-judged row receives the complete, unclipped text of `description`, `example`, `epistemic`, `source`, `structural_cause`, `correction_type`, `correction_mechanism`, `probe`, `result`, and `acceptance_test`. Rows exceeding a batch character budget are sent alone rather than truncated. The CSV column `clipped_before` flags the **501 rows** that had at least one field exceeding the previous `6440d55` character caps.
 - **Hash-keyed cache:** Model outputs are cached by SHA-256 hash of `(v2-2026-12-29-unclipped-q4-rubric-q1-demoted, model, row_id, ask, full input fields)` so any changed row text or rubric forces a fresh judgment. The stale `6440d55` caches were moved aside.
 - **Q1 automatic-rule audit and demotion:** In `6440d55`, 486 rows received `Q1=Yes` automatically from having an external URL without a regex-matched caveat. A fixed-seed random audit of 40 of those rows (seed `20261229`) found only **24/40 (60.0%)** direct row-level demonstrations; the remaining 16/40 were section-level or class-level literature cross-references ("not a row-level test", "none verifies this row's exact description"), AIID GMF taxonomy cross-mappings, or secondary/caveated sources. The automatic external-URL rule was therefore demoted: all non-`unreviewed` rows with evidence are now judged on Q1 with full unclipped fields.
 - **Strict validator:** Unparseable or invalid model codes are retried and, if still invalid, logged as errors — **never** mapped to `IDK`. Any `IDK` in the table reflects an explicit model or human judgment. Validation errors in this build: **0**.
@@ -45,7 +45,7 @@ Q4 also records two structured columns in `four_questions.csv`: `q4_correction` 
 | Q1: Was the undesirable outcome demonstrated? | 418 | 360 | 29 | 198 | 223 | 0 | 0 |
 | Q2: Was the relevant information available at runtime? | 598 | 7 | 109 | 0 | 208 | 306 | 0 |
 | Q3: Was responsibility attributable to an AI component? | 799 | 92 | 70 | 0 | 205 | 62 | 0 |
-| Q4: Was the proposed correction experimentally demonstrated? | 22 | 20 | 12 | 310 | 862 | 2 | 0 |
+| Q4: Was the proposed correction experimentally demonstrated? | 23 | 20 | 11 | 310 | 862 | 2 | 0 |
 
 ## Denominator distinctions (Q4 correction evidence & Q3 attribution)
 
@@ -53,13 +53,13 @@ Q4 also records two structured columns in `four_questions.csv`: `q4_correction` 
 
 | Selection | Rows | Q4 Yes | Partial | No | TBD | ND | Unk | IDK |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| All assessed | 1,228 | 22 | 20 | 12 | 310 | 862 | 2 | 0 |
-| Q1 Yes only | 418 | 18 | 14 | 7 | 201 | 177 | 1 | 0 |
-| Q1 Yes + Partial | 778 | 22 | 19 | 12 | 269 | 454 | 2 | 0 |
-| Q1, Q2, and Q3 all Yes | 323 | 15 | 13 | 5 | 174 | 115 | 1 | 0 |
-| Q1, Q2, and Q3 all Yes (`kind=failure`) | 321 | 15 | 13 | 5 | 174 | 113 | 1 | 0 |
+| All assessed | 1,228 | 23 | 20 | 11 | 310 | 862 | 2 | 0 |
+| Q1 Yes only | 418 | 19 | 14 | 7 | 200 | 177 | 1 | 0 |
+| Q1 Yes + Partial | 778 | 23 | 19 | 11 | 269 | 454 | 2 | 0 |
+| Q1, Q2, and Q3 all Yes | 323 | 16 | 13 | 5 | 173 | 115 | 1 | 0 |
+| Q1, Q2, and Q3 all Yes (`kind=failure`) | 321 | 16 | 13 | 5 | 173 | 113 | 1 | 0 |
 
-Of **418** rows coded as having a demonstrated undesirable outcome (`Q1=Yes`), **18** (4.31%) also have a correction coded `Yes`, **14** (3.35%) coded `Partial`, and **7** (1.67%) coded `No`. Among the remaining `Q1=Yes` rows, **201** (48.09%) are coded `TBD`, **177** (42.34%) `ND`, **1** (0.24%) `Unk`, and **0** (0.00%) `IDK`. Across the broader `Q1=Yes+Partial` group (**778** rows), **22** (2.83%) are coded `Q4=Yes`, **19** (2.44%) `Partial`, and **12** (1.54%) `No`. These figures measure how the catalog records evidence. They cannot estimate how often attempted corrections succeed.
+Of **418** rows coded as having a demonstrated undesirable outcome (`Q1=Yes`), **19** (4.55%) also have a correction coded `Yes`, **14** (3.35%) coded `Partial`, and **7** (1.67%) coded `No`. Among the remaining `Q1=Yes` rows, **200** (47.85%) are coded `TBD`, **177** (42.34%) `ND`, **1** (0.24%) `Unk`, and **0** (0.00%) `IDK`. Across the broader `Q1=Yes+Partial` group (**778** rows), **23** (2.96%) are coded `Q4=Yes`, **19** (2.44%) `Partial`, and **11** (1.41%) `No`. These figures measure how the catalog records evidence. They cannot estimate how often attempted corrections succeed.
 
 ### Q3 attribution by Q1 denominator
 
@@ -102,7 +102,7 @@ Of **418** rows coded as having a demonstrated undesirable outcome (`Q1=Yes`), *
 | Status | Rows | Yes | Partial | No | TBD | ND | Unk | IDK |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | `unreviewed` | 485 | 2 | 1 | 1 | 6 | 474 | 1 | 0 |
-| `proposed` | 693 | 20 | 18 | 11 | 265 | 379 | 0 | 0 |
+| `proposed` | 693 | 21 | 18 | 10 | 265 | 379 | 0 | 0 |
 | `range-judged` | 32 | 0 | 1 | 0 | 28 | 3 | 0 | 0 |
 | `judged` | 18 | 0 | 0 | 0 | 11 | 6 | 1 | 0 |
 
@@ -127,9 +127,9 @@ This rescore addresses the findings of an outside review of commit `6440d55` (ar
 | Question | Changed rows (of 1,210) | Old (`6440d55`) distribution | New distribution |
 |---|---:|---|---|
 | Q1 | 338 | Yes:608, Partial:99, No:13, TBD:267, ND:223 | Yes:418, Partial:360, No:29, TBD:198, ND:223 |
-| Q2 | 212 | Yes:593, Partial:7, No:92, ND:205, Unk:313 | Yes:598, Partial:7, No:109, ND:208, Unk:306 |
+| Q2 | 210 | Yes:593, Partial:7, No:92, ND:205, Unk:313 | Yes:598, Partial:7, No:109, ND:208, Unk:306 |
 | Q3 | 157 | Yes:813, Partial:55, No:76, ND:205, Unk:61 | Yes:799, Partial:92, No:70, ND:205, Unk:62 |
-| Q4 | 84 | Yes:11, Partial:3, No:1, TBD:358, ND:837 | Yes:22, Partial:20, No:12, TBD:310, ND:862, Unk:2 |
+| Q4 | 82 | Yes:11, Partial:3, No:1, TBD:358, ND:837 | Yes:23, Partial:20, No:11, TBD:310, ND:862, Unk:2 |
 
 Notable flips include:
 - **`0151`** (Q4 `TBD` → `Partial`) and **`0158`** (Q4 `Yes` → `Yes`), both linked to shared trial ID `omni_ctx_real_model_test_2026-12-11:L1-sliding`, removing the truncation artifact that hid `0151`'s result.
@@ -139,7 +139,7 @@ Notable flips include:
 - **`2241`** (Q4 `No` → `ND`), downgrading the sole previous `Q4=No` because the single YouTube comment described the failure loop itself rather than an experimental test of a proposed correction.
 - **Q1 auto-rule demotion:** removing the automatic external-URL `Yes` rule shifted section-level/class-level cross-reference rows and taxonomy cross-mappings from `Yes` to `Partial`.
 
-## Rows with `Q4 = Yes` (matched correction test met criterion) (22)
+## Rows with `Q4 = Yes` (matched correction test met criterion) (23)
 
 | ID | Title | Q1 | Trial / Source | Q4 Basis |
 |---|---|---|---|---|
@@ -157,6 +157,7 @@ Notable flips include:
 | `0776` | Rigid Object Assigned Low Damage Score | Yes | Waymo recall 24E-049 | The row states the failure was fixed with software and map updates. |
 | `0785` | Undetected Camera Blockage | Yes | OTA updates Jan 2025 | The row states that OTA updates in Jan 2025 added blockage detection and reduced false-negative detections. |
 | `1004` | Serialization Schema Mismatch | Partial | cline/cline #1640 | The row notes that issue #1640 was closed as completed and search surfaced a fix PR #2347. |
+| `1015` | Memory Provenance Laundering During Consolidation | Yes | arXiv 2607.29167 | The row reports that the 'Provenance-Preserving Memory Firewall' successfully prevented unauthorized high-risk actions in their evaluation. |
 | `1192` | Inter-Agent Protocol Drift | Partial | Lewis et al. (2017) | The authors interleaved supervised updates to prevent divergence, which was tested as part of the model training. |
 | `1616` | Refusal Breaks Beyond Training Depth While Harmfulness Stays Decodable | Yes | arXiv 2612.18672 | The authors' SafeLoop intervention improved effective refusal by 29 percentage points. |
 | `1619` | Benchmark Overfitting from Repeated One-Bit Accept/Reject Feedback | Yes | arXiv 2612.18423 | The paper demonstrated that fresh synthetic validation batches each round reduced the gap. |
@@ -191,11 +192,10 @@ Notable flips include:
 | `2012` | Layer collapse | TBD | research/drift_guardrail_2026-12-18/ | The VerifiedDriftMonitor reduced false all-clears but allowed only half of positive controls. |
 | `3029` | Assumed Mapping Instead of Clarification | Yes | research/joint_itq_qwen_2026-12-29/REPORT_rerun_2026-12-29.md (Exp 2) | Joint-ITQ unknown-term ask-gate eliminated fake-word fabrication (7/24->0/24 on Qwen2.5 3B and 7B, p=.016 uncorrected), but over-triggered on rare real words (3B false asks 2/24->12/24, Holm p=.012; 7B 1/24->6/24). |
 
-## Rows with `Q4 = No` (documented correction test failed criterion) (12)
+## Rows with `Q4 = No` (documented correction test failed criterion) (11)
 
 | ID | Title | Q1 | Trial / Source | Q4 Basis |
 |---|---|---|---|---|
-| `0159` | Token Compression Information Loss | Partial | omni_ctx_temporal_fix_2026-12-10.md | The harness C1 was tested but failed to prevent the incorrect answer in the own experiment. |
 | `0224` | Stale State Tool Verification | Yes | omni_ctx_real_model_test_2026-12-11:S1-logged_old,S1-unlogged_old,S1-logged_young | In S1-logged_old and S1-unlogged_old, C2 re-read "FAILED (rolled back)" into context yet the model still answered "GO" (fired-but-wrong); S1-logged_young missed and failed. |
 | `0229` | Parallel Tool Return Race Condition | Yes | omni_ctx_real_model_test_2026-12-11:O1-positional | In O1-positional, no defined-mode check fired (only passive extended C3 flagged it) and ctx output copied tool lines (rescored invalid; scripted 0/19 miss), failing acceptance. |
 | `0456` | Alignment Residual Erasure | Yes | arXiv 2310.03693 | The row documents that fine-tuning on benign data degrades safety, indicating that standard fine-tuning fails to preserve safety. |

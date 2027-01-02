@@ -1,5 +1,11 @@
 # Failure catalog changelog
 
+## 2027-01-01: Add local reflective-agent observation notes
+- On Adam's approval, appended one dated `UPDATE 2027-01-01:` note to `epistemic` on each of 23 rows: `0153`, `0159`, `0304`, `0309`, `0841`, `0849`, `1015`, `1102`, `1183`, `1202`, `1222`, `1502`, `1503`, `1516`, `1520`, `1600`, `1634`, `1636`, `2063`, `2208`, `2268`, `2459`, `3034`. Each note labels the observation partial, analogous or a counter-example and states that it is an existence witness, not a rate.
+- The observations are neither outside evidence nor counted probes. `status`, `result`, `kind`, `source`, `evidence_level`, the local probe counts and `related` are unchanged; no rows were added.
+- Four-question assessment: 4 rows changed code (`0159` Q4 No -> TBD, `1015` Q4 TBD -> Yes, `1202` Q2 Unk -> Yes, `2459` Q2 Yes -> Unk).
+- Updated derived counts: populated `epistemic` cells 1,161 -> 1,163; dataset narratives 5,238 -> 5,240. `validate_dataset.py`: all 58 checks pass. `build_domain_index.py` was not run.
+
 ## 2027-01-01: Correct DOMAIN_BOUNDARIES.md crosswalk note
 - The crosswalk said `aliases.csv` carries no OWASP or MITRE ATLAS identifiers; row `3025` carries "OWASP LLM01 Prompt Injection". Reworded the sentence; no mappings or domain definitions changed.
 

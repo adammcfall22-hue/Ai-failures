@@ -15,7 +15,7 @@ Dataset text files are UTF-8 without BOM and use **LF** line endings. `catalog.c
 | File | Rows | Contents |
 |---|---:|---|
 | `failures.csv` / `failures.jsonl` / `failures.parquet` | 1,339 | One compact record per catalog id. |
-| `narratives.csv` / `narratives.jsonl` | 5,238 | Verbatim long text, one row per non-empty (id, field). |
+| `narratives.csv` / `narratives.jsonl` | 5,240 | Verbatim long text, one row per non-empty (id, field). |
 | `sources.csv` / `sources.jsonl` | 1,528 | 1,431 URL records and 97 `source_text` records. |
 | `relations.csv` / `relations.jsonl` | 2,146 | 2,008 `related` edges and 138 cluster-membership edges. |
 | `ingest_default.csv` / `ingest_default.jsonl` | 639 | Recommended slice: `is_ai = yes`, `kind = failure`, cluster representatives only. All statuses are kept. |
