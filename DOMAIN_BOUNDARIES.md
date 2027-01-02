@@ -516,7 +516,7 @@ Each row has exactly **one** home domain. When a failure touches two domains, ap
 
 ## 5. External taxonomy crosswalk
 
-This table maps each external framework to the catalog domains that cover the same ground. It works at the **framework level**. **Row-level** mappings live in `aliases.csv`, where **955 of 1,339 rows** carry at least one standard alias. `aliases.csv` currently names AIID / GMF labels on 38 rows and AI Failure Index modes on 21 rows (matched by name). It does not yet carry OWASP or MITRE ATLAS identifiers, so those two columns below are domain-level correspondences only.
+This table maps each external framework to the catalog domains that cover the same ground. It works at the **framework level**. **Row-level** mappings live in `aliases.csv`, where **955 of 1,339 rows** carry at least one standard alias. `aliases.csv` currently names AIID / GMF labels on 38 rows and AI Failure Index modes on 21 rows (matched by name). It carries almost no OWASP or MITRE ATLAS identifiers: one row (`3025`) has the alias "OWASP LLM01 Prompt Injection", and no row has a MITRE ATLAS technique ID. So those two columns below are domain-level correspondences only.
 
 | External framework | Framework categories | Corresponding catalog domains |
 |---|---|---|

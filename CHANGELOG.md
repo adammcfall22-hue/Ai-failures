@@ -1,5 +1,8 @@
 # Failure catalog changelog
 
+## 2027-01-01: Correct DOMAIN_BOUNDARIES.md crosswalk note
+- The crosswalk said `aliases.csv` carries no OWASP or MITRE ATLAS identifiers; row `3025` carries "OWASP LLM01 Prompt Injection". Reworded the sentence; no mappings or domain definitions changed.
+
 ## 2027-01-01: Sync documentation to evidence-level columns and live counts
 
 - Refreshed `DOMAIN_BOUNDARIES.md` to the 31-column layout and recomputed its live counts from `catalog.csv`. Domain definitions, boundaries, tie-breakers, crosswalk and assignments were not changed.
